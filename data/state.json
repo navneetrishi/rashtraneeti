@@ -126,6 +126,23 @@
    ],
    "errors": [],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T13:21:27+00:00",
+   "mode": "manual",
+   "written": [],
+   "archive": [
+    "nitish-kumar-says-he-will-give-up-bihar-s-top-job-and-move",
+    "lok-sabha-rejects-opposition-s-resolution-to-remove-speaker",
+    "four-states-and-puducherry-to-vote-in-april-bengal-in-two",
+    "nda-sweeps-bihar-s-five-rajya-sabha-seats-as-cross-voting",
+    "trinamool-names-291-candidates-drops-74-sitting-mlas-mamata",
+    "congress-and-akhil-gogoi-s-raijor-dal-seal-assam-poll-pact",
+    "aiadmk-to-contest-178-seats-gives-bjp-27-as-tamil-nadu-nda",
+    "parliament-clears-finance-bill-sitharaman-promises-cut-in"
+   ],
+   "errors": [],
+   "cost": 0.0
   }
  ]
 }
