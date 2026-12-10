@@ -60,7 +60,7 @@ jobs:
         run: python pipeline/publish_inbox.py
 
       - name: Automatic update (needs ANTHROPIC_API_KEY)
-        if: steps.mode.outputs.go == 'true' && env.ANTHROPIC_API_KEY != ''
+        if: steps.mode.outputs.go == 'true' && env.ANTHROPIC_API_KEY != '' && github.event_name != 'push'
         run: python pipeline/update.py
 
       - name: Save the new edition

@@ -43,8 +43,7 @@ def main():
     files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith("briefs.json"))
     bfile = os.path.join(INBOX, "briefs.json")
     if not files and not os.path.exists(bfile):
-        U.log("Inbox is empty")
-        return
+        U.log("Inbox is empty: rebuilding the site from data/")
     stories, briefs = U.load("stories.json", []), U.load("briefs.json", [])
     state = U.load("state.json", {})
     taken = {s["id"] for s in stories}
@@ -90,8 +89,9 @@ def main():
     if os.path.exists(bfile):
         briefs = json.load(open(bfile, encoding="utf-8"))[:U.config.MAX_BRIEFS]
         os.remove(bfile)
-    run = {"at": U.NOW.isoformat(timespec="seconds"), "mode": "manual", "written": added, "errors": errors, "cost": 0.0}
-    state["runs"] = (state.get("runs", []) + [run])[-200:]
+    if files:
+        run = {"at": U.NOW.isoformat(timespec="seconds"), "mode": "manual", "written": added, "errors": errors, "cost": 0.0}
+        state["runs"] = (state.get("runs", []) + [run])[-200:]
     stories.sort(key=lambda s: s["ts"], reverse=True)
     stories = U.prune(stories)
     U.set_lead(stories)
