@@ -284,7 +284,7 @@ function consent(){
 }
 function home(){
   const lead=NEWS.find(n=>n.lead)||NEWS[0], rest=NEWS.filter(n=>n!==lead);
-  const sideList=rest.filter(n=>n.nat).slice(0,3), more=rest.filter(n=>!sideList.includes(n));
+  const sideList=rest.slice(0,3), more=rest.filter(n=>!sideList.includes(n));
   const counts={};NEWS.forEach(n=>{if(n.st)counts[n.st]=(counts[n.st]||0)+1});
   const [lv,ll]=V(lead);
   return `<div class="toolbar" style="margin:6px 0 8px"><span></span>${toggle(null)}</div>
@@ -396,7 +396,11 @@ window.addEventListener("hashchange",route);
 route();
 /* Check for a newer edition every 10 minutes and offer a refresh, without interrupting the reader */
 setInterval(()=>{fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();
-  if(v&&window.UPDATED&&v!==window.UPDATED&&!$("#fresh")){const b=document.createElement("button");b.id="fresh";b.textContent=T("fresh");b.onclick=()=>location.reload();document.body.appendChild(b)}}).catch(()=>{})},600000);
+  if(!v||!window.UPDATED||v===window.UPDATED) return;
+  /* New stories are in: reload on its own when the reader is not in the middle of something, else offer a button */
+  const idle=document.hidden||(window.scrollY<300&&!location.hash.startsWith("#story-")&&document.activeElement!==$("#q"));
+  if(idle){location.reload();return}
+  if(!$("#fresh")){const b=document.createElement("button");b.id="fresh";b.textContent=T("fresh");b.onclick=()=>location.reload();document.body.appendChild(b)}}).catch(()=>{})},180000);
 }
 </script>
 </body>

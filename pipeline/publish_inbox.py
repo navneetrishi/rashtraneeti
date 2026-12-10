@@ -49,6 +49,32 @@ def find_photo(query):
     return None
 
 
+# Fallback photos when a draft's own queries find nothing: a well-known building or place in the region.
+FALLBACK = {
+    "national": [("Parliament House New Delhi", "Parliament House, New Delhi. File photo."), ("India Gate", "India Gate, New Delhi. File photo.")],
+    "uttar-pradesh": [("Vidhan Bhavan Lucknow", "Vidhan Bhavan, Lucknow. File photo."), ("Lucknow", "Lucknow. File photo.")],
+    "bihar": [("Bihar Vidhan Sabha", "The Bihar Vidhan Sabha, Patna. File photo."), ("Golghar Patna", "Golghar, Patna. File photo.")],
+    "madhya-pradesh": [("Vidhan Bhavan Bhopal", "Vidhan Bhavan, Bhopal. File photo."), ("Bhopal Upper Lake", "The Upper Lake, Bhopal. File photo.")],
+    "chhattisgarh": [("Raipur Chhattisgarh", "Raipur, Chhattisgarh. File photo."), ("Chitrakote Falls", "Chitrakote Falls, Bastar. File photo.")],
+    "delhi": [("India Gate", "India Gate, New Delhi. File photo."), ("Delhi Secretariat", "Delhi Secretariat. File photo.")],
+    "himachal-pradesh": [("Shimla Ridge", "The Ridge, Shimla. File photo."), ("Shimla", "Shimla. File photo.")],
+    "uttarakhand": [("Dehradun", "Dehradun. File photo."), ("Har Ki Pauri Haridwar", "Har Ki Pauri, Haridwar. File photo.")],
+    "punjab": [("Palace of Assembly Chandigarh", "The Palace of Assembly, Chandigarh. File photo."), ("Golden Temple Amritsar", "The Golden Temple, Amritsar. File photo.")],
+    "haryana": [("Palace of Assembly Chandigarh", "The Palace of Assembly, Chandigarh. File photo."), ("Gurugram skyline", "Gurugram. File photo.")],
+    "rajasthan": [("Rajasthan Vidhan Sabha", "The Rajasthan Vidhan Sabha, Jaipur. File photo."), ("Hawa Mahal", "Hawa Mahal, Jaipur. File photo.")],
+    "jharkhand": [("Jharkhand Vidhan Sabha", "The Jharkhand Vidhan Sabha, Ranchi. File photo."), ("Ranchi", "Ranchi. File photo.")],
+    "maharashtra": [("Vidhan Bhavan Mumbai", "Vidhan Bhavan, Mumbai. File photo."), ("Mantralaya Mumbai", "Mantralaya, Mumbai. File photo.")],
+    "karnataka": [("Vidhana Soudha", "Vidhana Soudha, Bengaluru. File photo.")],
+    "tamil-nadu": [("Fort St. George Chennai", "Fort St. George, Chennai. File photo.")],
+    "kerala": [("Niyamasabha Thiruvananthapuram", "The Kerala Niyamasabha, Thiruvananthapuram. File photo.")],
+    "west-bengal": [("Writers Building Kolkata", "Writers' Building, Kolkata. File photo."), ("Howrah Bridge", "Howrah Bridge, Kolkata. File photo.")],
+    "telangana": [("Charminar", "Charminar, Hyderabad. File photo.")],
+    "odisha": [("Odisha Legislative Assembly", "The Odisha Legislative Assembly, Bhubaneswar. File photo.")],
+    "gujarat": [("Gandhinagar", "Gandhinagar. File photo.")],
+    "assam": [("Guwahati", "Guwahati. File photo.")],
+}
+
+
 def photo_for(d):
     """Check the draft's photo on Commons, or find one from its queries. Returns {file name: meta} or {}."""
     cache = {}
@@ -69,11 +95,45 @@ def photo_for(d):
                 cache[name] = meta
                 U.log(f"  photo for '{q}': {name}")
                 break
+    if not cache:
+        for q, cap in FALLBACK.get(d.get("region", "national"), []) + (FALLBACK["national"] if d.get("region") == "national" else []):
+            found = find_photo(q)
+            if found:
+                name, meta = found
+                d["photo"]["file"], d["photo"]["caption"], d["photo"]["crop"] = name, cap, ""
+                cache[name] = meta
+                U.log(f"  fallback photo for '{q}': {name}")
+                break
     return cache
 
 
+def fix_photos(stories):
+    """inbox/photos.json: {"story-id": {"queries": [...], "file": "", "caption": "", "crop": ""}, ...}
+    finds a new photo for a published story (to fill a missing one or replace a poor one)."""
+    f = os.path.join(INBOX, "photos.json")
+    if not os.path.exists(f):
+        return
+    fixes = json.load(open(f, encoding="utf-8"))
+    by_id = {s["id"]: s for s in stories}
+    for sid, ph in fixes.items():
+        s = by_id.get(sid)
+        if not s:
+            U.log("  ! photo fix: no story", sid)
+            continue
+        d = {"region": s.get("st") or "national", "photo": {"file": ph.get("file", ""), "queries": ph.get("queries", []),
+             "caption": ph.get("caption", ""), "crop": ph.get("crop", "")}}
+        cache = photo_for(d)
+        new = U.save_photo(sid, d, cache)
+        if new:
+            s["ph"] = new
+            U.log(f"  photo fixed for {sid}: {d['photo']['file']}")
+        else:
+            U.log(f"  ! photo fix found nothing for {sid}")
+    os.remove(f)
+
+
 def main():
-    files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith("briefs.json"))
+    files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith(("briefs.json", "photos.json")))
     bfile = os.path.join(INBOX, "briefs.json")
     if not files and not os.path.exists(bfile) and not glob.glob(os.path.join(timeline.INBOX, "*.json")):
         U.log("Inbox is empty: rebuilding the site from data/")
@@ -102,6 +162,7 @@ def main():
                 errors.append(f"{os.path.basename(f)}: {d.get('headline', '?')[:60]}: {e}")
                 U.log("  ! skipped:", errors[-1])
         os.remove(f)
+    fix_photos(stories)
     arc_added, arc_errors = timeline.publish(taken, photo_for)
     errors += arc_errors
     if os.path.exists(bfile):

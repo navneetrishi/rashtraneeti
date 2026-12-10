@@ -450,12 +450,22 @@ def to_story(art, pick, cache, taken):
 
 
 def set_lead(stories):
+    """The home page lead: the most important recent story, with freshness weighted strongly so the
+    lead changes as new stories arrive. Stories with a real photo are preferred."""
     for s in stories:
         s.pop("lead", None)
-    fresh = [s for s in stories if s.get("nat") and s["ts"] >= ist(NOW - dt.timedelta(hours=12))]
-    pool = fresh or [s for s in stories if s.get("nat")] or stories
+    now = NOW.astimezone(IST)
+
+    def score(s):
+        try:
+            age = (now - dt.datetime.fromisoformat(s["ts"])).total_seconds() / 3600
+        except Exception:
+            age = 99
+        return s.get("imp", 3) - age / 2
+    recent = [s for s in stories if "ev" not in s]
+    pool = [s for s in recent if s.get("ph")] or recent or stories
     if pool:
-        max(pool, key=lambda s: (s.get("imp", 3), s["ts"]))["lead"] = 1
+        max(pool, key=score)["lead"] = 1
 
 
 def prune(stories):
