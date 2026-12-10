@@ -1,0 +1,512 @@
+"""Hourly Rashtraneeti update.
+
+1. Read headlines from public feeds (PIB, AIR News, Google News searches for India and each state).
+2. Ask Claude to pick the most newsworthy political stories not yet covered, and write short briefs.
+3. For each pick, Claude researches it on the web, writes an original 350-450 word article with
+   linked sources, picks a freely licensed Wikimedia Commons photo and, for state stories,
+   translates the article into the state's language.
+4. Rebuild site/news.js, which the static site reads.
+
+Spending is tracked in data/state.json and kept inside config.MONTHLY_BUDGET_USD.
+Run from the repository root: python pipeline/update.py   (needs ANTHROPIC_API_KEY)
+"""
+import calendar
+import datetime as dt
+import hashlib
+import html
+import io
+import json
+import os
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(__file__))
+import config  # noqa: E402
+from states import BY_KEY, STATES  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA, SITE = os.path.join(ROOT, "data"), os.path.join(ROOT, "site")
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+UA = {"User-Agent": "RashtraneetiNewsBot/1.0 (+https://github.com/rashtraneeti; static news site)"}
+NOW = dt.datetime.now(dt.timezone.utc)
+DRY = "--dry-run" in sys.argv  # fetch feeds and rebuild the site without calling Claude
+
+CATEGORIES = ["Parliament", "Elections", "Government", "Parties", "Courts and law", "Economy and policy",
+              "Security", "Governance", "Society and politics"]
+ILLUSTRATIONS = ["parliament", "dome", "rally", "ballot", "alliance", "protest", "chart"]
+
+
+def ist(t):
+    """Story timestamps are stored as IST ISO strings so they sort and compare as text."""
+    return t.astimezone(IST).isoformat(timespec="seconds")
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def load(name, default):
+    p = os.path.join(DATA, name)
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else default
+
+
+def save(name, obj):
+    p = os.path.join(DATA, name)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+
+
+def http_get(url, timeout=30):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+
+
+# ---------------------------------------------------------------- budget
+
+def budget(state):
+    month = NOW.strftime("%Y-%m")
+    if state.get("month") != month:
+        state.update(month=month, spent=0.0)
+    days = calendar.monthrange(NOW.year, NOW.month)[1]
+    end = dt.datetime(NOW.year, NOW.month, days, 23, 59, tzinfo=dt.timezone.utc)
+    runs_left = max(1, int((end - NOW).total_seconds() // 3600) + 1)
+    left = max(0.0, config.MONTHLY_BUDGET_USD - state["spent"])
+    return left / runs_left, left
+
+
+def cost_of(usage):
+    p = config.PRICES.get(config.MODEL, config.PRICES["claude-opus-5-5"])
+    c = (usage.input_tokens * p["in"] + usage.output_tokens * p["out"]
+         + (getattr(usage, "cache_read_input_tokens", 0) or 0) * p["cache_read"]
+         + (getattr(usage, "cache_creation_input_tokens", 0) or 0) * p["cache_write"]) / 1e6
+    stu = getattr(usage, "server_tool_use", None)
+    if stu:
+        c += (getattr(stu, "web_search_requests", 0) or 0) * config.WEB_SEARCH_USD
+    return c
+
+
+# ---------------------------------------------------------------- feeds
+
+def norm(t):
+    return re.sub(r"[^a-z0-9 ]", "", t.lower()).strip()
+
+
+def key_of(title):
+    return hashlib.sha1(norm(title)[:90].encode()).hexdigest()[:16]
+
+
+def read_feeds(state):
+    import feedparser
+    feeds = [(src, url, "national") for src, url in config.NATIONAL_FEEDS]
+    cur = state.get("state_cursor", 0)
+    for i in range(config.STATES_PER_RUN):
+        k, name, *_ = STATES[(cur + i) % len(STATES)]
+        feeds.append(("Google News", config.gnews(f'"{name}" politics OR minister OR assembly'), k))
+    state["state_cursor"] = (cur + config.STATES_PER_RUN) % len(STATES)
+
+    seen, out, keys = state.setdefault("seen", {}), [], set()
+    cutoff = NOW - dt.timedelta(hours=36)
+    for src, url, region in feeds:
+        try:
+            f = feedparser.parse(http_get(url))
+        except Exception as e:  # one bad feed must not stop the run
+            log("feed failed", src, url[:80], e)
+            continue
+        for e in f.entries[:25]:
+            title = html.unescape(e.get("title", "")).strip()
+            if not title:
+                continue
+            pub = e.get("published_parsed") or e.get("updated_parsed")
+            if pub and dt.datetime(*pub[:6], tzinfo=dt.timezone.utc) < cutoff:
+                continue
+            k = key_of(re.sub(r"\s+-\s+[^-]+$", "", title))
+            if k in seen or k in keys:
+                continue
+            keys.add(k)
+            outlet = e.get("source", {}).get("title") if isinstance(e.get("source"), dict) else None
+            out.append({"key": k, "title": title, "outlet": outlet or src, "link": e.get("link", ""),
+                        "feed": region,
+                        "time": dt.datetime(*pub[:6]).strftime("%d %b %H:%M UTC") if pub else ""})
+    log(f"{len(out)} new headlines from {len(feeds)} feeds")
+    return out[:160]
+
+
+# ---------------------------------------------------------------- Claude
+
+def client():
+    import anthropic
+    return anthropic.Anthropic(max_retries=3, timeout=600)
+
+
+def create(cl, **kw):
+    """One Messages call, with server-side fallback where the model supports it."""
+    kw.setdefault("model", config.MODEL)
+    oc = kw.setdefault("output_config", {})
+    oc.setdefault("effort", config.EFFORT)
+    if config.MODEL in ("claude-opus-5-5", "claude-sonnet-5-5"):
+        return cl.beta.messages.create(betas=["server-side-fallback-2026-07-01"], fallbacks="default", **kw)
+    return cl.beta.messages.create(**kw)
+
+
+def final_json(resp):
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("declined by the model")
+    if resp.stop_reason == "max_tokens":
+        raise RuntimeError("ran out of tokens")
+    text = "".join(b.text for b in resp.content if b.type == "text")
+    return json.loads(text)
+
+
+REGIONS = ["national"] + [s[0] for s in STATES]
+
+SELECT_SYSTEM = """You are the news editor of Rashtraneeti, an Indian political news site.
+You get a list of fresh headlines from public feeds. Choose the stories worth a full article: Indian political
+news (government, Parliament, legislatures, parties, elections, courts on political matters, governance and policy
+with a political angle). Prefer stories with real developments, official actions or statements, and broad interest,
+and spread picks across national news and different states. Skip crime without a political angle, sport,
+entertainment, opinion pieces, horoscopes, and anything already covered in the recent stories list unless there
+is a substantial new development (then pick it as a follow-up and say what is new in the topic).
+Group headlines about the same event into one pick. Tag each pick 'national' if it matters across India, or with the
+one state or UT it is about. Importance is 1 (minor) to 5 (top story of the day).
+Also write short briefs for other notable items you did not pick: one factual sentence each, in your own words,
+never copying a headline."""
+
+
+def select(cl, cands, recent, n_picks):
+    lines = [f"[{i}] ({c['feed']}) {c['title']} | {c['outlet']} | {c['time']}" for i, c in enumerate(cands)]
+    rec = "\n".join(f"- {s['h']} ({s.get('st') or 'national'}, {s['t']})" for s in recent) or "- none"
+    schema = {"type": "object", "additionalProperties": False, "required": ["picks", "briefs"], "properties": {
+        "picks": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                  "required": ["headlines", "region", "category", "importance", "topic"], "properties": {
+                      "headlines": {"type": "array", "items": {"type": "integer"}},
+                      "region": {"type": "string", "enum": REGIONS},
+                      "category": {"type": "string", "enum": CATEGORIES},
+                      "importance": {"type": "integer"},
+                      "topic": {"type": "string"}}}},
+        "briefs": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                   "required": ["region", "text"], "properties": {
+                       "region": {"type": "string", "enum": REGIONS}, "text": {"type": "string"}}}}}}
+    resp = create(cl, max_tokens=8000, system=SELECT_SYSTEM,
+                  output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
+                  messages=[{"role": "user", "content":
+                             f"Recent Rashtraneeti stories (last 48 hours):\n{rec}\n\nFresh headlines:\n" + "\n".join(lines)
+                             + f"\n\nPick up to {n_picks} stories, most important first, and up to {config.MAX_BRIEFS} briefs."}])
+    return final_json(resp), cost_of(resp.usage)
+
+
+WRITE_SYSTEM = f"""You are a senior reporter at Rashtraneeti, an independent Indian political news site.
+Write one original news article about the story you are given.
+
+Research:
+- Use web_search to find current reporting and, wherever possible, primary public sources: PIB releases,
+  ministry, state government and Election Commission statements, Sansad and legislature records, court orders,
+  AIR News / DD News, and party statements. Use web_fetch to read the most useful pages.
+- Check the key facts (names, posts, numbers, dates) against at least two sources where you can.
+
+Writing rules (these protect the site legally and editorially):
+- Write entirely in your own words. Never copy or closely paraphrase sentences from any source, and never
+  reproduce text from wire agencies such as PTI, ANI, IANS or Reuters. Short direct quotes from people
+  (under 25 words, in quotation marks, attributed) are fine.
+- Report only facts the sources support. No speculation, no opinion, no loaded words; give each side's position
+  fairly. Attribute claims ("the Congress said", "according to the Election Commission").
+- Indian English, newspaper style: a clear factual headline (under 110 characters), a one-sentence dek
+  (standfirst), then a body of {config.MIN_WORDS}-{config.MAX_WORDS} words in 6-9 paragraphs. The first paragraph says what
+  happened, who, where and when. Later paragraphs give background, reactions and what happens next.
+- Use dates rather than words like "yesterday". Do not mention Rashtraneeti's own process.
+- List 2-5 sources you actually relied on, with the page title (prefixed by the outlet or body) and its exact URL.
+
+Photo:
+- Call search_commons with 1-3 short queries (a person's name, a building such as "Vidhana Soudha", an institution)
+  and choose the one photo that best and truthfully fits. Prefer recent photos of the people or places in the
+  story. Use only a file name returned by the tool. Write a factual caption from the photo's own description,
+  and add "File photo." when it was not taken at this event. Set crop to a CSS object-position such as
+  "center 30%" for portraits, or "" otherwise. If nothing fits, return an empty file name.
+- Also choose a fallback illustration kind and hue (0-359)."""
+
+
+def commons_tool(cache):
+    def run(query):
+        params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
+                  "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": "12", "prop": "imageinfo",
+                  "iiprop": "url|extmetadata|size", "iiurlwidth": "1280"}
+        try:
+            data = json.loads(http_get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)))
+        except Exception as e:
+            return f"Search failed: {e}"
+        out = []
+        for p in sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+            ii = (p.get("imageinfo") or [{}])[0]
+            md = ii.get("extmetadata", {})
+            v = lambda k: re.sub(r"<[^>]+>", "", html.unescape(md.get(k, {}).get("value", ""))).strip()
+            lic = v("LicenseShortName")
+            if md.get("NonFree", {}).get("value") == "true" or not re.match(
+                    r"(?i)^(cc0|cc[ -]by|public domain|pd|godl|attribution)", lic):
+                continue
+            if ii.get("width", 0) < 800 or not ii.get("thumburl"):
+                continue
+            name = p["title"].split(":", 1)[1]
+            cache[name] = {"url": ii["thumburl"], "author": v("Artist")[:120] or "Unknown", "licence": lic,
+                           "licence_url": md.get("LicenseUrl", {}).get("value", "") or
+                           ("https://www.data.gov.in/Godl" if "GODL" in lic.upper() else
+                            "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(name.replace(" ", "_")))}
+            out.append({"file": name, "description": v("ImageDescription")[:300], "date": v("DateTimeOriginal")[:20],
+                        "author": cache[name]["author"], "licence": lic, "size": f"{ii['width']}x{ii['height']}"})
+            if len(out) >= 8:
+                break
+        return json.dumps(out, ensure_ascii=False) if out else "No freely licensed photos found. Try another query."
+    return run
+
+
+def article_schema(lang):
+    para = {"type": "array", "items": {"type": "string"}}
+    props = {
+        "headline": {"type": "string"}, "dek": {"type": "string"}, "body": para,
+        "sources": {"type": "array", "items": {"type": "object", "additionalProperties": False,
+                    "required": ["name", "url"], "properties": {"name": {"type": "string"}, "url": {"type": "string"}}}},
+        "photo": {"type": "object", "additionalProperties": False, "required": ["file", "caption", "crop"],
+                  "properties": {"file": {"type": "string"}, "caption": {"type": "string"}, "crop": {"type": "string"}}},
+        "illustration": {"type": "object", "additionalProperties": False, "required": ["kind", "hue"],
+                         "properties": {"kind": {"type": "string", "enum": ILLUSTRATIONS}, "hue": {"type": "integer"}}},
+    }
+    if lang:
+        props["translation"] = {"type": "object", "additionalProperties": False, "required": ["headline", "dek", "body"],
+                                "properties": {"headline": {"type": "string"}, "dek": {"type": "string"}, "body": para}}
+    return {"type": "object", "additionalProperties": False, "required": list(props), "properties": props}
+
+
+def write_story(cl, pick, cands, recent):
+    region = pick["region"]
+    st = BY_KEY.get(region)
+    heads = "\n".join(f"- {cands[i]['title']} ({cands[i]['outlet']}, {cands[i]['time']}) {cands[i]['link']}"
+                      for i in pick["headlines"] if 0 <= i < len(cands))
+    task = (f"Story: {pick['topic']}\nRegion: {st[1] if st else 'National'}\nCategory: {pick['category']}\n"
+            f"Today is {NOW.astimezone(IST):%A, %d %B %Y, %I:%M %p} IST.\n\nHeadlines that flagged it:\n{heads}\n\n"
+            "Related stories we already published (do not repeat them; link back only by context):\n"
+            + ("\n".join(f"- {s['h']}" for s in recent[:15]) or "- none"))
+    if st:
+        task += (f"\n\nAfter writing the English article, translate the headline, dek and every paragraph into "
+                 f"{st[3]} for readers in {st[1]}. Keep names, numbers and quotes accurate, use the script and "
+                 f"spellings local newspapers use, and keep one translated paragraph per English paragraph.")
+    cache = {}
+    run_commons = commons_tool(cache)
+    tools = [
+        {"type": "web_search_20260318", "name": "web_search", "max_uses": 5, "user_location": {"type": "approximate", "country": "IN"}},
+        {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 4, "max_content_tokens": 6000},
+        {"name": "search_commons", "description": "Search Wikimedia Commons for freely licensed photos. "
+         "Returns file names, descriptions, dates, authors and licences.", "strict": True,
+         "input_schema": {"type": "object", "additionalProperties": False, "required": ["query"],
+                          "properties": {"query": {"type": "string", "description": "A short search, e.g. a person's full name"}}}},
+    ]
+    messages, cost, container = [{"role": "user", "content": task}], 0.0, None
+    for _ in range(12):
+        kw = dict(max_tokens=16000, tools=tools, messages=messages,
+                  system=[{"type": "text", "text": WRITE_SYSTEM, "cache_control": {"type": "ephemeral"}}],
+                  output_config={"format": {"type": "json_schema", "schema": article_schema(st and st[2])}})
+        if container:
+            kw["container"] = container
+        resp = create(cl, **kw)
+        cost += cost_of(resp.usage)
+        if getattr(resp, "container", None):
+            container = resp.container.id
+        messages.append({"role": "assistant", "content": resp.content})
+        if resp.stop_reason == "pause_turn":
+            continue
+        if resp.stop_reason == "tool_use":
+            results = []
+            for b in resp.content:
+                if b.type == "tool_use":
+                    q = b.input.get("query", "") if isinstance(b.input, dict) else ""
+                    results.append({"type": "tool_result", "tool_use_id": b.id, "content": run_commons(q)})
+            messages.append({"role": "user", "content": results})
+            continue
+        return final_json(resp), cache, cost
+    raise RuntimeError("too many turns")
+
+
+# ---------------------------------------------------------------- stories
+
+def slug(text, taken):
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60].rstrip("-") or "story"
+    base, i = s, 2
+    while s in taken:
+        s, i = f"{base}-{i}", i + 1
+    return s
+
+
+def save_photo(sid, art, cache):
+    p = art.get("photo") or {}
+    meta = cache.get(p.get("file", ""))
+    if not meta:
+        return None
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(http_get(meta["url"], 60))).convert("RGB")
+        im.thumbnail((1280, 1280))
+        im.save(os.path.join(SITE, "img", sid + ".jpg"), "JPEG", quality=80, optimize=True, progressive=True)
+    except Exception as e:
+        log("photo download failed", e)
+        return None
+    return [p["caption"].strip(), meta["author"], meta["licence"], meta["licence_url"],
+            p["file"].replace(" ", "_"), p.get("crop", "")]
+
+
+def to_story(art, pick, cache, taken):
+    words = len(" ".join(art["body"]).split())
+    if words < config.MIN_WORDS - 60:
+        raise RuntimeError(f"article too short ({words} words)")
+    srcs = [s for s in art["sources"] if s["url"].startswith("http")]
+    if not srcs:
+        raise RuntimeError("no sources")
+    sid = slug(art["headline"], taken)
+    t = NOW.astimezone(IST)
+    st = BY_KEY.get(pick["region"])
+    story = {"id": sid, "cat": st[1] if st and pick["category"] not in ("Parliament", "Elections") else pick["category"],
+             "t": f"{t.day} {t:%b}, {t.strftime('%I:%M %p').lstrip('0')}", "ts": ist(t),
+             "imp": pick["importance"], "art": [art["illustration"]["kind"], art["illustration"]["hue"] % 360],
+             "h": art["headline"].strip(), "d": art["dek"].strip(), "b": [p.strip() for p in art["body"] if p.strip()],
+             "s": [{"n": s["name"], "u": s["url"]} for s in srcs[:5]]}
+    if st:
+        story["st"] = st[0]
+        tr = art.get("translation")
+        if tr and tr.get("body"):
+            story["tr"] = {"h": tr["headline"], "d": tr["dek"], "b": [p for p in tr["body"] if p.strip()]}
+    else:
+        story["nat"] = 1
+    ph = save_photo(sid, art, cache)
+    if ph:
+        story["ph"] = ph
+    return story
+
+
+def set_lead(stories):
+    for s in stories:
+        s.pop("lead", None)
+    fresh = [s for s in stories if s.get("nat") and s["ts"] >= ist(NOW - dt.timedelta(hours=12))]
+    pool = fresh or [s for s in stories if s.get("nat")] or stories
+    if pool:
+        max(pool, key=lambda s: (s.get("imp", 3), s["ts"]))["lead"] = 1
+
+
+def prune(stories):
+    keep, old = stories[:config.KEEP_ON_SITE], stories[config.KEEP_ON_SITE:]
+    for s in old:
+        month = s["ts"][:7]
+        arc = load(f"archive/{month}.json", [])
+        arc.append(s)
+        save(f"archive/{month}.json", arc)
+        img = os.path.join(SITE, "img", s["id"] + ".jpg")
+        if os.path.exists(img):
+            os.remove(img)
+    return keep
+
+
+# ---------------------------------------------------------------- site
+
+def build_site(stories, briefs):
+    news = []
+    photos = {}
+    for s in stories:
+        n = {k: v for k, v in s.items() if k not in ("ph",)}
+        if s.get("ph") and os.path.exists(os.path.join(SITE, "img", s["id"] + ".jpg")):
+            photos[s["id"]] = s["ph"]
+        news.append(n)
+    stamp = NOW.isoformat(timespec="seconds")
+    js = ("/* Rashtraneeti, generated by pipeline/update.py. Stories are written from facts in the linked public sources. */\n"
+          f"window.UPDATED={json.dumps(stamp)};\n"
+          f"window.NEWS={json.dumps(news, ensure_ascii=False)};\n"
+          f"window.BRIEFS={json.dumps([[b[0], b[1]] for b in briefs], ensure_ascii=False)};\n"
+          f"window.PHOTOS={json.dumps(photos, ensure_ascii=False)};\n")
+    open(os.path.join(SITE, "news.js"), "w", encoding="utf-8").write(js)
+    open(os.path.join(SITE, "version.txt"), "w").write(stamp)
+    idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour
+    page = open(idx, encoding="utf-8").read()
+    open(idx, "w", encoding="utf-8").write(re.sub(r'news\.js\?v=[^"]*"', f'news.js?v={NOW:%Y%m%d%H%M}"', page))
+    # RSS feed of the latest stories
+    items = "".join(
+        f"<item><title>{html.escape(s['h'])}</title><link>./#story-{s['id']}</link><guid isPermaLink=\"false\">{s['id']}</guid>"
+        f"<pubDate>{dt.datetime.fromisoformat(s['ts']).strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"
+        f"<description>{html.escape(s['d'])}</description></item>" for s in stories[:40])
+    open(os.path.join(SITE, "feed.xml"), "w", encoding="utf-8").write(
+        '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Rashtraneeti</title>'
+        "<link>./</link><description>Indian political news, updated every hour</description>"
+        f"{items}</channel></rss>")
+
+
+def main():
+    state = load("state.json", {})
+    stories = load("stories.json", [])
+    briefs = load("briefs.json", [])
+    per_run, left = budget(state)
+    log(f"Budget: ${left:.2f} left this month, ${per_run:.3f} for this run (spent ${state['spent']:.2f})")
+
+    cands = read_feeds(state)
+    run = {"at": NOW.isoformat(timespec="seconds"), "headlines": len(cands), "written": [], "errors": [], "cost": 0.0}
+    avg = state.get("avg_story_cost", 0.15)
+    # carry unspent money from quiet hours: allow up to 3x the hourly share, never more than what is left
+    allowance = min(left, per_run * 3) if not DRY else 0
+    n_picks = min(config.MAX_STORIES_PER_RUN, int(allowance / avg)) if allowance >= avg * 0.6 else 0
+    if n_picks == 0 and allowance >= avg * 0.6:
+        n_picks = 1
+
+    if cands and n_picks and os.environ.get("ANTHROPIC_API_KEY"):
+        cl = client()
+        recent = [s for s in stories if s["ts"] >= ist(NOW - dt.timedelta(hours=48))]
+        try:
+            sel, c = select(cl, cands, recent, n_picks)
+            run["cost"] += c
+            picks = sorted(sel["picks"], key=lambda p: -p["importance"])
+            log(f"Editor picked {len(picks)} stories, {len(sel['briefs'])} briefs (${c:.3f})")
+            if sel["briefs"]:
+                briefs = [[("National" if b["region"] == "national" else BY_KEY[b["region"]][1]), b["text"]]
+                          for b in sel["briefs"]][:config.MAX_BRIEFS]
+            taken = {s["id"] for s in stories}
+            for pick in picks[:n_picks]:
+                if run["cost"] + avg > allowance and run["written"]:
+                    log("Budget for this run used; remaining picks wait for the next run")
+                    break
+                try:
+                    art, cache, c = write_story(cl, pick, cands, recent)
+                    run["cost"] += c
+                    story = to_story(art, pick, cache, taken)
+                    taken.add(story["id"])
+                    stories.insert(0, story)
+                    recent.insert(0, story)
+                    run["written"].append(story["id"])
+                    state["avg_story_cost"] = round(0.7 * avg + 0.3 * c, 4)
+                    log(f"  + {story['id']} ({len(' '.join(story['b']).split())} words, "
+                        f"{'photo' if 'ph' in story else 'illustration'}, {'translated' if 'tr' in story else 'English'}, ${c:.3f})")
+                except Exception as e:
+                    run["errors"].append(f"{pick['topic'][:60]}: {e}")
+                    log("  ! failed:", pick["topic"][:60], e)
+                for i in pick["headlines"]:
+                    if 0 <= i < len(cands):
+                        state["seen"][cands[i]["key"]] = run["at"]
+            picked = {i for p in picks[:n_picks] for i in p["headlines"]}
+            for i, cnd in enumerate(cands):  # headlines the editor passed over are not offered again
+                if i not in picked and all(i not in p["headlines"] for p in picks[n_picks:]):
+                    state["seen"][cnd["key"]] = run["at"]
+        except Exception as e:
+            run["errors"].append(f"selection: {e}")
+            log("selection failed:", e)
+    elif not os.environ.get("ANTHROPIC_API_KEY"):
+        log("ANTHROPIC_API_KEY is not set: rebuilding the site without new stories")
+
+    state["spent"] = round(state["spent"] + run["cost"], 4)
+    run["cost"] = round(run["cost"], 4)
+    state["seen"] = {k: v for k, v in state["seen"].items() if v >= (NOW - dt.timedelta(days=4)).isoformat()}
+    state["runs"] = (state.get("runs", []) + [run])[-200:]
+    stories.sort(key=lambda s: s["ts"], reverse=True)
+    stories = prune(stories)
+    set_lead(stories)
+    save("stories.json", stories)
+    save("briefs.json", briefs)
+    save("state.json", state)
+    build_site(stories, briefs)
+    log(f"Done: {len(run['written'])} new stories, ${run['cost']:.3f} this run, ${state['spent']:.2f} this month")
+
+
+if __name__ == "__main__":
+    main()

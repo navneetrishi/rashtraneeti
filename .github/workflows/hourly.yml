@@ -1,0 +1,56 @@
+name: Hourly news update
+
+on:
+  schedule:
+    - cron: "5 * * * *"   # every hour at :05 UTC (GitHub may start it a few minutes late)
+  workflow_dispatch: {}   # "Run workflow" button for an update on demand
+  push:
+    branches: [main]
+    paths: ["site/**", "pipeline/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: hourly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch, write and translate new stories
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python pipeline/update.py
+
+      - name: Save the new edition
+        run: |
+          git config user.name "Rashtraneeti bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Hourly update $(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')"
+          git pull --rebase origin main && git push origin HEAD:main
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

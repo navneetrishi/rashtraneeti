@@ -1,0 +1,44 @@
+"""Settings for the hourly Rashtraneeti update. Change these, commit, and the next run uses them."""
+
+# Claude model that researches, writes and translates the stories.
+# claude-opus-5-5 gives the best writing; claude-sonnet-5-5 costs about half as much per story,
+# so the same budget buys roughly twice as many stories.
+MODEL = "claude-opus-5-5"
+EFFORT = "medium"  # low | medium | high
+
+# Monthly spend ceiling for the Claude API, in US dollars (about Rs 85-90 per dollar).
+# Each run spends only its share of what is left this month, so the site keeps updating all month.
+MONTHLY_BUDGET_USD = 100.0
+
+# Hard caps per hourly run.
+MAX_STORIES_PER_RUN = 4
+MAX_BRIEFS = 12
+
+# How many stories the site keeps on its pages (older ones stay in data/archive/).
+KEEP_ON_SITE = 150
+
+# Word count for each article.
+MIN_WORDS, MAX_WORDS = 350, 450
+
+# USD per million tokens, and per web search. Used for the budget tracker.
+PRICES = {
+    "claude-opus-5-5": {"in": 4.00, "out": 20.00, "cache_read": 0.20, "cache_write": 5.00},
+    "claude-sonnet-5-5": {"in": 2.00, "out": 10.00, "cache_read": 0.10, "cache_write": 2.50},
+    "claude-haiku-5-5": {"in": 0.10, "out": 0.50, "cache_read": 0.01, "cache_write": 0.125},
+}
+WEB_SEARCH_USD = 0.01
+
+# Discovery feeds. Headlines only are read from these; stories are researched and written fresh.
+def gnews(q):
+    from urllib.parse import quote
+    return f"https://news.google.com/rss/search?q={quote(q + ' when:1d')}&hl=en-IN&gl=IN&ceid=IN:en"
+
+NATIONAL_FEEDS = [
+    ("PIB", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("AIR News", "https://www.newsonair.gov.in/feed/"),
+    ("Google News", gnews("India politics")),
+    ("Google News", gnews("Lok Sabha OR Rajya Sabha OR Parliament India")),
+    ("Google News", gnews("Election Commission of India")),
+    ("Google News", gnews("BJP OR Congress party India")),
+]
+STATES_PER_RUN = 6  # state feeds rotate, so all 36 are covered every six hours

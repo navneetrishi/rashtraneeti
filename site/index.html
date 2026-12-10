@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rashtraneeti</title>
+<meta name="claude:search" content="Rashtraneeti is an Indian political news portal with a national front page, a filter for every state and union territory, and full articles with source credits. State pages switch between English and the state's own language, such as Malayalam, Tamil, Bengali or Hindi. It looks like a clean modern newspaper with real news photographs, similar to a national news site's politics section.">
+<link rel="alternate" type="application/rss+xml" title="Rashtraneeti" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;800&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;700&family=Noto+Sans+Malayalam:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&family=Noto+Sans+Bengali:wght@400;700&family=Noto+Sans+Kannada:wght@400;700&family=Noto+Sans+Oriya:wght@400;700&family=Noto+Sans+Gurmukhi:wght@400;700&family=Noto+Sans+Telugu:wght@400;700&family=Noto+Sans+Gujarati:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a serious national daily, calm and exact, every state treated as front-page worthy
+   IDEA: the morning broadsheet, with a masthead, a lead story, columns and a state desk
+   PICTURE: freely licensed news photographs from Wikimedia Commons and government photo divisions, with credit lines
+   COLOUR and TYPE: white newsprint, ink black, saffron accent, deep green support; Noto Serif heads, Noto Sans and Noto Indic scripts
+   LAYOUT: masthead, state rail, lead plus column grid, briefs, then the state desk and sourcing footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121413);--ink:light-dark(#151515,#efede8);--mute:light-dark(#5b5b57,#a9a8a2);--rule:light-dark(#e3e1dc,#2c2f2d);--card:light-dark(#f6f5f2,#1a1d1b);--saf:light-dark(#d4500f,#ff8a4c);--grn:light-dark(#0d6a4c,#4cc59a);--chip:light-dark(#efeeea,#222624)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans","Noto Sans Devanagari","Noto Sans Malayalam","Noto Sans Tamil","Noto Sans Bengali","Noto Sans Kannada","Noto Sans Oriya","Noto Sans Gurmukhi","Noto Sans Telugu","Noto Sans Gujarati",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.strip{border-bottom:1px solid var(--rule);font-size:13px;color:var(--mute)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;padding-block:8px}
+.live{display:inline-flex;align-items:center;gap:7px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--saf);display:inline-block}
+@media (prefers-reduced-motion:no-preference){.live i{animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.3}}}
+header.mast .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;padding-block:22px 14px}
+.logo{text-decoration:none;display:block}
+.logo b{font:800 clamp(34px,6vw,58px)/1 "Noto Serif",Georgia,serif;letter-spacing:-.02em;display:block}
+.logo b span{color:var(--saf)}
+.logo small{display:block;margin-top:6px;color:var(--mute);font-size:14px}
+.search{display:flex;gap:8px}
+.search input{font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);width:min(260px,44vw);min-height:44px}
+nav.rail{position:sticky;top:0;z-index:5;background:var(--bg);border-block:2px solid var(--ink)}
+nav.rail .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+nav.rail a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+nav.rail a:hover{background:var(--chip)}
+nav.rail a.on{background:var(--ink);color:var(--bg)}
+nav.rail select{flex:none;font:inherit;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);min-height:40px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--saf);outline-offset:2px}
+main{padding-block:26px 40px}
+.sec{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:2px solid var(--ink);padding-top:8px;margin:34px 0 16px}
+.sec h2{font:800 22px/1.2 "Noto Serif",Georgia,serif;margin:0}
+.sec span{font-size:13px;color:var(--mute)}
+.lead{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+.art{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:var(--card)}
+.art svg,.art img{display:block;width:100%;height:100%}.art img{object-fit:cover}
+.kick{font-size:13px;font-weight:700;color:var(--saf);margin:0 0 6px}
+.lead h1{font:800 clamp(28px,3.6vw,44px)/1.08 "Noto Serif",Georgia,serif;margin:0 0 12px;text-wrap:balance}
+.lead h1 a,.card h3 a{text-decoration:none}
+.lead h1 a:hover,.card h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.dek{color:var(--mute);margin:0 0 12px;font-size:17px}
+.meta{font-size:13px;color:var(--mute)}
+.side{display:grid;gap:16px}
+.side .card{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:14px;border-bottom:1px solid var(--rule);padding-bottom:16px}
+.side .card .art{aspect-ratio:4/3}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 24px}
+.card h3{font:700 19px/1.25 "Noto Serif",Georgia,serif;margin:8px 0 6px;text-wrap:balance}
+.card p{margin:0 0 6px;color:var(--mute);font-size:15px}
+.briefs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 24px}
+.briefs li{border-top:1px solid var(--rule);padding:10px 0;font-size:15px}
+.briefs li b{display:block;font-size:12px;color:var(--grn);font-weight:700}
+.states{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.states a{display:flex;justify-content:space-between;align-items:center;gap:8px;text-decoration:none;padding:12px 14px;border-radius:8px;background:var(--card);border:1px solid var(--rule);min-height:52px}
+.states a:hover{border-color:var(--ink)}
+.states a em{font-style:normal;color:var(--mute);font-size:14px}
+.states a .n{font-size:12px;font-weight:700;color:#fff;background:var(--saf);border-radius:999px;padding:1px 8px}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;padding:28px 0 0}
+.shead h1{font:800 clamp(32px,5vw,52px)/1.05 "Noto Serif",Georgia,serif;margin:0}
+.shead h1 small{display:block;font:700 22px/1.3 inherit;font-family:inherit;color:var(--grn);margin-top:6px}
+.toggle{display:inline-flex;border:2px solid var(--ink);border-radius:999px;padding:3px;gap:3px}
+.toggle button{font:inherit;font-size:15px;font-weight:700;border:0;border-radius:999px;padding:8px 16px;min-height:42px;background:transparent;color:var(--ink);cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tlab{font-size:12px;color:var(--mute);margin:0 0 6px;text-align:right}
+.empty{padding:40px 24px;border:1px dashed var(--rule);border-radius:8px;text-align:center;color:var(--mute)}
+.story{max-width:760px;margin:0 auto}
+.story h1{font:800 clamp(30px,4.4vw,48px)/1.08 "Noto Serif",Georgia,serif;margin:6px 0 14px;text-wrap:balance}
+.story .dek{font-size:19px}
+.story .art{margin:20px 0 8px}
+.cap{font-size:13px;color:var(--mute);margin:0 0 24px}.cap small{display:block;margin-top:2px}
+.body p{font-size:17px;margin:0 0 18px}
+.story[lang]:not([lang=en]) h1,.story[lang]:not([lang=en]) .lead h1{font-family:inherit;font-weight:700}
+.src{background:var(--card);border-radius:8px;padding:16px 18px;margin-top:26px;font-size:14px}
+.src h4{margin:0 0 6px;font-size:14px}
+.src ul{margin:0;padding-left:18px}
+#fresh{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:50;background:var(--ink,#111);color:#fff;border:0;border-radius:999px;padding:10px 18px;font:600 14px/1.2 inherit;box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer}
+.note{font-size:13px;color:var(--mute);border-left:3px solid var(--saf);padding:4px 0 4px 12px;margin:0 0 20px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:14px}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+footer{background:#111312;color:#c9c8c2;padding:36px 0 24px;font-size:14px;margin-top:20px}
+footer a{color:#efede8;text-decoration:none}footer a:hover{text-decoration:underline}
+.flogo b{font-size:34px;color:#fff}.flogo small{color:#a9a8a2}
+.fhead{padding-bottom:22px;border-bottom:1px solid #2c2f2d}
+.fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:24px;padding:24px 0}
+footer h4{color:#fff;margin:0 0 10px;font-size:14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+.fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;border-top:1px solid #2c2f2d;padding-top:16px;font-size:13px;color:#a9a8a2}
+.page{max-width:760px;margin:0 auto}.page h1{font:800 clamp(30px,4.4vw,44px)/1.08 "Noto Serif",Georgia,serif;margin:8px 0 16px}.page p{font-size:17px;margin:0 0 16px}.page ul{font-size:16px}
+@media(max-width:860px){.lead{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header.mast .wrap,.shead{grid-template-columns:minmax(0,1fr)}.search input{width:100%}.search{width:100%}.tlab{text-align:left}.side .card{grid-template-columns:minmax(0,1fr) 96px}}
+</style>
+</head>
+<body>
+<div class="strip"><div class="wrap"><span id="today">Thursday, 10 December 2026</span><span class="live" id="upd"><i></i>Updated every hour</span></div></div>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="#national"><b>Rashtra<span>neeti</span></b><small>राष्ट्रनीति · India's politics, every state, every language</small></a>
+  <form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></form>
+</div></header>
+<nav class="rail" aria-label="Sections"><div class="wrap" id="rail"></div></nav>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer><div class="wrap">
+  <div class="fhead"><a class="logo flogo" href="#national"><b>Rashtra<span>neeti</span></b><small>राष्ट्रनीति · India's politics, every state, every language</small></a></div>
+  <div class="fcols">
+    <div><h4>Sections</h4><ul><li><a href="#national">National</a></li><li><a href="#parliament">Parliament</a></li><li><a href="#story-adb-forecast">Economy and policy</a></li><li><a href="#states">All states</a></li></ul></div>
+    <div><h4>States</h4><ul class="two"><li><a href="#state-kerala">Kerala</a></li><li><a href="#state-tamil-nadu">Tamil Nadu</a></li><li><a href="#state-karnataka">Karnataka</a></li><li><a href="#state-maharashtra">Maharashtra</a></li><li><a href="#state-west-bengal">West Bengal</a></li><li><a href="#state-uttar-pradesh">Uttar Pradesh</a></li><li><a href="#state-punjab">Punjab</a></li><li><a href="#state-odisha">Odisha</a></li><li><a href="#states">More states</a></li></ul></div>
+    <div><h4>Languages</h4><ul class="two"><li lang="hi"><a href="#state-uttar-pradesh">हिन्दी</a></li><li lang="ml"><a href="#state-kerala">മലയാളം</a></li><li lang="ta"><a href="#state-tamil-nadu">தமிழ்</a></li><li lang="bn"><a href="#state-west-bengal">বাংলা</a></li><li lang="mr"><a href="#state-maharashtra">मराठी</a></li><li lang="kn"><a href="#state-karnataka">ಕನ್ನಡ</a></li><li lang="or"><a href="#state-odisha">ଓଡ଼ିଆ</a></li><li lang="pa"><a href="#state-punjab">ਪੰਜਾਬੀ</a></li></ul></div>
+    <div><h4>Rashtraneeti</h4><ul><li><a href="#about">About us</a></li><li><a href="#editorial-standards">Editorial standards</a></li><li><a href="#photo-credits">Photo credits</a></li></ul></div>
+  </div>
+  <div class="fbase"><span>© 2026 Rashtraneeti. All rights reserved.</span><span>Photographs belong to their credited owners and are used under their licences.</span></div>
+</div></footer>
+
+<script src="news.js?v=202612100552" id="newsjs"></script>
+<script>
+{
+const STATES=[
+["andhra-pradesh","Andhra Pradesh","te","తెలుగు"],["arunachal-pradesh","Arunachal Pradesh","hi","हिन्दी"],["assam","Assam","as","অসমীয়া"],["bihar","Bihar","hi","हिन्दी"],["chhattisgarh","Chhattisgarh","hi","हिन्दी"],["goa","Goa","kok","कोंकणी"],["gujarat","Gujarat","gu","ગુજરાતી"],["haryana","Haryana","hi","हिन्दी"],["himachal-pradesh","Himachal Pradesh","hi","हिन्दी"],["jharkhand","Jharkhand","hi","हिन्दी"],["karnataka","Karnataka","kn","ಕನ್ನಡ"],["kerala","Kerala","ml","മലയാളം"],["madhya-pradesh","Madhya Pradesh","hi","हिन्दी"],["maharashtra","Maharashtra","mr","मराठी"],["manipur","Manipur","mni","মৈতৈলোন্"],["meghalaya","Meghalaya","kha","Khasi"],["mizoram","Mizoram","lus","Mizo"],["nagaland","Nagaland","hi","हिन्दी"],["odisha","Odisha","or","ଓଡ଼ିଆ"],["punjab","Punjab","pa","ਪੰਜਾਬੀ"],["rajasthan","Rajasthan","hi","हिन्दी"],["sikkim","Sikkim","ne","नेपाली"],["tamil-nadu","Tamil Nadu","ta","தமிழ்"],["telangana","Telangana","te","తెలుగు"],["tripura","Tripura","bn","বাংলা"],["uttar-pradesh","Uttar Pradesh","hi","हिन्दी"],["uttarakhand","Uttarakhand","hi","हिन्दी"],["west-bengal","West Bengal","bn","বাংলা"],
+["delhi","Delhi","hi","हिन्दी"],["jammu-kashmir","Jammu and Kashmir","ur","اردو"],["ladakh","Ladakh","hi","हिन्दी"],["puducherry","Puducherry","ta","தமிழ்"],["chandigarh","Chandigarh","pa","ਪੰਜਾਬੀ"],["andaman-nicobar","Andaman and Nicobar Islands","hi","हिन्दी"],["dnh-daman-diu","Dadra and Nagar Haveli and Daman and Diu","gu","ગુજરાતી"],["lakshadweep","Lakshadweep","ml","മലയാളം"]];
+const NATIVE={"kerala":"കേരളം","tamil-nadu":"தமிழ்நாடு","west-bengal":"পশ্চিমবঙ্গ","maharashtra":"महाराष्ट्र","karnataka":"ಕರ್ನಾಟಕ","odisha":"ଓଡ଼ିଶା","uttar-pradesh":"उत्तर प्रदेश","punjab":"ਪੰਜਾਬ","andhra-pradesh":"ఆంధ్రప్రదేశ్","telangana":"తెలంగాణ","gujarat":"ગુજરાત","assam":"অসম","bihar":"बिहार","rajasthan":"राजस्थान","delhi":"दिल्ली","puducherry":"புதுச்சேரி"};
+
+const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const stOf=k=>STATES.find(s=>s[0]===k);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* Original illustrations, drawn in SVG */
+function art(kind,hue){
+  const h=hue, sky1=`hsl(${h} 70% 86%)`, sky2=`hsl(${(h+30)%360} 75% 94%)`, dk=`hsl(${h} 35% 24%)`, md=`hsl(${h} 30% 48%)`, lt=`hsl(${h} 40% 92%)`;
+  const g=`g${kind}${h}`;
+  let s=`<svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: ${kind}"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky1}"/><stop offset="1" stop-color="${sky2}"/></linearGradient><linearGradient id="${g}b" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect width="640" height="360" fill="url(#${g})"/><circle cx="520" cy="80" r="44" fill="#fff" opacity=".7"/>`;
+  const ground=`<rect y="292" width="640" height="68" fill="hsl(${(h+90)%360} 30% 42%)"/><rect y="292" width="640" height="8" fill="hsl(${(h+90)%360} 35% 55%)"/>`;
+  if(kind==="parliament"){
+    s+=ground+`<ellipse cx="320" cy="292" rx="250" ry="14" fill="${dk}" opacity=".25"/><rect x="90" y="206" width="460" height="86" fill="${lt}"/><rect x="90" y="196" width="460" height="14" fill="${md}"/><rect x="90" y="206" width="460" height="86" fill="url(#${g}b)"/>`;
+    for(let x=100;x<545;x+=15) s+=`<rect x="${x}" y="214" width="7" height="70" fill="${md}" opacity=".75"/>`;
+    s+=`<rect x="70" y="284" width="500" height="10" fill="${dk}" opacity=".5"/><rect x="250" y="168" width="140" height="30" fill="${lt}"/><path d="M262 168 Q320 112 378 168Z" fill="${md}"/><path d="M262 168 Q300 130 320 125 L320 168Z" fill="#fff" opacity=".25"/><rect x="318" y="76" width="4" height="54" fill="${dk}"/><rect x="322" y="78" width="40" height="9" fill="#f28c28"/><rect x="322" y="87" width="40" height="9" fill="#fff"/><rect x="322" y="96" width="40" height="9" fill="#138808"/><circle cx="342" cy="91.5" r="3" fill="#000080"/>`;
+  } else if(kind==="dome"){
+    s+=ground+`<rect x="70" y="200" width="160" height="92" fill="${lt}"/><rect x="410" y="200" width="160" height="92" fill="${lt}"/><rect x="230" y="170" width="180" height="122" fill="#fff" opacity=".92"/>`;
+    for(let r=0;r<2;r++)for(let x=84;x<220;x+=22){s+=`<rect x="${x}" y="${214+r*36}" width="12" height="22" rx="6" fill="${md}" opacity=".7"/><rect x="${x+340}" y="${214+r*36}" width="12" height="22" rx="6" fill="${md}" opacity=".7"/>`}
+    for(let x=244;x<404;x+=20) s+=`<rect x="${x}" y="196" width="8" height="90" fill="${md}" opacity=".55"/>`;
+    s+=`<path d="M250 170 Q320 70 390 170Z" fill="${md}"/><path d="M250 170 Q290 110 320 100 L320 170Z" fill="#fff" opacity=".22"/><rect x="316" y="78" width="8" height="26" fill="${dk}"/><circle cx="320" cy="76" r="7" fill="${dk}"/><rect x="216" y="284" width="208" height="10" fill="${dk}" opacity=".45"/>`;
+    [40,600].forEach(x=>s+=`<rect x="${x-3}" y="262" width="6" height="32" fill="${dk}"/><circle cx="${x}" cy="252" r="22" fill="hsl(${(h+100)%360} 35% 38%)"/>`);
+  } else if(kind==="rally"){
+    s+=`<rect x="160" y="70" width="320" height="70" rx="6" fill="${md}"/><rect x="176" y="86" width="190" height="12" rx="6" fill="#fff" opacity=".8"/><rect x="176" y="108" width="130" height="10" rx="5" fill="#fff" opacity=".5"/><rect x="120" y="150" width="400" height="26" fill="${dk}"/><rect x="300" y="120" width="40" height="36" fill="${lt}"/><rect x="318" y="100" width="4" height="22" fill="${dk}"/><circle cx="320" cy="98" r="5" fill="${dk}"/><rect y="176" width="640" height="184" fill="hsl(${h} 25% 30%)"/>`;
+    for(let r=0;r<5;r++){const y=196+r*36, c=`hsl(${h} ${20+r*6}% ${30+r*9}%)`;for(let x=(r%2?10:-8);x<660;x+=34){s+=`<circle cx="${x}" cy="${y}" r="11" fill="${c}"/><path d="M${x-17} ${y+34} Q${x} ${y+6} ${x+17} ${y+34}Z" fill="${c}"/>`}}
+    [[90,200],[260,232],[470,210],[560,250]].forEach(([x,y])=>s+=`<rect x="${x}" y="${y-56}" width="3" height="50" fill="${lt}"/><rect x="${x+3}" y="${y-56}" width="26" height="16" fill="#f28c28"/>`);
+  } else if(kind==="ballot"){
+    s+=ground+`<rect x="190" y="150" width="260" height="150" rx="10" fill="${md}"/><rect x="190" y="150" width="260" height="22" rx="10" fill="${dk}"/><rect x="270" y="156" width="100" height="8" rx="4" fill="#111" opacity=".6"/><rect x="206" y="186" width="228" height="98" rx="6" fill="url(#${g}b)"/><rect x="300" y="60" width="62" height="110" rx="4" fill="#fff" transform="rotate(-8 331 115)"/><path d="M314 104 l12 14 l24 -30" stroke="${dk}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-8 331 115)"/>`;
+    for(let i=0;i<4;i++) s+=`<rect x="226" y="${196+i*20}" width="120" height="8" rx="4" fill="#fff" opacity=".55"/><circle cx="406" cy="${200+i*20}" r="7" fill="#fff" opacity=".75"/>`;
+  } else if(kind==="alliance"){
+    s+=`<rect x="70" y="60" width="500" height="120" rx="8" fill="${lt}"/><circle cx="290" cy="120" r="44" fill="${md}" opacity=".75"/><circle cx="350" cy="120" r="44" fill="hsl(${(h+160)%360} 45% 50%)" opacity=".7"/><rect y="230" width="640" height="130" fill="${dk}"/><rect x="60" y="210" width="520" height="26" rx="4" fill="hsl(${h} 30% 62%)"/>`;
+    [170,470].forEach((x,i)=>{s+=`<circle cx="${x}" cy="176" r="20" fill="hsl(${h} 25% ${30+i*12}%)"/><path d="M${x-36} 214 Q${x} 186 ${x+36} 214Z" fill="hsl(${h} 25% ${30+i*12}%)"/><rect x="${x-34}" y="214" width="68" height="18" fill="#fff"/><rect x="${x+40}" y="190" width="3" height="22" fill="#222"/><circle cx="${x+41}" cy="188" r="4" fill="#222"/>`});
+    s+=`<path d="M240 206 q40 -26 80 0 q40 26 80 0" stroke="#fff" stroke-width="5" fill="none" opacity=".6"/>`;
+  } else if(kind==="protest"){
+    s+=`<rect x="30" y="120" width="180" height="172" fill="${lt}"/><rect x="230" y="100" width="180" height="192" fill="#fff" opacity=".85"/><rect x="430" y="130" width="180" height="162" fill="${lt}"/>`;
+    [[40,150,160],[240,140,160],[440,160,160]].forEach(([x,y,w])=>{for(let i=0;i<7;i++) s+=`<rect x="${x}" y="${y+i*16}" width="${w}" height="10" fill="${md}" opacity=".55"/>`});
+    s+=ground;
+    [[110,200],[210,180],[330,190],[440,176],[540,198]].forEach(([x,y],i)=>{s+=`<rect x="${x-2}" y="${y}" width="5" height="120" fill="${dk}"/><rect x="${x-46}" y="${y-56}" width="92" height="60" rx="4" fill="${i%2?"#fff":"hsl("+h+" 80% 60%)"}" transform="rotate(${i%2?4:-5} ${x} ${y-26})"/><rect x="${x-30}" y="${y-38}" width="60" height="7" rx="3" fill="${dk}" opacity=".6" transform="rotate(${i%2?4:-5} ${x} ${y-26})"/><rect x="${x-24}" y="${y-22}" width="48" height="7" rx="3" fill="${dk}" opacity=".4" transform="rotate(${i%2?4:-5} ${x} ${y-26})"/>`});
+  } else if(kind==="chart"){
+    s+=`<rect x="60" y="300" width="520" height="4" fill="${dk}"/>`;
+    [90,120,110,150,175,210,240].forEach((v,i)=>s+=`<rect x="${80+i*70}" y="${300-v}" width="46" height="${v}" rx="4" fill="${i===6?"hsl(24 85% 52%)":md}" opacity="${i===6?1:.75}"/>`);
+    s+=`<path d="M100 220 L170 196 L240 204 L310 170 L380 140 L450 110 L520 70" stroke="${dk}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M520 70 l-22 2 m22 -2 l-6 20" stroke="${dk}" stroke-width="5" stroke-linecap="round"/>`;
+  }
+  return s+`</svg>`;
+}
+
+function pic(n){const p=PHOTOS[n.id];return p?`<img src="img/${n.id}.jpg" alt="${esc(p[0])}" loading="lazy" decoding="async"${p[5]?` style="object-position:${p[5]}"`:""}>`:art(...n.art)}
+function credit(n){const p=PHOTOS[n.id];if(!p)return `Illustration: Rashtraneeti.`;return `${esc(p[0])}<small>Photo: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">Wikimedia Commons</a></small>`}
+const regionOf=n=>n.st?stOf(n.st)[1]:"National";
+const href=n=>"#story-"+n.id;
+const L=(n,lang)=>lang&&n.tr?n.tr:n;
+
+function card(n,lang,big){
+  const v=L(n,lang);
+  return `<article class="card"><div><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a><p class="kick">${esc(n.cat)}</p><h3 ${lang&&n.tr?`lang="${stOf(n.st)[2]}"`:""}><a href="${href(n)}">${esc(v.h)}</a></h3><p>${esc(v.d)}</p><span class="meta">${esc(n.t)} IST · ${Math.max(1,Math.round(v.b.join(" ").split(/\s+/).length/200))} min read</span></div></article>`;
+}
+function sideCard(n){
+  return `<article class="card"><div><p class="kick">${esc(n.cat)}</p><h3><a href="${href(n)}">${esc(n.h)}</a></h3><span class="meta">${esc(n.t)} IST</span></div><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a></article>`;
+}
+
+function rail(active){
+  const tops=[["national","National"],["parliament","Parliament"],["states","All states"]];
+  const hot=["kerala","tamil-nadu","west-bengal","maharashtra","karnataka","uttar-pradesh","punjab","odisha"];
+  $("#rail").innerHTML=tops.map(([k,l])=>`<a href="#${k}" class="${active===k?"on":""}">${l}</a>`).join("")+
+    hot.map(k=>`<a href="#state-${k}" class="${active==="state-"+k?"on":""}">${esc(stOf(k)[1])}</a>`).join("")+
+    `<select id="pick" aria-label="Choose a state or union territory"><option value="">Choose a state</option>${STATES.map(s=>`<option value="${s[0]}" ${active==="state-"+s[0]?"selected":""}>${esc(s[1])}</option>`).join("")}</select>`;
+  $("#pick").addEventListener("change",e=>{if(e.target.value)location.hash="state-"+e.target.value});
+}
+
+function home(filter){
+  const list=NEWS.filter(n=>n.nat||filter==="all");
+  const lead=NEWS.find(n=>n.lead), rest=NEWS.filter(n=>!n.lead);
+  const sideList=rest.filter(n=>n.nat).slice(0,3), more=rest.filter(n=>!sideList.includes(n)).slice(0,36);
+  const counts={};NEWS.forEach(n=>{if(n.st)counts[n.st]=(counts[n.st]||0)+1});
+  return `<section class="lead"><div><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><p class="kick" style="margin-top:16px">${esc(lead.cat)}</p><h1><a href="${href(lead)}">${esc(lead.h)}</a></h1><p class="dek">${esc(lead.d)}</p><p class="meta">${esc(lead.t)} IST · From public sources</p></div><div class="side"><div class="sec" style="margin:0"><h2>Top stories</h2></div>${sideList.map(sideCard).join("")}</div></section>
+  <div class="sec"><h2>From the states</h2><span>Open a story, then switch to the state's language</span></div>
+  <div class="grid">${more.map(n=>card(n)).join("")}</div>
+  <div class="sec"><h2>In brief</h2><span>Short items from the last 24 hours</span></div>
+  <ul class="briefs">${BRIEFS.map(([r,t])=>`<li><b>${esc(r)}</b>${esc(t)}</li>`).join("")}</ul>
+  <div class="sec" id="statedesk"><h2>State desk</h2><span>${STATES.length} states and union territories</span></div>
+  ${statesGrid(counts)}`;
+}
+function statesGrid(counts){
+  return `<div class="states">${STATES.map(s=>`<a href="#state-${s[0]}"><span>${esc(s[1])}<br><em>${esc(s[3])}</em></span>${counts[s[0]]?`<span class="n">${counts[s[0]]}</span>`:""}</a>`).join("")}</div>`;
+}
+function toggle(key){
+  const s=stOf(key), cur=store.get("rn-lang-"+key)||"en";
+  return `<div><p class="tlab">Read in</p><div class="toggle" role="group" aria-label="Language"><button data-l="en" aria-pressed="${cur==="en"}">English</button><button data-l="${s[2]}" aria-pressed="${cur!=="en"}" lang="${s[2]}">${esc(s[3])}</button></div></div>`;
+}
+function statePage(key){
+  const s=stOf(key); if(!s) return home();
+  const lang=(store.get("rn-lang-"+key)||"en")==="en"?null:s[2];
+  const list=NEWS.filter(n=>n.st===key);
+  const untrans=lang&&list.some(n=>!n.tr);
+  return `<section class="shead"><h1>${esc(s[1])}<small lang="${s[2]}">${esc(NATIVE[key]||s[3])}</small></h1>${toggle(key)}</section>
+  ${untrans?`<p class="note">Some stories here are not yet translated. They appear in English until the next hourly run.</p>`:""}
+  <div class="sec"><h2>${lang?esc(s[3]):"Latest"}</h2><span>${list.length} ${list.length===1?"story":"stories"}</span></div>
+  ${list.length?`<div class="grid">${list.map(n=>card(n,lang)).join("")}</div>`:`<div class="empty"><p><b>No new ${esc(s[1])} stories yet today.</b></p><p>This page updates every hour. Check back soon.</p><p><a href="#national">Back to national news</a></p></div>`}
+  <div class="sec"><h2>National headlines</h2><span>In English</span></div>
+  <div class="grid">${NEWS.filter(n=>n.nat&&n.st!==key).slice(0,3).map(n=>card(n)).join("")}</div>`;
+}
+function storyPage(id){
+  const n=NEWS.find(x=>x.id===id); if(!n) return home();
+  const s=n.st&&stOf(n.st), lang=s&&(store.get("rn-lang-"+n.st)||"en")!=="en"?s[2]:null;
+  const v=L(n,lang), shown=lang&&n.tr?lang:"en";
+  return `<article class="story" lang="${shown}">
+  <div class="toolbar"><a class="back" href="${s?"#state-"+n.st:"#national"}">← ${esc(s?s[1]:"National")}</a>${s?toggle(n.st):""}</div>
+  ${lang&&!n.tr?`<p class="note">The ${esc(s[3])} version of this story is created on the next hourly run. Showing English for now.</p>`:""}
+  <p class="kick">${esc(n.cat)}</p><h1>${esc(v.h)}</h1><p class="dek">${esc(v.d)}</p>
+  <p class="meta">Rashtraneeti Desk · ${esc(n.t)} IST · ${esc(regionOf(n))} · ${n.b.join(" ").split(/\s+/).length} words</p>
+  <div class="art">${pic(n)}</div><p class="cap" lang="en">${credit(n)}</p>
+  <div class="body">${v.b.map(p=>`<p>${esc(p)}</p>`).join("")}</div>
+  ${shown!=="en"?`<p class="note">Draft translation from the English original. Names and figures match the English story.</p>`:""}
+  <div class="src" lang="en"><h4>Sources</h4><p style="margin:0 0 6px">Written by Rashtraneeti from facts in these public reports. No text was copied.</p><ul>${n.s.map(x=>`<li><a href="${esc(x.u)}" rel="noopener">${esc(x.n)}</a></li>`).join("")}</ul></div>
+  </article>`;
+}
+function searchPage(q){
+  const t=q.toLowerCase(), list=NEWS.filter(n=>[n.h,n.d,n.cat,...n.b].join(" ").toLowerCase().includes(t));
+  return `<div class="sec"><h2>Search: ${esc(q)}</h2><span>${list.length} found</span></div>${list.length?`<div class="grid">${list.map(n=>card(n)).join("")}</div>`:`<div class="empty">No stories match. Try a state, a party or a leader's name.</div>`}`;
+}
+
+const PAGES={
+"about":`<h1>About Rashtraneeti</h1><p>Rashtraneeti covers Indian politics from Parliament to every state and union territory. National news is published in English, and every state page can be read in that state's own language.</p><p>The newsroom updates the site every hour with new stories from public sources.</p>`,
+"editorial-standards":`<h1>Editorial standards</h1><p>Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislature records and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI.</p><p>Each article lists and links the sources it relied on. State-language versions are translated from the English original, with names and figures kept the same.</p>`,
+"photo-credits":`<h1>Photo credits</h1><p>Photographs come from Wikimedia Commons and Government of India photo releases under open licences: Creative Commons and the Government Open Data Licence – India. Older pictures are marked as file photos.</p><ul>${NEWS.filter(n=>PHOTOS[n.id]).map(n=>{const p=PHOTOS[n.id];return `<li>${esc(p[0])} Photo: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">source</a>.</li>`}).join("")}</ul>`
+};
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||"national";
+  let html, active=h;
+  if(h.startsWith("state-")) html=statePage(h.slice(6));
+  else if(h.startsWith("story-")){const n=NEWS.find(x=>x.id===h.slice(6));active=n&&n.st?"state-"+n.st:"national";html=storyPage(h.slice(6))}
+  else if(h==="states") html=`<div class="sec"><h2>All states and union territories</h2><span>Pick one to read its news in English or its own language</span></div>${statesGrid(NEWS.reduce((a,n)=>(n.st&&(a[n.st]=(a[n.st]||0)+1),a),{}))}`;
+  else if(PAGES[h]) html=`<article class="page"><a class="back" href="#national">← Home</a>${PAGES[h]}</article>`;
+  else if(h==="parliament") html=`<div class="sec"><h2>Parliament</h2><span>Sessions, bills and votes</span></div><div class="grid">${NEWS.filter(n=>n.cat==="Parliament").map(n=>card(n)).join("")}</div>`;
+  else {active="national";html=home()}
+  rail(active);
+  $("#view").innerHTML=html;
+  document.querySelectorAll(".toggle button").forEach(b=>b.addEventListener("click",()=>{
+    const key=h.startsWith("state-")?h.slice(6):(NEWS.find(x=>x.id===h.slice(6))||{}).st;
+    if(!key) return; store.set("rn-lang-"+key,b.dataset.l==="en"?"en":b.dataset.l); route();
+  }));
+  if(!h.startsWith("state-")||!window.__keep) window.scrollTo(0,0);
+}
+$("#sf").addEventListener("submit",e=>{e.preventDefault();const q=$("#q").value.trim();if(q){rail("");$("#view").innerHTML=searchPage(q)}});
+$("#q").addEventListener("input",e=>{const q=e.target.value.trim();if(q.length>2){$("#view").innerHTML=searchPage(q)}else if(!q){route()}});
+window.addEventListener("hashchange",route);
+const d=new Date();$("#today").textContent=d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Kolkata"});
+route();
+if(window.UPDATED){const u=new Date(window.UPDATED);$("#upd").innerHTML="<i></i>Updated "+esc(u.toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"}))+" IST";}
+/* Check for a newer hourly edition every 10 minutes and offer a refresh, without interrupting the reader */
+setInterval(()=>{fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();
+  if(v&&window.UPDATED&&v!==window.UPDATED&&!$("#fresh")){const b=document.createElement("button");b.id="fresh";b.textContent="New stories are in · Refresh";b.onclick=()=>location.reload();document.body.appendChild(b)}}).catch(()=>{})},600000);
+}
+</script>
+</body>
+</html>
