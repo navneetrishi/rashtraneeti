@@ -117,12 +117,12 @@ def build():
             f' <span class="meta">{sitegen.esc(hi_date(s["ev"]))}</span></li>' for s in months[m])
         parts.append(f'<h2>{MONTHS_HI[mo - 1]} {y} <span class="meta" lang="en">{dt.date(y, mo, 1):%B %Y}</span></h2><ul>{li}</ul>')
     span = (f"{hi_date(stories[-1]['ev'])} से {hi_date(stories[0]['ev'])} तक" if stories else "")
-    inner = ("<h1>अभिलेखागार</h1>"
-             f"<p class=\"dek\">भारत की राजनीति की बड़ी घटनाएं, {span}। ये ख़बरें राष्ट्रनीति ने बाद में, सार्वजनिक रिकॉर्ड और रिपोर्टों से संकलित की हैं; "
-             "हर ख़बर पर घटना की तारीख़ और संकलन की तारीख़ दी गई है।</p>"
+    inner = ("<h1>आर्काइव</h1>"
+             f"<p class=\"dek\">भारत की राजनीति की बड़ी घटनाएं, {span}। ये ख़बरें राष्ट्रनीति ने बाद में, सार्वजनिक रिकॉर्ड और रिपोर्टों के आधार पर तैयार की हैं। "
+             "हर ख़बर पर घटना की तारीख़ और ख़बर तैयार करने की तारीख़ दी गई है।</p>"
              '<p class="dek" lang="en">Archive: major events in Indian politics, compiled later by Rashtraneeti from public records '
              "and reporting. Each story shows the date of the event and the date it was compiled.</p>"
-             '<p class="langs"><a href="./#archive">अपनी भाषा में अभिलेखागार देखें</a></p>' + "".join(parts))
+             '<p class="langs"><a href="./#archive">अपनी भाषा में आर्काइव देखें</a></p>' + "".join(parts))
     open(os.path.join(U.SITE, "archive.html"), "w", encoding="utf-8").write(
-        sitegen.shell("अभिलेखागार", "Rashtraneeti archive of Indian political news", f"{base}archive.html", "hi", inner))
+        sitegen.shell("आर्काइव", "Rashtraneeti archive of Indian political news", f"{base}archive.html", "hi", inner))
     return {s["id"] + ".html": s["ev"] for s in stories}, photos, stories
