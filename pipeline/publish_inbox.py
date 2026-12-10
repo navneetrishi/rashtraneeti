@@ -53,7 +53,7 @@ def find_photo(query):
 
 # Fallback photos when a draft's own queries find nothing: a well-known building or place in the region.
 FALLBACK = {
-    "national": [("Parliament House New Delhi", "Parliament House, New Delhi. File photo."), ("India Gate", "India Gate, New Delhi. File photo.")],
+    "national": [("Glimpses of the new Parliament Building", "The Parliament building in New Delhi. File photo."), ("India Gate", "India Gate, New Delhi. File photo.")],
     "uttar-pradesh": [("Vidhan Bhavan Lucknow", "Vidhan Bhavan, Lucknow. File photo."), ("Lucknow", "Lucknow. File photo.")],
     "bihar": [("Bihar Vidhan Sabha", "The Bihar Vidhan Sabha, Patna. File photo."), ("Golghar Patna", "Golghar, Patna. File photo.")],
     "madhya-pradesh": [("Vidhan Bhavan Bhopal", "Vidhan Bhavan, Bhopal. File photo."), ("Bhopal Upper Lake", "The Upper Lake, Bhopal. File photo.")],
