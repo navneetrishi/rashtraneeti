@@ -45,6 +45,8 @@ jobs:
 
       - if: steps.mode.outputs.go == 'true'
         uses: actions/checkout@v4
+        with:
+          ref: main   # always build on the newest edition, not the commit that triggered the run
 
       - if: steps.mode.outputs.go == 'true'
         uses: actions/setup-python@v5
@@ -71,7 +73,7 @@ jobs:
           git add -A data site inbox
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update $(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')"
-          git pull --rebase origin main && git push origin HEAD:main
+          git pull --rebase -X theirs origin main && git push origin HEAD:main
 
       - if: steps.mode.outputs.go == 'true'
         uses: actions/configure-pages@v5
