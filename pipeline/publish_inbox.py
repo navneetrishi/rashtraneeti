@@ -8,7 +8,9 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
    "importance": 1-5,
    "headline": "...", "dek": "...", "body": ["paragraph", ...],
    "sources": [{"name": "Outlet: page title", "url": "https://..."}],
-   "photo": {"file": "Exact Wikimedia Commons file name.jpg" or "", "queries": ["Person Name" or {"q": "...", "caption": "..."}, ...],
+   "photo": {"file": "Exact Wikimedia Commons file name.jpg" or "", "queries": [{"person": "Full name as on Wikipedia", "caption": "..."},
+             "Search words" or {"q": "...", "caption": "..."}, ...],   # person entries are tried first: the photo on
+                                                                         # that person's Wikipedia page (best for people)
              "caption": "...", "crop": ""},   # if file is missing or not free, the first query whose
                                               # top free result has every query word in its file name wins
    "illustration": {"kind": "parliament|dome|rally|ballot|alliance|protest|chart", "hue": 0-359},
@@ -85,7 +87,21 @@ def photo_for(d):
         else:
             U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
     if not cache:
+        # People first: the photo on the person's Wikipedia page, e.g. {"person": "Laljit Singh Bhullar", "caption": "..."}
         for q in d["photo"].get("queries", []):
+            if isinstance(q, dict) and q.get("person"):
+                f = U.person_photo(q["person"])
+                meta = f and U.commons_file(f)
+                if meta:
+                    d["photo"]["file"], d["photo"]["caption"] = f, q.get("caption") or d["photo"].get("caption", "")
+                    d["photo"]["crop"] = d["photo"].get("crop") or "center 25%"
+                    cache[f] = meta
+                    U.log(f"  person photo for '{q['person']}': {f}")
+                    break
+    if not cache:
+        for q in d["photo"].get("queries", []):
+            if isinstance(q, dict) and not q.get("q"):
+                continue
             q, cap = (q["q"], q.get("caption")) if isinstance(q, dict) else (q, None)
             found = find_photo(q)
             if found:

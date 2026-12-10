@@ -307,6 +307,25 @@ def commons_file(name):
     return None
 
 
+def person_photo(name):
+    """The free photo Wikipedia shows for a person (or place), as a Commons file name, or None.
+    English Wikipedia first, then Hindi. Uses the page's lead image, which is the most reliable
+    picture of the person the article is about."""
+    for wiki in ("en", "hi"):
+        params = {"action": "query", "format": "json", "titles": name, "redirects": "1", "prop": "pageimages",
+                  "piprop": "name", "pilicense": "free"}
+        try:
+            data = json.loads(http_get(f"https://{wiki}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(params)))
+        except Exception as e:
+            log("wikipedia lookup failed", e)
+            continue
+        for p in data.get("query", {}).get("pages", {}).values():
+            f = p.get("pageimage")
+            if f and f.lower().endswith((".jpg", ".jpeg")):
+                return f.replace("_", " ")
+    return None
+
+
 def article_schema(lang):
     """lang: the state's own language code for non-Hindi states, else None. Every story gets a Hindi version."""
     para = {"type": "array", "items": {"type": "string"}}
