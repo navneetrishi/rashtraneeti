@@ -1,5 +1,421 @@
 [
  {
+  "id": "up-approves-master-plan-for-new-industrial-city-near-jhansi",
+  "cat": "Industry",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   28
+  ],
+  "h": "UP approves master plan for new industrial city near Jhansi, spread over 62,599 acres",
+  "d": "The Bundelkhand Industrial Development Authority's Master Plan-2045 covers 33 villages in Jhansi tehsil; reports say the first phase could create more than six lakh jobs.",
+  "b": [
+   "The Uttar Pradesh government has approved the master plan for a new industrial city near Jhansi, opening the way for one of the largest planned industrial projects in Bundelkhand, according to reports on December 10.",
+   "The Bundelkhand Industrial Development Authority (BIDA) Master Plan-2045 covers a planning area of 253.33 square kilometres, or about 62,599 acres, across 33 villages in Jhansi tehsil. Hindi newspapers reported that the first phase is expected to create more than six lakh jobs.",
+   "The plan lays out a 200-metre-wide spine corridor and a grid of roads 60, 45, 36 and 24 metres wide. A 2,320-acre 'activation area' along National Highway 27, the Shivpuri Road, has been marked out to start development first, according to reports.",
+   "It helps to read the numbers carefully. The 62,599 acres is the total area the master plan covers. The area approved for land acquisition and development in phases is smaller, at about 56,662 acres. Jobs estimates for projects of this kind depend on how many companies actually set up units, which can take years.",
+   "BIDA was set up by the state government to bring industry to Bundelkhand, one of the poorest parts of Uttar Pradesh, where farming depends on uncertain rain and many young people migrate to cities for work. The authority's board had approved the master plan earlier, and the Union Environment Ministry granted environmental clearance to the greenfield industrial city project a few months ago, reports said. The state-level approval this week is the final planning step before development can be taken up on the ground.",
+   "Jhansi is also one of the six nodes of the Uttar Pradesh Defence Industrial Corridor, which the state hopes will help draw manufacturing units to the new city.",
+   "The same week, the state government also sanctioned Rs 25.5 crore to upgrade Annapurna Bhawans, the buildings linked to ration shops under the Food and Civil Supplies Department, according to a Hindi news site."
+  ],
+  "s": [
+   {
+    "n": "UNI: Major boost for Bundelkhand, Yogi govt approves BIDA master plan",
+    "u": "https://www.uniindia.com/north-india/yogi-announces-bida-master/272542"
+   },
+   {
+    "n": "Newstrack: Yogi government approves BIDA Master Plan 2045 (Hindi)",
+    "u": "https://newstrack.com/uttar-pradesh/lucknow/utttarpradesh-yogi-government-approves-bida-master-plan-2045-jhansi-industrial-city-654125"
+   },
+   {
+    "n": "Hindi Khabar: World-class industrial city on 62,599 acres in Jhansi (Hindi)",
+    "u": "https://hindikhabar.com/jhansi-industrial-city-62599-acres-6-lakh-employment-opportunities/"
+   },
+   {
+    "n": "Wikipedia: Bundelkhand Industrial Development Authority",
+    "u": "https://en.wikipedia.org/wiki/Bundelkhand_Industrial_Development_Authority"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "झांसी के पास 62,599 एकड़ में बसेगी नई औद्योगिक नगरी, यूपी सरकार ने मास्टर प्लान को दी मंज़ूरी",
+   "d": "बुंदेलखंड औद्योगिक विकास प्राधिकरण (बीडा) के मास्टर प्लान-2045 में झांसी तहसील के 33 गांव शामिल हैं। रिपोर्टों के मुताबिक़ पहले चरण में छह लाख से ज़्यादा नौकरियां आ सकती हैं।",
+   "b": [
+    "उत्तर प्रदेश सरकार ने झांसी के पास एक नई औद्योगिक नगरी के मास्टर प्लान को मंज़ूरी दे दी है। 10 दिसंबर की रिपोर्टों के मुताबिक़ इससे बुंदेलखंड के सबसे बड़े औद्योगिक प्रोजेक्ट्स में से एक का रास्ता साफ़ हो गया है।",
+    "बुंदेलखंड औद्योगिक विकास प्राधिकरण (बीडा) का मास्टर प्लान-2045 झांसी तहसील के 33 गांवों में 253.33 वर्ग किलोमीटर, यानी करीब 62,599 एकड़ इलाके के लिए है। हिन्दी अख़बारों के मुताबिक़ पहले चरण में छह लाख से ज़्यादा नौकरियां आने की उम्मीद है।",
+    "प्लान में 200 मीटर चौड़ा एक मुख्य कॉरिडोर है और 60, 45, 36 और 24 मीटर चौड़ी सड़कों का जाल है। रिपोर्टों के मुताबिक़ नेशनल हाईवे 27, यानी शिवपुरी रोड के किनारे 2,320 एकड़ का एक 'एक्टिवेशन एरिया' चुना गया है, जहां सबसे पहले काम शुरू होगा।",
+    "आंकड़ों को ध्यान से समझना ज़रूरी है। 62,599 एकड़ वह कुल इलाका है जिसके लिए प्लान बना है। चरणों में ज़मीन लेने और विकसित करने के लिए मंज़ूर इलाका इससे कम, करीब 56,662 एकड़ है। ऐसे प्रोजेक्ट में नौकरियों का अनुमान इस पर टिका होता है कि कितनी कंपनियां सच में यहां यूनिट लगाती हैं, और इसमें कई साल लग सकते हैं।",
+    "बीडा को राज्य सरकार ने बुंदेलखंड में उद्योग लाने के लिए बनाया था। यह यूपी के सबसे ग़रीब इलाकों में से एक है। यहां खेती बारिश के भरोसे है और बहुत से नौजवान काम के लिए शहरों में चले जाते हैं। रिपोर्टों के मुताबिक़ प्राधिकरण का बोर्ड इस मास्टर प्लान को पहले ही पास कर चुका था, और केंद्रीय पर्यावरण मंत्रालय ने कुछ महीने पहले इस ग्रीनफ़ील्ड औद्योगिक नगरी को पर्यावरण मंज़ूरी दी थी। इस हफ़्ते राज्य सरकार की मंज़ूरी के बाद ज़मीन पर काम शुरू करने से पहले का आख़िरी प्लानिंग क़दम पूरा हो गया है।",
+    "झांसी उत्तर प्रदेश डिफ़ेंस इंडस्ट्रियल कॉरिडोर के छह नोड में से एक भी है। राज्य को उम्मीद है कि इससे नई नगरी में कारख़ाने लगाने वाली कंपनियां आएंगी।",
+    "इसी हफ़्ते एक हिन्दी न्यूज़ साइट के मुताबिक़ राज्य सरकार ने खाद्य एवं रसद विभाग के तहत राशन दुकानों से जुड़े अन्नपूर्णा भवनों को बेहतर बनाने के लिए 25.5 करोड़ रुपये भी मंज़ूर किए।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Jhansi Fort, Uttar Pradesh. File photo.",
+   "Pinakpani",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Inside_the_Rani_Laxmibai's_Jhansi_Fort_in_Jhansi,_Uttar_Pradesh_04.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "fresh-snow-at-gangotri-kedarnath-and-badrinath-yellow-alert",
+  "cat": "Weather",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 2,
+  "art": [
+   "dome",
+   200
+  ],
+  "h": "Fresh snow at Gangotri, Kedarnath and Badrinath; yellow alert in 10 Uttarakhand districts",
+  "d": "A western disturbance has brought snow to the high Himalaya in Uttarakhand and Himachal Pradesh, with more rain and snow forecast from December 12 to 14.",
+  "b": [
+   "Fresh snow fell on the Himalayan shrines of Gangotri, Kedarnath and Badrinath on Thursday, December 10, and the weather office issued a yellow alert for 10 districts of Uttarakhand, including Uttarkashi, as temperatures dropped across the hills.",
+   "In Chamoli district, cold wave conditions tightened as snow continued at Badrinath Dham, according to reports from the district. The temples of all three shrines are closed for the winter, as they are every year after the pilgrimage season ends in October and November, so no pilgrims are stuck there. Their deities are worshipped at winter seats lower down.",
+   "The snow is the work of a western disturbance, a weather system that moves in from the west and brings winter rain and snow to Jammu and Kashmir, Himachal Pradesh and Uttarakhand. Forecasters expect more rain and snow in the higher reaches of Uttarakhand between December 12 and 14.",
+   "Neighbouring Himachal Pradesh has been hit harder. Kinnaur district received about four inches of snow, which blocked roads, cut power in some areas and froze water sources, according to reports. The India Meteorological Department has forecast heavy to very heavy snow at higher altitudes in Himachal, with an orange alert for Lahaul-Spiti, Chamba, Kangra and Kullu and yellow alerts for other districts.",
+   "In the plains below, the same weather is expected to bring dense fog in the mornings, which can slow road, rail and air traffic. Bihar's weather office has also forecast scattered rain in 23 districts on December 12 and 13.",
+   "For people travelling to the hills, the usual winter advice applies: check road status with the district administration or the state disaster management authority before setting out, avoid driving after dark on snowbound roads, carry warm clothes and keep a full tank of fuel. Tourist spots such as Auli, Munsiyari and Chopta often see visitors after the first snow.",
+   "For farmers and orchard owners in the hills, timely snow is welcome. It recharges springs and helps apple and other fruit trees get the chilling hours they need in winter."
+  ],
+  "s": [
+   {
+    "n": "ANI: Cold wave conditions strengthen in Chamoli as Badrinath Dham continues receiving snowfall",
+    "u": "https://aninews.in/news/national/general-news/uttarakhand-cold-wave-conditions-strengthen-in-chamoli-as-badrinath-dham-continues-receiving-snowfall20261210100715"
+   },
+   {
+    "n": "Nation Press: Gangotri Dham snowfall, yellow alert in 10 Uttarakhand districts",
+    "u": "https://www.nationpress.com/national/snow-blankets-gangotri-kedarnath-cold-tightens"
+   },
+   {
+    "n": "Outlook Traveller: IMD issues weather alerts across India",
+    "u": "https://www.outlooktraveller.com/News/imd-issues-weather-alerts-across-india-what-travellers-should-know-about-snowfall-fog-and-cyclone-kaani"
+   },
+   {
+    "n": "Patna Press: Rain likely in 23 Bihar districts on December 12-13",
+    "u": "https://patnapress.com/bihar-weather-december-10-minimum-temperature-below-10-rain-23-districts/"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "गंगोत्री, केदारनाथ और बद्रीनाथ में ताज़ा बर्फ़बारी, उत्तराखंड के 10 ज़िलों में येलो अलर्ट",
+   "d": "पश्चिमी विक्षोभ की वजह से उत्तराखंड और हिमाचल के ऊंचे इलाकों में बर्फ़ गिरी है। 12 से 14 दिसंबर के बीच और बारिश-बर्फ़बारी का अनुमान है।",
+   "b": [
+    "गुरुवार, 10 दिसंबर को गंगोत्री, केदारनाथ और बद्रीनाथ धाम में ताज़ा बर्फ़ गिरी। मौसम विभाग ने उत्तरकाशी समेत उत्तराखंड के 10 ज़िलों में येलो अलर्ट जारी किया है। पूरे पहाड़ में तापमान गिर गया है।",
+    "चमोली ज़िले में ठंड और बढ़ गई है, क्योंकि बद्रीनाथ धाम में लगातार बर्फ़ गिर रही है। तीनों धामों के कपाट सर्दियों के लिए बंद हैं। हर साल अक्टूबर-नवंबर में यात्रा ख़त्म होने के बाद ऐसा होता है, इसलिए वहां कोई श्रद्धालु नहीं फंसा है। सर्दियों में भगवान की पूजा नीचे के शीतकालीन गद्दी स्थलों पर होती है।",
+    "यह बर्फ़बारी पश्चिमी विक्षोभ की वजह से हो रही है। यह मौसम का एक सिस्टम है जो पश्चिम से आता है और सर्दियों में जम्मू-कश्मीर, हिमाचल और उत्तराखंड में बारिश और बर्फ़ लाता है। मौसम विभाग का अनुमान है कि 12 से 14 दिसंबर के बीच उत्तराखंड के ऊंचे इलाकों में और बारिश-बर्फ़बारी होगी।",
+    "पड़ोसी हिमाचल प्रदेश में असर ज़्यादा है। रिपोर्टों के मुताबिक़ किन्नौर ज़िले में करीब चार इंच बर्फ़ गिरी। इससे सड़कें बंद हो गईं, कुछ इलाकों में बिजली गुल हो गई और पानी के स्रोत जम गए। भारतीय मौसम विभाग ने हिमाचल के ऊंचे इलाकों में भारी से बहुत भारी बर्फ़बारी का अनुमान जताया है। लाहौल-स्पीति, चंबा, कांगड़ा और कुल्लू में ऑरेंज अलर्ट और बाक़ी ज़िलों में येलो अलर्ट है।",
+    "नीचे मैदानों में इसी मौसम की वजह से सुबह घना कोहरा रहने की उम्मीद है। इससे सड़क, रेल और हवाई सफ़र धीमा पड़ सकता है। बिहार के मौसम केंद्र ने भी 12 और 13 दिसंबर को 23 ज़िलों में कहीं-कहीं बारिश का अनुमान जताया है।",
+    "पहाड़ जाने वालों के लिए सर्दियों की वही सलाह है: निकलने से पहले ज़िला प्रशासन या राज्य आपदा प्रबंधन से सड़क का हाल पता कर लें। बर्फ़ वाली सड़कों पर अंधेरे के बाद गाड़ी न चलाएं, गर्म कपड़े साथ रखें और गाड़ी की टंकी भरी रखें। पहली बर्फ़ के बाद औली, मुनस्यारी और चोपता जैसी जगहों पर सैलानी पहुंचने लगते हैं।",
+    "पहाड़ के किसानों और बाग़वानों के लिए समय पर बर्फ़ अच्छी ख़बर है। इससे पहाड़ी जलस्रोत फिर भरते हैं और सेब जैसे फलों के पेड़ों को सर्दियों में ज़रूरी ठंड मिलती है।"
+   ]
+  },
+  "st": "uttarakhand",
+  "ph": [
+   "Kedarnath temple under snow. File photo.",
+   "Ayushmanik",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Kedarnath_Temple_with_Snow_Covered_Mountains_in_Background.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "cheaper-tickets-from-january-as-railways-drops-superfast-tag",
+  "cat": "Railways",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 2,
+  "art": [
+   "chart",
+   0
+  ],
+  "h": "Cheaper tickets from January as Railways drops 'superfast' tag on slow trains, many linked to Bihar",
+  "d": "Trains that fail to average 55 km/h will become ordinary express trains from January 1, 2027, and passengers will no longer pay the superfast surcharge.",
+  "b": [
+   "Indian Railways is taking the 'superfast' label off a group of trains that do not run fast enough to earn it, which will make their tickets slightly cheaper from January 2027, according to reports this week. Many of the trains connect Bihar with Delhi, Punjab, Uttarakhand and other states.",
+   "To be classed as superfast, a train must keep an average speed of at least 55 km/h over its journey. Trains that fall short will be reclassified as regular express trains. Passengers on superfast trains pay a fixed superfast surcharge on top of the base fare, and that charge will no longer apply once the trains are reclassified.",
+   "Reports differ on the exact number of trains. One Bihar news site counted 24 Bihar-linked services, with changes taking effect between January 1 and 8. Other reports put the figure at 18 trains from January 1, and one at 16 pairs of trains. Among the trains named in reports are the Sapt Kranti Express, the Shramjeevi Express and the Purnagiri Janshatabdi.",
+   "The savings per ticket are modest. Patna Press reported a cut of Rs 15 on general tickets, Rs 30 in sleeper class and up to Rs 75 in AC classes; another rail news site put the AC saving at Rs 45. The surcharge differs by class, so the final figure will show up on the fare when tickets are booked.",
+   "Several of the trains will also get new numbers. Superfast trains usually carry numbers starting with 12 or 22, and the reclassified trains are expected to move to the number series used for ordinary express trains. Passengers who have already booked tickets for January should check their PNR status and the train number on their ticket, and keep an eye out for any refund of the surcharge.",
+   "For travellers between Bihar and the big cities, these are among the most crowded routes in the country, and a small fare cut adds up for families and migrant workers who travel often. The change does not make the trains any faster; it brings their label and price in line with how they actually run.",
+   "The official list and fares will be on the Indian Railways and IRCTC websites and the National Train Enquiry System."
+  ],
+  "s": [
+   {
+    "n": "Patna Press: Indian Railways reclassifies 24 Bihar-linked superfast trains as express",
+    "u": "https://patnapress.com/indian-railways-24-bihar-linked-superfast-trains-express-fare-reduction-january-2027/"
+   },
+   {
+    "n": "NewsBytes: From Jan 1, 2027 Indian Railways downgrades 18 superfast trains",
+    "u": "https://www.newsbytesapp.com/news/india/from-jan-1-2027-indian-railways-downgrades-18-superfast-trains/tldr"
+   },
+   {
+    "n": "HelloRail: 18 trains lose superfast status, cheaper fares from 2027",
+    "u": "https://hellorail.in/18-trains-lose-superfast-status/"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "जनवरी से सस्ता होगा टिकट: धीमी ट्रेनों से हटेगा 'सुपरफ़ास्ट' का टैग, कई बिहार की ट्रेनें",
+   "d": "जो ट्रेनें औसतन 55 किमी प्रति घंटे की रफ़्तार नहीं पकड़ पातीं, वे 1 जनवरी 2027 से साधारण एक्सप्रेस बन जाएंगी और यात्रियों को सुपरफ़ास्ट चार्ज नहीं देना होगा।",
+   "b": [
+    "भारतीय रेलवे कुछ ट्रेनों से 'सुपरफ़ास्ट' का टैग हटा रहा है, क्योंकि वे इतनी तेज़ चलती ही नहीं। इस हफ़्ते की रिपोर्टों के मुताबिक़ इससे जनवरी 2027 से इन ट्रेनों के टिकट थोड़े सस्ते हो जाएंगे। इनमें से कई ट्रेनें बिहार को दिल्ली, पंजाब, उत्तराखंड और दूसरे राज्यों से जोड़ती हैं।",
+    "सुपरफ़ास्ट कहलाने के लिए ट्रेन की पूरे सफ़र में औसत रफ़्तार कम से कम 55 किमी प्रति घंटा होनी चाहिए। जो ट्रेनें इससे पीछे हैं, वे अब साधारण एक्सप्रेस मानी जाएंगी। सुपरफ़ास्ट ट्रेन में यात्री बेस किराए के ऊपर एक तय सुपरफ़ास्ट चार्ज देते हैं। ट्रेन का दर्जा बदलते ही यह चार्ज हट जाएगा।",
+    "कितनी ट्रेनें बदलेंगी, इस पर रिपोर्टें अलग हैं। बिहार की एक न्यूज़ साइट ने बिहार से जुड़ी 24 ट्रेनें गिनाई हैं, जिनमें बदलाव 1 से 8 जनवरी के बीच होगा। दूसरी रिपोर्टों में 1 जनवरी से 18 ट्रेनों की बात है, और एक में 16 जोड़ी ट्रेनों की। जिन ट्रेनों के नाम आए हैं, उनमें सप्तक्रांति एक्सप्रेस, श्रमजीवी एक्सप्रेस और पूर्णागिरि जनशताब्दी शामिल हैं।",
+    "हर टिकट पर बचत ज़्यादा नहीं है। पटना प्रेस के मुताबिक़ जनरल टिकट पर 15 रुपये, स्लीपर में 30 रुपये और एसी क्लास में 75 रुपये तक कम लगेंगे। एक और रेल न्यूज़ साइट ने एसी में बचत 45 रुपये बताई है। हर क्लास का चार्ज अलग है, इसलिए असली रक़म टिकट बुक करते वक़्त किराए में दिखेगी।",
+    "कई ट्रेनों के नंबर भी बदलेंगे। सुपरफ़ास्ट ट्रेनों के नंबर आमतौर पर 12 या 22 से शुरू होते हैं। दर्जा बदलने के बाद इन्हें साधारण एक्सप्रेस वाली नंबर सीरीज़ में डाला जाएगा। जिन्होंने जनवरी के टिकट पहले से बुक कर लिए हैं, वे अपना पीएनआर स्टेटस और टिकट पर ट्रेन नंबर जांच लें, और सुपरफ़ास्ट चार्ज की वापसी पर भी नज़र रखें।",
+    "बिहार और बड़े शहरों के बीच के ये रूट देश के सबसे भीड़ वाले रूट में हैं। बार-बार सफ़र करने वाले परिवारों और प्रवासी मज़दूरों के लिए छोटी बचत भी मायने रखती है। इस बदलाव से ट्रेनें तेज़ नहीं होंगी। बस उनका नाम और किराया उनकी असली रफ़्तार के हिसाब से हो जाएगा।",
+    "पूरी लिस्ट और किराया भारतीय रेलवे, आईआरसीटीसी की वेबसाइट और नेशनल ट्रेन इंक्वायरी सिस्टम पर मिलेगा।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Patna Junction railway station. File photo.",
+   "Ravi Dwivedi",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Patna_Junction_Railway_Station,_Bihar,_India.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "mp-assembly-admits-congress-no-confidence-motion-against",
+  "cat": "Madhya Pradesh",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   28
+  ],
+  "h": "MP Assembly admits Congress no-confidence motion against Mohan Yadav government",
+  "d": "Speaker Narendra Singh Tomar accepted the motion moved by Leader of the Opposition Umang Singhar on December 9; the date for debate is still to be fixed, and the session ends on December 11.",
+  "b": [
+   "The Madhya Pradesh Legislative Assembly on Wednesday, December 9, admitted a no-confidence motion moved by the Congress against the BJP government led by Chief Minister Mohan Yadav.",
+   "Leader of the Opposition Umang Singhar moved the motion during the winter session. Speaker Narendra Singh Tomar accepted it after a voice vote, according to reports from the House. The motion was not taken up for discussion on Wednesday. The Speaker said the date for the debate would be decided after consulting the Chief Minister.",
+   "The numbers in the House leave little doubt about the outcome of any vote. In the 230-member Assembly, the BJP has 164 MLAs, the Congress 65 and the Bharat Adivasi Party one. The Congress has issued a whip asking all its MLAs to stay in the House for the next two days and vote for the motion if it is put to vote.",
+   "Time is short. The five-day winter session began on December 7 and is scheduled to end on Thursday, December 11, so the debate, if it is held, will have to fit into the session's final sitting.",
+   "For the Congress, the motion is a way to force a debate on the government's record. The opposition has been raising law and order and governance issues in the session, including a case in Indore's Bhagirathpura area that the Chief Minister addressed in the House.",
+   "The government says it is not worried. Parliamentary Affairs Minister Kailash Vijayvargiya said the government was ready to discuss the motion. According to one report, Chief Minister Mohan Yadav had earlier told BJP legislators that the Congress was bringing the motion without evidence to back its charges.",
+   "A no-confidence motion lets the opposition put the government's majority to the test and requires the House to set aside time to debate its record. With the BJP holding well over the 116 seats needed for a majority, the motion is expected to fail if it reaches a vote, but the debate gives both sides a platform ahead of the next round of local and state politics."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Congress moves no-confidence motion against Mohan Yadav govt in MP Assembly",
+    "u": "https://www.deccanherald.com/india/madhya-pradesh/congress-moves-no-confidence-motion-against-mohan-yadav-govt-in-madhya-pradesh-assembly-4247685"
+   },
+   {
+    "n": "ThePrint: Congress moves no-confidence motion against Mohan Yadav govt in MP Assembly",
+    "u": "https://theprint.in/india/congress-moves-no-confidence-motion-against-mohan-yadav-govt-in-mp-assembly/3121793/"
+   },
+   {
+    "n": "Punjab Kesari: MP Assembly accepts no-confidence motion against Mohan Yadav govt",
+    "u": "https://english.punjabkesari.com/india/mp-assembly-accepts-no-confidence-motion-against-mohan-yadav-government"
+   }
+  ],
+  "hi": {
+   "h": "मध्य प्रदेश विधानसभा में मोहन यादव सरकार के ख़िलाफ़ कांग्रेस का अविश्वास प्रस्ताव मंज़ूर",
+   "d": "नेता प्रतिपक्ष उमंग सिंघार ने 9 दिसंबर को प्रस्ताव रखा और स्पीकर नरेंद्र सिंह तोमर ने इसे मंज़ूर कर लिया। बहस की तारीख़ अभी तय नहीं है, जबकि सत्र 11 दिसंबर को ख़त्म हो रहा है।",
+   "b": [
+    "मध्य प्रदेश विधानसभा ने बुधवार, 9 दिसंबर को मुख्यमंत्री मोहन यादव की भाजपा सरकार के ख़िलाफ़ कांग्रेस का अविश्वास प्रस्ताव मंज़ूर कर लिया।",
+    "शीतकालीन सत्र में नेता प्रतिपक्ष उमंग सिंघार ने यह प्रस्ताव रखा। सदन की रिपोर्टों के मुताबिक़ स्पीकर नरेंद्र सिंह तोमर ने ध्वनि मत के बाद इसे स्वीकार किया। बुधवार को इस पर बहस नहीं हुई। स्पीकर ने कहा कि बहस की तारीख़ मुख्यमंत्री से बात करके तय की जाएगी।",
+    "सदन का गणित देखें तो वोटिंग का नतीजा लगभग साफ़ है। 230 सीटों वाली विधानसभा में भाजपा के 164 विधायक हैं, कांग्रेस के 65 और भारत आदिवासी पार्टी का एक। कांग्रेस ने अपने सभी विधायकों को व्हिप जारी किया है कि वे अगले दो दिन सदन में मौजूद रहें और वोटिंग हो तो प्रस्ताव के पक्ष में वोट दें।",
+    "समय भी कम है। पांच दिन का शीतकालीन सत्र 7 दिसंबर को शुरू हुआ था और गुरुवार, 11 दिसंबर को ख़त्म होना है। यानी बहस होगी तो सत्र के आख़िरी दिन ही होगी।",
+    "कांग्रेस के लिए यह प्रस्ताव सरकार के कामकाज पर बहस कराने का तरीका है। विपक्ष सत्र में क़ानून-व्यवस्था और प्रशासन के मुद्दे उठा रहा है। इनमें इंदौर के भागीरथपुरा इलाके का एक मामला भी है, जिस पर मुख्यमंत्री ने सदन में बात रखी।",
+    "सरकार का कहना है कि उसे कोई चिंता नहीं है। संसदीय कार्य मंत्री कैलाश विजयवर्गीय ने कहा कि सरकार प्रस्ताव पर बहस के लिए तैयार है। एक रिपोर्ट के मुताबिक़ मुख्यमंत्री मोहन यादव ने पहले भाजपा विधायकों से कहा था कि कांग्रेस बिना सबूत के यह प्रस्ताव ला रही है।",
+    "अविश्वास प्रस्ताव से विपक्ष सरकार के बहुमत को चुनौती दे सकता है, और सदन को सरकार के कामकाज पर बहस के लिए समय देना पड़ता है। बहुमत के लिए 116 सीटें चाहिए और भाजपा के पास इससे कहीं ज़्यादा हैं। इसलिए वोटिंग हुई तो प्रस्ताव गिरना तय माना जा रहा है, लेकिन बहस से दोनों पक्षों को अपनी बात रखने का मंच मिलेगा।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "The Madhya Pradesh Vidhan Sabha building in Bhopal. File photo.",
+   "Own work",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Vidhan_Sabha_constituencies_of_Madhya_Pradesh_(95-Patan).png",
+   ""
+  ]
+ },
+ {
+  "id": "delhi-bans-all-construction-and-demolition-till-january-20",
+  "cat": "Environment",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   40
+  ],
+  "h": "Delhi bans all construction and demolition till January 20 as air stays 'poor'",
+  "d": "The ban took effect on December 10 with Stage II of the Graded Response Action Plan already in force; the city's air quality index read 217 at 9 am.",
+  "b": [
+   "Delhi has stopped all construction and demolition work until January 20, as the capital's air quality stays in the 'poor' range, according to reports on Thursday, December 10. The ban took effect on Thursday.",
+   "The city's air quality index stood at 217 at 9 am on Thursday, which falls in the 'poor' band on the national scale, where 201 to 300 is poor and 301 to 400 is very poor. Stage II of the Graded Response Action Plan, or GRAP, is in force in Delhi and the National Capital Region, according to reports and the Commission for Air Quality Management's website.",
+   "Readings swing sharply through the day. Private monitors showed the worst air in the early hours, with one tracker recording a peak above 300 around 2.30 am on December 10 before conditions eased in the afternoon. On Monday, December 7, morning readings were between about 231 and 287, depending on the source.",
+   "Dust from building sites is one of the main local sources of the fine particles that make up Delhi's winter smog, along with vehicle exhaust, industry, the burning of waste and biomass, and pollution carried in from neighbouring states. Cold, still air in December traps these particles close to the ground.",
+   "Stage II of GRAP is meant for 'very poor' air and brings steps such as more frequent road sweeping and water sprinkling, stricter checks on dust at construction sites, limits on diesel generator use and higher parking fees to discourage private vehicles. Stricter stages add curbs on older vehicles and, at the worst levels, on trucks entering the city and on schools.",
+   "For residents, doctors' usual advice in this kind of air applies: limit long or hard exercise outdoors in the early morning and late evening, when pollution peaks; keep a close watch on children, older people and anyone with asthma or heart disease; and use a well-fitting N95 mask outdoors on bad days.",
+   "The construction ban will hit daily-wage workers in particular. In earlier years the Delhi government has announced payments to registered construction workers during such bans; no such announcement had been reported by Thursday afternoon. Weather forecasts point to rain in parts of north India around December 12 and 13, which could bring some relief."
+  ],
+  "s": [
+   {
+    "n": "Commission for Air Quality Management: Home (current GRAP stage)",
+    "u": "https://caqm.nic.in/"
+   },
+   {
+    "n": "Khanlist: Delhi enforces complete construction ban till January 20, AQI remains poor",
+    "u": "https://khanlist.com/story/delhi-enforces-complete-construction-ban-till-january-20-9e1610b8"
+   },
+   {
+    "n": "AQI.in: Delhi real-time air quality",
+    "u": "https://www.aqi.in/us/dashboard/india/delhi"
+   },
+   {
+    "n": "NGlobe News: Delhi air quality improves to poor, AQI around 231, December 7",
+    "u": "https://nglobenews.com/en/article/delhi-aqi-improves-231-grap-stage2-2026-12-07"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "दिल्ली में 20 जनवरी तक हर तरह के निर्माण और तोड़फोड़ पर रोक, हवा अब भी 'ख़राब'",
+   "d": "रोक 10 दिसंबर से लागू हुई है। ग्रैप का दूसरा चरण पहले से लागू है और गुरुवार सुबह 9 बजे शहर का एक्यूआई 217 था।",
+   "b": [
+    "दिल्ली में 20 जनवरी तक हर तरह का निर्माण और तोड़फोड़ का काम बंद कर दिया गया है। गुरुवार, 10 दिसंबर की रिपोर्टों के मुताबिक़ राजधानी की हवा 'ख़राब' श्रेणी में बनी हुई है। रोक गुरुवार से लागू हो गई।",
+    "गुरुवार सुबह 9 बजे दिल्ली का एक्यूआई यानी एयर क्वालिटी इंडेक्स 217 था। यह 'ख़राब' श्रेणी है। राष्ट्रीय पैमाने पर 201 से 300 को ख़राब और 301 से 400 को बहुत ख़राब माना जाता है। रिपोर्टों और वायु गुणवत्ता आयोग (CAQM) की वेबसाइट के मुताबिक़ दिल्ली-एनसीआर में ग्रैप (GRAP) का दूसरा चरण लागू है।",
+    "दिन भर में हवा काफ़ी बदलती रहती है। निजी मॉनिटरों के मुताबिक़ सबसे ख़राब हवा तड़के रही। एक ट्रैकर ने 10 दिसंबर को रात करीब 2.30 बजे एक्यूआई 300 से ऊपर दर्ज किया, और दोपहर तक हालत कुछ सुधरी। सोमवार, 7 दिसंबर की सुबह अलग-अलग स्रोतों में एक्यूआई करीब 231 से 287 के बीच था।",
+    "सर्दियों में दिल्ली के स्मॉग में बारीक कण कई जगहों से आते हैं। निर्माण की धूल इनमें बड़ी वजह है। इसके अलावा गाड़ियों का धुआं, उद्योग, कूड़ा और लकड़ी जलाना, और पड़ोसी राज्यों से आने वाला प्रदूषण भी है। दिसंबर में ठंडी और ठहरी हवा इन कणों को ज़मीन के पास रोक लेती है।",
+    "ग्रैप का दूसरा चरण 'बहुत ख़राब' हवा के लिए है। इसमें सड़कों की ज़्यादा सफ़ाई और पानी का छिड़काव, निर्माण स्थलों पर धूल की सख़्त जांच, डीज़ल जनरेटर पर रोक और निजी गाड़ियां कम करने के लिए पार्किंग फ़ीस बढ़ाने जैसे क़दम आते हैं। आगे के चरणों में पुरानी गाड़ियों पर रोक लगती है, और सबसे ख़राब हालत में शहर में ट्रकों के आने और स्कूलों पर भी पाबंदी लगती है।",
+    "ऐसी हवा में डॉक्टरों की आम सलाह यही है: सुबह-सुबह और देर शाम, जब प्रदूषण सबसे ज़्यादा होता है, बाहर लंबी या भारी कसरत से बचें। बच्चों, बुज़ुर्गों और दमा या दिल के मरीज़ों का ख़ास ध्यान रखें। ख़राब दिनों में बाहर ठीक से फ़िट होने वाला N95 मास्क पहनें।",
+    "निर्माण पर रोक का सबसे ज़्यादा असर दिहाड़ी मज़दूरों पर पड़ेगा। पिछले सालों में ऐसी रोक के दौरान दिल्ली सरकार ने रजिस्टर्ड निर्माण मज़दूरों को पैसे देने का ऐलान किया था। गुरुवार दोपहर तक ऐसी किसी घोषणा की ख़बर नहीं थी। मौसम के अनुमान के मुताबिक़ 12 और 13 दिसंबर के आसपास उत्तर भारत के कुछ हिस्सों में बारिश हो सकती है, जिससे थोड़ी राहत मिल सकती है।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "Smog over Delhi. File photo.",
+   "Sumita Roy Dutta",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "signing-a-no-claim-paper-does-not-end-a-family-s-right-to",
+  "cat": "Courts",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 2,
+  "art": [
+   "dome",
+   120
+  ],
+  "h": "Signing a 'no-claim' paper does not end a family's right to compensation: Chhattisgarh HC",
+  "d": "The court upheld Rs 11.49 lakh for the family of a pregnant woman electrocuted at a village hand pump in Bastar, rejecting the power company's appeal.",
+  "b": [
+   "The Chhattisgarh High Court has ruled that a bereaved family does not lose its right to fair compensation just because a family member signed a 'full and final' settlement paper after taking an initial payment from a power company.",
+   "The court upheld an award of Rs 11.49 lakh, with six per cent annual interest, to the family of Mase Benjam, a 32-year-old woman who was six months pregnant when she was electrocuted at a village hand pump in Badepara, Bastar district, in July 2021. The order is dated November 30 and was reported on December 10.",
+   "After her death, the state power company paid the family Rs 4 lakh, and her husband signed an undertaking that the family would make no further claim. The family later went to court. On November 15, 2025, the Bastar District Judge at Jagdalpur awarded compensation, after adjusting the Rs 4 lakh already paid. The power company appealed to the High Court.",
+   "The High Court rejected the appeal. It held that an undertaking signed by a grieving family member in return for an ex gratia payment cannot, on its own, shut out a genuine claim for full compensation.",
+   "The bench also relied on Supreme Court rulings that electricity suppliers are under strict liability when someone dies of electrocution from their lines or equipment. Under this rule the family does not have to prove negligence; the supplier is liable unless it falls within narrow exceptions. The court turned down the company's argument that the family had not produced technical evidence of an electrical fault.",
+   "The ruling matters well beyond one family. In rural India, live wires touching hand pumps, poles and fences cause deaths every monsoon, and families are often handed a small payment and a form to sign. The judgment makes clear that such a form does not by itself replace the compensation the law allows.",
+   "For families in similar situations, the route remains a claim before the civil court or the district judge, ideally with help from the district legal services authority, which provides free legal aid to people who cannot afford a lawyer."
+  ],
+  "s": [
+   {
+    "n": "The Statesman: Chhattisgarh HC upholds Rs 11.49 lakh compensation for pregnant woman killed by electrified hand pump",
+    "u": "https://www.thestatesman.com/chhattisgarh-news/chhattisgarh-hc-upholds-rs-11-49-lakh-compensation-for-pregnant-woman-killed-by-electrified-hand-pump-1503671693.html"
+   },
+   {
+    "n": "Law Trend: Full and final settlement cannot bar genuine compensation claim",
+    "u": "https://lawtrend.in/full-and-final-settlement-cannot-bar-genuine-compensation-claim-chhattisgarh-high-court-upholds-rs-11-49-lakh-award-in-electrocution-case/"
+   },
+   {
+    "n": "Times of India via Kiosk: HC upholds Rs 11.49 lakh compensation",
+    "u": "https://kiosknews.app/article/c4ce9f96543ac22c"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "'कोई दावा नहीं करेंगे' वाले काग़ज़ पर दस्तख़त से मुआवज़े का हक़ ख़त्म नहीं होता: छत्तीसगढ़ हाईकोर्ट",
+   "d": "बस्तर में गांव के हैंडपंप पर करंट लगने से जान गंवाने वाली गर्भवती महिला के परिवार के लिए 11.49 लाख रुपये का मुआवज़ा बरक़रार, बिजली कंपनी की अपील ख़ारिज।",
+   "b": [
+    "छत्तीसगढ़ हाईकोर्ट ने कहा है कि अगर किसी परिवार के सदस्य ने बिजली कंपनी से शुरुआती रक़म लेकर 'फ़ुल एंड फ़ाइनल' सेटलमेंट के काग़ज़ पर दस्तख़त कर दिए, तो भी परिवार का पूरा मुआवज़ा पाने का हक़ ख़त्म नहीं होता।",
+    "कोर्ट ने 32 साल की मासे बेंजाम के परिवार के लिए 11.49 लाख रुपये के मुआवज़े और उस पर छह फ़ीसदी सालाना ब्याज को बरक़रार रखा। जुलाई 2021 में बस्तर ज़िले के बड़ेपारा गांव में हैंडपंप पर करंट लगने से उनकी मौत हो गई थी। वे छह महीने की गर्भवती थीं। आदेश 30 नवंबर का है और इसकी ख़बर 10 दिसंबर को आई।",
+    "मौत के बाद राज्य की बिजली कंपनी ने परिवार को 4 लाख रुपये दिए थे। उनके पति ने लिखकर दिया था कि परिवार आगे कोई दावा नहीं करेगा। बाद में परिवार कोर्ट गया। 15 नवंबर 2025 को जगदलपुर में बस्तर के ज़िला जज ने पहले मिले 4 लाख रुपये घटाकर मुआवज़ा तय किया। बिजली कंपनी ने इसके ख़िलाफ़ हाईकोर्ट में अपील की।",
+    "हाईकोर्ट ने अपील ख़ारिज कर दी। कोर्ट ने कहा कि दुख में डूबे परिवार के किसी सदस्य से मदद की रक़म के बदले लिखवाया गया काग़ज़ अपने आप में सही मुआवज़े के दावे का रास्ता बंद नहीं कर सकता।",
+    "बेंच ने सुप्रीम कोर्ट के उन फ़ैसलों का भी हवाला दिया जिनके मुताबिक़ बिजली की लाइन या उपकरण से करंट लगकर मौत हो, तो बिजली कंपनी की सीधी ज़िम्मेदारी बनती है। इस नियम में परिवार को लापरवाही साबित नहीं करनी पड़ती। कुछ गिने-चुने अपवादों को छोड़कर कंपनी ज़िम्मेदार है। कोर्ट ने कंपनी की यह दलील भी नहीं मानी कि परिवार ने बिजली की ख़राबी का कोई तकनीकी सबूत नहीं दिया।",
+    "यह फ़ैसला सिर्फ़ एक परिवार का मामला नहीं है। गांवों में हैंडपंप, खंभों और बाड़ से छूते बिजली के तारों से हर बरसात में मौतें होती हैं। अक्सर परिवारों को थोड़ी रक़म और दस्तख़त के लिए एक फ़ॉर्म थमा दिया जाता है। इस फ़ैसले से साफ़ हो गया है कि ऐसा फ़ॉर्म अपने आप में क़ानून के तहत मिलने वाले मुआवज़े की जगह नहीं ले सकता।",
+    "ऐसे हालात में फंसे परिवार सिविल कोर्ट या ज़िला जज के सामने दावा कर सकते हैं। इसमें ज़िला विधिक सेवा प्राधिकरण से मदद ली जा सकती है, जो वकील का ख़र्च न उठा पाने वालों को मुफ़्त क़ानूनी मदद देता है।"
+   ]
+  },
+  "st": "chhattisgarh"
+ },
+ {
+  "id": "bihar-drug-inspectors-stop-sale-of-83-medicines-at-shops-in",
+  "cat": "Medicines",
+  "t": "10 Dec, 8:06 PM",
+  "ts": "2026-12-10T20:06:06+05:30",
+  "imp": 2,
+  "art": [
+   "chart",
+   160
+  ],
+  "h": "Bihar drug inspectors stop sale of 83 medicines at shops in Patna, Samastipur; drugs worth Rs 5 lakh seized in Gaya",
+  "d": "Inspections on December 8 and 9 covered seven drug establishments; officials said the aim is to make sellers follow rules on buying, storing and selling medicines.",
+  "b": [
+   "Bihar's drug control officials have stopped the sale of 83 kinds of medicines at shops they inspected in Patna and Samastipur, and seized medicines worth about Rs 5 lakh from an unlicensed business in Gaya, according to reports on December 10.",
+   "The inspections were carried out on December 8 and 9 at seven drug establishments across the three districts, under the state Health Department's drug control wing. In Patna, sale of 76 types of medicines was halted at shops on Govind Mitra Road, the city's main wholesale drug market. In Samastipur, sale of seven types was stopped.",
+   "In Gaya, officials found an establishment operating without a valid drug licence and seized medicines worth about Rs 5 lakh, reports said.",
+   "Reports differ on how many samples were taken for testing. One said one sample was taken in Samastipur; a Hindi daily said 11 samples were collected in all and sent for quality checks. The results of those tests will decide whether any of the medicines are substandard or spurious.",
+   "It is important to be clear about what the order means. This is not a statewide ban on 83 medicines. It is a stop-sale order on specific stock at the shops that were inspected, usually because of problems such as missing purchase bills, poor storage or doubts about where the stock came from. The department said the drive was meant to make traders follow the rules on the purchase, storage and sale of medicines.",
+   "The drive created a stir among traders in the Govind Mitra Road market, Hindi news sites reported. Bihar's drug market supplies medicines across the state, and wholesalers in Patna are a key link in the chain to retail chemists in smaller towns.",
+   "For patients, the advice from health officials is simple: buy medicines from licensed chemists, ask for a bill, check the batch number and expiry date, and report any medicine that looks or works differently from usual to the drug controller's office."
+  ],
+  "s": [
+   {
+    "n": "Patna Press: Bihar drug control department restricts sale of 83 medicines in Patna, Gaya and Samastipur",
+    "u": "https://patnapress.com/bihar-drug-control-raids-patna-gaya-samastipur-83-medicines-restricted/"
+   },
+   {
+    "n": "News4Nation: 83 medicines banned in raids, Rs 5 lakh of drugs seized (Hindi)",
+    "u": "https://news4nation.com/bihar/patna/bihar-cracks-down-on-drug-trade-83-medicines-banned-in-raids-662637"
+   },
+   {
+    "n": "Swatantra Prabhat: Raid on medicine shops in Govind Mitra Road, Patna (Hindi)",
+    "u": "https://www.swatantraprabhat.com/article/196578/raid-on-medicine-shops-in-govind-mitra-road-patna-ban"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "बिहार में दवा दुकानों पर छापे: पटना और समस्तीपुर में 83 दवाओं की बिक्री रोकी, गया में 5 लाख की दवाएं ज़ब्त",
+   "d": "8 और 9 दिसंबर को सात दवा कारोबारियों के यहां जांच हुई। अफ़सरों का कहना है कि मक़सद दवाओं की ख़रीद, रखरखाव और बिक्री के नियमों का पालन कराना है।",
+   "b": [
+    "बिहार के ड्रग कंट्रोल विभाग ने पटना और समस्तीपुर में जांची गई दुकानों पर 83 तरह की दवाओं की बिक्री रोक दी है। 10 दिसंबर की रिपोर्टों के मुताबिक़ गया में बिना लाइसेंस चल रहे एक कारोबार से करीब 5 लाख रुपये की दवाएं ज़ब्त की गईं।",
+    "स्वास्थ्य विभाग की ड्रग कंट्रोल टीम ने 8 और 9 दिसंबर को तीन ज़िलों में सात दवा कारोबारियों के यहां जांच की। पटना में गोविंद मित्रा रोड की दुकानों पर 76 तरह की दवाओं की बिक्री रोकी गई। यह शहर का सबसे बड़ा थोक दवा बाज़ार है। समस्तीपुर में सात तरह की दवाओं की बिक्री रोकी गई।",
+    "रिपोर्टों के मुताबिक़ गया में एक कारोबार बिना वैध ड्रग लाइसेंस के चल रहा था। वहां से करीब 5 लाख रुपये की दवाएं ज़ब्त की गईं।",
+    "जांच के लिए कितने सैंपल लिए गए, इस पर रिपोर्टें अलग हैं। एक के मुताबिक़ समस्तीपुर में एक सैंपल लिया गया। एक हिन्दी अख़बार के मुताबिक़ कुल 11 सैंपल लेकर क्वालिटी जांच के लिए भेजे गए। इन जांचों से ही पता चलेगा कि कोई दवा घटिया या नकली है या नहीं।",
+    "यह समझना ज़रूरी है कि इस आदेश का मतलब क्या है। यह पूरे राज्य में 83 दवाओं पर रोक नहीं है। यह सिर्फ़ उन दुकानों के ख़ास स्टॉक की बिक्री पर रोक है जिनकी जांच हुई। ऐसा आमतौर पर तब होता है जब ख़रीद के बिल न हों, दवाएं ठीक से न रखी गई हों, या स्टॉक कहां से आया इस पर शक हो। विभाग का कहना है कि यह अभियान कारोबारियों से दवाओं की ख़रीद, रखरखाव और बिक्री के नियम मनवाने के लिए है।",
+    "हिन्दी न्यूज़ साइटों के मुताबिक़ इस कार्रवाई से गोविंद मित्रा रोड के कारोबारियों में हड़कंप मच गया। बिहार के इस बाज़ार से पूरे राज्य में दवाएं जाती हैं। पटना के थोक कारोबारी छोटे शहरों के केमिस्टों तक दवा पहुंचाने की अहम कड़ी हैं।",
+    "मरीज़ों के लिए स्वास्थ्य अफ़सरों की सलाह सीधी है: दवा लाइसेंस वाले केमिस्ट से ही ख़रीदें, बिल ज़रूर लें, बैच नंबर और एक्सपायरी डेट देखें। कोई दवा देखने में या असर में पहले से अलग लगे तो ड्रग कंट्रोलर के दफ़्तर को बताएं।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "A view of Patna. File photo.",
+   "Sourabh.biswas003",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Close_wing_position_of_Elymnias_patna_(Westwood,_1851)_–_Blue-striped_Palmfly_MG_9956.jpg",
+   ""
+  ]
+ },
+ {
   "id": "sensex-falls-673-points-nifty-ends-near-25-720-as-us-fed",
   "cat": "Markets",
   "t": "10 Dec, 7:45 PM",
