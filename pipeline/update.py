@@ -172,7 +172,7 @@ is a substantial new development (then pick it as a follow-up and say what is ne
 Group headlines about the same event into one pick. Tag each pick 'national' if it matters across India, or with the
 one state or UT it is about. Importance is 1 (minor) to 5 (top story of the day).
 Also write short briefs for other notable items you did not pick: one factual sentence each, in your own words,
-never copying a headline."""
+never copying a headline, with the same sentence in Hindi (text_hi)."""
 
 
 def select(cl, cands, recent, n_picks):
@@ -187,8 +187,9 @@ def select(cl, cands, recent, n_picks):
                       "importance": {"type": "integer"},
                       "topic": {"type": "string"}}}},
         "briefs": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-                   "required": ["region", "text"], "properties": {
-                       "region": {"type": "string", "enum": REGIONS}, "text": {"type": "string"}}}}}}
+                   "required": ["region", "text", "text_hi"], "properties": {
+                       "region": {"type": "string", "enum": REGIONS}, "text": {"type": "string"},
+                       "text_hi": {"type": "string"}}}}}}
     resp = create(cl, max_tokens=8000, system=SELECT_SYSTEM,
                   output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}},
                   messages=[{"role": "user", "content":
@@ -287,6 +288,7 @@ def commons_file(name):
 
 
 def article_schema(lang):
+    """lang: the state's own language code for non-Hindi states, else None. Every story gets a Hindi version."""
     para = {"type": "array", "items": {"type": "string"}}
     props = {
         "headline": {"type": "string"}, "dek": {"type": "string"}, "body": para,
@@ -297,6 +299,8 @@ def article_schema(lang):
         "illustration": {"type": "object", "additionalProperties": False, "required": ["kind", "hue"],
                          "properties": {"kind": {"type": "string", "enum": ILLUSTRATIONS}, "hue": {"type": "integer"}}},
     }
+    props["hindi"] = {"type": "object", "additionalProperties": False, "required": ["headline", "dek", "body"],
+                      "properties": {"headline": {"type": "string"}, "dek": {"type": "string"}, "body": para}}
     if lang:
         props["translation"] = {"type": "object", "additionalProperties": False, "required": ["headline", "dek", "body"],
                                 "properties": {"headline": {"type": "string"}, "dek": {"type": "string"}, "body": para}}
@@ -312,9 +316,12 @@ def write_story(cl, pick, cands, recent):
             f"Today is {NOW.astimezone(IST):%A, %d %B %Y, %I:%M %p} IST.\n\nHeadlines that flagged it:\n{heads}\n\n"
             "Related stories we already published (do not repeat them; link back only by context):\n"
             + ("\n".join(f"- {s['h']}" for s in recent[:15]) or "- none"))
-    if st:
-        task += (f"\n\nAfter writing the English article, translate the headline, dek and every paragraph into "
-                 f"{st[3]} for readers in {st[1]}. Keep names, numbers and quotes accurate, use the script and "
+    task += ("\n\nRashtraneeti's main language is Hindi. After writing the English article, translate the headline, "
+             "dek and every paragraph into natural newspaper Hindi (Devanagari) in the 'hindi' field, one paragraph "
+             "per English paragraph, keeping names, numbers and quotes accurate.")
+    if st and st[2] != "hi":
+        task += (f"\n\nAlso translate the headline, dek and every paragraph into "
+                 f"{st[3]} for readers in {st[1]} in the 'translation' field. Use the script and "
                  f"spellings local newspapers use, and keep one translated paragraph per English paragraph.")
     cache = {}
     run_commons = commons_tool(cache)
@@ -330,7 +337,7 @@ def write_story(cl, pick, cands, recent):
     for _ in range(12):
         kw = dict(max_tokens=16000, tools=tools, messages=messages,
                   system=[{"type": "text", "text": WRITE_SYSTEM, "cache_control": {"type": "ephemeral"}}],
-                  output_config={"format": {"type": "json_schema", "schema": article_schema(st and st[2])}})
+                  output_config={"format": {"type": "json_schema", "schema": article_schema(st[2] if st and st[2] != "hi" else None)}})
         if container:
             kw["container"] = container
         resp = create(cl, **kw)
@@ -397,11 +404,15 @@ def to_story(art, pick, cache, taken):
              "imp": pick["importance"], "art": [art["illustration"]["kind"], art["illustration"]["hue"] % 360],
              "h": art["headline"].strip(), "d": art["dek"].strip(), "b": [p.strip() for p in art["body"] if p.strip()],
              "s": [{"n": s["name"], "u": s["url"]} for s in srcs[:5]]}
+    pack = lambda v: {"h": v["headline"], "d": v["dek"], "b": [p for p in v["body"] if p.strip()]}
+    hi = art.get("hindi") or (art.get("translation") if st and st[2] == "hi" else None)
+    if hi and hi.get("body"):
+        story["hi"] = pack(hi)
     if st:
         story["st"] = st[0]
         tr = art.get("translation")
-        if tr and tr.get("body"):
-            story["tr"] = {"h": tr["headline"], "d": tr["dek"], "b": [p for p in tr["body"] if p.strip()]}
+        if st[2] != "hi" and tr and tr.get("body"):
+            story["tr"] = pack(tr)
     else:
         story["nat"] = 1
     ph = save_photo(sid, art, cache)
@@ -446,7 +457,7 @@ def build_site(stories, briefs):
     js = ("/* Rashtraneeti, generated by pipeline/update.py. Stories are written from facts in the linked public sources. */\n"
           f"window.UPDATED={json.dumps(stamp)};\n"
           f"window.NEWS={json.dumps(news, ensure_ascii=False)};\n"
-          f"window.BRIEFS={json.dumps([[b[0], b[1]] for b in briefs], ensure_ascii=False)};\n"
+          f"window.BRIEFS={json.dumps(briefs, ensure_ascii=False)};\n"
           f"window.PHOTOS={json.dumps(photos, ensure_ascii=False)};\n")
     open(os.path.join(SITE, "news.js"), "w", encoding="utf-8").write(js)
     open(os.path.join(SITE, "version.txt"), "w").write(stamp)
@@ -489,7 +500,7 @@ def main():
             picks = sorted(sel["picks"], key=lambda p: -p["importance"])
             log(f"Editor picked {len(picks)} stories, {len(sel['briefs'])} briefs (${c:.3f})")
             if sel["briefs"]:
-                briefs = [[("National" if b["region"] == "national" else BY_KEY[b["region"]][1]), b["text"]]
+                briefs = [[("National" if b["region"] == "national" else BY_KEY[b["region"]][1]), b["text"], b["text_hi"]]
                           for b in sel["briefs"]][:config.MAX_BRIEFS]
             taken = {s["id"] for s in stories}
             for pick in picks[:n_picks]:
@@ -506,7 +517,7 @@ def main():
                     run["written"].append(story["id"])
                     state["avg_story_cost"] = round(0.7 * avg + 0.3 * c, 4)
                     log(f"  + {story['id']} ({len(' '.join(story['b']).split())} words, "
-                        f"{'photo' if 'ph' in story else 'illustration'}, {'translated' if 'tr' in story else 'English'}, ${c:.3f})")
+                        f"{'photo' if 'ph' in story else 'illustration'}, {'Hindi' if 'hi' in story else 'no Hindi'}{', +' + story['st'] if 'tr' in story else ''}, ${c:.3f})")
                 except Exception as e:
                     run["errors"].append(f"{pick['topic'][:60]}: {e}")
                     log("  ! failed:", pick["topic"][:60], e)

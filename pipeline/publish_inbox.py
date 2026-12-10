@@ -9,9 +9,11 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
              "caption": "...", "crop": ""},   # if file is missing or not free, the first query whose
                                               # top free result has every query word in its file name wins
    "illustration": {"kind": "parliament|dome|rally|ballot|alliance|protest|chart", "hue": 0-359},
-   "translation": {"headline": "...", "dek": "...", "body": [...]}   # state stories only
+   "hindi": {"headline": "...", "dek": "...", "body": [...]},        # every story (Hindi is the site's default)
+   "translation": {"headline": "...", "dek": "...", "body": [...]}   # non-Hindi states only: the state's language
   }
-inbox/briefs.json, if present, replaces the "In brief" list: [["National" or state name, "one sentence"], ...]
+inbox/briefs.json, if present, replaces the "In brief" list:
+  [["National" or state name, "one sentence in English", "the same in Hindi"], ...]
 
 The photo's licence and author are checked against Commons here (on the GitHub runner), and the photo
 is downloaded; a photo that is not freely licensed is dropped and the illustration is used instead.
@@ -81,7 +83,7 @@ def main():
                 stories.insert(0, story)
                 added.append(story["id"])
                 U.log(f"  + {story['id']} ({'photo' if 'ph' in story else 'illustration'}, "
-                      f"{'translated' if 'tr' in story else 'English'})")
+                      f"{'Hindi' if 'hi' in story else 'NO HINDI'}{', +' + story['st'] if 'tr' in story else ''})")
             except Exception as e:
                 errors.append(f"{os.path.basename(f)}: {d.get('headline', '?')[:60]}: {e}")
                 U.log("  ! skipped:", errors[-1])

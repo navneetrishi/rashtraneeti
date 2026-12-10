@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rashtraneeti</title>
-<meta name="claude:search" content="Rashtraneeti is an Indian political news portal with a national front page, a filter for every state and union territory, and full articles with source credits. State pages switch between English and the state's own language, such as Malayalam, Tamil, Bengali or Hindi. It looks like a clean modern newspaper with real news photographs, similar to a national news site's politics section.">
+<meta name="claude:search" content="Rashtraneeti is an Indian political news portal, in Hindi by default, with a national front page, a filter for every state and union territory, and full articles with source credits. Every story switches between Hindi and English, and state stories also to the state's own language, such as Malayalam, Tamil or Bengali. It looks like a clean modern newspaper with real news photographs, similar to a national news site's politics section.">
 <link rel="alternate" type="application/rss+xml" title="Rashtraneeti" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -105,35 +105,29 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
 <body>
 <div class="strip"><div class="wrap"><span id="today">Thursday, 10 December 2026</span><span class="live" id="upd"><i></i>Updated every hour</span></div></div>
 <header class="mast"><div class="wrap">
-  <a class="logo" href="#national"><b>Rashtra<span>neeti</span></b><small>राष्ट्रनीति · India's politics, every state, every language</small></a>
+  <a class="logo" href="#national"><b>Rashtra<span>neeti</span></b><small data-t="tag">राष्ट्रनीति · हर राज्य, हर भाषा में भारत की राजनीति</small></a>
   <form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></form>
 </div></header>
 <nav class="rail" aria-label="Sections"><div class="wrap" id="rail"></div></nav>
 <main class="wrap" id="view" aria-live="polite"></main>
 <footer><div class="wrap">
-  <div class="fhead"><a class="logo flogo" href="#national"><b>Rashtra<span>neeti</span></b><small>राष्ट्रनीति · India's politics, every state, every language</small></a></div>
+  <div class="fhead"><a class="logo flogo" href="#national"><b>Rashtra<span>neeti</span></b><small data-t="tag">राष्ट्रनीति · हर राज्य, हर भाषा में भारत की राजनीति</small></a></div>
   <div class="fcols">
-    <div><h4>Sections</h4><ul><li><a href="#national">National</a></li><li><a href="#parliament">Parliament</a></li><li><a href="#story-adb-forecast">Economy and policy</a></li><li><a href="#states">All states</a></li></ul></div>
-    <div><h4>States</h4><ul class="two"><li><a href="#state-kerala">Kerala</a></li><li><a href="#state-tamil-nadu">Tamil Nadu</a></li><li><a href="#state-karnataka">Karnataka</a></li><li><a href="#state-maharashtra">Maharashtra</a></li><li><a href="#state-west-bengal">West Bengal</a></li><li><a href="#state-uttar-pradesh">Uttar Pradesh</a></li><li><a href="#state-punjab">Punjab</a></li><li><a href="#state-odisha">Odisha</a></li><li><a href="#states">More states</a></li></ul></div>
-    <div><h4>Languages</h4><ul class="two"><li lang="hi"><a href="#state-uttar-pradesh">हिन्दी</a></li><li lang="ml"><a href="#state-kerala">മലയാളം</a></li><li lang="ta"><a href="#state-tamil-nadu">தமிழ்</a></li><li lang="bn"><a href="#state-west-bengal">বাংলা</a></li><li lang="mr"><a href="#state-maharashtra">मराठी</a></li><li lang="kn"><a href="#state-karnataka">ಕನ್ನಡ</a></li><li lang="or"><a href="#state-odisha">ଓଡ଼ିଆ</a></li><li lang="pa"><a href="#state-punjab">ਪੰਜਾਬੀ</a></li></ul></div>
-    <div><h4>Rashtraneeti</h4><ul><li><a href="#about">About us</a></li><li><a href="#editorial-standards">Editorial standards</a></li><li><a href="#photo-credits">Photo credits</a></li></ul></div>
+    <div><h4 data-t="sections">सेक्शन</h4><ul><li><a href="#national" data-t="national">राष्ट्रीय</a></li><li><a href="#parliament" data-t="parliament">संसद</a></li><li><a href="#states" data-t="allStates">सभी राज्य</a></li></ul></div>
+    <div><h4 data-t="statesH">राज्य</h4><ul class="two"><li><a href="#state-kerala" data-st-name="kerala">Kerala</a></li><li><a href="#state-tamil-nadu" data-st-name="tamil-nadu">Tamil Nadu</a></li><li><a href="#state-karnataka" data-st-name="karnataka">Karnataka</a></li><li><a href="#state-maharashtra" data-st-name="maharashtra">Maharashtra</a></li><li><a href="#state-west-bengal" data-st-name="west-bengal">West Bengal</a></li><li><a href="#state-uttar-pradesh" data-st-name="uttar-pradesh">Uttar Pradesh</a></li><li><a href="#state-punjab" data-st-name="punjab">Punjab</a></li><li><a href="#state-odisha" data-st-name="odisha">Odisha</a></li><li><a href="#states" data-t="moreStates">और राज्य</a></li></ul></div>
+    <div><h4 data-t="langs">भाषाएं</h4><ul class="two"><li lang="hi"><a href="#state-uttar-pradesh">हिन्दी</a></li><li lang="ml"><a href="#state-kerala">മലയാളം</a></li><li lang="ta"><a href="#state-tamil-nadu">தமிழ்</a></li><li lang="bn"><a href="#state-west-bengal">বাংলা</a></li><li lang="mr"><a href="#state-maharashtra">मराठी</a></li><li lang="kn"><a href="#state-karnataka">ಕನ್ನಡ</a></li><li lang="or"><a href="#state-odisha">ଓଡ଼ିଆ</a></li><li lang="pa"><a href="#state-punjab">ਪੰਜਾਬੀ</a></li></ul></div>
+    <div><h4>राष्ट्रनीति</h4><ul><li><a href="#about" data-t="about">हमारे बारे में</a></li><li><a href="#editorial-standards" data-t="standards">संपादकीय मानक</a></li><li><a href="#photo-credits" data-t="credits">फ़ोटो साभार</a></li></ul></div>
   </div>
-  <div class="fbase"><span>© 2026 Rashtraneeti. All rights reserved.</span><span>Photographs belong to their credited owners and are used under their licences.</span></div>
+  <div class="fbase"><span data-t="rights"></span><span data-t="photoRights"></span></div>
 </div></footer>
 
-<script src="news.js?v=202612100845" id="newsjs"></script>
+<script src="news.js?v=202612101214" id="newsjs"></script>
 <script>
 {
 const STATES=[
 ["andhra-pradesh","Andhra Pradesh","te","తెలుగు"],["arunachal-pradesh","Arunachal Pradesh","hi","हिन्दी"],["assam","Assam","as","অসমীয়া"],["bihar","Bihar","hi","हिन्दी"],["chhattisgarh","Chhattisgarh","hi","हिन्दी"],["goa","Goa","kok","कोंकणी"],["gujarat","Gujarat","gu","ગુજરાતી"],["haryana","Haryana","hi","हिन्दी"],["himachal-pradesh","Himachal Pradesh","hi","हिन्दी"],["jharkhand","Jharkhand","hi","हिन्दी"],["karnataka","Karnataka","kn","ಕನ್ನಡ"],["kerala","Kerala","ml","മലയാളം"],["madhya-pradesh","Madhya Pradesh","hi","हिन्दी"],["maharashtra","Maharashtra","mr","मराठी"],["manipur","Manipur","mni","মৈতৈলোন্"],["meghalaya","Meghalaya","kha","Khasi"],["mizoram","Mizoram","lus","Mizo"],["nagaland","Nagaland","hi","हिन्दी"],["odisha","Odisha","or","ଓଡ଼ିଆ"],["punjab","Punjab","pa","ਪੰਜਾਬੀ"],["rajasthan","Rajasthan","hi","हिन्दी"],["sikkim","Sikkim","ne","नेपाली"],["tamil-nadu","Tamil Nadu","ta","தமிழ்"],["telangana","Telangana","te","తెలుగు"],["tripura","Tripura","bn","বাংলা"],["uttar-pradesh","Uttar Pradesh","hi","हिन्दी"],["uttarakhand","Uttarakhand","hi","हिन्दी"],["west-bengal","West Bengal","bn","বাংলা"],
 ["delhi","Delhi","hi","हिन्दी"],["jammu-kashmir","Jammu and Kashmir","ur","اردو"],["ladakh","Ladakh","hi","हिन्दी"],["puducherry","Puducherry","ta","தமிழ்"],["chandigarh","Chandigarh","pa","ਪੰਜਾਬੀ"],["andaman-nicobar","Andaman and Nicobar Islands","hi","हिन्दी"],["dnh-daman-diu","Dadra and Nagar Haveli and Daman and Diu","gu","ગુજરાતી"],["lakshadweep","Lakshadweep","ml","മലയാളം"]];
 const NATIVE={"kerala":"കേരളം","tamil-nadu":"தமிழ்நாடு","west-bengal":"পশ্চিমবঙ্গ","maharashtra":"महाराष्ट्र","karnataka":"ಕರ್ನಾಟಕ","odisha":"ଓଡ଼ିଶା","uttar-pradesh":"उत्तर प्रदेश","punjab":"ਪੰਜਾਬ","andhra-pradesh":"ఆంధ్రప్రదేశ్","telangana":"తెలంగాణ","gujarat":"ગુજરાત","assam":"অসম","bihar":"बिहार","rajasthan":"राजस्थान","delhi":"दिल्ली","puducherry":"புதுச்சேரி"};
-
-const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
-const $=s=>document.querySelector(s);
-const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const stOf=k=>STATES.find(s=>s[0]===k);
-const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
 /* Original illustrations, drawn in SVG */
 function art(kind,hue){
@@ -175,112 +169,154 @@ function art(kind,hue){
   return s+`</svg>`;
 }
 
-function pic(n){const p=PHOTOS[n.id];return p?`<img src="img/${n.id}.jpg" alt="${esc(p[0])}" loading="lazy" decoding="async"${p[5]?` style="object-position:${p[5]}"`:""}>`:art(...n.art)}
-function credit(n){const p=PHOTOS[n.id];if(!p)return `Illustration: Rashtraneeti.`;return `${esc(p[0])}<small>Photo: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, via <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">Wikimedia Commons</a></small>`}
-const regionOf=n=>n.st?stOf(n.st)[1]:"National";
-const href=n=>"#story-"+n.id;
-const L=(n,lang)=>lang&&n.tr?n.tr:n;
+const HI_NAME={"andhra-pradesh":"आंध्र प्रदेश","arunachal-pradesh":"अरुणाचल प्रदेश","assam":"असम","bihar":"बिहार","chhattisgarh":"छत्तीसगढ़","goa":"गोवा","gujarat":"गुजरात","haryana":"हरियाणा","himachal-pradesh":"हिमाचल प्रदेश","jharkhand":"झारखंड","karnataka":"कर्नाटक","kerala":"केरल","madhya-pradesh":"मध्य प्रदेश","maharashtra":"महाराष्ट्र","manipur":"मणिपुर","meghalaya":"मेघालय","mizoram":"मिज़ोरम","nagaland":"नगालैंड","odisha":"ओडिशा","punjab":"पंजाब","rajasthan":"राजस्थान","sikkim":"सिक्किम","tamil-nadu":"तमिलनाडु","telangana":"तेलंगाना","tripura":"त्रिपुरा","uttar-pradesh":"उत्तर प्रदेश","uttarakhand":"उत्तराखंड","west-bengal":"पश्चिम बंगाल","delhi":"दिल्ली","jammu-kashmir":"जम्मू-कश्मीर","ladakh":"लद्दाख","puducherry":"पुडुचेरी","chandigarh":"चंडीगढ़","andaman-nicobar":"अंडमान और निकोबार द्वीपसमूह","dnh-daman-diu":"दादरा और नगर हवेली और दमन और दीव","lakshadweep":"लक्षद्वीप"};
+const CAT_HI={"Parliament":"संसद","Elections":"चुनाव","Government":"सरकार","Parties":"राजनीतिक दल","Courts and law":"अदालत और कानून","Economy and policy":"अर्थव्यवस्था और नीति","Security":"सुरक्षा","Governance":"शासन","Society and politics":"समाज और राजनीति","National":"राष्ट्रीय"};
+const UI={
+ hi:{national:"राष्ट्रीय",parliament:"संसद",allStates:"सभी राज्य",choose:"राज्य चुनें",top:"प्रमुख ख़बरें",topSub:"अभी की सबसे बड़ी ख़बरें",fromStates:"राज्यों से",fromStatesSub:"ख़बर खोलें और अपनी भाषा चुनें",brief:"संक्षेप में",briefSub:"पिछले 24 घंटों की छोटी ख़बरें",desk:"राज्य डेस्क",desk2:"राज्य और केंद्रशासित प्रदेश",minread:"मिनट में पढ़ें",ist:"IST",fromPublic:"सार्वजनिक स्रोतों से",readIn:"पढ़ें",latest:"ताज़ा",story:"ख़बर",stories:"ख़बरें",noStories:"आज अभी तक कोई नई ख़बर नहीं।",checkBack:"यह पेज नियमित रूप से अपडेट होता है। थोड़ी देर बाद देखें।",backNat:"राष्ट्रीय ख़बरों पर लौटें",natHead:"राष्ट्रीय सुर्ख़ियां",desk3:"रिपोर्ट: राष्ट्रनीति डेस्क",words:"शब्द",sources:"स्रोत",sourcesNote:"राष्ट्रनीति ने ये ख़बर इन सार्वजनिक रिपोर्टों के तथ्यों से लिखी है। कोई पाठ कॉपी नहीं किया गया।",transNote:"यह अंग्रेज़ी मूल ख़बर का अनुवाद है। नाम और आंकड़े मूल के अनुसार हैं।",notYet:"इस ख़बर का इस भाषा में संस्करण अभी उपलब्ध नहीं है। फ़िलहाल उपलब्ध भाषा में दिखाया जा रहा है।",someNotYet:"कुछ ख़बरों का इस भाषा में अनुवाद अभी नहीं हुआ है; वे उपलब्ध भाषा में दिख रही हैं।",search:"ख़बरें खोजें",searchHead:"खोज",found:"मिलीं",noMatch:"कोई ख़बर नहीं मिली। किसी राज्य, दल या नेता का नाम लिखकर देखें।",allStatesHead:"सभी राज्य और केंद्रशासित प्रदेश",allStatesSub:"किसी राज्य को चुनें और उसकी ख़बरें हिन्दी, अंग्रेज़ी या उसकी अपनी भाषा में पढ़ें",parlSub:"सत्र, विधेयक और मतदान",updated:"अपडेट",updEvery:"नियमित अपडेट",fresh:"नई ख़बरें आई हैं · रीफ़्रेश करें",home:"होम",photo:"फ़ोटो",via:"स्रोत",illus:"चित्रण: राष्ट्रनीति",tag:"राष्ट्रनीति · हर राज्य, हर भाषा में भारत की राजनीति",sections:"सेक्शन",statesH:"राज्य",langs:"भाषाएं",moreStates:"और राज्य",about:"हमारे बारे में",standards:"संपादकीय मानक",credits:"फ़ोटो साभार",rights:"© 2026 राष्ट्रनीति। सर्वाधिकार सुरक्षित।",photoRights:"तस्वीरें उनके श्रेय-प्राप्त स्वामियों की हैं और उनके लाइसेंस के तहत इस्तेमाल की गई हैं।",econ:"अर्थव्यवस्था और नीति"},
+ en:{national:"National",parliament:"Parliament",allStates:"All states",choose:"Choose a state",top:"Top stories",topSub:"The biggest stories right now",fromStates:"From the states",fromStatesSub:"Open a story, then pick your language",brief:"In brief",briefSub:"Short items from the last 24 hours",desk:"State desk",desk2:"states and union territories",minread:"min read",ist:"IST",fromPublic:"From public sources",readIn:"Read in",latest:"Latest",story:"story",stories:"stories",noStories:"No new stories yet today.",checkBack:"This page is updated regularly. Check back soon.",backNat:"Back to national news",natHead:"National headlines",desk3:"Rashtraneeti Desk",words:"words",sources:"Sources",sourcesNote:"Written by Rashtraneeti from facts in these public reports. No text was copied.",transNote:"Translated from the English original. Names and figures match the English story.",notYet:"This story is not yet available in that language. Showing the closest available version.",someNotYet:"Some stories are not yet translated into this language and appear in another language for now.",search:"Search stories",searchHead:"Search",found:"found",noMatch:"No stories match. Try a state, a party or a leader's name.",allStatesHead:"All states and union territories",allStatesSub:"Pick one to read its news in Hindi, English or its own language",parlSub:"Sessions, bills and votes",updated:"Updated",updEvery:"Updated regularly",fresh:"New stories are in · Refresh",home:"Home",photo:"Photo",via:"via",illus:"Illustration: Rashtraneeti.",tag:"राष्ट्रनीति · India's politics, every state, every language",sections:"Sections",statesH:"States",langs:"Languages",moreStates:"More states",about:"About us",standards:"Editorial standards",credits:"Photo credits",rights:"© 2026 Rashtraneeti. All rights reserved.",photoRights:"Photographs belong to their credited owners and are used under their licences.",econ:"Economy and policy"}
+};
+const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const stOf=k=>STATES.find(s=>s[0]===k);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 
-function card(n,lang,big){
-  const v=L(n,lang);
-  return `<article class="card"><div><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a><p class="kick">${esc(n.cat)}</p><h3 ${lang&&n.tr?`lang="${stOf(n.st)[2]}"`:""}><a href="${href(n)}">${esc(v.h)}</a></h3><p>${esc(v.d)}</p><span class="meta">${esc(n.t)} IST · ${Math.max(1,Math.round(v.b.join(" ").split(/\s+/).length/200))} min read</span></div></article>`;
+/* Language: Hindi by default. Hindi or English is a site-wide choice; a state's own language is chosen per state. */
+const UL=()=>store.get("rn-lang")==="en"?"en":"hi";
+const T=k=>UI[UL()][k];
+const isReg=st=>{const s=st&&stOf(st);return !!(s&&s[2]!=="hi"&&store.get("rn-reg-"+st)==="1")};
+const stName=k=>UL()==="hi"?(HI_NAME[k]||stOf(k)[1]):stOf(k)[1];
+const catName=c=>{if(UL()!=="hi")return c;const s=STATES.find(x=>x[1]===c);return s?HI_NAME[s[0]]:(CAT_HI[c]||c)};
+/* Which version of a story to show: [{h,d,b}, language code] */
+function V(n){
+  const s=n.st&&stOf(n.st);
+  if(s&&isReg(n.st)&&n.tr) return [n.tr,s[2]];
+  if(UL()==="hi"){if(n.hi)return [n.hi,"hi"]; if(s&&s[2]==="hi"&&n.tr)return [n.tr,"hi"];}
+  return [n,"en"];
+}
+function wanted(n){const s=n.st&&stOf(n.st);return s&&isReg(n.st)?s[2]:UL()}
+
+function pic(n){const p=PHOTOS[n.id];return p?`<img src="img/${n.id}.jpg" alt="${esc(p[0])}" loading="lazy" decoding="async"${p[5]?` style="object-position:${p[5]}"`:""}>`:art(...n.art)}
+function credit(n){const p=PHOTOS[n.id];if(!p)return esc(T("illus"));return `${esc(p[0])}<small>${T("photo")}: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, ${T("via")} <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">Wikimedia Commons</a></small>`}
+const regionOf=n=>n.st?stName(n.st):T("national");
+const href=n=>"#story-"+n.id;
+const when=n=>n.ts?new Date(n.ts).toLocaleString(UL()==="hi"?"hi-IN":"en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"})+" IST":n.t+" IST";
+const mins=v=>Math.max(1,Math.round(v.b.join(" ").split(/\s+/).length/200));
+
+function card(n){
+  const [v,l]=V(n);
+  return `<article class="card"><div><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a><p class="kick">${esc(catName(n.cat))}</p><h3 lang="${l}"><a href="${href(n)}">${esc(v.h)}</a></h3><p lang="${l}">${esc(v.d)}</p><span class="meta">${esc(when(n))} · ${mins(v)} ${T("minread")}</span></div></article>`;
 }
 function sideCard(n){
-  return `<article class="card"><div><p class="kick">${esc(n.cat)}</p><h3><a href="${href(n)}">${esc(n.h)}</a></h3><span class="meta">${esc(n.t)} IST</span></div><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a></article>`;
+  const [v,l]=V(n);
+  return `<article class="card"><div><p class="kick">${esc(catName(n.cat))}</p><h3 lang="${l}"><a href="${href(n)}">${esc(v.h)}</a></h3><span class="meta">${esc(when(n))}</span></div><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a></article>`;
 }
 
 function rail(active){
-  const tops=[["national","National"],["parliament","Parliament"],["states","All states"]];
-  const hot=["kerala","tamil-nadu","west-bengal","maharashtra","karnataka","uttar-pradesh","punjab","odisha"];
-  $("#rail").innerHTML=tops.map(([k,l])=>`<a href="#${k}" class="${active===k?"on":""}">${l}</a>`).join("")+
-    hot.map(k=>`<a href="#state-${k}" class="${active==="state-"+k?"on":""}">${esc(stOf(k)[1])}</a>`).join("")+
-    `<select id="pick" aria-label="Choose a state or union territory"><option value="">Choose a state</option>${STATES.map(s=>`<option value="${s[0]}" ${active==="state-"+s[0]?"selected":""}>${esc(s[1])}</option>`).join("")}</select>`;
+  const tops=[["national",T("national")],["parliament",T("parliament")],["states",T("allStates")]];
+  const hot=["uttar-pradesh","bihar","maharashtra","west-bengal","tamil-nadu","karnataka","kerala","punjab","odisha","telangana"];
+  $("#rail").innerHTML=tops.map(([k,l])=>`<a href="#${k}" class="${active===k?"on":""}">${esc(l)}</a>`).join("")+
+    hot.map(k=>`<a href="#state-${k}" class="${active==="state-"+k?"on":""}">${esc(stName(k))}</a>`).join("")+
+    `<select id="pick" aria-label="${esc(T("choose"))}"><option value="">${esc(T("choose"))}</option>${STATES.map(s=>`<option value="${s[0]}" ${active==="state-"+s[0]?"selected":""}>${esc(stName(s[0]))}</option>`).join("")}</select>`;
   $("#pick").addEventListener("change",e=>{if(e.target.value)location.hash="state-"+e.target.value});
 }
 
-function home(filter){
-  const list=NEWS.filter(n=>n.nat||filter==="all");
-  const lead=NEWS.find(n=>n.lead), rest=NEWS.filter(n=>!n.lead);
+/* Language switch. On a non-Hindi state's pages it has three choices: Hindi, English and the state's language. */
+function toggle(st){
+  const s=st&&stOf(st), reg=s&&s[2]!=="hi", cur=reg&&isReg(st)?"reg":UL();
+  const opts=[["hi","हिन्दी","hi"],["en","English","en"]];
+  if(reg) opts.push(["reg",s[3],s[2]]);
+  return `<div><p class="tlab">${esc(T("readIn"))}</p><div class="toggle" role="group" aria-label="Language">${opts.map(([k,l,lc])=>`<button data-l="${k}" data-st="${st||""}" aria-pressed="${cur===k}" lang="${lc}">${esc(l)}</button>`).join("")}</div></div>`;
+}
+function setLang(k,st){
+  if(k==="reg"&&st){store.set("rn-reg-"+st,"1");}
+  else{store.set("rn-lang",k); if(st) store.del("rn-reg-"+st);}
+}
+
+function home(){
+  const lead=NEWS.find(n=>n.lead)||NEWS[0], rest=NEWS.filter(n=>n!==lead);
   const sideList=rest.filter(n=>n.nat).slice(0,3), more=rest.filter(n=>!sideList.includes(n)).slice(0,36);
   const counts={};NEWS.forEach(n=>{if(n.st)counts[n.st]=(counts[n.st]||0)+1});
-  return `<section class="lead"><div><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><p class="kick" style="margin-top:16px">${esc(lead.cat)}</p><h1><a href="${href(lead)}">${esc(lead.h)}</a></h1><p class="dek">${esc(lead.d)}</p><p class="meta">${esc(lead.t)} IST · From public sources</p></div><div class="side"><div class="sec" style="margin:0"><h2>Top stories</h2></div>${sideList.map(sideCard).join("")}</div></section>
-  <div class="sec"><h2>From the states</h2><span>Open a story, then switch to the state's language</span></div>
+  const [lv,ll]=V(lead);
+  return `<div class="toolbar" style="margin:6px 0 8px"><span></span>${toggle(null)}</div>
+  <section class="lead"><div><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><p class="kick" style="margin-top:16px">${esc(catName(lead.cat))}</p><h1 lang="${ll}"><a href="${href(lead)}">${esc(lv.h)}</a></h1><p class="dek" lang="${ll}">${esc(lv.d)}</p><p class="meta">${esc(when(lead))} · ${esc(T("fromPublic"))}</p></div><div class="side"><div class="sec" style="margin:0"><h2>${esc(T("top"))}</h2></div>${sideList.map(sideCard).join("")}</div></section>
+  <div class="sec"><h2>${esc(T("fromStates"))}</h2><span>${esc(T("fromStatesSub"))}</span></div>
   <div class="grid">${more.map(n=>card(n)).join("")}</div>
-  <div class="sec"><h2>In brief</h2><span>Short items from the last 24 hours</span></div>
-  <ul class="briefs">${BRIEFS.map(([r,t])=>`<li><b>${esc(r)}</b>${esc(t)}</li>`).join("")}</ul>
-  <div class="sec" id="statedesk"><h2>State desk</h2><span>${STATES.length} states and union territories</span></div>
-  ${statesGrid(counts)}`;
+  <div class="sec"><h2>${esc(T("brief"))}</h2><span>${esc(T("briefSub"))}</span></div>
+  <ul class="briefs">${BRIEFS.map(b=>{const hi=UL()==="hi"&&b[2];const s=STATES.find(x=>x[1]===b[0]);const r=UL()==="hi"?(s?HI_NAME[s[0]]:(b[0]==="National"?"राष्ट्रीय":b[0])):b[0];return `<li><b>${esc(r)}</b><span lang="${hi?"hi":"en"}">${esc(hi?b[2]:b[1])}</span></li>`}).join("")}</ul>`;
 }
 function statesGrid(counts){
-  return `<div class="states">${STATES.map(s=>`<a href="#state-${s[0]}"><span>${esc(s[1])}<br><em>${esc(s[3])}</em></span>${counts[s[0]]?`<span class="n">${counts[s[0]]}</span>`:""}</a>`).join("")}</div>`;
-}
-function toggle(key){
-  const s=stOf(key), cur=store.get("rn-lang-"+key)||"en";
-  return `<div><p class="tlab">Read in</p><div class="toggle" role="group" aria-label="Language"><button data-l="en" aria-pressed="${cur==="en"}">English</button><button data-l="${s[2]}" aria-pressed="${cur!=="en"}" lang="${s[2]}">${esc(s[3])}</button></div></div>`;
+  return `<div class="states">${STATES.map(s=>`<a href="#state-${s[0]}"><span>${esc(stName(s[0]))}<br><em lang="${s[2]}">${esc(UL()==="hi"?(s[2]==="hi"?stOf(s[0])[1]:s[3]):s[3])}</em></span>${counts[s[0]]?`<span class="n">${counts[s[0]]}</span>`:""}</a>`).join("")}</div>`;
 }
 function statePage(key){
   const s=stOf(key); if(!s) return home();
-  const lang=(store.get("rn-lang-"+key)||"en")==="en"?null:s[2];
   const list=NEWS.filter(n=>n.st===key);
-  const untrans=lang&&list.some(n=>!n.tr);
-  return `<section class="shead"><h1>${esc(s[1])}<small lang="${s[2]}">${esc(NATIVE[key]||s[3])}</small></h1>${toggle(key)}</section>
-  ${untrans?`<p class="note">Some stories here are not yet translated. They appear in English until the next hourly run.</p>`:""}
-  <div class="sec"><h2>${lang?esc(s[3]):"Latest"}</h2><span>${list.length} ${list.length===1?"story":"stories"}</span></div>
-  ${list.length?`<div class="grid">${list.map(n=>card(n,lang)).join("")}</div>`:`<div class="empty"><p><b>No new ${esc(s[1])} stories yet today.</b></p><p>This page updates every hour. Check back soon.</p><p><a href="#national">Back to national news</a></p></div>`}
-  <div class="sec"><h2>National headlines</h2><span>In English</span></div>
-  <div class="grid">${NEWS.filter(n=>n.nat&&n.st!==key).slice(0,3).map(n=>card(n)).join("")}</div>`;
+  const want=wanted({st:key}), untrans=list.some(n=>V(n)[1]!==want);
+  const head=isReg(key)?s[3]:T("latest");
+  return `<section class="shead"><h1>${esc(stName(key))}<small lang="${s[2]}">${esc(UL()==="hi"?(s[2]==="hi"?s[1]:(NATIVE[key]||s[3])):(NATIVE[key]||HI_NAME[key]||s[3]))}</small></h1>${toggle(key)}</section>
+  ${untrans?`<p class="note">${esc(T("someNotYet"))}</p>`:""}
+  <div class="sec"><h2>${esc(head)}</h2><span>${list.length} ${esc(list.length===1?T("story"):T("stories"))}</span></div>
+  ${list.length?`<div class="grid">${list.map(n=>card(n)).join("")}</div>`:`<div class="empty"><p><b>${esc(T("noStories"))}</b></p><p>${esc(T("checkBack"))}</p><p><a href="#national">${esc(T("backNat"))}</a></p></div>`}
+  <div class="sec"><h2>${esc(T("natHead"))}</h2></div>
+  <div class="grid">${NEWS.filter(n=>n.nat).slice(0,3).map(n=>card(n)).join("")}</div>`;
 }
 function storyPage(id){
   const n=NEWS.find(x=>x.id===id); if(!n) return home();
-  const s=n.st&&stOf(n.st), lang=s&&(store.get("rn-lang-"+n.st)||"en")!=="en"?s[2]:null;
-  const v=L(n,lang), shown=lang&&n.tr?lang:"en";
-  return `<article class="story" lang="${shown}">
-  <div class="toolbar"><a class="back" href="${s?"#state-"+n.st:"#national"}">← ${esc(s?s[1]:"National")}</a>${s?toggle(n.st):""}</div>
-  ${lang&&!n.tr?`<p class="note">The ${esc(s[3])} version of this story is created on the next hourly run. Showing English for now.</p>`:""}
-  <p class="kick">${esc(n.cat)}</p><h1>${esc(v.h)}</h1><p class="dek">${esc(v.d)}</p>
-  <p class="meta">Rashtraneeti Desk · ${esc(n.t)} IST · ${esc(regionOf(n))} · ${n.b.join(" ").split(/\s+/).length} words</p>
+  const [v,l]=V(n), want=wanted(n);
+  const words=v.b.join(" ").split(/\s+/).length;
+  return `<article class="story" lang="${l}">
+  <div class="toolbar"><a class="back" href="${n.st?"#state-"+n.st:"#national"}">← ${esc(regionOf(n))}</a>${toggle(n.st||null)}</div>
+  ${l!==want?`<p class="note">${esc(T("notYet"))}</p>`:""}
+  <p class="kick">${esc(catName(n.cat))}</p><h1>${esc(v.h)}</h1><p class="dek">${esc(v.d)}</p>
+  <p class="meta">${esc(T("desk3"))} · ${esc(when(n))} · ${esc(regionOf(n))} · ${words} ${esc(T("words"))}</p>
   <div class="art">${pic(n)}</div><p class="cap" lang="en">${credit(n)}</p>
   <div class="body">${v.b.map(p=>`<p>${esc(p)}</p>`).join("")}</div>
-  ${shown!=="en"?`<p class="note">Draft translation from the English original. Names and figures match the English story.</p>`:""}
-  <div class="src" lang="en"><h4>Sources</h4><p style="margin:0 0 6px">Written by Rashtraneeti from facts in these public reports. No text was copied.</p><ul>${n.s.map(x=>`<li><a href="${esc(x.u)}" rel="noopener">${esc(x.n)}</a></li>`).join("")}</ul></div>
+  ${l!=="en"?`<p class="note">${esc(T("transNote"))}</p>`:""}
+  <div class="src"><h4>${esc(T("sources"))}</h4><p style="margin:0 0 6px">${esc(T("sourcesNote"))}</p><ul lang="en">${n.s.map(x=>`<li><a href="${esc(x.u)}" rel="noopener">${esc(x.n)}</a></li>`).join("")}</ul></div>
   </article>`;
 }
 function searchPage(q){
-  const t=q.toLowerCase(), list=NEWS.filter(n=>[n.h,n.d,n.cat,...n.b].join(" ").toLowerCase().includes(t));
-  return `<div class="sec"><h2>Search: ${esc(q)}</h2><span>${list.length} found</span></div>${list.length?`<div class="grid">${list.map(n=>card(n)).join("")}</div>`:`<div class="empty">No stories match. Try a state, a party or a leader's name.</div>`}`;
+  const t=q.toLowerCase(), list=NEWS.filter(n=>[n.h,n.d,n.cat,...n.b,...(n.hi?[n.hi.h,n.hi.d,...n.hi.b]:[]),...(n.tr?[n.tr.h,n.tr.d]:[])].join(" ").toLowerCase().includes(t));
+  return `<div class="sec"><h2>${esc(T("searchHead"))}: ${esc(q)}</h2><span>${list.length} ${esc(T("found"))}</span></div>${list.length?`<div class="grid">${list.map(n=>card(n)).join("")}</div>`:`<div class="empty">${esc(T("noMatch"))}</div>`}`;
 }
 
 const PAGES={
-"about":`<h1>About Rashtraneeti</h1><p>Rashtraneeti covers Indian politics from Parliament to every state and union territory. National news is published in English, and every state page can be read in that state's own language.</p><p>The newsroom updates the site every hour with new stories from public sources.</p>`,
-"editorial-standards":`<h1>Editorial standards</h1><p>Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislature records and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI.</p><p>Each article lists and links the sources it relied on. State-language versions are translated from the English original, with names and figures kept the same.</p>`,
-"photo-credits":`<h1>Photo credits</h1><p>Photographs come from Wikimedia Commons and Government of India photo releases under open licences: Creative Commons and the Government Open Data Licence – India. Older pictures are marked as file photos.</p><ul>${NEWS.filter(n=>PHOTOS[n.id]).map(n=>{const p=PHOTOS[n.id];return `<li>${esc(p[0])} Photo: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">source</a>.</li>`}).join("")}</ul>`
+"about":()=>UL()==="hi"?`<h1>राष्ट्रनीति के बारे में</h1><p>राष्ट्रनीति संसद से लेकर हर राज्य और केंद्रशासित प्रदेश तक भारत की राजनीति को कवर करता है। साइट की मुख्य भाषा हिन्दी है; हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p><p>न्यूज़रूम सार्वजनिक स्रोतों से नियमित रूप से नई ख़बरें जोड़ता है।</p>`:`<h1>About Rashtraneeti</h1><p>Rashtraneeti covers Indian politics from Parliament to every state and union territory. The site's main language is Hindi; every story can also be read in English, and state stories in that state's own language.</p><p>The newsroom adds new stories from public sources throughout the day.</p>`,
+"editorial-standards":()=>UL()==="hi"?`<h1>संपादकीय मानक</h1><p>हर ख़बर सार्वजनिक स्रोतों के तथ्यों से नए सिरे से लिखी जाती है: सरकारी विज्ञप्तियां (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), विधायी रिकॉर्ड और खुले तौर पर उपलब्ध रिपोर्टिंग। हम पीटीआई या एएनआई जैसी सशुल्क एजेंसियों का पाठ कभी कॉपी नहीं करते।</p><p>हर लेख में उन स्रोतों की सूची और लिंक होते हैं जिन पर वह आधारित है। हिन्दी और राज्य-भाषा संस्करण अंग्रेज़ी मूल से अनूदित होते हैं, और नाम व आंकड़े मूल के अनुसार रहते हैं।</p>`:`<h1>Editorial standards</h1><p>Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislature records and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI.</p><p>Each article lists and links the sources it relied on. Hindi and state-language versions are translated from the English original, with names and figures kept the same.</p>`,
+"photo-credits":()=>`<h1>${esc(T("credits"))}</h1><p>${UL()==="hi"?"तस्वीरें विकिमीडिया कॉमन्स और भारत सरकार की फ़ोटो विज्ञप्तियों से, खुले लाइसेंसों के तहत ली गई हैं: क्रिएटिव कॉमन्स और गवर्नमेंट ओपन डेटा लाइसेंस – इंडिया। पुरानी तस्वीरों को फ़ाइल फ़ोटो के रूप में चिह्नित किया गया है।":"Photographs come from Wikimedia Commons and Government of India photo releases under open licences: Creative Commons and the Government Open Data Licence – India. Older pictures are marked as file photos."}</p><ul lang="en">${NEWS.filter(n=>PHOTOS[n.id]).map(n=>{const p=PHOTOS[n.id];return `<li>${esc(p[0])} Photo: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">source</a>.</li>`}).join("")}</ul>`
 };
+function chrome(){
+  document.documentElement.lang=UL();
+  document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=T(e.dataset.t)});
+  document.querySelectorAll("[data-st-name]").forEach(e=>{e.textContent=stName(e.dataset.stName)});
+  $("#q").placeholder=T("search");$("#q").setAttribute("aria-label",T("search"));
+  const d=new Date();$("#today").textContent=d.toLocaleDateString(UL()==="hi"?"hi-IN":"en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Kolkata"});
+  if(window.UPDATED){const u=new Date(window.UPDATED);$("#upd").innerHTML="<i></i>"+esc(T("updated"))+" "+esc(u.toLocaleTimeString(UL()==="hi"?"hi-IN":"en-IN",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"}))+" IST";}
+}
 function route(){
   const h=decodeURIComponent(location.hash.slice(1))||"national";
   let html, active=h;
+  chrome();
   if(h.startsWith("state-")) html=statePage(h.slice(6));
   else if(h.startsWith("story-")){const n=NEWS.find(x=>x.id===h.slice(6));active=n&&n.st?"state-"+n.st:"national";html=storyPage(h.slice(6))}
-  else if(h==="states") html=`<div class="sec"><h2>All states and union territories</h2><span>Pick one to read its news in English or its own language</span></div>${statesGrid(NEWS.reduce((a,n)=>(n.st&&(a[n.st]=(a[n.st]||0)+1),a),{}))}`;
-  else if(PAGES[h]) html=`<article class="page"><a class="back" href="#national">← Home</a>${PAGES[h]}</article>`;
-  else if(h==="parliament") html=`<div class="sec"><h2>Parliament</h2><span>Sessions, bills and votes</span></div><div class="grid">${NEWS.filter(n=>n.cat==="Parliament").map(n=>card(n)).join("")}</div>`;
+  else if(h==="states") html=`<div class="toolbar" style="margin:6px 0 8px"><span></span>${toggle(null)}</div><div class="sec"><h2>${esc(T("allStatesHead"))}</h2><span>${esc(T("allStatesSub"))}</span></div>${statesGrid(NEWS.reduce((a,n)=>(n.st&&(a[n.st]=(a[n.st]||0)+1),a),{}))}`;
+  else if(PAGES[h]) html=`<article class="page"><a class="back" href="#national">← ${esc(T("home"))}</a>${PAGES[h]()}</article>`;
+  else if(h==="parliament") html=`<div class="toolbar" style="margin:6px 0 8px"><span></span>${toggle(null)}</div><div class="sec"><h2>${esc(T("parliament"))}</h2><span>${esc(T("parlSub"))}</span></div><div class="grid">${NEWS.filter(n=>n.cat==="Parliament").map(n=>card(n)).join("")}</div>`;
   else {active="national";html=home()}
   rail(active);
   $("#view").innerHTML=html;
   document.querySelectorAll(".toggle button").forEach(b=>b.addEventListener("click",()=>{
-    const key=h.startsWith("state-")?h.slice(6):(NEWS.find(x=>x.id===h.slice(6))||{}).st;
-    if(!key) return; store.set("rn-lang-"+key,b.dataset.l==="en"?"en":b.dataset.l); route();
+    window.__keep=1; setLang(b.dataset.l,b.dataset.st||null); route(); window.__keep=0;
   }));
-  if(!h.startsWith("state-")||!window.__keep) window.scrollTo(0,0);
+  if(!window.__keep) window.scrollTo(0,0);
 }
 $("#sf").addEventListener("submit",e=>{e.preventDefault();const q=$("#q").value.trim();if(q){rail("");$("#view").innerHTML=searchPage(q)}});
 $("#q").addEventListener("input",e=>{const q=e.target.value.trim();if(q.length>2){$("#view").innerHTML=searchPage(q)}else if(!q){route()}});
 window.addEventListener("hashchange",route);
-const d=new Date();$("#today").textContent=d.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Kolkata"});
 route();
-if(window.UPDATED){const u=new Date(window.UPDATED);$("#upd").innerHTML="<i></i>Updated "+esc(u.toLocaleTimeString("en-IN",{hour:"numeric",minute:"2-digit",timeZone:"Asia/Kolkata"}))+" IST";}
-/* Check for a newer hourly edition every 10 minutes and offer a refresh, without interrupting the reader */
+/* Check for a newer edition every 10 minutes and offer a refresh, without interrupting the reader */
 setInterval(()=>{fetch("version.txt?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(v=>{v=v.trim();
-  if(v&&window.UPDATED&&v!==window.UPDATED&&!$("#fresh")){const b=document.createElement("button");b.id="fresh";b.textContent="New stories are in · Refresh";b.onclick=()=>location.reload();document.body.appendChild(b)}}).catch(()=>{})},600000);
+  if(v&&window.UPDATED&&v!==window.UPDATED&&!$("#fresh")){const b=document.createElement("button");b.id="fresh";b.textContent=T("fresh");b.onclick=()=>location.reload();document.body.appendChild(b)}}).catch(()=>{})},600000);
 }
 </script>
 </body>
