@@ -12,7 +12,8 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
              "caption": "...", "crop": ""},   # if file is missing or not free, the first query whose
                                               # top free result has every query word in its file name wins
    "illustration": {"kind": "parliament|dome|rally|ballot|alliance|protest|chart", "hue": 0-359},
-   "hindi": {"headline": "...", "dek": "...", "body": [...]},        # every story (Hindi is the site's default)
+   "hindi": {"headline": "...", "dek": "...", "body": [...]},        # every story (Hindi is the site's default);
+                                                                     # simple, conversational Hindi: see HINDI_STYLE.md
    "translation": {"headline": "...", "dek": "...", "body": [...]}   # non-Hindi states only: the state's language
   }
 Archive drafts (stories about past events, labelled as compiled later) go in inbox/timeline/: see timeline.py.

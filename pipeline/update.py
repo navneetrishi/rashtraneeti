@@ -30,6 +30,8 @@ from states import BY_KEY, STATES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA, SITE = os.path.join(ROOT, "data"), os.path.join(ROOT, "site")
+# How Hindi must be written (simple, conversational); given to the writer with every story.
+HINDI_STYLE = open(os.path.join(ROOT, "HINDI_STYLE.md"), encoding="utf-8").read()
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 UA = {"User-Agent": "RashtraneetiNewsBot/1.0 (+https://github.com/rashtraneeti; static news site)"}
 NOW = dt.datetime.now(dt.timezone.utc)
@@ -181,7 +183,8 @@ is a substantial new development (then pick it as a follow-up and say what is ne
 Group headlines about the same event into one pick. Tag each pick 'national' if it matters across India, or with the
 one state or UT it is about. Importance is 1 (minor) to 5 (top story of the day).
 Also write short briefs for other notable items you did not pick: one factual sentence each, in your own words,
-never copying a headline, with the same sentence in Hindi (text_hi)."""
+never copying a headline, with the same sentence in simple, conversational Hindi (text_hi), written from the
+meaning the way a Hindi news site would say it, not translated word for word."""
 
 
 def select(cl, cands, recent, n_picks):
@@ -328,9 +331,10 @@ def write_story(cl, pick, cands, recent):
             f"Today is {NOW.astimezone(IST):%A, %d %B %Y, %I:%M %p} IST.\n\nHeadlines that flagged it:\n{heads}\n\n"
             "Related stories we already published (do not repeat them; link back only by context):\n"
             + ("\n".join(f"- {s['h']}" for s in recent[:15]) or "- none"))
-    task += ("\n\nRashtraneeti's main language is Hindi. After writing the English article, translate the headline, "
-             "dek and every paragraph into natural newspaper Hindi (Devanagari) in the 'hindi' field, one paragraph "
-             "per English paragraph, keeping names, numbers and quotes accurate.")
+    task += ("\n\nRashtraneeti's main language is Hindi. After writing the English article, write the headline, "
+             "dek and every paragraph again in simple, conversational Hindi (Devanagari) in the 'hindi' field, one "
+             "paragraph per English paragraph, keeping names, numbers and quotes accurate. Write from the meaning, "
+             "never word for word, and follow this style guide:\n\n" + HINDI_STYLE)
     if st and st[2] != "hi":
         task += (f"\n\nAlso translate the headline, dek and every paragraph into "
                  f"{st[3]} for readers in {st[1]} in the 'translation' field. Use the script and "

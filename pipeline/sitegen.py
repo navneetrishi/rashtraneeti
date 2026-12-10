@@ -87,9 +87,9 @@ def story_page(s, cfg, photo):
     when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
     meta, arclink = f"राष्ट्रनीति डेस्क · {esc(when)}", ""
     if arc:
-        meta = (f'<b>अभिलेखागार</b> · घटना की तारीख़: {esc(hi_date(arc))} · '
-                f'{esc(hi_date(s["arc"]))} को सार्वजनिक रिकॉर्ड से संकलित')
-        arclink = '<a href="../archive.html">अभिलेखागार</a>'
+        meta = (f'<b>आर्काइव</b> · घटना की तारीख़: {esc(hi_date(arc))} · '
+                f'{esc(hi_date(s["arc"]))} को सार्वजनिक रिकॉर्ड से तैयार की गई')
+        arclink = '<a href="../archive.html">आर्काइव</a>'
 
     head = (f'<meta property="og:type" content="article"><meta property="og:site_name" content="Rashtraneeti राष्ट्रनीति">'
             f'<meta property="og:title" content="{esc(h)}"><meta property="og:description" content="{esc(d)}"><meta property="og:url" content="{esc(url)}">'
@@ -98,7 +98,7 @@ def story_page(s, cfg, photo):
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
     inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{pic}{cap}{paras}'
-             f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">राष्ट्रनीति ने ये ख़बर इन सार्वजनिक रिपोर्टों के तथ्यों से लिखी है।</p><ul>{srcs}</ul></div>'
+             f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">यह ख़बर राष्ट्रनीति ने इन रिपोर्टों में दी गई जानकारी के आधार पर अपने शब्दों में लिखी है।</p><ul>{srcs}</ul></div>'
              f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> {arclink}<a href="../#national">सभी ख़बरें</a></p></article>')
     return shell(h, d, url, lang, inner, head, depth=1)
 
@@ -145,8 +145,8 @@ def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=())
 
 POLICY = {
 "about": ("हमारे बारे में", "About us", """
-<p>राष्ट्रनीति भारत की राजनीति का समाचार पोर्टल है: संसद से लेकर हर राज्य और केंद्रशासित प्रदेश तक। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p>
-<p>हमारी ख़बरें सार्वजनिक स्रोतों के तथ्यों से नए सिरे से लिखी जाती हैं और हर ख़बर के नीचे उसके स्रोतों के लिंक दिए जाते हैं। हम कैसे काम करते हैं, यह <a href="editorial-standards.html">संपादकीय मानक</a> में लिखा है।</p>
+<p>राष्ट्रनीति भारत की राजनीति की ख़बरों की वेबसाइट है, जिसमें संसद से लेकर हर राज्य और केंद्रशासित प्रदेश की ख़बरें मिलती हैं। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p>
+<p>हमारी ख़बरें सार्वजनिक स्रोतों की जानकारी के आधार पर अपने शब्दों में लिखी जाती हैं और हर ख़बर के नीचे उसके स्रोतों के लिंक दिए जाते हैं। हम कैसे काम करते हैं, यह <a href="editorial-standards.html">संपादकीय मानक</a> में लिखा है।</p>
 <p>प्रकाशक: {publisher}। {contact_line}</p>
 """, """
 <p>Rashtraneeti is a news portal on Indian politics, from Parliament to every state and union territory. The site's main language is Hindi. Every story can also be read in English, and state stories in that state's own language.</p>
@@ -154,8 +154,8 @@ POLICY = {
 <p>Publisher: {publisher}. {contact_line_en}</p>
 """),
 "editorial-standards": ("संपादकीय मानक", "Editorial standards", """
-<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों के तथ्यों से नए सिरे से लिखी जाती है: सरकारी विज्ञप्तियां (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), विधायी और अदालती रिकॉर्ड, और खुले तौर पर उपलब्ध रिपोर्टिंग। हम पीटीआई या एएनआई जैसी सशुल्क एजेंसियों का पाठ कभी कॉपी नहीं करते। हर लेख के नीचे उसके स्रोतों की सूची और लिंक होते हैं।</p>
-<p><b>तकनीक का उपयोग।</b> ख़बरें लिखने, उनका सार बनाने और अनुवाद करने में एआई की सहायता ली जाती है। प्रकाशन से पहले तथ्यों को स्रोतों से मिलाया जाता है, और नाम व आंकड़े सभी भाषाओं में एक जैसे रखे जाते हैं।</p>
+<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद, विधानसभाओं और अदालतों के रिकॉर्ड, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते। हर लेख के नीचे उसके स्रोतों की सूची और लिंक होते हैं।</p>
+<p><b>तकनीक का उपयोग।</b> ख़बरें लिखने, उनका सार बनाने और दूसरी भाषाओं में लिखने में एआई की मदद ली जाती है। छापने से पहले तथ्यों को स्रोतों से मिलाया जाता है, और नाम व आंकड़े सभी भाषाओं में एक जैसे रखे जाते हैं।</p>
 <p><b>निष्पक्षता।</b> हम किसी दल या सरकार के पक्ष में नहीं लिखते। आरोपों के साथ, जहां उपलब्ध हो, दूसरे पक्ष का जवाब भी देते हैं। हम भारतीय प्रेस परिषद के पत्रकारिता आचरण के मानदंडों का पालन करते हैं।</p>
 <p><b>विज्ञापन और ख़बरें अलग।</b> विज्ञापन हमेशा "विज्ञापन" लिखकर दिखाए जाते हैं। विज्ञापनदाता, सरकारी विज्ञापन देने वाले विभाग भी, हमारी ख़बरों के चयन या लेखन को प्रभावित नहीं करते।</p>
 <p><b>तस्वीरें।</b> तस्वीरें खुले लाइसेंस वाली होती हैं और हर तस्वीर के साथ श्रेय दिया जाता है। पुरानी तस्वीरों को "फ़ाइल फ़ोटो" लिखा जाता है।</p>
@@ -289,8 +289,8 @@ def policy_page(key, cfg, stories, photos):
             f'<li>{esc(photos[s["id"]][0])} Photo: {esc(photos[s["id"]][1])}, <a href="{esc(photos[s["id"]][3])}" rel="noopener">{esc(photos[s["id"]][2])}</a>, '
             f'<a href="https://commons.wikimedia.org/wiki/File:{esc(photos[s["id"]][4].replace(" ", "_"))}" rel="noopener">source</a>.</li>'
             for s in stories if photos.get(s["id"]))
-        inner = ("<h1>फ़ोटो साभार</h1><p>तस्वीरें विकिमीडिया कॉमन्स और भारत सरकार की फ़ोटो विज्ञप्तियों से, खुले लाइसेंसों के तहत ली गई हैं: "
-                 "क्रिएटिव कॉमन्स और गवर्नमेंट ओपन डेटा लाइसेंस – इंडिया।</p><h2 lang=\"en\">Photo credits</h2>"
+        inner = ("<h1>फ़ोटो साभार</h1><p>तस्वीरें विकिमीडिया कॉमन्स और भारत सरकार की जारी की गई फ़ोटो से ली गई हैं, "
+                 "जिन्हें खुले लाइसेंस (क्रिएटिव कॉमन्स और गवर्नमेंट ओपन डेटा लाइसेंस – इंडिया) के तहत इस्तेमाल किया जा सकता है।</p><h2 lang=\"en\">Photo credits</h2>"
                  f'<p lang="en">Photographs come from Wikimedia Commons and Government of India photo releases under open licences.</p><ul lang="en">{items}</ul>')
         return shell("फ़ोटो साभार", "Photo credits", url, "hi", inner)
     th, te, bh, be = POLICY[key]
