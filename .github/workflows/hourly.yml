@@ -36,6 +36,7 @@ jobs:
       - name: Decide what to do
         id: mode
         run: |
+          echo "STARTED=$(date -u +%Y-%m-%dT%H:%M:%S+00:00)" >> "$GITHUB_ENV"
           if [ "${{ github.event_name }}" = "schedule" ] && [ -z "$ANTHROPIC_API_KEY" ]; then
             echo "No API key: automatic hourly updates are off. Use a manual refresh from Claude."
             echo "go=false" >> "$GITHUB_OUTPUT"
@@ -93,7 +94,8 @@ jobs:
           import datetime as dt
           runs = json.load(open("data/state.json")).get("runs", [])
           run = runs[-1] if runs else {"errors": [], "written": [], "at": "2000-01-01T00:00:00+00:00"}
-          if dt.datetime.fromisoformat(run["at"]) < dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=45):
+          import os
+          if dt.datetime.fromisoformat(run["at"]) < dt.datetime.fromisoformat(os.environ["STARTED"]):
               sys.exit(0)  # nothing ran in this job
           for e in run["errors"]:
               print("::error::" + e)
