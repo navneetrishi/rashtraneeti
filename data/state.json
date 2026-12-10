@@ -143,6 +143,21 @@
    ],
    "errors": [],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T13:24:25+00:00",
+   "mode": "manual",
+   "written": [],
+   "archive": [
+    "record-turnouts-in-assam-and-puducherry-as-kerala-assam-and",
+    "samrat-choudhary-sworn-in-as-bihar-s-first-bjp-chief",
+    "nine-judge-supreme-court-bench-begins-hearing-sabarimala",
+    "not-a-centre-state-dispute-supreme-court-on-ed-s-plea-over",
+    "tamil-nadu-votes-in-record-numbers-as-about-85-per-cent-turn",
+    "bengal-ends-two-phase-poll-with-turnout-above-91-per-cent"
+   ],
+   "errors": [],
+   "cost": 0.0
   }
  ]
 }
