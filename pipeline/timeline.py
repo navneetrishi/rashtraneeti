@@ -67,7 +67,7 @@ def publish(taken, find_photo):
                 d.setdefault("photo", {"file": "", "caption": "", "crop": ""})
                 d.setdefault("illustration", {"kind": "parliament", "hue": 28})
                 cache = find_photo(d)
-                pick = {"region": d["region"], "category": d.get("category", "Government"),
+                pick = {"region": d["region"], "section": d.get("section", "politics"), "category": d.get("category", "Government"),
                         "importance": int(d.get("importance", 3))}
                 s = U.to_story(d, pick, cache, taken)
                 s["ts"] = f"{ev}T12:00:00+05:30"

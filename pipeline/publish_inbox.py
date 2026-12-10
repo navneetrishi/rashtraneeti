@@ -2,7 +2,10 @@
 
 Drafts are JSON files in inbox/: either one story object or a list of them, in this shape:
   {"region": "national" or a state key from pipeline/states.py,
-   "category": one of update.CATEGORIES, "importance": 1-5,
+   "section": one of update.SECTION_KEYS (politics, india, world, business, sports, entertainment, tech, health,
+              education); default politics,
+   "category": for politics one of update.CATEGORIES, otherwise a short label (Cricket, Markets, Films...),
+   "importance": 1-5,
    "headline": "...", "dek": "...", "body": ["paragraph", ...],
    "sources": [{"name": "Outlet: page title", "url": "https://..."}],
    "photo": {"file": "Exact Wikimedia Commons file name.jpg" or "", "queries": ["Person Name" or {"q": "...", "caption": "..."}, ...],
@@ -84,7 +87,7 @@ def main():
                 d.setdefault("photo", {"file": "", "caption": "", "crop": ""})
                 d.setdefault("illustration", {"kind": "parliament", "hue": 28})
                 cache = photo_for(d)
-                pick = {"region": d["region"], "category": d.get("category", "Government"),
+                pick = {"region": d["region"], "section": d.get("section", "politics"), "category": d.get("category", "Government"),
                         "importance": int(d.get("importance", 3))}
                 story = U.to_story(d, pick, cache, taken)
                 taken.add(story["id"])

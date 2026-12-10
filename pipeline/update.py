@@ -1,7 +1,7 @@
 """Hourly Rashtraneeti update.
 
 1. Read headlines from public feeds (PIB, AIR News, Google News searches for India and each state).
-2. Ask Claude to pick the most newsworthy political stories not yet covered, and write short briefs.
+2. Ask Claude to pick the most newsworthy stories, across all sections, not yet covered, and write short briefs.
 3. For each pick, Claude researches it on the web, writes an original 350-450 word article with
    linked sources, picks a freely licensed Wikimedia Commons photo and, for state stories,
    translates the article into the state's language.
@@ -37,6 +37,12 @@ DRY = "--dry-run" in sys.argv  # fetch feeds and rebuild the site without callin
 
 CATEGORIES = ["Parliament", "Elections", "Government", "Parties", "Courts and law", "Economy and policy",
               "Security", "Governance", "Society and politics"]
+# Sections of the portal: key, English name, Hindi name. Politics is the default for stories without a section.
+SECTIONS = [("politics", "Politics", "राजनीति"), ("india", "India", "देश"), ("world", "World", "दुनिया"),
+            ("business", "Business", "कारोबार"), ("sports", "Sports", "खेल"), ("entertainment", "Entertainment", "मनोरंजन"),
+            ("tech", "Tech and science", "टेक और विज्ञान"), ("health", "Health", "सेहत"),
+            ("education", "Education and jobs", "शिक्षा और नौकरी")]
+SECTION_KEYS = [k for k, *_ in SECTIONS]
 ILLUSTRATIONS = ["parliament", "dome", "rally", "ballot", "alliance", "protest", "chart"]
 
 
@@ -105,7 +111,7 @@ def read_feeds(state):
     cur = state.get("state_cursor", 0)
     for i in range(config.STATES_PER_RUN):
         k, name, *_ = STATES[(cur + i) % len(STATES)]
-        feeds.append(("Google News", config.gnews(f'"{name}" politics OR minister OR assembly'), k))
+        feeds.append(("Google News", config.gnews(f'"{name}" news OR minister OR police OR assembly'), k))
     state["state_cursor"] = (cur + config.STATES_PER_RUN) % len(STATES)
 
     seen, out, keys = state.setdefault("seen", {}), [], set()
@@ -132,7 +138,7 @@ def read_feeds(state):
                         "feed": region,
                         "time": dt.datetime(*pub[:6]).strftime("%d %b %H:%M UTC") if pub else ""})
     log(f"{len(out)} new headlines from {len(feeds)} feeds")
-    return out[:160]
+    return out[:220]
 
 
 # ---------------------------------------------------------------- Claude
@@ -163,12 +169,14 @@ def final_json(resp):
 
 REGIONS = ["national"] + [s[0] for s in STATES]
 
-SELECT_SYSTEM = """You are the news editor of Rashtraneeti, an Indian political news site.
-You get a list of fresh headlines from public feeds. Choose the stories worth a full article: Indian political
-news (government, Parliament, legislatures, parties, elections, courts on political matters, governance and policy
-with a political angle). Prefer stories with real developments, official actions or statements, and broad interest,
-and spread picks across national news and different states. Skip crime without a political angle, sport,
-entertainment, opinion pieces, horoscopes, and anything already covered in the recent stories list unless there
+SELECT_SYSTEM = """You are the news editor of Rashtraneeti, an Indian daily news site.
+You get a list of fresh headlines from public feeds. Choose the stories worth a full article, and tag each with a
+section: politics (government, Parliament, parties, elections, policy), india (other national news), world (news
+that matters to Indian readers), business, sports, entertainment (Hindi and regional cinema, OTT, music), tech
+(technology and science, including ISRO), health, or education (exams, results, admissions, recruitment).
+About a third of picks should be politics; spread the rest across sections, national news and different states.
+Prefer stories with real developments, official actions or statements, and broad interest. Skip celebrity gossip,
+opinion pieces, horoscopes, and anything already covered in the recent stories list unless there
 is a substantial new development (then pick it as a follow-up and say what is new in the topic).
 Group headlines about the same event into one pick. Tag each pick 'national' if it matters across India, or with the
 one state or UT it is about. Importance is 1 (minor) to 5 (top story of the day).
@@ -181,10 +189,12 @@ def select(cl, cands, recent, n_picks):
     rec = "\n".join(f"- {s['h']} ({s.get('st') or 'national'}, {s['t']})" for s in recent) or "- none"
     schema = {"type": "object", "additionalProperties": False, "required": ["picks", "briefs"], "properties": {
         "picks": {"type": "array", "items": {"type": "object", "additionalProperties": False,
-                  "required": ["headlines", "region", "category", "importance", "topic"], "properties": {
+                  "required": ["headlines", "region", "section", "category", "importance", "topic"], "properties": {
                       "headlines": {"type": "array", "items": {"type": "integer"}},
                       "region": {"type": "string", "enum": REGIONS},
-                      "category": {"type": "string", "enum": CATEGORIES},
+                      "section": {"type": "string", "enum": SECTION_KEYS},
+                      "category": {"type": "string", "description": "For politics one of " + ", ".join(CATEGORIES)
+                                   + "; for other sections a short label such as Cricket, Markets or Films"},
                       "importance": {"type": "integer"},
                       "topic": {"type": "string"}}}},
         "briefs": {"type": "array", "items": {"type": "object", "additionalProperties": False,
@@ -199,13 +209,13 @@ def select(cl, cands, recent, n_picks):
     return final_json(resp), cost_of(resp.usage)
 
 
-WRITE_SYSTEM = f"""You are a senior reporter at Rashtraneeti, an independent Indian political news site.
+WRITE_SYSTEM = f"""You are a senior reporter at Rashtraneeti, an independent Indian news site.
 Write one original news article about the story you are given.
 
 Research:
 - Use web_search to find current reporting and, wherever possible, primary public sources: PIB releases,
   ministry, state government and Election Commission statements, Sansad and legislature records, court orders,
-  AIR News / DD News, and party statements. Use web_fetch to read the most useful pages.
+  AIR News / DD News, party statements, company filings, sports bodies' official results, and ISRO or other agency releases. Use web_fetch to read the most useful pages.
 - Check the key facts (names, posts, numbers, dates) against at least two sources where you can.
 
 Writing rules (these protect the site legally and editorially):
@@ -313,7 +323,8 @@ def write_story(cl, pick, cands, recent):
     st = BY_KEY.get(region)
     heads = "\n".join(f"- {cands[i]['title']} ({cands[i]['outlet']}, {cands[i]['time']}) {cands[i]['link']}"
                       for i in pick["headlines"] if 0 <= i < len(cands))
-    task = (f"Story: {pick['topic']}\nRegion: {st[1] if st else 'National'}\nCategory: {pick['category']}\n"
+    task = (f"Story: {pick['topic']}\nRegion: {st[1] if st else 'National'}\nSection: {pick.get('section', 'politics')}\n"
+            f"Category: {pick['category']}\n"
             f"Today is {NOW.astimezone(IST):%A, %d %B %Y, %I:%M %p} IST.\n\nHeadlines that flagged it:\n{heads}\n\n"
             "Related stories we already published (do not repeat them; link back only by context):\n"
             + ("\n".join(f"- {s['h']}" for s in recent[:15]) or "- none"))
@@ -400,11 +411,17 @@ def to_story(art, pick, cache, taken):
     sid = slug(art["headline"], taken)
     t = NOW.astimezone(IST)
     st = BY_KEY.get(pick["region"])
-    story = {"id": sid, "cat": st[1] if st and pick["category"] not in ("Parliament", "Elections") else pick["category"],
+    sec = pick.get("section") or "politics"
+    if sec not in SECTION_KEYS:
+        raise RuntimeError(f"unknown section {sec}")
+    pol = sec == "politics" and pick["category"] not in ("Parliament", "Elections")
+    story = {"id": sid, "cat": st[1] if st and pol else pick["category"],
              "t": f"{t.day} {t:%b}, {t.strftime('%I:%M %p').lstrip('0')}", "ts": ist(t),
              "imp": pick["importance"], "art": [art["illustration"]["kind"], art["illustration"]["hue"] % 360],
              "h": art["headline"].strip(), "d": art["dek"].strip(), "b": [p.strip() for p in art["body"] if p.strip()],
              "s": [{"n": s["name"], "u": s["url"]} for s in srcs[:5]]}
+    if sec != "politics":
+        story["sec"] = sec
     pack = lambda v: {"h": v["headline"], "d": v["dek"], "b": [p for p in v["body"] if p.strip()]}
     hi = art.get("hindi") or (art.get("translation") if st and st[2] == "hi" else None)
     if hi and hi.get("body"):

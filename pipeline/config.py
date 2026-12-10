@@ -40,5 +40,14 @@ NATIONAL_FEEDS = [
     ("Google News", gnews("Lok Sabha OR Rajya Sabha OR Parliament India")),
     ("Google News", gnews("Election Commission of India")),
     ("Google News", gnews("BJP OR Congress party India")),
+    # Other sections of the portal
+    ("Google News", gnews("India news")),
+    ("Google News", gnews("India world news OR foreign ministry")),
+    ("Google News", gnews("Sensex OR Nifty OR RBI OR India economy")),
+    ("Google News", gnews("India cricket OR hockey OR football India")),
+    ("Google News", gnews("Bollywood OR Tamil cinema OR Telugu film OR Malayalam film")),
+    ("Google News", gnews("ISRO OR India technology OR India science")),
+    ("Google News", gnews("India health ministry OR hospital OR disease outbreak India")),
+    ("Google News", gnews("exam result OR admit card OR recruitment India")),
 ]
 STATES_PER_RUN = 6  # state feeds rotate, so all 36 are covered every six hours
