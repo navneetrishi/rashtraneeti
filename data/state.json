@@ -410,6 +410,20 @@
     "timeline/2026-11-mp10.json: Madhya Pradesh approves Rs 17,240 crore for forests and wild: article too short (289 words)"
    ],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T15:23:59+00:00",
+   "mode": "manual",
+   "written": [],
+   "archive": [
+    "uttarakhand-ends-state-grants-to-456-madrasas-from-2027-28",
+    "supreme-court-clears-way-for-uttarakhand-high-court-to-move",
+    "uttarakhand-cabinet-meets-in-banbasa-clears-rs-200-crore",
+    "uttarakhand-cabinet-notifies-amended-ucc-rules-ahead-of",
+    "madhya-pradesh-approves-rs-17-240-crore-for-forests-and"
+   ],
+   "errors": [],
+   "cost": 0.0
   }
  ]
 }
