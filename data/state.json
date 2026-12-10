@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
   {
@@ -26,6 +26,15 @@
    "written": [],
    "errors": [
     "selection: 401 Invalid bearer token (request_id: req_011ChsYUm3G9YEgtn6pseoj4, path: /v1/messages, type: authentication_error)"
+   ],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T06:10:56+00:00",
+   "headlines": 160,
+   "written": [],
+   "errors": [
+    "selection: 401 Invalid bearer token (request_id: req_011ChsYqgnMQCFYzfDGk7evT, path: /v1/messages, type: authentication_error)"
    ],
    "cost": 0.0
   }
