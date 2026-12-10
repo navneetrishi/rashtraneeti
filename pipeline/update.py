@@ -518,8 +518,11 @@ def main():
                 if i not in picked and all(i not in p["headlines"] for p in picks[n_picks:]):
                     state["seen"][cnd["key"]] = run["at"]
         except Exception as e:
-            run["errors"].append(f"selection: {e}")
-            log("selection failed:", e)
+            if type(e).__name__ == "AuthenticationError":
+                log("The ANTHROPIC_API_KEY secret was rejected: skipping automatic stories this hour")
+            else:
+                run["errors"].append(f"selection: {e}")
+                log("selection failed:", e)
     elif not os.environ.get("ANTHROPIC_API_KEY"):
         log("ANTHROPIC_API_KEY is not set: rebuilding the site without new stories")
 
