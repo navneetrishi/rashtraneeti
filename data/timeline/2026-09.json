@@ -302,5 +302,73 @@
   ],
   "ev": "2026-09-01",
   "arc": "2026-12-10"
+ },
+ {
+  "id": "heavy-rain-kills-at-least-seven-in-uttarakhand-as-house",
+  "cat": "Uttarakhand",
+  "t": "1 September 2026",
+  "ts": "2026-09-01T12:00:00+05:30",
+  "imp": 3,
+  "art": [
+   "protest",
+   210
+  ],
+  "h": "Heavy rain kills at least seven in Uttarakhand as house collapses in Almora and landslides block Mussoorie road",
+  "d": "Three people died when a wall fell on a house in Havalbagh block at 3 am. A local report put the 24-hour toll across the state at 13.",
+  "b": [
+   "Heavy rain killed at least seven people across Uttarakhand on Tuesday, September 1, 2026, and set off landslides, house collapses and flash-flood-like conditions in several districts, PTI reported. A Hindi news site, Himalaya Ki Awaj, put the toll over 24 hours at 13, with deaths in Almora, Dehradun and Pauri districts.",
+   "Almora was the worst hit. Three people died at about 3 am when a wall of a house collapsed in Odyuda village in Havalbagh block. In a separate incident in Almora town's Dharkituni area, two labourers from Nepal were killed. That took the district's rain-related toll for the day to at least five.",
+   "In Dehradun district, repeated landslides, sinking road and falling boulders blocked or narrowed stretches of the Dehradun-Mussoorie highway, the main road to the hill town. Rivers across the state were running high.",
+   "A video report said more than 170 roads in the state, including national highways, had been blocked by landslides and boulders. In Nainital district, schools were closed for classes 1 to 12 because of the rain, while in other districts the decision was left to local orders.",
+   "Late August and early September are often the hardest part of the monsoon in Uttarakhand, when the soil on steep slopes is already soaked and even moderate rain can bring hillsides down. In August 2025, a flash flood in Dharali in Uttarkashi district left more than 70 people presumed dead.",
+   "The same spell of rain hit other parts of the country too. The Federal reported that at least 11 people were killed in Assam and Uttarakhand together, as the monsoon stayed active over the Himalayan states and the north-east.",
+   "The Dehradun-Mussoorie road is the only main route to Mussoorie, one of the state's busiest hill stations, so its closure cut off both residents and visitors until the debris was cleared."
+  ],
+  "s": [
+   {
+    "n": "The Federal",
+    "u": "https://thefederal.com/category/states/north/uttarakhand/heavy-rain-kills-7-triggers-landslides-in-uttarakhand-255425"
+   },
+   {
+    "n": "Daily Pioneer",
+    "u": "https://dailypioneer.com/news/uttarakhand-rain-seven-dead-highway-blocked-rivers-swell"
+   },
+   {
+    "n": "Himalaya Ki Awaj",
+    "u": "https://himalayakiawaj.com/index.php/2026/09/01/uttarakhand-monsoon-rain-13-dead-landslide-flash-flood/"
+   },
+   {
+    "n": "The Federal",
+    "u": "https://thefederal.com/category/news/monsoon-rains-kill-11-in-assam-uttarakhand-as-floods-landslides-disrupt-states-255435"
+   },
+   {
+    "n": "Sunday Guardian",
+    "u": "https://sundayguardianlive.com/india/uttarakhand-schools-holiday-tomorrow-check-september-1-school-closure-updates-in-nainital-dehradun-haridwar-and-other-districts-amid-heavy-rain-273979/"
+   }
+  ],
+  "hi": {
+   "h": "उत्तराखंड में भारी बारिश से कम से कम सात की मौत, अल्मोड़ा में मकान गिरा, मसूरी रोड पर भूस्खलन",
+   "d": "हवालबाग ब्लॉक में रात 3 बजे एक मकान की दीवार गिरने से तीन लोगों की मौत हुई। एक स्थानीय रिपोर्ट ने 24 घंटे में राज्य में 13 मौतें बताईं।",
+   "b": [
+    "पीटीआई के मुताबिक़ मंगलवार, 1 सितंबर 2026 को उत्तराखंड में भारी बारिश से कम से कम सात लोगों की मौत हुई और कई ज़िलों में भूस्खलन, मकान गिरने और अचानक बाढ़ जैसे हालात बने। हिंदी समाचार साइट हिमालय की आवाज़ ने 24 घंटे में 13 मौतें बताईं, जो अल्मोड़ा, देहरादून और पौड़ी ज़िलों में हुईं।",
+    "सबसे ज़्यादा नुक़सान अल्मोड़ा में हुआ। हवालबाग ब्लॉक के ओड्यूड़ा गांव में रात क़रीब 3 बजे एक मकान की दीवार गिरने से तीन लोगों की मौत हो गई। अल्मोड़ा शहर के धारकिटुनी इलाक़े में एक अलग हादसे में नेपाल के दो मज़दूर मारे गए। इस तरह उस दिन ज़िले में बारिश से कम से कम पांच मौतें हुईं।",
+    "देहरादून ज़िले में बार-बार भूस्खलन, सड़क धंसने और पत्थर गिरने से देहरादून-मसूरी हाईवे के कई हिस्से बंद हुए या संकरे हो गए। यह पहाड़ी शहर तक जाने की मुख्य सड़क है। राज्य भर में नदियां उफ़ान पर थीं।",
+    "एक वीडियो रिपोर्ट के मुताबिक़ राज्य में राष्ट्रीय राजमार्गों समेत 170 से ज़्यादा सड़कें भूस्खलन और पत्थरों से बंद हो गईं। नैनीताल ज़िले में बारिश की वजह से पहली से 12वीं तक के स्कूल बंद रहे, जबकि बाक़ी ज़िलों में फ़ैसला स्थानीय आदेशों पर छोड़ा गया।",
+    "उत्तराखंड में अगस्त का आख़िर और सितंबर की शुरुआत अक्सर मानसून का सबसे मुश्किल दौर होता है। तब खड़ी ढलानों की मिट्टी पहले से भीगी होती है और मामूली बारिश से भी पहाड़ दरक जाते हैं। अगस्त 2025 में उत्तरकाशी ज़िले के धराली में अचानक आई बाढ़ में 70 से ज़्यादा लोगों के मारे जाने की आशंका जताई गई थी।",
+    "बारिश के इसी दौर का असर देश के दूसरे हिस्सों पर भी पड़ा। द फ़ेडरल के मुताबिक़ असम और उत्तराखंड में मिलाकर कम से कम 11 लोगों की मौत हुई, क्योंकि हिमालयी राज्यों और पूर्वोत्तर पर मानसून सक्रिय बना रहा।",
+    "देहरादून-मसूरी रोड राज्य के सबसे व्यस्त हिल स्टेशनों में से एक, मसूरी तक जाने का मुख्य रास्ता है। इसलिए मलबा हटने तक वहां के लोग और सैलानी, दोनों कटे रहे।"
+   ]
+  },
+  "st": "uttarakhand",
+  "ph": [
+   "File photo: Almora.",
+   "Travelling Slacker from Mumbai, India",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "1_Almora_Uttarakhand_India.jpg",
+   ""
+  ],
+  "ev": "2026-09-01",
+  "arc": "2026-12-10"
  }
 ]
