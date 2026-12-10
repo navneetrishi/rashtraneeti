@@ -130,7 +130,9 @@ def fix_photos(stories):
     if not os.path.exists(f):
         return
     fixes = json.load(open(f, encoding="utf-8"))
-    by_id = {s["id"]: s for s in stories}
+    arc = timeline.load_all()
+    by_id = {s["id"]: s for s in arc}
+    by_id.update({s["id"]: s for s in stories})
     for sid, ph in fixes.items():
         s = by_id.get(sid)
         if not s:
@@ -145,6 +147,8 @@ def fix_photos(stories):
             U.log(f"  photo fixed for {sid}: {d['photo']['file']}")
         else:
             U.log(f"  ! photo fix found nothing for {sid}")
+    if any(k in {s["id"] for s in arc} for k in fixes):
+        timeline.save_all(arc)
     os.remove(f)
 
 
