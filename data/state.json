@@ -394,6 +394,22 @@
    ],
    "errors": [],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T15:21:53+00:00",
+   "mode": "manual",
+   "written": [],
+   "archive": [
+    "sewage-in-indore-s-drinking-water-bhagirathpura-outbreak",
+    "madhya-pradesh-raises-land-acquisition-payout-to-four-times",
+    "madhya-pradesh-sets-up-traders-welfare-board-clears-rs-38",
+    "indore-metro-cost-revised-to-rs-19-472-crore-as-core-stretch",
+    "madhya-pradesh-clears-rs-29-619-crore-for-new-rural-jobs"
+   ],
+   "errors": [
+    "timeline/2026-11-mp10.json: Madhya Pradesh approves Rs 17,240 crore for forests and wild: article too short (289 words)"
+   ],
+   "cost": 0.0
   }
  ]
 }
