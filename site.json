@@ -1,7 +1,7 @@
 {
   "_help": "Site settings. Fill these in and push; the next publish rebuilds the site. Empty values are simply left out of the site. See README section 'Ads and site settings'.",
   "base_url": "https://navneetrishi.github.io/rashtraneeti/",
-  "publisher_name": "Rashtraneeti",
+  "publisher_name": "Deshdhara",
   "contact_email": "",
   "grievance_officer": {"name": "", "email": ""},
   "postal_address": "",

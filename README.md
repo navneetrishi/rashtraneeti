@@ -1,14 +1,14 @@
-# Rashtraneeti
+# Deshdhara
 
-Indian political news from Parliament to every state and union territory, updated every hour.
+Indian daily news, from politics and business to sports, entertainment, tech, health and jobs, for the whole country and every state and union territory. Hindi first, with English and each state's own language.
 State stories can be read in English or in the state's own language.
 
 ## How it works
 
 Every hour, GitHub Actions runs `pipeline/update.py`:
 
-1. Reads fresh headlines from public feeds: PIB, AIR News, and Google News searches for national politics and for six states in rotation (all 36 states and UTs every six hours).
-2. Claude, as editor, picks the most newsworthy political stories not yet covered and writes one-line briefs.
+1. Reads fresh headlines from public feeds: PIB, AIR News, and Google News searches for national news, each section and six states in rotation (all 36 states and UTs every six hours).
+2. Claude, as editor, picks the most newsworthy stories across all sections not yet covered and writes one-line briefs.
 3. For each pick, Claude researches the story on the web (official releases first), writes an original 350-450 word article with linked sources, chooses a freely licensed Wikimedia Commons photo with its credit, and translates state stories into that state's language.
 4. The script rebuilds `site/news.js`, commits it, and publishes `site/` to GitHub Pages.
 

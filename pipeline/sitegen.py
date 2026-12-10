@@ -19,7 +19,7 @@ SITE = os.path.join(ROOT, "site")
 
 DEFAULTS = {
     "base_url": "https://navneetrishi.github.io/rashtraneeti/",
-    "publisher_name": "Rashtraneeti",
+    "publisher_name": "Deshdhara",
     "contact_email": "",
     "grievance_officer": {"name": "", "email": ""},
     "postal_address": "",
@@ -85,20 +85,20 @@ def story_page(s, cfg, photo):
     srcs = "".join(f'<li><a href="{esc(x["u"])}" rel="noopener">{esc(x["n"])}</a></li>' for x in s.get("s", []))
     paras = "".join(f"<p>{esc(p)}</p>" for p in body)
     when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
-    meta, arclink = f"राष्ट्रनीति डेस्क · {esc(when)}", ""
+    meta, arclink = f"देशधारा डेस्क · {esc(when)}", ""
     if arc:
         meta = (f'<b>आर्काइव</b> · घटना की तारीख़: {esc(hi_date(arc))} · '
                 f'{esc(hi_date(s["arc"]))} को सार्वजनिक रिकॉर्ड से तैयार की गई')
         arclink = '<a href="../archive.html">आर्काइव</a>'
 
-    head = (f'<meta property="og:type" content="article"><meta property="og:site_name" content="Rashtraneeti राष्ट्रनीति">'
+    head = (f'<meta property="og:type" content="article"><meta property="og:site_name" content="Deshdhara देशधारा">'
             f'<meta property="og:title" content="{esc(h)}"><meta property="og:description" content="{esc(d)}"><meta property="og:url" content="{esc(url)}">'
             + (f'<meta property="og:image" content="{esc(img)}"><meta name="twitter:card" content="summary_large_image">' if img else '')
             + f'<meta property="article:published_time" content="{esc(pub)}">'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
     inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{pic}{cap}{paras}'
-             f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">यह ख़बर राष्ट्रनीति ने इन रिपोर्टों में दी गई जानकारी के आधार पर अपने शब्दों में लिखी है।</p><ul>{srcs}</ul></div>'
+             f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">यह ख़बर देशधारा ने इन रिपोर्टों में दी गई जानकारी के आधार पर अपने शब्दों में लिखी है।</p><ul>{srcs}</ul></div>'
              f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> {arclink}<a href="../#national">सभी ख़बरें</a></p></article>')
     return shell(h, d, url, lang, inner, head, depth=1)
 
@@ -111,7 +111,7 @@ def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=())
         "/* Generated from site.json by pipeline/sitegen.py. Edit site.json, not this file. */\n"
         f"window.SITE={json.dumps(public, ensure_ascii=False)};\n")
 
-    lines = ["# Authorised digital sellers for Rashtraneeti (IAB ads.txt). Generated from site.json."]
+    lines = ["# Authorised digital sellers for Deshdhara (IAB ads.txt). Generated from site.json."]
     if cfg["adsense"]["client"]:
         lines.append(f"google.com, {cfg['adsense']['client'].replace('ca-', '', 1)}, DIRECT, f08c47fec0942fa0")
     lines += [str(x) for x in cfg.get("ads_txt_extra", [])]
@@ -145,16 +145,16 @@ def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=())
 
 POLICY = {
 "about": ("हमारे बारे में", "About us", """
-<p>राष्ट्रनीति भारत की राजनीति की ख़बरों की वेबसाइट है, जिसमें संसद से लेकर हर राज्य और केंद्रशासित प्रदेश की ख़बरें मिलती हैं। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p>
+<p>देशधारा पर आपको रोज़ की हर ज़रूरी ख़बर एक जगह मिलती है: राजनीति, देश-दुनिया, कारोबार, खेल, मनोरंजन, टेक, सेहत और पढ़ाई-नौकरी, दिल्ली से लेकर हर राज्य और केंद्रशासित प्रदेश तक। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p>
 <p>हमारी ख़बरें सार्वजनिक स्रोतों की जानकारी के आधार पर अपने शब्दों में लिखी जाती हैं और हर ख़बर के नीचे उसके स्रोतों के लिंक दिए जाते हैं। हम कैसे काम करते हैं, यह <a href="editorial-standards.html">संपादकीय मानक</a> में लिखा है।</p>
 <p>प्रकाशक: {publisher}। {contact_line}</p>
 """, """
-<p>Rashtraneeti is a news portal on Indian politics, from Parliament to every state and union territory. The site's main language is Hindi. Every story can also be read in English, and state stories in that state's own language.</p>
+<p>Deshdhara is an Indian daily news portal: politics, India and the world, business, sports, entertainment, tech, health, and education and jobs, from Delhi to every state and union territory. The site's main language is Hindi. Every story can also be read in English, and state stories in that state's own language.</p>
 <p>Our stories are written fresh from facts in public sources, and every story links the sources it relied on. How we work is set out in our <a href="editorial-standards.html">editorial standards</a>.</p>
 <p>Publisher: {publisher}. {contact_line_en}</p>
 """),
 "editorial-standards": ("संपादकीय मानक", "Editorial standards", """
-<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद, विधानसभाओं और अदालतों के रिकॉर्ड, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते। हर लेख के नीचे उसके स्रोतों की सूची और लिंक होते हैं।</p>
+<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद, विधानसभाओं और अदालतों के रिकॉर्ड, कंपनियों, खेल संस्थाओं और इसरो जैसी एजेंसियों की आधिकारिक जानकारी, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते। हर लेख के नीचे उसके स्रोतों की सूची और लिंक होते हैं।</p>
 <p><b>तकनीक का उपयोग।</b> ख़बरें लिखने, उनका सार बनाने और दूसरी भाषाओं में लिखने में एआई की मदद ली जाती है। छापने से पहले तथ्यों को स्रोतों से मिलाया जाता है, और नाम व आंकड़े सभी भाषाओं में एक जैसे रखे जाते हैं।</p>
 <p><b>निष्पक्षता।</b> हम किसी दल या सरकार के पक्ष में नहीं लिखते। आरोपों के साथ, जहां उपलब्ध हो, दूसरे पक्ष का जवाब भी देते हैं। हम भारतीय प्रेस परिषद के पत्रकारिता आचरण के मानदंडों का पालन करते हैं।</p>
 <p><b>विज्ञापन और ख़बरें अलग।</b> विज्ञापन हमेशा "विज्ञापन" लिखकर दिखाए जाते हैं। विज्ञापनदाता, सरकारी विज्ञापन देने वाले विभाग भी, हमारी ख़बरों के चयन या लेखन को प्रभावित नहीं करते।</p>
@@ -176,7 +176,7 @@ POLICY = {
 <p><b>Grievance officer.</b> Under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021: {go_en}. We acknowledge a grievance within 24 hours and decide on it within 15 days.</p>
 """),
 "privacy": ("गोपनीयता नीति", "Privacy policy", """
-<p>राष्ट्रनीति पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम, फ़ोन नंबर या ईमेल नहीं मांगते।</p>
+<p>देशधारा पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम, फ़ोन नंबर या ईमेल नहीं मांगते।</p>
 <p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
 <p><b>होस्टिंग और फ़ॉन्ट।</b> साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए आपका आईपी पता लॉग कर सकता है। अक्षर Google Fonts से लोड होते हैं।</p>
 <p><b>विज्ञापन और कुकी।</b> हम Google AdSense समेत तीसरे पक्ष के विज्ञापन दिखा सकते हैं। Google जैसे तीसरे पक्ष के विक्रेता इस और दूसरी वेबसाइटों पर आपकी पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकी का उपयोग करते हैं। Google की विज्ञापन कुकी उसे और उसके भागीदारों को आपकी विज़िट के आधार पर विज्ञापन दिखाने देती हैं। आप <a href="https://adssettings.google.com" rel="noopener">Google विज्ञापन सेटिंग</a> में वैयक्तिकृत विज्ञापन बंद कर सकते हैं, या <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a> पर दूसरे विक्रेताओं की कुकी से बाहर निकल सकते हैं। Google डेटा का उपयोग कैसे करता है, यह <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">यहां</a> पढ़ें।</p>
@@ -184,7 +184,7 @@ POLICY = {
 <p><b>आपके अधिकार।</b> डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत आप अपने बारे में रखे गए डेटा की जानकारी मांग सकते हैं, उसे सुधारने या मिटाने को कह सकते हैं। इसके लिए {email_or_soon} पर लिखें। शिकायत अधिकारी: {go}।</p>
 <p>इस नीति में बदलाव होने पर यह पेज अपडेट किया जाएगा।</p>
 """, """
-<p>You do not need an account to read Rashtraneeti, and we do not ask for your name, phone number or email.</p>
+<p>You do not need an account to read Deshdhara, and we do not ask for your name, phone number or email.</p>
 <p><b>In your browser.</b> Your language choice and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
 <p><b>Hosting and fonts.</b> The site is hosted on GitHub Pages, which may log your IP address for security. Fonts load from Google Fonts.</p>
 <p><b>Advertising and cookies.</b> We may show third-party ads, including Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>, or opt out of other vendors' cookies at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data when you use partners' sites</a>.</p>
@@ -193,12 +193,12 @@ POLICY = {
 <p>If this policy changes, this page will be updated.</p>
 """),
 "terms": ("उपयोग की शर्तें", "Terms of use", """
-<p>इस साइट के लेख राष्ट्रनीति के हैं। आप किसी ख़बर का लिंक और छोटा अंश श्रेय के साथ साझा कर सकते हैं, लेकिन पूरा लेख बिना अनुमति दोबारा प्रकाशित नहीं कर सकते।</p>
+<p>इस साइट के लेख देशधारा के हैं। आप किसी ख़बर का लिंक और छोटा अंश श्रेय के साथ साझा कर सकते हैं, लेकिन पूरा लेख बिना अनुमति दोबारा प्रकाशित नहीं कर सकते।</p>
 <p>तस्वीरें अपने-अपने स्वामियों की हैं और उनके साथ लिखे लाइसेंस के तहत इस्तेमाल की गई हैं। उन्हें दोबारा इस्तेमाल करने के लिए वही लाइसेंस देखें।</p>
 <p>हम सटीक रहने की पूरी कोशिश करते हैं, लेकिन साइट की जानकारी "जैसी है" के आधार पर दी जाती है। बाहरी साइटों के लिंक सुविधा के लिए हैं; उनकी सामग्री के लिए हम ज़िम्मेदार नहीं हैं। विज्ञापनों में किए गए दावे विज्ञापनदाताओं के हैं।</p>
 <p>ये शर्तें भारत के क़ानून के अधीन हैं।</p>
 """, """
-<p>Articles on this site belong to Rashtraneeti. You may share a link and a short excerpt with credit, but may not republish a full article without permission.</p>
+<p>Articles on this site belong to Deshdhara. You may share a link and a short excerpt with credit, but may not republish a full article without permission.</p>
 <p>Photographs belong to their owners and are used under the licence shown with each. To reuse one, follow that licence.</p>
 <p>We work hard to be accurate, but the site's information is provided "as is". Links to other sites are for convenience; we are not responsible for their content. Claims made in advertisements are the advertisers' own.</p>
 <p>These terms are governed by the laws of India.</p>
@@ -213,13 +213,13 @@ POLICY = {
 {address_en}
 """),
 "advertise": ("विज्ञापन दें", "Advertise with us", """
-<p>राष्ट्रनीति पर विज्ञापन होम पेज, राज्य पेजों और ख़बरों के भीतर दिखते हैं, हिन्दी, अंग्रेज़ी और राज्य-भाषा के पाठकों के लिए। हर विज्ञापन पर "विज्ञापन" लिखा होता है।</p>
+<p>देशधारा पर विज्ञापन होम पेज, राज्य पेजों और ख़बरों के भीतर दिखते हैं, हिन्दी, अंग्रेज़ी और राज्य-भाषा के पाठकों के लिए। हर विज्ञापन पर "विज्ञापन" लिखा होता है।</p>
 <p><b>सरकारी विज्ञापन।</b> हम केंद्रीय संचार ब्यूरो (CBC) और राज्य सूचना एवं जनसंपर्क विभागों के अभियान रिलीज़ ऑर्डर के आधार पर प्रकाशित करते हैं, और प्रकाशन का प्रमाण (स्क्रीनशॉट और इंप्रेशन) देते हैं।</p>
 <p><b>राजनीतिक विज्ञापन</b> तभी स्वीकार होते हैं जब उन पर विज्ञापनदाता का नाम हो और, जहां चुनाव आयोग के नियमों में ज़रूरी हो, मीडिया प्रमाणन एवं निगरानी समिति (MCMC) का पूर्व-प्रमाणन हो।</p>
 <p>हम भ्रामक, अवैध या नफ़रत फैलाने वाले विज्ञापन स्वीकार नहीं करते। विज्ञापन हमारी ख़बरों को प्रभावित नहीं करते।</p>
 <p>संपर्क: {email_or_soon}।</p>
 """, """
-<p>Ads on Rashtraneeti appear on the home page, state pages and within stories, for readers in Hindi, English and state languages. Every ad is labelled "Advertisement".</p>
+<p>Ads on Deshdhara appear on the home page, state pages and within stories, for readers in Hindi, English and state languages. Every ad is labelled "Advertisement".</p>
 <p><b>Government advertising.</b> We publish campaigns from the Central Bureau of Communication (CBC) and state information and public relations departments against a release order, and provide proof of publication (screenshots and impressions).</p>
 <p><b>Political advertising</b> is accepted only when it names the advertiser and, where Election Commission rules require it, carries pre-certification from the Media Certification and Monitoring Committee (MCMC).</p>
 <p>We do not accept misleading, unlawful or hateful ads. Ads have no influence on our coverage.</p>
@@ -255,7 +255,7 @@ def shell(title, desc, url, lang, inner, head="", depth=0):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)} | राष्ट्रनीति</title>
+<title>{esc(title)} | देशधारा</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
 {head}
@@ -272,11 +272,11 @@ footer{{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-siz
 </style>
 </head>
 <body>
-<header><div class="w"><a href="{up}./#national">Rashtra<span>neeti</span></a></div></header>
+<header><div class="w"><a href="{up}./#national">Desh<span>dhara</span></a></div></header>
 <main class="w">
 {inner}
 </main>
-<footer><div class="w"><a href="{up}about.html">हमारे बारे में</a><a href="{up}editorial-standards.html">संपादकीय मानक</a><a href="{up}corrections.html">सुधार और शिकायत</a><a href="{up}privacy.html">गोपनीयता नीति</a><a href="{up}terms.html">उपयोग की शर्तें</a><a href="{up}advertise.html">विज्ञापन दें</a><a href="{up}contact.html">संपर्क</a><br>© {dt.date.today().year} राष्ट्रनीति</div></footer>
+<footer><div class="w"><a href="{up}about.html">हमारे बारे में</a><a href="{up}editorial-standards.html">संपादकीय मानक</a><a href="{up}corrections.html">सुधार और शिकायत</a><a href="{up}privacy.html">गोपनीयता नीति</a><a href="{up}terms.html">उपयोग की शर्तें</a><a href="{up}advertise.html">विज्ञापन दें</a><a href="{up}contact.html">संपर्क</a><br>© {dt.date.today().year} देशधारा</div></footer>
 </body>
 </html>
 """
