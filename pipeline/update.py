@@ -368,7 +368,7 @@ def slug(text, taken):
         s = s[:61].rsplit("-", 1)[0]
     s = s or "story"
     base, i = s, 2
-    while s in taken:
+    while s in taken or os.path.exists(os.path.join(SITE, "news", s + ".html")):  # never reuse an old story's page
         s, i = f"{base}-{i}", i + 1
     return s
 
@@ -464,8 +464,10 @@ def build_site(stories, briefs):
     open(os.path.join(SITE, "version.txt"), "w").write(stamp)
     idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour
     page = open(idx, encoding="utf-8").read()
-    cfg = sitegen.build(stories, photos, NOW)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
-    page = re.sub(r'(news|config)\.js\?v=[^"]*"', lambda m: f'{m.group(1)}.js?v={NOW:%Y%m%d%H%M}"', page)
+    import timeline  # archive of past events: archive.js, archive.html and their story pages
+    arc_dates, arc_photos, arc_stories = timeline.build()
+    cfg = sitegen.build(stories, photos, NOW, arc_dates, arc_photos, arc_stories)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
+    page = re.sub(r'(news|config|archive)\.js\?v=[^"]*"', lambda m: f'{m.group(1)}.js?v={NOW:%Y%m%d%H%M}"', page)
     page = re.sub(r'<meta name="google-adsense-account" content="[^"]*">',
                   f'<meta name="google-adsense-account" content="{html.escape(cfg["adsense"]["client"])}">', page)
     open(idx, "w", encoding="utf-8").write(page)

@@ -12,6 +12,7 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
    "hindi": {"headline": "...", "dek": "...", "body": [...]},        # every story (Hindi is the site's default)
    "translation": {"headline": "...", "dek": "...", "body": [...]}   # non-Hindi states only: the state's language
   }
+Archive drafts (stories about past events, labelled as compiled later) go in inbox/timeline/: see timeline.py.
 inbox/briefs.json, if present, replaces the "In brief" list:
   [["National" or state name, "one sentence in English", "the same in Hindi"], ...]
 
@@ -26,6 +27,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 import update as U  # noqa: E402
+import timeline  # noqa: E402
 
 INBOX = os.path.join(U.ROOT, "inbox")
 
@@ -41,10 +43,33 @@ def find_photo(query):
     return None
 
 
+def photo_for(d):
+    """Check the draft's photo on Commons, or find one from its queries. Returns {file name: meta} or {}."""
+    cache = {}
+    if d["photo"].get("file"):
+        meta = U.commons_file(d["photo"]["file"])
+        if meta:
+            cache[d["photo"]["file"]] = meta
+        else:
+            U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
+    if not cache:
+        for q in d["photo"].get("queries", []):
+            q, cap = (q["q"], q.get("caption")) if isinstance(q, dict) else (q, None)
+            found = find_photo(q)
+            if found:
+                name, meta = found
+                d["photo"]["file"] = name
+                d["photo"]["caption"] = cap or d["photo"].get("caption", "")
+                cache[name] = meta
+                U.log(f"  photo for '{q}': {name}")
+                break
+    return cache
+
+
 def main():
     files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith("briefs.json"))
     bfile = os.path.join(INBOX, "briefs.json")
-    if not files and not os.path.exists(bfile):
+    if not files and not os.path.exists(bfile) and not glob.glob(os.path.join(timeline.INBOX, "*.json")):
         U.log("Inbox is empty: rebuilding the site from data/")
     stories, briefs = U.load("stories.json", []), U.load("briefs.json", [])
     state = U.load("state.json", {})
@@ -58,24 +83,7 @@ def main():
                     raise ValueError(f"unknown region {d['region']}")
                 d.setdefault("photo", {"file": "", "caption": "", "crop": ""})
                 d.setdefault("illustration", {"kind": "parliament", "hue": 28})
-                cache = {}
-                if d["photo"].get("file"):
-                    meta = U.commons_file(d["photo"]["file"])
-                    if meta:
-                        cache[d["photo"]["file"]] = meta
-                    else:
-                        U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
-                if not cache:
-                    for q in d["photo"].get("queries", []):
-                        q, cap = (q["q"], q.get("caption")) if isinstance(q, dict) else (q, None)
-                        found = find_photo(q)
-                        if found:
-                            name, meta = found
-                            d["photo"]["file"] = name
-                            d["photo"]["caption"] = cap or d["photo"].get("caption", "")
-                            cache[name] = meta
-                            U.log(f"  photo for '{q}': {name}")
-                            break
+                cache = photo_for(d)
                 pick = {"region": d["region"], "category": d.get("category", "Government"),
                         "importance": int(d.get("importance", 3))}
                 story = U.to_story(d, pick, cache, taken)
@@ -88,11 +96,14 @@ def main():
                 errors.append(f"{os.path.basename(f)}: {d.get('headline', '?')[:60]}: {e}")
                 U.log("  ! skipped:", errors[-1])
         os.remove(f)
+    arc_added, arc_errors = timeline.publish(taken, photo_for)
+    errors += arc_errors
     if os.path.exists(bfile):
         briefs = json.load(open(bfile, encoding="utf-8"))[:U.config.MAX_BRIEFS]
         os.remove(bfile)
-    if files:
-        run = {"at": U.NOW.isoformat(timespec="seconds"), "mode": "manual", "written": added, "errors": errors, "cost": 0.0}
+    if files or arc_added or arc_errors:
+        run = {"at": U.NOW.isoformat(timespec="seconds"), "mode": "manual", "written": added, "archive": arc_added,
+               "errors": errors, "cost": 0.0}
         state["runs"] = (state.get("runs", []) + [run])[-200:]
     stories.sort(key=lambda s: s["ts"], reverse=True)
     stories = U.prune(stories)
@@ -101,7 +112,7 @@ def main():
     U.save("briefs.json", briefs)
     U.save("state.json", state)
     U.build_site(stories, briefs)
-    U.log(f"Published {len(added)} stories, {len(errors)} skipped")
+    U.log(f"Published {len(added)} stories and {len(arc_added)} archive stories, {len(errors)} skipped")
 
 
 if __name__ == "__main__":
