@@ -355,7 +355,10 @@ def write_story(cl, pick, cands, recent):
 # ---------------------------------------------------------------- stories
 
 def slug(text, taken):
-    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60].rstrip("-") or "story"
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    if len(s) > 60:
+        s = s[:61].rsplit("-", 1)[0]
+    s = s or "story"
     base, i = s, 2
     while s in taken:
         s, i = f"{base}-{i}", i + 1

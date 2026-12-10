@@ -5,7 +5,9 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
    "category": one of update.CATEGORIES, "importance": 1-5,
    "headline": "...", "dek": "...", "body": ["paragraph", ...],
    "sources": [{"name": "Outlet: page title", "url": "https://..."}],
-   "photo": {"file": "Exact Wikimedia Commons file name.jpg", "caption": "...", "crop": ""},
+   "photo": {"file": "Exact Wikimedia Commons file name.jpg" or "", "queries": ["Person Name" or {"q": "...", "caption": "..."}, ...],
+             "caption": "...", "crop": ""},   # if file is missing or not free, the first query whose
+                                              # top free result has every query word in its file name wins
    "illustration": {"kind": "parliament|dome|rally|ballot|alliance|protest|chart", "hue": 0-359},
    "translation": {"headline": "...", "dek": "...", "body": [...]}   # state stories only
   }
@@ -24,6 +26,17 @@ sys.path.insert(0, os.path.dirname(__file__))
 import update as U  # noqa: E402
 
 INBOX = os.path.join(U.ROOT, "inbox")
+
+
+def find_photo(query):
+    """First freely licensed Commons photo whose file name contains every word of the query."""
+    cache = {}
+    U.commons_tool(cache)(query)
+    words = [w.lower() for w in query.split()]
+    for name, meta in cache.items():  # dict keeps Commons' relevance order
+        if all(w in name.lower() for w in words):
+            return name, meta
+    return None
 
 
 def main():
@@ -51,6 +64,17 @@ def main():
                         cache[d["photo"]["file"]] = meta
                     else:
                         U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
+                if not cache:
+                    for q in d["photo"].get("queries", []):
+                        q, cap = (q["q"], q.get("caption")) if isinstance(q, dict) else (q, None)
+                        found = find_photo(q)
+                        if found:
+                            name, meta = found
+                            d["photo"]["file"] = name
+                            d["photo"]["caption"] = cap or d["photo"].get("caption", "")
+                            cache[name] = meta
+                            U.log(f"  photo for '{q}': {name}")
+                            break
                 pick = {"region": d["region"], "category": d.get("category", "Government"),
                         "importance": int(d.get("importance", 3))}
                 story = U.to_story(d, pick, cache, taken)
