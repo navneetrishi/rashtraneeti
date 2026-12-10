@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
   {
@@ -77,6 +77,13 @@
     "karnataka-bill-to-regulate-gatherings-on-public-property",
     "cabinet-clears-rs-30-000-crore-northeast-package-sagarmala-2"
    ],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T12:38:24+00:00",
+   "headlines": 160,
+   "written": [],
    "errors": [],
    "cost": 0.0
   }
