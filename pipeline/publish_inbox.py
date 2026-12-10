@@ -42,6 +42,8 @@ def find_photo(query):
     U.commons_tool(cache)(query)
     words = [w.lower() for w in query.split()]
     for name, meta in cache.items():  # dict keeps Commons' relevance order
+        if not name.lower().endswith((".jpg", ".jpeg")) or any(x in name.lower() for x in ("map", "constituenc", "locator")):
+            continue  # photographs only: no maps, diagrams or drawings
         if all(w in name.lower() for w in words):
             return name, meta
     return None
