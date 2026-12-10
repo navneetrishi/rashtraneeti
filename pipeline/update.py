@@ -115,6 +115,10 @@ def read_feeds(state):
         k, name, *_ = STATES[(cur + i) % len(STATES)]
         feeds.append(("Google News", config.gnews(f'"{name}" news OR minister OR police OR assembly'), k))
     state["state_cursor"] = (cur + config.STATES_PER_RUN) % len(STATES)
+    rotated = {f[2] for f in feeds}
+    for k in getattr(config, "PRIORITY_STATES", []):
+        if k in BY_KEY and k not in rotated:
+            feeds.append(("Google News", config.gnews(f'"{BY_KEY[k][1]}" news OR minister OR police OR assembly'), k))
 
     seen, out, keys = state.setdefault("seen", {}), [], set()
     cutoff = NOW - dt.timedelta(hours=36)
@@ -140,7 +144,7 @@ def read_feeds(state):
                         "feed": region,
                         "time": dt.datetime(*pub[:6]).strftime("%d %b %H:%M UTC") if pub else ""})
     log(f"{len(out)} new headlines from {len(feeds)} feeds")
-    return out[:220]
+    return out[:260]
 
 
 # ---------------------------------------------------------------- Claude
@@ -177,6 +181,8 @@ section: politics (government, Parliament, parties, elections, policy), india (o
 that matters to Indian readers), business, sports, entertainment (Hindi and regional cinema, OTT, music), tech
 (technology and science, including ISRO), health, or education (exams, results, admissions, recruitment).
 About a third of picks should be politics; spread the rest across sections, national news and different states.
+Give extra weight to the Hindi-belt states (Uttar Pradesh, Bihar, Madhya Pradesh, Chhattisgarh, Delhi, Himachal
+Pradesh, Uttarakhand, Punjab, Rajasthan, Haryana, Jharkhand): about half of the state picks should come from them.
 Prefer stories with real developments, official actions or statements, and broad interest. Skip celebrity gossip,
 opinion pieces, horoscopes, and anything already covered in the recent stories list unless there
 is a substantial new development (then pick it as a follow-up and say what is new in the topic).

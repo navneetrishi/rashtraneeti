@@ -11,7 +11,7 @@ EFFORT = "medium"  # low | medium | high
 MONTHLY_BUDGET_USD = 100.0
 
 # Hard caps per hourly run.
-MAX_STORIES_PER_RUN = 4
+MAX_STORIES_PER_RUN = 6
 MAX_BRIEFS = 12
 
 # How many stories the site keeps on its pages (older ones stay in data/archive/).
@@ -51,3 +51,6 @@ NATIONAL_FEEDS = [
     ("Google News", gnews("exam result OR admit card OR recruitment India")),
 ]
 STATES_PER_RUN = 6  # state feeds rotate, so all 36 are covered every six hours
+# Hindi-belt states get a feed on every run (Navneet, 10 Dec 2026), on top of the rotation above.
+PRIORITY_STATES = ["uttar-pradesh", "bihar", "madhya-pradesh", "chhattisgarh", "delhi", "himachal-pradesh",
+                   "uttarakhand", "punjab", "rajasthan", "haryana", "jharkhand"]
