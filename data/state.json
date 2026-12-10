@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
   {
@@ -35,6 +35,26 @@
    "written": [],
    "errors": [
     "selection: 401 Invalid bearer token (request_id: req_011ChsYqgnMQCFYzfDGk7evT, path: /v1/messages, type: authentication_error)"
+   ],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T06:14:43+00:00",
+   "mode": "manual",
+   "written": [
+    "no-proposal-yet-for-ncp-sp-tie-up-says-fadnavis-as-sharad",
+    "congress-ties-price-rise-to-bjp-s-legislator-shopping-as",
+    "nipah-outbreak-revanth-reddy-orders-statewide-containment-as"
+   ],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T06:14:45+00:00",
+   "headlines": 160,
+   "written": [],
+   "errors": [
+    "selection: 401 Invalid bearer token (request_id: req_011ChsZ8d5LTQkeWC7mWJsw8, path: /v1/messages, type: authentication_error)"
    ],
    "cost": 0.0
   }
