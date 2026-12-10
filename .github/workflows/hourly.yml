@@ -54,3 +54,13 @@ jobs:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: Flag failed stories (GitHub emails you when a run fails)
+        run: |
+          python - <<'PY'
+          import json, sys
+          run = json.load(open("data/state.json"))["runs"][-1]
+          for e in run["errors"]:
+              print("::error::" + e)
+          sys.exit(1 if run["errors"] and not run["written"] else 0)
+          PY
