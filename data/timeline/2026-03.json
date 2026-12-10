@@ -251,6 +251,68 @@
   "arc": "2026-12-10"
  },
  {
+  "id": "madhya-pradesh-to-launch-state-ai-mission-for-early-warnings",
+  "cat": "Madhya Pradesh",
+  "t": "23 March 2026",
+  "ts": "2026-03-23T12:00:00+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   220
+  ],
+  "h": "Madhya Pradesh to launch State AI Mission for early warnings in farming, health, nutrition and disasters",
+  "d": "Chief Minister Mohan Yadav told ministers the mission will be built in three phases, with AI becoming a permanent part of government from 2028-29.",
+  "b": [
+   "Madhya Pradesh will soon launch a State Artificial Intelligence Mission, Chief Minister Mohan Yadav said on March 23, 2026. He made the announcement while speaking to ministers before a Cabinet meeting at Mantralaya, the state secretariat in Bhopal.",
+   "Yadav said the mission's main aim is to spot risks early in key sectors. He named agriculture, health, nutrition and natural disaster management as the first areas where AI tools would be used.",
+   "The plan has three phases. In 2026-27 the state will lay the groundwork: it will build the infrastructure needed for AI and bring together the AI projects that departments are already running. In 2027-28, projects that work well will be rolled out across more departments on a larger scale. From 2028-29, AI is meant to become a permanent part of how the government works.",
+   "The idea was first floated on February 20, 2026, when Yadav spoke at the India AI Impact Summit in New Delhi. One report said he linked it to planning for the Simhastha mela in Ujjain in 2028, where the state expects crowds in the crores, and that talks were under way with large technology companies on data centres. Other coverage did not name specific partners.",
+   "The choice of sectors reflects the state's profile. Madhya Pradesh is largely rural and is one of India's biggest producers of wheat and soybean, so farming was named first. Nutrition and health were listed alongside it, and disaster management covers floods and other emergencies that hit the state in the monsoon. The Chief Minister did not give a budget for the mission when he announced it.",
+   "Several states have announced AI missions or policies since the Centre launched the IndiaAI Mission in 2024 with a budget of more than Rs 10,000 crore. Madhya Pradesh's plan focuses on public services rather than on attracting AI companies, though the state has also been courting data centre investment."
+  ],
+  "s": [
+   {
+    "n": "Free Press Journal",
+    "u": "https://www.freepressjournal.in/bhopal/mp-news-state-ai-mission-to-be-launched-shortly-says-cm-mohan-yadav"
+   },
+   {
+    "n": "ThePrint",
+    "u": "https://theprint.in/india/mp-to-soon-launch-ai-mission-to-improve-governance-cm-yadav/2886718"
+   },
+   {
+    "n": "Asianet Newsable",
+    "u": "https://newsable.asianetnews.com/india/madhya-pradesh-to-launch-state-ai-mission-for-governance-and-growth-articleshow-y7o54vf"
+   },
+   {
+    "n": "Daily Pioneer",
+    "u": "https://dailypioneer.com/news/mp-cm-yadav-announces-ai-mission-ahead-of-simhastha-2028"
+   }
+  ],
+  "hi": {
+   "h": "मध्य प्रदेश लाएगा राज्य एआई मिशन, खेती, सेहत, पोषण और आपदा में पहले से चेतावनी देने पर ज़ोर",
+   "d": "मुख्यमंत्री मोहन यादव ने मंत्रियों से कहा कि मिशन तीन चरणों में बनेगा और 2028-29 से एआई सरकार के कामकाज का स्थायी हिस्सा होगा।",
+   "b": [
+    "मुख्यमंत्री मोहन यादव ने 23 मार्च 2026 को कहा कि मध्य प्रदेश जल्द ही राज्य आर्टिफ़िशियल इंटेलिजेंस मिशन शुरू करेगा। उन्होंने यह बात भोपाल में मंत्रालय में कैबिनेट बैठक से पहले मंत्रियों से बात करते हुए कही।",
+    "यादव ने कहा कि मिशन का मुख्य मक़सद अहम क्षेत्रों में ख़तरों को समय रहते पहचानना है। उन्होंने खेती, सेहत, पोषण और प्राकृतिक आपदा प्रबंधन को वे पहले क्षेत्र बताया जहां एआई का इस्तेमाल होगा।",
+    "योजना तीन चरणों में है। 2026-27 में राज्य बुनियाद तैयार करेगा। यानी एआई के लिए ज़रूरी ढांचा बनेगा और विभागों में पहले से चल रहे एआई प्रोजेक्ट एक साथ जोड़े जाएंगे। 2027-28 में जो प्रोजेक्ट अच्छा काम करेंगे, उन्हें ज़्यादा विभागों में बड़े पैमाने पर लागू किया जाएगा। 2028-29 से एआई को सरकार के कामकाज का स्थायी हिस्सा बनाने का लक्ष्य है।",
+    "यह विचार पहली बार 20 फ़रवरी 2026 को सामने आया था, जब यादव ने नई दिल्ली में इंडिया एआई इम्पैक्ट समिट में भाषण दिया। एक रिपोर्ट के मुताबिक़ उन्होंने इसे 2028 के उज्जैन सिंहस्थ की तैयारी से जोड़ा, जहां राज्य को करोड़ों की भीड़ की उम्मीद है। रिपोर्ट में यह भी कहा गया कि डेटा सेंटर के लिए बड़ी टेक कंपनियों से बात चल रही है। बाक़ी ख़बरों में किसी कंपनी का नाम नहीं था।",
+    "क्षेत्रों का चुनाव राज्य की तस्वीर से मेल खाता है। मध्य प्रदेश ज़्यादातर गांवों वाला राज्य है और देश में गेहूं और सोयाबीन के सबसे बड़े उत्पादकों में है, इसलिए खेती का नाम सबसे पहले आया। इसके साथ पोषण और सेहत रखे गए, और आपदा प्रबंधन में बाढ़ जैसी मुसीबतें आती हैं जो मानसून में राज्य पर असर डालती हैं। मुख्यमंत्री ने घोषणा के समय मिशन का बजट नहीं बताया।",
+    "केंद्र ने 2024 में 10,000 करोड़ रुपये से ज़्यादा के बजट के साथ इंडियाएआई मिशन शुरू किया था। तब से कई राज्यों ने एआई मिशन या नीतियां घोषित की हैं। मध्य प्रदेश की योजना का ज़ोर एआई कंपनियां लाने से ज़्यादा सरकारी सेवाओं पर है, हालांकि राज्य डेटा सेंटर में निवेश भी चाहता है।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "The Upper Lake, Bhopal. File photo.",
+   "Sgbot321",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Upper_Lake,_Bhopal,_M.P.jpg",
+   ""
+  ],
+  "ev": "2026-03-23",
+  "arc": "2026-12-10"
+ },
+ {
   "id": "chhattisgarh-scraps-12-land-registration-cess-and-passes",
   "cat": "Chhattisgarh",
   "t": "20 March 2026",
