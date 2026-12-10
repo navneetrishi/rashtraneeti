@@ -44,6 +44,14 @@ def settings():
     return cfg
 
 
+MONTHS_HI = ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
+
+
+def hi_date(d):
+    d = dt.date.fromisoformat(d)
+    return f"{d.day} {MONTHS_HI[d.month - 1]} {d.year}"
+
+
 def esc(s):
     return html.escape(str(s or ""), quote=True)
 
@@ -55,6 +63,9 @@ def story_page(s, cfg, photo):
     url = f"{base}news/{s['id']}.html"
     img = f"{base}img/{s['id']}.jpg" if photo else ""
     pub = s["ts"]
+    arc = s.get("ev")
+    if arc:  # archive story: published when compiled, about an earlier event
+        pub = f'{s["arc"]}T12:00:00+05:30'
     ld = {
         "@context": "https://schema.org", "@type": "NewsArticle", "headline": h[:110], "description": d,
         "datePublished": pub, "dateModified": pub, "inLanguage": lang, "mainEntityOfPage": url,
@@ -63,6 +74,9 @@ def story_page(s, cfg, photo):
     }
     if img:
         ld["image"] = [img]
+    if arc:
+        ld["temporalCoverage"] = arc
+        ld["articleSection"] = "Archive"
     other = "English" if lang == "hi" else "हिन्दी"
     cap = ""
     if photo:
@@ -71,19 +85,25 @@ def story_page(s, cfg, photo):
     srcs = "".join(f'<li><a href="{esc(x["u"])}" rel="noopener">{esc(x["n"])}</a></li>' for x in s.get("s", []))
     paras = "".join(f"<p>{esc(p)}</p>" for p in body)
     when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
+    meta, arclink = f"राष्ट्रनीति डेस्क · {esc(when)}", ""
+    if arc:
+        meta = (f'<b>अभिलेखागार</b> · घटना की तारीख़: {esc(hi_date(arc))} · '
+                f'{esc(hi_date(s["arc"]))} को सार्वजनिक रिकॉर्ड से संकलित')
+        arclink = '<a href="../archive.html">अभिलेखागार</a>'
+
     head = (f'<meta property="og:type" content="article"><meta property="og:site_name" content="Rashtraneeti राष्ट्रनीति">'
             f'<meta property="og:title" content="{esc(h)}"><meta property="og:description" content="{esc(d)}"><meta property="og:url" content="{esc(url)}">'
             + (f'<meta property="og:image" content="{esc(img)}"><meta name="twitter:card" content="summary_large_image">' if img else '')
             + f'<meta property="article:published_time" content="{esc(pub)}">'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
-    inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">राष्ट्रनीति डेस्क · {esc(when)}</p>{pic}{cap}{paras}'
+    inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{pic}{cap}{paras}'
              f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">राष्ट्रनीति ने ये ख़बर इन सार्वजनिक रिपोर्टों के तथ्यों से लिखी है।</p><ul>{srcs}</ul></div>'
-             f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> <a href="../#national">सभी ख़बरें</a></p></article>')
+             f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> {arclink}<a href="../#national">सभी ख़बरें</a></p></article>')
     return shell(h, d, url, lang, inner, head, depth=1)
 
 
-def build(stories, photos, now):
+def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=()):
     cfg = settings()
     base = cfg["base_url"]
     public = {k: cfg[k] for k in ("base_url", "publisher_name", "contact_email", "grievance_officer", "postal_address", "adsense", "direct_ads")}
@@ -101,6 +121,8 @@ def build(stories, photos, now):
 
     os.makedirs(os.path.join(SITE, "news"), exist_ok=True)
     urls = [(base, now.date().isoformat())] + [(f"{base}{k}.html", "") for k in POLICY_PAGES]
+    if arc_stories:
+        urls.append((f"{base}archive.html", ""))
     dates = {}
     for s in stories:
         open(os.path.join(SITE, "news", s["id"] + ".html"), "w", encoding="utf-8").write(story_page(s, cfg, photos.get(s["id"])))
@@ -108,9 +130,10 @@ def build(stories, photos, now):
     # every story page ever written stays listed, so links from search keep working after stories leave the front page
     for f in sorted(os.listdir(os.path.join(SITE, "news"))):
         if f.endswith(".html"):
-            urls.append((f"{base}news/{f}", dates.get(f, "")))
+            urls.append((f"{base}news/{f}", dates.get(f, "") or (arc_dates or {}).get(f, "")))
     for k in POLICY_PAGES:
-        open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(policy_page(k, cfg, stories, photos))
+        open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(
+            policy_page(k, cfg, list(stories) + list(arc_stories), {**photos, **(arc_photos or {})}))
     body = "".join(f"<url><loc>{esc(u)}</loc>{f'<lastmod>{m}</lastmod>' if m else ''}</url>" for u, m in urls)
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
