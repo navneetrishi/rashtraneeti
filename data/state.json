@@ -928,6 +928,16 @@
    ],
    "errors": [],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T16:50:35+00:00",
+   "mode": "manual",
+   "written": [],
+   "archive": [
+    "yogi-hands-appointment-letters-to-936-police-telecom"
+   ],
+   "errors": [],
+   "cost": 0.0
   }
  ]
 }
