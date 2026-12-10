@@ -64,6 +64,68 @@
   "arc": "2026-12-10"
  },
  {
+  "id": "up-gives-women-aged-60-and-above-free-bus-travel-for-life",
+  "cat": "Uttar Pradesh",
+  "t": "25 August 2026",
+  "ts": "2026-08-25T12:00:00+05:30",
+  "imp": 4,
+  "art": [
+   "rally",
+   330
+  ],
+  "h": "UP gives women aged 60 and above free bus travel for life",
+  "d": "The Lokmata Ahilyabai scheme covers all UPSRTC buses. The government estimates it will cost about Rs 22.5 crore a month.",
+  "b": [
+   "The Uttar Pradesh Cabinet, chaired by Chief Minister Yogi Adityanath, on August 25, 2026 approved free bus travel for life for women aged 60 years and above on buses run by the Uttar Pradesh State Road Transport Corporation. The scheme, named after the 18th-century Maratha queen Ahilyabai Holkar, was cleared along with 23 other proposals.",
+   "To use the facility, a woman needs to show a valid Aadhaar card or voter ID card as proof of age. The scheme was launched in Lucknow the next day, August 26, when smart travel cards were handed out to the first beneficiaries. Reports used slightly different names for it, including the Lokmata Ahilyabai Matrushakti Yojana and the Matrushakti Yatra Yojana.",
+   "Officials estimated that about 88,438 women would use the facility each day and that it would cost the transport corporation around Rs 22.5 crore a month, to be made up by the state government. Transport Minister Dayashankar Singh said more than one crore women in the state could benefit over time.",
+   "The announcement came in the week of Raksha Bandhan. Separately, the government allowed all women to travel free, along with one companion, on UPSRTC and city buses from August 27 to 29 for the festival, as it has in previous years.",
+   "Free bus travel for women has spread across states in recent years, starting with Delhi and followed by Karnataka, Telangana, Tamil Nadu and Punjab, among others. Most of those schemes cover all women. Uttar Pradesh chose a narrower group, older women, which keeps the cost much lower.",
+   "The scheme adds to a set of welfare measures announced in the run-up to the 2027 Assembly election, where women voters are expected to play a large part. The opposition Samajwadi Party has promised its own support schemes for women, and both parties are competing for the same voters."
+  ],
+  "s": [
+   {
+    "n": "ThePrint",
+    "u": "https://theprint.in/india/up-cabinet-approves-lifelong-free-bus-travel-for-women-aged-60-and-above-2/3024678/"
+   },
+   {
+    "n": "Asianet Newsable",
+    "u": "https://newsable.asianetnews.com/india/up-cabinet-approves-free-lifetime-bus-travel-for-women-over-60-articleshow-s4yosbh"
+   },
+   {
+    "n": "Manorama News",
+    "u": "https://www.manoramanews.com/india/states/2026/08/25/uttar-pradesh-free-bus-travel-women-above-60-lokmata-ahilyabai-scheme.html"
+   },
+   {
+    "n": "The Pioneer",
+    "u": "https://dailypioneer.com/news/up-govt-launches-free-bus-travel-scheme-elderly-women"
+   }
+  ],
+  "hi": {
+   "h": "यूपी में 60 साल से ऊपर की महिलाओं को ज़िंदगी भर मुफ़्त बस सफ़र",
+   "d": "लोकमाता अहिल्याबाई योजना सभी रोडवेज़ बसों पर लागू होगी। सरकार का अनुमान है कि इस पर हर महीने क़रीब 22.5 करोड़ रुपये ख़र्च होंगे।",
+   "b": [
+    "मुख्यमंत्री योगी आदित्यनाथ की अध्यक्षता में यूपी कैबिनेट ने 25 अगस्त 2026 को 60 साल और उससे ज़्यादा उम्र की महिलाओं को यूपी रोडवेज़ की बसों में ज़िंदगी भर मुफ़्त सफ़र की मंज़ूरी दी। 18वीं सदी की मराठा रानी अहिल्याबाई होल्कर के नाम पर बनी यह योजना 23 दूसरे प्रस्तावों के साथ पास हुई।",
+    "इसका फ़ायदा लेने के लिए महिला को उम्र के सबूत के तौर पर आधार कार्ड या वोटर आईडी दिखाना होगा। अगले दिन, 26 अगस्त को लखनऊ में योजना शुरू हुई और पहली लाभार्थियों को स्मार्ट ट्रैवल कार्ड दिए गए। रिपोर्टों में इसके नाम थोड़े अलग बताए गए, जैसे लोकमाता अहिल्याबाई मातृशक्ति योजना और मातृशक्ति यात्रा योजना।",
+    "अधिकारियों का अनुमान है कि रोज़ क़रीब 88,438 महिलाएं इसका इस्तेमाल करेंगी और रोडवेज़ पर हर महीने क़रीब 22.5 करोड़ रुपये का बोझ आएगा, जिसकी भरपाई राज्य सरकार करेगी। परिवहन मंत्री दयाशंकर सिंह ने कहा कि समय के साथ राज्य की एक करोड़ से ज़्यादा महिलाओं को इसका फ़ायदा मिल सकता है।",
+    "यह घोषणा रक्षाबंधन वाले हफ़्ते में हुई। अलग से, सरकार ने त्योहार के लिए 27 से 29 अगस्त तक सभी महिलाओं को एक साथी के साथ रोडवेज़ और सिटी बसों में मुफ़्त सफ़र की छूट दी, जैसा पिछले सालों में भी होता रहा है।",
+    "पिछले कुछ सालों में कई राज्यों ने महिलाओं को मुफ़्त बस सफ़र दिया है। दिल्ली से शुरुआत हुई, फिर कर्नाटक, तेलंगाना, तमिलनाडु और पंजाब जैसे राज्य आए। ज़्यादातर योजनाएं सभी महिलाओं के लिए हैं। यूपी ने सिर्फ़ बुज़ुर्ग महिलाओं को चुना, जिससे ख़र्च काफ़ी कम रहता है।",
+    "यह योजना 2027 विधानसभा चुनाव से पहले घोषित भलाई की योजनाओं में एक और कड़ी है, जहां महिला वोटरों की बड़ी भूमिका मानी जा रही है। विपक्षी समाजवादी पार्टी ने भी महिलाओं के लिए अपनी योजनाओं का वादा किया है, और दोनों पार्टियां इन्हीं वोटरों को लुभा रही हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "File photo: a UPSRTC bus.",
+   "25 Cents FC",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "UPSRTC_Bus_between_AZM_-_LKO.jpg",
+   ""
+  ],
+  "ev": "2026-08-25",
+  "arc": "2026-12-10"
+ },
+ {
   "id": "centre-notifies-master-plan-for-delhi-2047-planning-for-3-2",
   "cat": "Delhi",
   "t": "20 August 2026",
