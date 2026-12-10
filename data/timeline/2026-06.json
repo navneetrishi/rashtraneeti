@@ -1,5 +1,63 @@
 [
  {
+  "id": "chhattisgarh-cabinet-approves-vb-g-ram-g-rural-jobs-scheme",
+  "cat": "Chhattisgarh",
+  "t": "23 June 2026",
+  "ts": "2026-06-23T12:00:00+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   110
+  ],
+  "h": "Chhattisgarh Cabinet approves VB-G RAM G rural jobs scheme with Rs 4,000 crore, and the state's first biogas policy",
+  "d": "The scheme guarantees 125 days of wage work to rural households, with costs shared 60:40 by the Centre and the state. The Cabinet also cleared rural livelihood hubs.",
+  "b": [
+   "The Chhattisgarh Cabinet, chaired by Chief Minister Vishnu Deo Sai, on June 23, 2026, approved the state's draft scheme under the VB-G RAM G rural employment programme, setting aside Rs 4,000 crore for it in 2026-27. The scheme, the Viksit Bharat Guarantee for Rozgar and Aajeevika Mission (Gramin), replaces the earlier national rural jobs framework.",
+   "According to reports, the scheme provides a statutory guarantee of 125 days of unskilled wage work a year to eligible rural adults, with a focus on water conservation and rural infrastructure. Its cost will be shared between the Centre and the state in a 60:40 ratio, a change from the old rural jobs scheme, under which the Centre met the entire wage bill. That shift means states must now find a larger share of the money, and the Rs 4,000-crore provision reflects Chhattisgarh's part of the cost.",
+   "Rural employment matters greatly in Chhattisgarh, where a large share of the population lives in villages and depends on farming, forest produce and daily wage work, especially in the months between harvests.",
+   "The Cabinet also approved the Atal Aajeevika Samriddhi Haat scheme, which will set up integrated rural hubs for production, processing and services, intended to help self-help groups and village enterprises reach markets.",
+   "A third decision approved the Chhattisgarh Compressed Biogas Policy, 2026, the state's first dedicated framework for producing biogas from crop residue, cattle dung and municipal solid waste. The Chhattisgarh Biofuel Development Authority will be the nodal agency, and the policy aims for production of about 5 lakh tonnes of compressed biogas a year by 2047. The government said the policy would give farmers an income from waste, reduce the burning of crop residue and cut dependence on imported fuel.",
+   "Opposition parties nationally have criticised the replacement of the old rural jobs law, arguing that the new cost-sharing formula could lead poorer states to cut work. The Chhattisgarh government says it is committed to funding its share."
+  ],
+  "s": [
+   {
+    "n": "The Statesman: Chhattisgarh Cabinet clears VB-G RAM G, livelihood hubs and biogas policy",
+    "u": "https://www.thestatesman.com/india/chhattisgarh-cabinet-clears-vb-g-ram-g-livelihood-hubs-and-biogas-policy-1503609345.html"
+   },
+   {
+    "n": "Indian Masterminds: Chhattisgarh Cabinet approves Rs 4,000 crore rural jobs, biogas policy, haat scheme",
+    "u": "https://indianmasterminds.com/news/chhattisgarh-cabinet-approves-rs4000-crore-rural-jobs-biogas-policy-haat-scheme-212405/"
+   },
+   {
+    "n": "Down To Earth: Chhattisgarh CBG policy signals India's growing rural bioeconomy",
+    "u": "https://www.downtoearth.org.in/energy/from-waste-to-wealth-chhattisgarh-cbg-policy-icar-innovation-signal-indias-growing-rural-bioeconomy"
+   }
+  ],
+  "hi": {
+   "h": "छत्तीसगढ़ कैबिनेट: ग्रामीण रोज़गार योजना VB-G RAM G को 4,000 करोड़, पहली बायोगैस नीति मंज़ूर",
+   "d": "योजना में गांव के परिवारों को साल में 125 दिन मज़दूरी के काम की गारंटी है। ख़र्च केंद्र और राज्य 60:40 में बांटेंगे। ग्रामीण आजीविका हब को भी मंज़ूरी मिली।",
+   "b": [
+    "मुख्यमंत्री विष्णुदेव साय की अध्यक्षता में छत्तीसगढ़ कैबिनेट ने 23 जून 2026 को VB-G RAM G ग्रामीण रोज़गार कार्यक्रम के तहत राज्य की योजना का ड्राफ़्ट मंज़ूर किया। 2026-27 में इसके लिए 4,000 करोड़ रुपये रखे गए हैं। यह योजना, विकसित भारत रोज़गार और आजीविका गारंटी मिशन (ग्रामीण), पुराने राष्ट्रीय ग्रामीण रोज़गार ढांचे की जगह ले रही है।",
+    "रिपोर्टों के मुताबिक़ योजना में गांव के योग्य वयस्कों को साल में 125 दिन बिना हुनर वाले मज़दूरी के काम की क़ानूनी गारंटी है। ज़ोर जल संरक्षण और ग्रामीण इंफ्रास्ट्रक्चर पर है। ख़र्च केंद्र और राज्य 60:40 के अनुपात में उठाएंगे। पुरानी योजना में मज़दूरी का पूरा ख़र्च केंद्र देता था। इस बदलाव का मतलब है कि राज्यों को अब ज़्यादा पैसा जुटाना होगा, और 4,000 करोड़ रुपये छत्तीसगढ़ का हिस्सा है।",
+    "छत्तीसगढ़ में ग्रामीण रोज़गार बहुत अहम है। यहां बड़ी आबादी गांवों में रहती है और खेती, वनोपज और दिहाड़ी मज़दूरी पर निर्भर है, ख़ासकर फ़सलों के बीच के महीनों में।",
+    "कैबिनेट ने अटल आजीविका समृद्धि हाट योजना को भी मंज़ूरी दी। इसमें उत्पादन, प्रोसेसिंग और सेवाओं के लिए गांवों में एकीकृत हब बनेंगे, ताकि स्व-सहायता समूह और गांव के छोटे उद्यम बाज़ार तक पहुंच सकें।",
+    "तीसरे फ़ैसले में छत्तीसगढ़ कंप्रेस्ड बायोगैस नीति, 2026 को मंज़ूरी मिली। फ़सल अवशेष, गोबर और शहरों के कचरे से बायोगैस बनाने के लिए यह राज्य की पहली अलग नीति है। छत्तीसगढ़ बायोफ़्यूल विकास प्राधिकरण इसकी नोडल एजेंसी होगा, और लक्ष्य 2047 तक हर साल क़रीब 5 लाख टन कंप्रेस्ड बायोगैस बनाने का है। सरकार के मुताबिक़ इससे किसानों को कचरे से कमाई होगी, पराली जलाना घटेगा और आयातित ईंधन पर निर्भरता कम होगी।",
+    "देशभर में विपक्षी दलों ने पुराने ग्रामीण रोज़गार क़ानून को बदलने पर सवाल उठाए हैं। उनका कहना है कि नए ख़र्च-बंटवारे से ग़रीब राज्य काम घटा सकते हैं। छत्तीसगढ़ सरकार का कहना है कि वह अपना हिस्सा देने के लिए प्रतिबद्ध है।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "File photo: Chhattisgarh Chief Minister Vishnu Deo Sai.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Vishnu_Deo_Sai,_Chief_Minister_of_Chhattisgarh.jpg",
+   "center 25%"
+  ],
+  "ev": "2026-06-23",
+  "arc": "2026-12-10"
+ },
+ {
   "id": "trinamool-rebels-remove-mamata-and-abhishek-banerjee-as-post",
   "cat": "West Bengal",
   "t": "22 June 2026",
@@ -262,6 +320,64 @@
    ""
   ],
   "ev": "2026-06-08",
+  "arc": "2026-12-10"
+ },
+ {
+  "id": "bjp-wins-three-of-five-nagar-panchayat-chief-posts-in",
+  "cat": "Elections",
+  "t": "5 June 2026",
+  "ts": "2026-06-05T12:00:00+05:30",
+  "imp": 2,
+  "art": [
+   "ballot",
+   35
+  ],
+  "h": "BJP wins three of five nagar panchayat chief posts in Chhattisgarh local by-polls, Congress takes two",
+  "d": "The ruling party also won 39 of 71 councillor seats. The Congress won Palari and Ghumka, the latter by 85 votes.",
+  "b": [
+   "Results of local body elections in Chhattisgarh, declared on June 5, 2026, gave the ruling BJP three of the five nagar panchayat president posts that were contested, while the opposition Congress won the other two. Polling was held on June 1.",
+   "The BJP won the president's posts in Bamhanideeh, Shivnandanpur and Sahaspur Lohara. In Sahaspur Lohara, in Kabirdham district, where only the president's post went to the polls, the BJP's Sarita Santosh Mishra defeated her nearest rival by 754 votes. The Congress won the president's posts in Palari and Ghumka. Ghumka was the closest contest: the Congress's Phoolmati Verma won by just 85 votes, even though BJP-backed candidates won 11 of the town's 15 wards.",
+   "In the contests for councillors across the bodies that went to the polls, the BJP won 39 of the 71 seats, the Congress 30 and independents two. At the village level, 640 candidates were elected unopposed to 1,136 posts of panch. After the results, the State Election Commission withdrew the model code of conduct with immediate effect.",
+   "The elections were held for bodies where posts had fallen vacant or where polls were due, and they did not change the overall picture of local government in Chhattisgarh. In the main round of urban local body elections in February 2025, the BJP won all ten municipal corporations, including Raipur, and most municipal councils and nagar panchayats.",
+   "Even so, both parties read the June results for signs of their standing at the grassroots. The BJP pointed to its majority of councillor seats as evidence that voters continued to back the Sai government two and a half years after it took office. The Congress, led in the state by Deepak Baij, highlighted its wins in Palari and Ghumka as a sign that it could still compete with the ruling party in local contests.",
+   "The next major electoral test in the state is the 2028 Assembly election."
+  ],
+  "s": [
+   {
+    "n": "The Hitavada: Local bodies polls results announced, BJP wins Bamhanideeh, Shivnandanpur, Sahaspur Lohara",
+    "u": "https://www.thehitavada.com//Encyc/2026/6/5/local-bodies-polls-results-announced-bjp-wins-bamhanideeh-shivnandanpur-sahaspur-lohara-civic-bodies.html"
+   },
+   {
+    "n": "Dainik Jagran English: Chhattisgarh civic poll results 2026, BJP wins 3 of 5 nagar panchayats",
+    "u": "https://english.dainikjagranmpcg.com/states/chhattisgarh/chhattisgarh-civic-poll-results-2026-bjp-wins-3-of-5/article-19681"
+   },
+   {
+    "n": "Free Press Journal: BJP wins all 10 municipal corporations (February 2025)",
+    "u": "https://www.freepressjournal.in/india/chhattisgarh-bjp-gets-landslide-victory-wins-all-10-municipal-corporations"
+   }
+  ],
+  "hi": {
+   "h": "छत्तीसगढ़ निकाय उपचुनाव: पांच में से तीन नगर पंचायत अध्यक्ष भाजपा के, कांग्रेस को दो",
+   "d": "सत्ताधारी पार्टी ने 71 में से 39 पार्षद सीटें भी जीतीं। कांग्रेस ने पलारी और घुमका जीते, घुमका सिर्फ़ 85 वोट से।",
+   "b": [
+    "छत्तीसगढ़ में स्थानीय निकाय चुनावों के नतीजे 5 जून 2026 को आए। जिन पांच नगर पंचायतों में अध्यक्ष पद के चुनाव हुए, उनमें से तीन सत्ताधारी भाजपा ने जीते और दो विपक्षी कांग्रेस ने। वोटिंग 1 जून को हुई थी।",
+    "भाजपा ने बम्हनीडीह, शिवनंदनपुर और सहसपुर लोहारा में अध्यक्ष पद जीते। कबीरधाम ज़िले के सहसपुर लोहारा में सिर्फ़ अध्यक्ष पद का चुनाव था, जहां भाजपा की सरिता संतोष मिश्रा ने निकटतम प्रत्याशी को 754 वोट से हराया। कांग्रेस ने पलारी और घुमका में अध्यक्ष पद जीते। घुमका में मुक़ाबला सबसे क़रीबी रहा। वहां कांग्रेस की फूलमती वर्मा सिर्फ़ 85 वोट से जीतीं, जबकि शहर के 15 में से 11 वार्ड भाजपा समर्थित उम्मीदवारों ने जीते।",
+    "जिन निकायों में चुनाव हुए, वहां पार्षदों की 71 सीटों में से भाजपा ने 39, कांग्रेस ने 30 और निर्दलीयों ने दो जीतीं। गांव के स्तर पर पंच के 1,136 पदों में से 640 पर उम्मीदवार निर्विरोध चुने गए। नतीजों के बाद राज्य चुनाव आयोग ने आचार संहिता तुरंत हटा ली।",
+    "ये चुनाव उन निकायों में हुए जहां पद ख़ाली थे या चुनाव होने थे, इसलिए राज्य में स्थानीय सरकार की कुल तस्वीर नहीं बदली। फ़रवरी 2025 के शहरी निकाय चुनाव के मुख्य दौर में भाजपा ने रायपुर समेत सभी 10 नगर निगम और ज़्यादातर नगरपालिकाएं व नगर पंचायतें जीती थीं।",
+    "फिर भी दोनों पार्टियों ने जून के नतीजों में ज़मीनी स्तर पर अपनी पकड़ के संकेत देखे। भाजपा ने पार्षदों की ज़्यादातर सीटें जीतने को इस बात का सबूत बताया कि सरकार बनने के ढाई साल बाद भी लोग साय सरकार के साथ हैं। दीपक बैज की अगुवाई वाली प्रदेश कांग्रेस ने पलारी और घुमका की जीत को इस बात का संकेत बताया कि वह स्थानीय चुनावों में अब भी सत्ताधारी पार्टी को टक्कर दे सकती है।",
+    "राज्य में अगली बड़ी चुनावी परीक्षा 2028 का विधानसभा चुनाव है।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "Raipur, Chhattisgarh. File photo.",
+   "SpeakingArch",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Ganesha,_11-12th_century_CE,_Chindak,_Bastar,_Chhattisgarh,_housed_in_the_Mahanta_Ghasidas_Memorial_Museum,_Raipur,_Chhattisgarh.jpg",
+   ""
+  ],
+  "ev": "2026-06-05",
   "arc": "2026-12-10"
  },
  {
