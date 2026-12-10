@@ -1,12 +1,18 @@
-name: Hourly news update
+name: Publish news
+
+# Two ways new stories arrive:
+#  - Manual refresh: Claude writes drafts in a chat and pushes them to inbox/. This workflow checks
+#    each photo's licence, downloads it, merges the stories and publishes the site. No API key needed.
+#  - Automatic hourly run: only when the ANTHROPIC_API_KEY secret is set. Without it the hourly
+#    run does nothing and does not fail.
 
 on:
   schedule:
     - cron: "5 * * * *"   # every hour at :05 UTC (GitHub may start it a few minutes late)
-  workflow_dispatch: {}   # "Run workflow" button for an update on demand
+  workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["site/**", "pipeline/**", ".github/workflows/**"]
+    paths: ["inbox/**", "site/**", "pipeline/**", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -14,52 +20,79 @@ permissions:
   id-token: write
 
 concurrency:
-  group: hourly-update
+  group: publish-news
   cancel-in-progress: false
 
 jobs:
-  update:
+  publish:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
-      - uses: actions/checkout@v4
+      - name: Decide what to do
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "No API key: automatic hourly updates are off. Use a manual refresh from Claude."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
 
-      - uses: actions/setup-python@v5
+      - if: steps.mode.outputs.go == 'true'
+        uses: actions/checkout@v4
+
+      - if: steps.mode.outputs.go == 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install -r requirements.txt
+      - if: steps.mode.outputs.go == 'true'
+        run: pip install -r requirements.txt
 
-      - name: Fetch, write and translate new stories
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Publish drafts from a manual refresh
+        if: steps.mode.outputs.go == 'true'
+        run: python pipeline/publish_inbox.py
+
+      - name: Automatic update (needs ANTHROPIC_API_KEY)
+        if: steps.mode.outputs.go == 'true' && env.ANTHROPIC_API_KEY != ''
         run: python pipeline/update.py
 
       - name: Save the new edition
+        if: steps.mode.outputs.go == 'true'
         run: |
           git config user.name "Rashtraneeti bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data site
+          git add -A data site inbox
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
-          git commit -m "Hourly update $(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')"
+          git commit -m "Update $(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')"
           git pull --rebase origin main && git push origin HEAD:main
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - if: steps.mode.outputs.go == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.mode.outputs.go == 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deploy
+        if: steps.mode.outputs.go == 'true'
         uses: actions/deploy-pages@v4
 
       - name: Flag failed stories (GitHub emails you when a run fails)
+        if: steps.mode.outputs.go == 'true'
         run: |
           python - <<'PY'
           import json, sys
-          run = json.load(open("data/state.json"))["runs"][-1]
+          import datetime as dt
+          runs = json.load(open("data/state.json")).get("runs", [])
+          run = runs[-1] if runs else {"errors": [], "written": [], "at": "2000-01-01T00:00:00+00:00"}
+          if dt.datetime.fromisoformat(run["at"]) < dt.datetime.now(dt.timezone.utc) - dt.timedelta(minutes=45):
+              sys.exit(0)  # nothing ran in this job
           for e in run["errors"]:
               print("::error::" + e)
           sys.exit(1 if run["errors"] and not run["written"] else 0)

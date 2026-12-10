@@ -1,0 +1,82 @@
+"""Publish story drafts written by Claude in a chat (no API key needed).
+
+Drafts are JSON files in inbox/: either one story object or a list of them, in this shape:
+  {"region": "national" or a state key from pipeline/states.py,
+   "category": one of update.CATEGORIES, "importance": 1-5,
+   "headline": "...", "dek": "...", "body": ["paragraph", ...],
+   "sources": [{"name": "Outlet: page title", "url": "https://..."}],
+   "photo": {"file": "Exact Wikimedia Commons file name.jpg", "caption": "...", "crop": ""},
+   "illustration": {"kind": "parliament|dome|rally|ballot|alliance|protest|chart", "hue": 0-359},
+   "translation": {"headline": "...", "dek": "...", "body": [...]}   # state stories only
+  }
+inbox/briefs.json, if present, replaces the "In brief" list: [["National" or state name, "one sentence"], ...]
+
+The photo's licence and author are checked against Commons here (on the GitHub runner), and the photo
+is downloaded; a photo that is not freely licensed is dropped and the illustration is used instead.
+Run from the repository root: python pipeline/publish_inbox.py
+"""
+import glob
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+import update as U  # noqa: E402
+
+INBOX = os.path.join(U.ROOT, "inbox")
+
+
+def main():
+    files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith("briefs.json"))
+    bfile = os.path.join(INBOX, "briefs.json")
+    if not files and not os.path.exists(bfile):
+        U.log("Inbox is empty")
+        return
+    stories, briefs = U.load("stories.json", []), U.load("briefs.json", [])
+    state = U.load("state.json", {})
+    taken = {s["id"] for s in stories}
+    added, errors = [], []
+    for f in files:
+        drafts = json.load(open(f, encoding="utf-8"))
+        for d in drafts if isinstance(drafts, list) else [drafts]:
+            try:
+                if d["region"] not in U.REGIONS:
+                    raise ValueError(f"unknown region {d['region']}")
+                d.setdefault("photo", {"file": "", "caption": "", "crop": ""})
+                d.setdefault("illustration", {"kind": "parliament", "hue": 28})
+                cache = {}
+                if d["photo"].get("file"):
+                    meta = U.commons_file(d["photo"]["file"])
+                    if meta:
+                        cache[d["photo"]["file"]] = meta
+                    else:
+                        U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
+                pick = {"region": d["region"], "category": d.get("category", "Government"),
+                        "importance": int(d.get("importance", 3))}
+                story = U.to_story(d, pick, cache, taken)
+                taken.add(story["id"])
+                stories.insert(0, story)
+                added.append(story["id"])
+                U.log(f"  + {story['id']} ({'photo' if 'ph' in story else 'illustration'}, "
+                      f"{'translated' if 'tr' in story else 'English'})")
+            except Exception as e:
+                errors.append(f"{os.path.basename(f)}: {d.get('headline', '?')[:60]}: {e}")
+                U.log("  ! skipped:", errors[-1])
+        os.remove(f)
+    if os.path.exists(bfile):
+        briefs = json.load(open(bfile, encoding="utf-8"))[:U.config.MAX_BRIEFS]
+        os.remove(bfile)
+    run = {"at": U.NOW.isoformat(timespec="seconds"), "mode": "manual", "written": added, "errors": errors, "cost": 0.0}
+    state["runs"] = (state.get("runs", []) + [run])[-200:]
+    stories.sort(key=lambda s: s["ts"], reverse=True)
+    stories = U.prune(stories)
+    U.set_lead(stories)
+    U.save("stories.json", stories)
+    U.save("briefs.json", briefs)
+    U.save("state.json", state)
+    U.build_site(stories, briefs)
+    U.log(f"Published {len(added)} stories, {len(errors)} skipped")
+
+
+if __name__ == "__main__":
+    main()

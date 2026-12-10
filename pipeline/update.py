@@ -260,6 +260,32 @@ def commons_tool(cache):
     return run
 
 
+LICENCE_OK = r"(?i)^(cc0|cc[ -]by|public domain|pd|godl|attribution)"
+
+
+def commons_file(name):
+    """Licence, author and a 1280px URL for one Commons file, or None if it is missing or not free."""
+    params = {"action": "query", "format": "json", "titles": "File:" + name, "prop": "imageinfo",
+              "iiprop": "url|extmetadata|size", "iiurlwidth": "1280"}
+    try:
+        data = json.loads(http_get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)))
+    except Exception as e:
+        log("commons lookup failed", e)
+        return None
+    for p in data.get("query", {}).get("pages", {}).values():
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata", {})
+        v = lambda k: re.sub(r"<[^>]+>", "", html.unescape(md.get(k, {}).get("value", ""))).strip()
+        lic = v("LicenseShortName")
+        if not ii.get("thumburl") or md.get("NonFree", {}).get("value") == "true" or not re.match(LICENCE_OK, lic):
+            return None
+        return {"url": ii["thumburl"], "author": v("Artist")[:120] or "Unknown", "licence": lic,
+                "licence_url": md.get("LicenseUrl", {}).get("value", "") or
+                ("https://www.data.gov.in/Godl" if "GODL" in lic.upper() else
+                 "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(name.replace(" ", "_")))}
+    return None
+
+
 def article_schema(lang):
     para = {"type": "array", "items": {"type": "string"}}
     props = {
