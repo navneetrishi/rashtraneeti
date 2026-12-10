@@ -1740,6 +1740,17 @@
    ],
    "errors": [],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-10T19:04:11+00:00",
+   "mode": "manual",
+   "written": [],
+   "archive": [
+    "yogi-launches-221-projects-worth-rs-1-766-crore-in-lalitpur",
+    "grounded-by-weather-mohan-yadav-drives-three-hours-to"
+   ],
+   "errors": [],
+   "cost": 0.0
   }
  ]
 }
