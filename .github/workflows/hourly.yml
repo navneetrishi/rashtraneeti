@@ -12,7 +12,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["inbox/**", "site/**", "pipeline/**", ".github/workflows/**"]
+    paths: ["inbox/**", "site/**", "pipeline/**", ".github/workflows/**", "site.json"]
 
 permissions:
   contents: write

@@ -1,0 +1,276 @@
+"""Extra files for the static site, rebuilt on every publish.
+
+Reads site.json (repo root) and writes into site/:
+  config.js      window.SITE: contact details and ad settings for index.html
+  ads.txt        authorised ad sellers (AdSense line plus any extra lines)
+  robots.txt     lets crawlers in and points them to the sitemap
+  sitemap.xml    home page, policy pages and one page per story
+  news/<id>.html a plain, crawlable page per story (Hindi first) for search
+                 engines, ad reviewers and link previews; readers who switch
+                 language go on to the main site
+"""
+import datetime as dt
+import html
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, "site")
+
+DEFAULTS = {
+    "base_url": "https://navneetrishi.github.io/rashtraneeti/",
+    "publisher_name": "Rashtraneeti",
+    "contact_email": "",
+    "grievance_officer": {"name": "", "email": ""},
+    "postal_address": "",
+    "adsense": {"client": "", "slots": {}},
+    "direct_ads": [],
+    "ads_txt_extra": [],
+}
+POLICY_PAGES = ["about", "editorial-standards", "corrections", "privacy", "terms", "contact", "advertise", "photo-credits"]
+
+
+def settings():
+    cfg = dict(DEFAULTS)
+    path = os.path.join(ROOT, "site.json")
+    if os.path.exists(path):
+        cfg.update({k: v for k, v in json.load(open(path, encoding="utf-8")).items() if not k.startswith("_")})
+    if not cfg["base_url"].endswith("/"):
+        cfg["base_url"] += "/"
+    client = (cfg.get("adsense") or {}).get("client", "").strip()
+    if client and not client.startswith("ca-pub-"):
+        client = "ca-" + client if client.startswith("pub-") else "ca-pub-" + client
+    cfg["adsense"] = {"client": client, "slots": (cfg.get("adsense") or {}).get("slots", {})}
+    return cfg
+
+
+def esc(s):
+    return html.escape(str(s or ""), quote=True)
+
+
+def story_page(s, cfg, photo):
+    hi = s.get("hi") or {}
+    h, d, body, lang = (hi.get("h"), hi.get("d"), hi.get("b"), "hi") if hi.get("h") else (s["h"], s["d"], s["b"], "en")
+    base = cfg["base_url"]
+    url = f"{base}news/{s['id']}.html"
+    img = f"{base}img/{s['id']}.jpg" if photo else ""
+    pub = s["ts"]
+    ld = {
+        "@context": "https://schema.org", "@type": "NewsArticle", "headline": h[:110], "description": d,
+        "datePublished": pub, "dateModified": pub, "inLanguage": lang, "mainEntityOfPage": url,
+        "author": {"@type": "Organization", "name": cfg["publisher_name"]},
+        "publisher": {"@type": "Organization", "name": cfg["publisher_name"]},
+    }
+    if img:
+        ld["image"] = [img]
+    other = "English" if lang == "hi" else "हिन्दी"
+    cap = ""
+    if photo:
+        cap = (f'<p class="cap">{esc(photo[0])} Photo: {esc(photo[1])}, '
+               f'<a href="{esc(photo[3])}" rel="noopener">{esc(photo[2])}</a>.</p>')
+    srcs = "".join(f'<li><a href="{esc(x["u"])}" rel="noopener">{esc(x["n"])}</a></li>' for x in s.get("s", []))
+    paras = "".join(f"<p>{esc(p)}</p>" for p in body)
+    when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
+    head = (f'<meta property="og:type" content="article"><meta property="og:site_name" content="Rashtraneeti राष्ट्रनीति">'
+            f'<meta property="og:title" content="{esc(h)}"><meta property="og:description" content="{esc(d)}"><meta property="og:url" content="{esc(url)}">'
+            + (f'<meta property="og:image" content="{esc(img)}"><meta name="twitter:card" content="summary_large_image">' if img else '')
+            + f'<meta property="article:published_time" content="{esc(pub)}">'
+            f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+    pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
+    inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">राष्ट्रनीति डेस्क · {esc(when)}</p>{pic}{cap}{paras}'
+             f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">राष्ट्रनीति ने ये ख़बर इन सार्वजनिक रिपोर्टों के तथ्यों से लिखी है।</p><ul>{srcs}</ul></div>'
+             f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> <a href="../#national">सभी ख़बरें</a></p></article>')
+    return shell(h, d, url, lang, inner, head, depth=1)
+
+
+def build(stories, photos, now):
+    cfg = settings()
+    base = cfg["base_url"]
+    public = {k: cfg[k] for k in ("base_url", "publisher_name", "contact_email", "grievance_officer", "postal_address", "adsense", "direct_ads")}
+    open(os.path.join(SITE, "config.js"), "w", encoding="utf-8").write(
+        "/* Generated from site.json by pipeline/sitegen.py. Edit site.json, not this file. */\n"
+        f"window.SITE={json.dumps(public, ensure_ascii=False)};\n")
+
+    lines = ["# Authorised digital sellers for Rashtraneeti (IAB ads.txt). Generated from site.json."]
+    if cfg["adsense"]["client"]:
+        lines.append(f"google.com, {cfg['adsense']['client'].replace('ca-', '', 1)}, DIRECT, f08c47fec0942fa0")
+    lines += [str(x) for x in cfg.get("ads_txt_extra", [])]
+    open(os.path.join(SITE, "ads.txt"), "w").write("\n".join(lines) + "\n")
+
+    open(os.path.join(SITE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n")
+
+    os.makedirs(os.path.join(SITE, "news"), exist_ok=True)
+    urls = [(base, now.date().isoformat())] + [(f"{base}{k}.html", "") for k in POLICY_PAGES]
+    dates = {}
+    for s in stories:
+        open(os.path.join(SITE, "news", s["id"] + ".html"), "w", encoding="utf-8").write(story_page(s, cfg, photos.get(s["id"])))
+        dates[s["id"] + ".html"] = s["ts"][:10]
+    # every story page ever written stays listed, so links from search keep working after stories leave the front page
+    for f in sorted(os.listdir(os.path.join(SITE, "news"))):
+        if f.endswith(".html"):
+            urls.append((f"{base}news/{f}", dates.get(f, "")))
+    for k in POLICY_PAGES:
+        open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(policy_page(k, cfg, stories, photos))
+    body = "".join(f"<url><loc>{esc(u)}</loc>{f'<lastmod>{m}</lastmod>' if m else ''}</url>" for u, m in urls)
+    open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(
+        f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
+    return cfg
+
+
+# ---------------------------------------------------------------- policy pages
+# Each page is bilingual: Hindi first, then English. {email}, {go} etc. are filled from site.json.
+
+POLICY = {
+"about": ("हमारे बारे में", "About us", """
+<p>राष्ट्रनीति भारत की राजनीति का समाचार पोर्टल है: संसद से लेकर हर राज्य और केंद्रशासित प्रदेश तक। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p>
+<p>हमारी ख़बरें सार्वजनिक स्रोतों के तथ्यों से नए सिरे से लिखी जाती हैं और हर ख़बर के नीचे उसके स्रोतों के लिंक दिए जाते हैं। हम कैसे काम करते हैं, यह <a href="editorial-standards.html">संपादकीय मानक</a> में लिखा है।</p>
+<p>प्रकाशक: {publisher}। {contact_line}</p>
+""", """
+<p>Rashtraneeti is a news portal on Indian politics, from Parliament to every state and union territory. The site's main language is Hindi. Every story can also be read in English, and state stories in that state's own language.</p>
+<p>Our stories are written fresh from facts in public sources, and every story links the sources it relied on. How we work is set out in our <a href="editorial-standards.html">editorial standards</a>.</p>
+<p>Publisher: {publisher}. {contact_line_en}</p>
+"""),
+"editorial-standards": ("संपादकीय मानक", "Editorial standards", """
+<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों के तथ्यों से नए सिरे से लिखी जाती है: सरकारी विज्ञप्तियां (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), विधायी और अदालती रिकॉर्ड, और खुले तौर पर उपलब्ध रिपोर्टिंग। हम पीटीआई या एएनआई जैसी सशुल्क एजेंसियों का पाठ कभी कॉपी नहीं करते। हर लेख के नीचे उसके स्रोतों की सूची और लिंक होते हैं।</p>
+<p><b>तकनीक का उपयोग।</b> ख़बरें लिखने, उनका सार बनाने और अनुवाद करने में एआई की सहायता ली जाती है। प्रकाशन से पहले तथ्यों को स्रोतों से मिलाया जाता है, और नाम व आंकड़े सभी भाषाओं में एक जैसे रखे जाते हैं।</p>
+<p><b>निष्पक्षता।</b> हम किसी दल या सरकार के पक्ष में नहीं लिखते। आरोपों के साथ, जहां उपलब्ध हो, दूसरे पक्ष का जवाब भी देते हैं। हम भारतीय प्रेस परिषद के पत्रकारिता आचरण के मानदंडों का पालन करते हैं।</p>
+<p><b>विज्ञापन और ख़बरें अलग।</b> विज्ञापन हमेशा "विज्ञापन" लिखकर दिखाए जाते हैं। विज्ञापनदाता, सरकारी विज्ञापन देने वाले विभाग भी, हमारी ख़बरों के चयन या लेखन को प्रभावित नहीं करते।</p>
+<p><b>तस्वीरें।</b> तस्वीरें खुले लाइसेंस वाली होती हैं और हर तस्वीर के साथ श्रेय दिया जाता है। पुरानी तस्वीरों को "फ़ाइल फ़ोटो" लिखा जाता है।</p>
+<p><b>सुधार।</b> ग़लती बताने और शिकायत करने का तरीका <a href="corrections.html">सुधार और शिकायत</a> पेज पर है।</p>
+""", """
+<p><b>Sources.</b> Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislative and court records, and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI. Each article lists and links its sources.</p>
+<p><b>Use of technology.</b> We use AI to help write, summarise and translate stories. Facts are checked against the sources before publication, and names and figures are kept the same in every language.</p>
+<p><b>Fairness.</b> We do not write for any party or government. Where a story carries an allegation, we include the other side's response where one is available. We follow the Press Council of India's Norms of Journalistic Conduct.</p>
+<p><b>Ads are kept apart from news.</b> Advertisements are always labelled "Advertisement". Advertisers, including government departments that place ads, have no say in what we cover or how.</p>
+<p><b>Photographs.</b> Photographs are openly licensed and credited. Older pictures are marked as file photos.</p>
+<p><b>Corrections.</b> How to report a mistake or make a complaint is set out on our <a href="corrections.html">corrections and grievances</a> page.</p>
+"""),
+"corrections": ("सुधार और शिकायत", "Corrections and grievances", """
+<p>अगर आपको किसी ख़बर में कोई ग़लती दिखे, तो ख़बर का लिंक और ग़लती का विवरण {email_or_soon} पर भेजें। पुष्टि होने पर हम ख़बर सुधारते हैं और उसके नीचे सुधार का नोट जोड़ते हैं।</p>
+<p><b>शिकायत निवारण अधिकारी।</b> सूचना प्रौद्योगिकी (मध्यवर्ती दिशानिर्देश और डिजिटल मीडिया आचार संहिता) नियम, 2021 के तहत: {go}। हम शिकायत मिलने के 24 घंटे के भीतर उसकी पावती देते हैं और 15 दिनों के भीतर उस पर निर्णय लेते हैं।</p>
+""", """
+<p>If you see a mistake in a story, send the story's link and a description of the error to {email_or_soon_en}. Once confirmed, we correct the story and add a correction note beneath it.</p>
+<p><b>Grievance officer.</b> Under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021: {go_en}. We acknowledge a grievance within 24 hours and decide on it within 15 days.</p>
+"""),
+"privacy": ("गोपनीयता नीति", "Privacy policy", """
+<p>राष्ट्रनीति पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम, फ़ोन नंबर या ईमेल नहीं मांगते।</p>
+<p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
+<p><b>होस्टिंग और फ़ॉन्ट।</b> साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए आपका आईपी पता लॉग कर सकता है। अक्षर Google Fonts से लोड होते हैं।</p>
+<p><b>विज्ञापन और कुकी।</b> हम Google AdSense समेत तीसरे पक्ष के विज्ञापन दिखा सकते हैं। Google जैसे तीसरे पक्ष के विक्रेता इस और दूसरी वेबसाइटों पर आपकी पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकी का उपयोग करते हैं। Google की विज्ञापन कुकी उसे और उसके भागीदारों को आपकी विज़िट के आधार पर विज्ञापन दिखाने देती हैं। आप <a href="https://adssettings.google.com" rel="noopener">Google विज्ञापन सेटिंग</a> में वैयक्तिकृत विज्ञापन बंद कर सकते हैं, या <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a> पर दूसरे विक्रेताओं की कुकी से बाहर निकल सकते हैं। Google डेटा का उपयोग कैसे करता है, यह <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">यहां</a> पढ़ें।</p>
+<p><b>सरकारी और सीधे विज्ञापन</b> हमारी अपनी साइट से तस्वीर के रूप में दिखते हैं और कोई कुकी नहीं रखते।</p>
+<p><b>आपके अधिकार।</b> डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत आप अपने बारे में रखे गए डेटा की जानकारी मांग सकते हैं, उसे सुधारने या मिटाने को कह सकते हैं। इसके लिए {email_or_soon} पर लिखें। शिकायत अधिकारी: {go}।</p>
+<p>इस नीति में बदलाव होने पर यह पेज अपडेट किया जाएगा।</p>
+""", """
+<p>You do not need an account to read Rashtraneeti, and we do not ask for your name, phone number or email.</p>
+<p><b>In your browser.</b> Your language choice and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
+<p><b>Hosting and fonts.</b> The site is hosted on GitHub Pages, which may log your IP address for security. Fonts load from Google Fonts.</p>
+<p><b>Advertising and cookies.</b> We may show third-party ads, including Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>, or opt out of other vendors' cookies at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data when you use partners' sites</a>.</p>
+<p><b>Government and direct ads</b> are shown as images from our own site and set no cookies.</p>
+<p><b>Your rights.</b> Under the Digital Personal Data Protection Act, 2023, you can ask what data we hold about you and ask us to correct or erase it. Write to {email_or_soon_en}. Grievance officer: {go_en}.</p>
+<p>If this policy changes, this page will be updated.</p>
+"""),
+"terms": ("उपयोग की शर्तें", "Terms of use", """
+<p>इस साइट के लेख राष्ट्रनीति के हैं। आप किसी ख़बर का लिंक और छोटा अंश श्रेय के साथ साझा कर सकते हैं, लेकिन पूरा लेख बिना अनुमति दोबारा प्रकाशित नहीं कर सकते।</p>
+<p>तस्वीरें अपने-अपने स्वामियों की हैं और उनके साथ लिखे लाइसेंस के तहत इस्तेमाल की गई हैं। उन्हें दोबारा इस्तेमाल करने के लिए वही लाइसेंस देखें।</p>
+<p>हम सटीक रहने की पूरी कोशिश करते हैं, लेकिन साइट की जानकारी "जैसी है" के आधार पर दी जाती है। बाहरी साइटों के लिंक सुविधा के लिए हैं; उनकी सामग्री के लिए हम ज़िम्मेदार नहीं हैं। विज्ञापनों में किए गए दावे विज्ञापनदाताओं के हैं।</p>
+<p>ये शर्तें भारत के क़ानून के अधीन हैं।</p>
+""", """
+<p>Articles on this site belong to Rashtraneeti. You may share a link and a short excerpt with credit, but may not republish a full article without permission.</p>
+<p>Photographs belong to their owners and are used under the licence shown with each. To reuse one, follow that licence.</p>
+<p>We work hard to be accurate, but the site's information is provided "as is". Links to other sites are for convenience; we are not responsible for their content. Claims made in advertisements are the advertisers' own.</p>
+<p>These terms are governed by the laws of India.</p>
+"""),
+"contact": ("संपर्क", "Contact", """
+<p>ख़बरों, सुधार, विज्ञापन या किसी और बात के लिए: {email_or_soon}।</p>
+<p>शिकायत निवारण अधिकारी: {go}।</p>
+{address_hi}
+""", """
+<p>For news tips, corrections, advertising or anything else: {email_or_soon_en}.</p>
+<p>Grievance officer: {go_en}.</p>
+{address_en}
+"""),
+"advertise": ("विज्ञापन दें", "Advertise with us", """
+<p>राष्ट्रनीति पर विज्ञापन होम पेज, राज्य पेजों और ख़बरों के भीतर दिखते हैं, हिन्दी, अंग्रेज़ी और राज्य-भाषा के पाठकों के लिए। हर विज्ञापन पर "विज्ञापन" लिखा होता है।</p>
+<p><b>सरकारी विज्ञापन।</b> हम केंद्रीय संचार ब्यूरो (CBC) और राज्य सूचना एवं जनसंपर्क विभागों के अभियान रिलीज़ ऑर्डर के आधार पर प्रकाशित करते हैं, और प्रकाशन का प्रमाण (स्क्रीनशॉट और इंप्रेशन) देते हैं।</p>
+<p><b>राजनीतिक विज्ञापन</b> तभी स्वीकार होते हैं जब उन पर विज्ञापनदाता का नाम हो और, जहां चुनाव आयोग के नियमों में ज़रूरी हो, मीडिया प्रमाणन एवं निगरानी समिति (MCMC) का पूर्व-प्रमाणन हो।</p>
+<p>हम भ्रामक, अवैध या नफ़रत फैलाने वाले विज्ञापन स्वीकार नहीं करते। विज्ञापन हमारी ख़बरों को प्रभावित नहीं करते।</p>
+<p>संपर्क: {email_or_soon}।</p>
+""", """
+<p>Ads on Rashtraneeti appear on the home page, state pages and within stories, for readers in Hindi, English and state languages. Every ad is labelled "Advertisement".</p>
+<p><b>Government advertising.</b> We publish campaigns from the Central Bureau of Communication (CBC) and state information and public relations departments against a release order, and provide proof of publication (screenshots and impressions).</p>
+<p><b>Political advertising</b> is accepted only when it names the advertiser and, where Election Commission rules require it, carries pre-certification from the Media Certification and Monitoring Committee (MCMC).</p>
+<p>We do not accept misleading, unlawful or hateful ads. Ads have no influence on our coverage.</p>
+<p>Contact: {email_or_soon_en}.</p>
+"""),
+}
+
+
+def _fill(cfg):
+    email = (cfg.get("contact_email") or "").strip()
+    go = cfg.get("grievance_officer") or {}
+    addr = (cfg.get("postal_address") or "").strip()
+    mail = f'<a href="mailto:{esc(email)}">{esc(email)}</a>' if email else ""
+    go_mail = (go.get("email") or email or "").strip()
+    go_line = ", ".join(x for x in [esc(go.get("name", "")), f'<a href="mailto:{esc(go_mail)}">{esc(go_mail)}</a>' if go_mail else ""] if x)
+    return {
+        "publisher": esc(cfg["publisher_name"]),
+        "email_or_soon": mail or "हमारे संपर्क ईमेल (जल्द यहां दिया जाएगा)",
+        "email_or_soon_en": mail or "our contact email (to be listed here shortly)",
+        "contact_line": f"संपर्क: {mail}" if mail else "",
+        "contact_line_en": f"Contact: {mail}" if mail else "",
+        "go": go_line or "विवरण जल्द यहां दिया जाएगा",
+        "go_en": go_line or "details to be listed here shortly",
+        "address_hi": f"<p>पता: {esc(addr)}</p>" if addr else "",
+        "address_en": f"<p>Address: {esc(addr)}</p>" if addr else "",
+    }
+
+
+def shell(title, desc, url, lang, inner, head="", depth=0):
+    up = "../" * depth
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} | राष्ट्रनीति</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{esc(url)}">
+{head}
+<style>
+:root{{color-scheme:light dark;--bg:light-dark(#fff,#121413);--ink:light-dark(#151515,#efede8);--mute:light-dark(#5b5b57,#a9a8a2);--rule:light-dark(#e3e1dc,#2c2f2d);--card:light-dark(#f6f5f2,#1a1d1b);--saf:light-dark(#d4500f,#ff8a4c)}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans Devanagari","Noto Sans",system-ui,sans-serif}}
+a{{color:inherit}}.w{{max-width:760px;margin:0 auto;padding:0 18px}}
+header{{border-bottom:2px solid var(--ink);padding:14px 0}}header a{{text-decoration:none;font:800 26px "Noto Serif",Georgia,serif}}header a span{{color:var(--saf)}}
+h1{{font-size:clamp(28px,4.4vw,42px);line-height:1.2;margin:22px 0 10px}}h2{{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}}
+.dek{{font-size:19px;color:var(--mute)}}.meta,.cap{{font-size:13px;color:var(--mute)}}img{{width:100%;height:auto;border-radius:6px;display:block}}
+.src{{background:var(--card);border-radius:8px;padding:14px 18px;font-size:14px;margin:24px 0}}
+.langs a{{display:inline-block;margin:0 8px 8px 0;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}}
+footer{{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-size:13px;color:var(--mute)}}footer a{{margin-right:14px;display:inline-block}}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="{up}./#national">Rashtra<span>neeti</span></a></div></header>
+<main class="w">
+{inner}
+</main>
+<footer><div class="w"><a href="{up}about.html">हमारे बारे में</a><a href="{up}editorial-standards.html">संपादकीय मानक</a><a href="{up}corrections.html">सुधार और शिकायत</a><a href="{up}privacy.html">गोपनीयता नीति</a><a href="{up}terms.html">उपयोग की शर्तें</a><a href="{up}advertise.html">विज्ञापन दें</a><a href="{up}contact.html">संपर्क</a><br>© {dt.date.today().year} राष्ट्रनीति</div></footer>
+</body>
+</html>
+"""
+
+
+def policy_page(key, cfg, stories, photos):
+    url = f"{cfg['base_url']}{key}.html"
+    if key == "photo-credits":
+        items = "".join(
+            f'<li>{esc(photos[s["id"]][0])} Photo: {esc(photos[s["id"]][1])}, <a href="{esc(photos[s["id"]][3])}" rel="noopener">{esc(photos[s["id"]][2])}</a>, '
+            f'<a href="https://commons.wikimedia.org/wiki/File:{esc(photos[s["id"]][4].replace(" ", "_"))}" rel="noopener">source</a>.</li>'
+            for s in stories if photos.get(s["id"]))
+        inner = ("<h1>फ़ोटो साभार</h1><p>तस्वीरें विकिमीडिया कॉमन्स और भारत सरकार की फ़ोटो विज्ञप्तियों से, खुले लाइसेंसों के तहत ली गई हैं: "
+                 "क्रिएटिव कॉमन्स और गवर्नमेंट ओपन डेटा लाइसेंस – इंडिया।</p><h2 lang=\"en\">Photo credits</h2>"
+                 f'<p lang="en">Photographs come from Wikimedia Commons and Government of India photo releases under open licences.</p><ul lang="en">{items}</ul>')
+        return shell("फ़ोटो साभार", "Photo credits", url, "hi", inner)
+    th, te, bh, be = POLICY[key]
+    f = _fill(cfg)
+    inner = f'<h1>{th}</h1>{bh.format(**f)}<h2 lang="en">{te}</h2><div lang="en">{be.format(**f)}</div>'
+    return shell(th, te, url, "hi", inner)

@@ -29,3 +29,16 @@ Edit `pipeline/config.py`:
 3. Actions > Hourly news update > Run workflow, for a first run on demand.
 
 Local test without calling Claude: `pip install -r requirements.txt && python pipeline/update.py --dry-run`.
+
+## Ads and site settings
+
+All ad and contact settings live in `site.json`. Edit it and push; the workflow rebuilds the site in about 2 minutes. Nothing ad-related shows on the site until these are filled in.
+
+- `contact_email`, `grievance_officer` (name, email), `postal_address`: shown on the Contact, Corrections and Privacy pages. The IT Rules 2021 require digital news publishers to name a grievance officer.
+- `base_url`: change to `https://yourdomain.in/` once the custom domain is live.
+- `adsense.client`: the AdSense publisher ID (`ca-pub-…`). Setting it adds the AdSense verification meta tag, loads the AdSense script, writes `ads.txt` and shows a cookie notice.
+- `adsense.slots`: ad unit IDs for four positions: `top` (home, under the lead), `list` (home and state pages, after the story grid), `article` (inside stories, after the third paragraph), `end` (after each story). Leave them empty to use AdSense Auto ads only.
+- `direct_ads`: government (CBC, state DIPR) or sponsor campaigns, shown before AdSense in the same position. Each entry: `{"pos": "top", "img": "ads/campaign.jpg", "url": "https://…", "alt": "…", "from": "2026-12-15", "to": "2026-12-31", "lang": "hi"}` (`url`, dates and `lang` are optional). Put the creative under `site/ads/`.
+- `ads_txt_extra`: extra lines for `ads.txt` from other ad networks.
+
+Every publish also writes `sitemap.xml`, `robots.txt`, static policy pages (`about`, `editorial-standards`, `corrections`, `privacy`, `terms`, `contact`, `advertise`, `photo-credits`) and a crawlable page per story in `site/news/`, so search engines and ad reviewers can read the articles.

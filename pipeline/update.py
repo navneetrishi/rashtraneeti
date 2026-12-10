@@ -25,6 +25,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
 import config  # noqa: E402
+import sitegen  # noqa: E402
 from states import BY_KEY, STATES  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -463,15 +464,20 @@ def build_site(stories, briefs):
     open(os.path.join(SITE, "version.txt"), "w").write(stamp)
     idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour
     page = open(idx, encoding="utf-8").read()
-    open(idx, "w", encoding="utf-8").write(re.sub(r'news\.js\?v=[^"]*"', f'news.js?v={NOW:%Y%m%d%H%M}"', page))
-    # RSS feed of the latest stories
+    cfg = sitegen.build(stories, photos, NOW)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
+    page = re.sub(r'(news|config)\.js\?v=[^"]*"', lambda m: f'{m.group(1)}.js?v={NOW:%Y%m%d%H%M}"', page)
+    page = re.sub(r'<meta name="google-adsense-account" content="[^"]*">',
+                  f'<meta name="google-adsense-account" content="{html.escape(cfg["adsense"]["client"])}">', page)
+    open(idx, "w", encoding="utf-8").write(page)
+    base = cfg["base_url"]
+    # RSS feed of the latest stories (Hindi first, as on the site)
     items = "".join(
-        f"<item><title>{html.escape(s['h'])}</title><link>./#story-{s['id']}</link><guid isPermaLink=\"false\">{s['id']}</guid>"
+        f"<item><title>{html.escape((s.get('hi') or {}).get('h') or s['h'])}</title><link>{base}news/{s['id']}.html</link><guid isPermaLink=\"false\">{s['id']}</guid>"
         f"<pubDate>{dt.datetime.fromisoformat(s['ts']).strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"
-        f"<description>{html.escape(s['d'])}</description></item>" for s in stories[:40])
+        f"<description>{html.escape((s.get('hi') or {}).get('d') or s['d'])}</description></item>" for s in stories[:40])
     open(os.path.join(SITE, "feed.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Rashtraneeti</title>'
-        "<link>./</link><description>Indian political news, updated every hour</description>"
+        f"<link>{base}</link><description>भारत की राजनीति, हर राज्य से</description>"
         f"{items}</channel></rss>")
 
 

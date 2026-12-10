@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rashtraneeti</title>
+<title>राष्ट्रनीति · Rashtraneeti: भारत की राजनीति, हर राज्य से</title>
+<meta name="description" content="राष्ट्रनीति: संसद से लेकर हर राज्य तक भारत की राजनीति की ख़बरें, हिन्दी, अंग्रेज़ी और राज्य की अपनी भाषा में।">
+<meta property="og:site_name" content="Rashtraneeti राष्ट्रनीति"><meta property="og:type" content="website"><meta property="og:title" content="राष्ट्रनीति · भारत की राजनीति, हर राज्य से">
+<meta name="google-adsense-account" content="">
 <meta name="claude:search" content="Rashtraneeti is an Indian political news portal, in Hindi by default, with a national front page, a filter for every state and union territory, and full articles with source credits. Every story switches between Hindi and English, and state stories also to the state's own language, such as Malayalam, Tamil or Bengali. It looks like a clean modern newspaper with real news photographs, similar to a national news site's politics section.">
 <link rel="alternate" type="application/rss+xml" title="Rashtraneeti" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,6 +100,10 @@ footer a{color:#efede8;text-decoration:none}footer a:hover{text-decoration:under
 footer h4{color:#fff;margin:0 0 10px;font-size:14px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
 .fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;border-top:1px solid #2c2f2d;padding-top:16px;font-size:13px;color:#a9a8a2}
+.ad{margin:26px auto;text-align:center;max-width:970px}.ad .adl{display:block;font-size:11px;letter-spacing:.08em;color:var(--mute);margin-bottom:4px}
+.ad ins{min-height:100px}.ad img{max-width:100%;height:auto;border-radius:6px}.ad-article{max-width:760px}
+#consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:640px;margin:0 auto;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:12px 16px;font-size:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+#consent p{margin:0;flex:1 1 300px}#consent button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 18px;background:var(--ink);color:var(--bg);cursor:pointer;min-height:40px}
 .page{max-width:760px;margin:0 auto}.page h1{font:800 clamp(30px,4.4vw,44px)/1.08 "Noto Serif",Georgia,serif;margin:8px 0 16px}.page p{font-size:17px;margin:0 0 16px}.page ul{font-size:16px}
 @media(max-width:860px){.lead{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){header.mast .wrap,.shead{grid-template-columns:minmax(0,1fr)}.search input{width:100%}.search{width:100%}.tlab{text-align:left}.side .card{grid-template-columns:minmax(0,1fr) 96px}}
@@ -116,12 +123,13 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
     <div><h4 data-t="sections">सेक्शन</h4><ul><li><a href="#national" data-t="national">राष्ट्रीय</a></li><li><a href="#parliament" data-t="parliament">संसद</a></li><li><a href="#states" data-t="allStates">सभी राज्य</a></li></ul></div>
     <div><h4 data-t="statesH">राज्य</h4><ul class="two"><li><a href="#state-kerala" data-st-name="kerala">Kerala</a></li><li><a href="#state-tamil-nadu" data-st-name="tamil-nadu">Tamil Nadu</a></li><li><a href="#state-karnataka" data-st-name="karnataka">Karnataka</a></li><li><a href="#state-maharashtra" data-st-name="maharashtra">Maharashtra</a></li><li><a href="#state-west-bengal" data-st-name="west-bengal">West Bengal</a></li><li><a href="#state-uttar-pradesh" data-st-name="uttar-pradesh">Uttar Pradesh</a></li><li><a href="#state-punjab" data-st-name="punjab">Punjab</a></li><li><a href="#state-odisha" data-st-name="odisha">Odisha</a></li><li><a href="#states" data-t="moreStates">और राज्य</a></li></ul></div>
     <div><h4 data-t="langs">भाषाएं</h4><ul class="two"><li lang="hi"><a href="#state-uttar-pradesh">हिन्दी</a></li><li lang="ml"><a href="#state-kerala">മലയാളം</a></li><li lang="ta"><a href="#state-tamil-nadu">தமிழ்</a></li><li lang="bn"><a href="#state-west-bengal">বাংলা</a></li><li lang="mr"><a href="#state-maharashtra">मराठी</a></li><li lang="kn"><a href="#state-karnataka">ಕನ್ನಡ</a></li><li lang="or"><a href="#state-odisha">ଓଡ଼ିଆ</a></li><li lang="pa"><a href="#state-punjab">ਪੰਜਾਬੀ</a></li></ul></div>
-    <div><h4>राष्ट्रनीति</h4><ul><li><a href="#about" data-t="about">हमारे बारे में</a></li><li><a href="#editorial-standards" data-t="standards">संपादकीय मानक</a></li><li><a href="#photo-credits" data-t="credits">फ़ोटो साभार</a></li></ul></div>
+    <div><h4>राष्ट्रनीति</h4><ul class="two"><li><a href="about.html" data-t="about">हमारे बारे में</a></li><li><a href="editorial-standards.html" data-t="standards">संपादकीय मानक</a></li><li><a href="corrections.html" data-t="corrections">सुधार और शिकायत</a></li><li><a href="privacy.html" data-t="privacy">गोपनीयता नीति</a></li><li><a href="terms.html" data-t="terms">उपयोग की शर्तें</a></li><li><a href="advertise.html" data-t="advertise">विज्ञापन दें</a></li><li><a href="contact.html" data-t="contact">संपर्क</a></li><li><a href="photo-credits.html" data-t="credits">फ़ोटो साभार</a></li></ul></div>
   </div>
   <div class="fbase"><span data-t="rights"></span><span data-t="photoRights"></span></div>
 </div></footer>
 
-<script src="news.js?v=202612101218" id="newsjs"></script>
+<script src="config.js?v=202612101229"></script>
+<script src="news.js?v=202612101229" id="newsjs"></script>
 <script>
 {
 const STATES=[
@@ -172,8 +180,8 @@ function art(kind,hue){
 const HI_NAME={"andhra-pradesh":"आंध्र प्रदेश","arunachal-pradesh":"अरुणाचल प्रदेश","assam":"असम","bihar":"बिहार","chhattisgarh":"छत्तीसगढ़","goa":"गोवा","gujarat":"गुजरात","haryana":"हरियाणा","himachal-pradesh":"हिमाचल प्रदेश","jharkhand":"झारखंड","karnataka":"कर्नाटक","kerala":"केरल","madhya-pradesh":"मध्य प्रदेश","maharashtra":"महाराष्ट्र","manipur":"मणिपुर","meghalaya":"मेघालय","mizoram":"मिज़ोरम","nagaland":"नगालैंड","odisha":"ओडिशा","punjab":"पंजाब","rajasthan":"राजस्थान","sikkim":"सिक्किम","tamil-nadu":"तमिलनाडु","telangana":"तेलंगाना","tripura":"त्रिपुरा","uttar-pradesh":"उत्तर प्रदेश","uttarakhand":"उत्तराखंड","west-bengal":"पश्चिम बंगाल","delhi":"दिल्ली","jammu-kashmir":"जम्मू-कश्मीर","ladakh":"लद्दाख","puducherry":"पुडुचेरी","chandigarh":"चंडीगढ़","andaman-nicobar":"अंडमान और निकोबार द्वीपसमूह","dnh-daman-diu":"दादरा और नगर हवेली और दमन और दीव","lakshadweep":"लक्षद्वीप"};
 const CAT_HI={"Parliament":"संसद","Elections":"चुनाव","Government":"सरकार","Parties":"राजनीतिक दल","Courts and law":"अदालत और कानून","Economy and policy":"अर्थव्यवस्था और नीति","Security":"सुरक्षा","Governance":"शासन","Society and politics":"समाज और राजनीति","National":"राष्ट्रीय"};
 const UI={
- hi:{national:"राष्ट्रीय",parliament:"संसद",allStates:"सभी राज्य",choose:"राज्य चुनें",top:"प्रमुख ख़बरें",topSub:"अभी की सबसे बड़ी ख़बरें",fromStates:"राज्यों से",fromStatesSub:"ख़बर खोलें और अपनी भाषा चुनें",brief:"संक्षेप में",briefSub:"पिछले 24 घंटों की छोटी ख़बरें",desk:"राज्य डेस्क",desk2:"राज्य और केंद्रशासित प्रदेश",minread:"मिनट में पढ़ें",ist:"IST",fromPublic:"सार्वजनिक स्रोतों से",readIn:"पढ़ें",latest:"ताज़ा",story:"ख़बर",stories:"ख़बरें",noStories:"आज अभी तक कोई नई ख़बर नहीं।",checkBack:"यह पेज नियमित रूप से अपडेट होता है। थोड़ी देर बाद देखें।",backNat:"राष्ट्रीय ख़बरों पर लौटें",natHead:"राष्ट्रीय सुर्ख़ियां",desk3:"रिपोर्ट: राष्ट्रनीति डेस्क",words:"शब्द",sources:"स्रोत",sourcesNote:"राष्ट्रनीति ने ये ख़बर इन सार्वजनिक रिपोर्टों के तथ्यों से लिखी है। कोई पाठ कॉपी नहीं किया गया।",transNote:"यह अंग्रेज़ी मूल ख़बर का अनुवाद है। नाम और आंकड़े मूल के अनुसार हैं।",notYet:"इस ख़बर का इस भाषा में संस्करण अभी उपलब्ध नहीं है। फ़िलहाल उपलब्ध भाषा में दिखाया जा रहा है।",someNotYet:"कुछ ख़बरों का इस भाषा में अनुवाद अभी नहीं हुआ है; वे उपलब्ध भाषा में दिख रही हैं।",search:"ख़बरें खोजें",searchHead:"खोज",found:"मिलीं",noMatch:"कोई ख़बर नहीं मिली। किसी राज्य, दल या नेता का नाम लिखकर देखें।",allStatesHead:"सभी राज्य और केंद्रशासित प्रदेश",allStatesSub:"किसी राज्य को चुनें और उसकी ख़बरें हिन्दी, अंग्रेज़ी या उसकी अपनी भाषा में पढ़ें",parlSub:"सत्र, विधेयक और मतदान",updated:"अपडेट",updEvery:"नियमित अपडेट",fresh:"नई ख़बरें आई हैं · रीफ़्रेश करें",home:"होम",photo:"फ़ोटो",via:"स्रोत",illus:"चित्रण: राष्ट्रनीति",tag:"राष्ट्रनीति · हर राज्य, हर भाषा में भारत की राजनीति",sections:"सेक्शन",statesH:"राज्य",langs:"भाषाएं",moreStates:"और राज्य",about:"हमारे बारे में",standards:"संपादकीय मानक",credits:"फ़ोटो साभार",rights:"© 2026 राष्ट्रनीति। सर्वाधिकार सुरक्षित।",photoRights:"तस्वीरें उनके श्रेय-प्राप्त स्वामियों की हैं और उनके लाइसेंस के तहत इस्तेमाल की गई हैं।",econ:"अर्थव्यवस्था और नीति"},
- en:{national:"National",parliament:"Parliament",allStates:"All states",choose:"Choose a state",top:"Top stories",topSub:"The biggest stories right now",fromStates:"From the states",fromStatesSub:"Open a story, then pick your language",brief:"In brief",briefSub:"Short items from the last 24 hours",desk:"State desk",desk2:"states and union territories",minread:"min read",ist:"IST",fromPublic:"From public sources",readIn:"Read in",latest:"Latest",story:"story",stories:"stories",noStories:"No new stories yet today.",checkBack:"This page is updated regularly. Check back soon.",backNat:"Back to national news",natHead:"National headlines",desk3:"Rashtraneeti Desk",words:"words",sources:"Sources",sourcesNote:"Written by Rashtraneeti from facts in these public reports. No text was copied.",transNote:"Translated from the English original. Names and figures match the English story.",notYet:"This story is not yet available in that language. Showing the closest available version.",someNotYet:"Some stories are not yet translated into this language and appear in another language for now.",search:"Search stories",searchHead:"Search",found:"found",noMatch:"No stories match. Try a state, a party or a leader's name.",allStatesHead:"All states and union territories",allStatesSub:"Pick one to read its news in Hindi, English or its own language",parlSub:"Sessions, bills and votes",updated:"Updated",updEvery:"Updated regularly",fresh:"New stories are in · Refresh",home:"Home",photo:"Photo",via:"via",illus:"Illustration: Rashtraneeti.",tag:"राष्ट्रनीति · India's politics, every state, every language",sections:"Sections",statesH:"States",langs:"Languages",moreStates:"More states",about:"About us",standards:"Editorial standards",credits:"Photo credits",rights:"© 2026 Rashtraneeti. All rights reserved.",photoRights:"Photographs belong to their credited owners and are used under their licences.",econ:"Economy and policy"}
+ hi:{national:"राष्ट्रीय",parliament:"संसद",allStates:"सभी राज्य",choose:"राज्य चुनें",top:"प्रमुख ख़बरें",topSub:"अभी की सबसे बड़ी ख़बरें",fromStates:"राज्यों से",fromStatesSub:"ख़बर खोलें और अपनी भाषा चुनें",brief:"संक्षेप में",briefSub:"पिछले 24 घंटों की छोटी ख़बरें",desk:"राज्य डेस्क",desk2:"राज्य और केंद्रशासित प्रदेश",minread:"मिनट में पढ़ें",ist:"IST",fromPublic:"सार्वजनिक स्रोतों से",readIn:"पढ़ें",latest:"ताज़ा",story:"ख़बर",stories:"ख़बरें",noStories:"आज अभी तक कोई नई ख़बर नहीं।",checkBack:"यह पेज नियमित रूप से अपडेट होता है। थोड़ी देर बाद देखें।",backNat:"राष्ट्रीय ख़बरों पर लौटें",natHead:"राष्ट्रीय सुर्ख़ियां",desk3:"रिपोर्ट: राष्ट्रनीति डेस्क",words:"शब्द",sources:"स्रोत",sourcesNote:"राष्ट्रनीति ने ये ख़बर इन सार्वजनिक रिपोर्टों के तथ्यों से लिखी है। कोई पाठ कॉपी नहीं किया गया।",transNote:"यह अंग्रेज़ी मूल ख़बर का अनुवाद है। नाम और आंकड़े मूल के अनुसार हैं।",notYet:"इस ख़बर का इस भाषा में संस्करण अभी उपलब्ध नहीं है। फ़िलहाल उपलब्ध भाषा में दिखाया जा रहा है।",someNotYet:"कुछ ख़बरों का इस भाषा में अनुवाद अभी नहीं हुआ है; वे उपलब्ध भाषा में दिख रही हैं।",search:"ख़बरें खोजें",searchHead:"खोज",found:"मिलीं",noMatch:"कोई ख़बर नहीं मिली। किसी राज्य, दल या नेता का नाम लिखकर देखें।",allStatesHead:"सभी राज्य और केंद्रशासित प्रदेश",allStatesSub:"किसी राज्य को चुनें और उसकी ख़बरें हिन्दी, अंग्रेज़ी या उसकी अपनी भाषा में पढ़ें",parlSub:"सत्र, विधेयक और मतदान",updated:"अपडेट",updEvery:"नियमित अपडेट",fresh:"नई ख़बरें आई हैं · रीफ़्रेश करें",home:"होम",photo:"फ़ोटो",via:"स्रोत",illus:"चित्रण: राष्ट्रनीति",tag:"राष्ट्रनीति · हर राज्य, हर भाषा में भारत की राजनीति",sections:"सेक्शन",statesH:"राज्य",langs:"भाषाएं",moreStates:"और राज्य",about:"हमारे बारे में",standards:"संपादकीय मानक",credits:"फ़ोटो साभार",rights:"© 2026 राष्ट्रनीति। सर्वाधिकार सुरक्षित।",photoRights:"तस्वीरें उनके श्रेय-प्राप्त स्वामियों की हैं और उनके लाइसेंस के तहत इस्तेमाल की गई हैं।",econ:"अर्थव्यवस्था और नीति",ad:"विज्ञापन",corrections:"सुधार और शिकायत",privacy:"गोपनीयता नीति",terms:"उपयोग की शर्तें",advertise:"विज्ञापन दें",contact:"संपर्क",consent:"यह साइट आपकी भाषा याद रखने के लिए आपके ब्राउज़र में जानकारी रखती है, और विज्ञापन दिखाने वाले भागीदार, जैसे Google, कुकी का उपयोग करते हैं।",consentMore:"गोपनीयता नीति",ok:"ठीक है"},
+ en:{national:"National",parliament:"Parliament",allStates:"All states",choose:"Choose a state",top:"Top stories",topSub:"The biggest stories right now",fromStates:"From the states",fromStatesSub:"Open a story, then pick your language",brief:"In brief",briefSub:"Short items from the last 24 hours",desk:"State desk",desk2:"states and union territories",minread:"min read",ist:"IST",fromPublic:"From public sources",readIn:"Read in",latest:"Latest",story:"story",stories:"stories",noStories:"No new stories yet today.",checkBack:"This page is updated regularly. Check back soon.",backNat:"Back to national news",natHead:"National headlines",desk3:"Rashtraneeti Desk",words:"words",sources:"Sources",sourcesNote:"Written by Rashtraneeti from facts in these public reports. No text was copied.",transNote:"Translated from the English original. Names and figures match the English story.",notYet:"This story is not yet available in that language. Showing the closest available version.",someNotYet:"Some stories are not yet translated into this language and appear in another language for now.",search:"Search stories",searchHead:"Search",found:"found",noMatch:"No stories match. Try a state, a party or a leader's name.",allStatesHead:"All states and union territories",allStatesSub:"Pick one to read its news in Hindi, English or its own language",parlSub:"Sessions, bills and votes",updated:"Updated",updEvery:"Updated regularly",fresh:"New stories are in · Refresh",home:"Home",photo:"Photo",via:"via",illus:"Illustration: Rashtraneeti.",tag:"राष्ट्रनीति · India's politics, every state, every language",sections:"Sections",statesH:"States",langs:"Languages",moreStates:"More states",about:"About us",standards:"Editorial standards",credits:"Photo credits",rights:"© 2026 Rashtraneeti. All rights reserved.",photoRights:"Photographs belong to their credited owners and are used under their licences.",econ:"Economy and policy",ad:"Advertisement",corrections:"Corrections and grievances",privacy:"Privacy policy",terms:"Terms of use",advertise:"Advertise with us",contact:"Contact",consent:"This site keeps your language choice in your browser, and advertising partners such as Google use cookies.",consentMore:"Privacy policy",ok:"OK"}
 };
 const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
 const $=s=>document.querySelector(s);
@@ -233,6 +241,29 @@ function setLang(k,st){
   else{store.set("rn-lang",k); if(st) store.del("rn-reg-"+st);}
 }
 
+/* Ads. Settings come from site.json (window.SITE in config.js). Nothing shows until ads are configured.
+   A direct or government ad (SITE.direct_ads) takes its position first; otherwise an AdSense unit fills it. */
+function ad(pos){
+  const S=window.SITE||{}, today=new Date(Date.now()+19800000).toISOString().slice(0,10), lab=`<span class="adl">${esc(T("ad"))}</span>`;
+  const d=(S.direct_ads||[]).filter(a=>a.pos===pos&&a.img&&(!a.from||a.from<=today)&&(!a.to||a.to>=today)&&(!a.lang||a.lang===UL()));
+  if(d.length){const a=d[Math.floor(Math.random()*d.length)];
+    const im=`<img src="${esc(a.img)}" alt="${esc(a.alt||T("ad"))}" loading="lazy"${a.w?` width="${+a.w}" height="${+a.h}"`:""}>`;
+    return `<aside class="ad ad-${pos}" aria-label="${esc(T("ad"))}">${lab}${a.url?`<a href="${esc(a.url)}" rel="sponsored noopener" target="_blank">${im}</a>`:im}</aside>`}
+  const g=S.adsense||{}, slot=(g.slots||{})[pos];
+  if(g.client&&slot) return `<aside class="ad ad-${pos}" aria-label="${esc(T("ad"))}">${lab}<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(g.client)}" data-ad-slot="${esc(slot)}" ${pos==="article"?'data-ad-layout="in-article" data-ad-format="fluid"':'data-ad-format="auto" data-full-width-responsive="true"'}></ins></aside>`;
+  return "";
+}
+function fillAds(){document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
+if(window.SITE&&SITE.adsense&&SITE.adsense.client){
+  const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";
+  sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(SITE.adsense.client);document.head.appendChild(sc);
+}
+function consent(){
+  if(!(window.SITE&&SITE.adsense&&SITE.adsense.client)||store.get("rn-consent")||$("#consent")) return;
+  const c=document.createElement("div");c.id="consent";c.setAttribute("role","region");c.setAttribute("aria-label",T("privacy"));
+  c.innerHTML=`<p>${esc(T("consent"))} <a href="privacy.html">${esc(T("consentMore"))}</a></p><button type="button">${esc(T("ok"))}</button>`;
+  c.querySelector("button").onclick=()=>{store.set("rn-consent","1");c.remove()};document.body.appendChild(c);
+}
 function home(){
   const lead=NEWS.find(n=>n.lead)||NEWS[0], rest=NEWS.filter(n=>n!==lead);
   const sideList=rest.filter(n=>n.nat).slice(0,3), more=rest.filter(n=>!sideList.includes(n)).slice(0,36);
@@ -240,8 +271,10 @@ function home(){
   const [lv,ll]=V(lead);
   return `<div class="toolbar" style="margin:6px 0 8px"><span></span>${toggle(null)}</div>
   <section class="lead"><div><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><p class="kick" style="margin-top:16px">${esc(catName(lead.cat))}</p><h1 lang="${ll}"><a href="${href(lead)}">${esc(lv.h)}</a></h1><p class="dek" lang="${ll}">${esc(lv.d)}</p><p class="meta">${esc(when(lead))} · ${esc(T("fromPublic"))}</p></div><div class="side"><div class="sec" style="margin:0"><h2>${esc(T("top"))}</h2></div>${sideList.map(sideCard).join("")}</div></section>
+  ${ad("top")}
   <div class="sec"><h2>${esc(T("fromStates"))}</h2><span>${esc(T("fromStatesSub"))}</span></div>
   <div class="grid">${more.map(n=>card(n)).join("")}</div>
+  ${ad("list")}
   <div class="sec"><h2>${esc(T("brief"))}</h2><span>${esc(T("briefSub"))}</span></div>
   <ul class="briefs">${BRIEFS.map(b=>{const hi=UL()==="hi"&&b[2];const s=STATES.find(x=>x[1]===b[0]);const r=UL()==="hi"?(s?HI_NAME[s[0]]:(b[0]==="National"?"राष्ट्रीय":b[0])):b[0];return `<li><b>${esc(r)}</b><span lang="${hi?"hi":"en"}">${esc(hi?b[2]:b[1])}</span></li>`}).join("")}</ul>`;
 }
@@ -257,6 +290,7 @@ function statePage(key){
   ${untrans?`<p class="note">${esc(T("someNotYet"))}</p>`:""}
   <div class="sec"><h2>${esc(head)}</h2><span>${list.length} ${esc(list.length===1?T("story"):T("stories"))}</span></div>
   ${list.length?`<div class="grid">${list.map(n=>card(n)).join("")}</div>`:`<div class="empty"><p><b>${esc(T("noStories"))}</b></p><p>${esc(T("checkBack"))}</p><p><a href="#national">${esc(T("backNat"))}</a></p></div>`}
+  ${ad("list")}
   <div class="sec"><h2>${esc(T("natHead"))}</h2></div>
   <div class="grid">${NEWS.filter(n=>n.nat).slice(0,3).map(n=>card(n)).join("")}</div>`;
 }
@@ -270,10 +304,10 @@ function storyPage(id){
   <p class="kick">${esc(catName(n.cat))}</p><h1>${esc(v.h)}</h1><p class="dek">${esc(v.d)}</p>
   <p class="meta">${esc(T("desk3"))} · ${esc(when(n))} · ${esc(regionOf(n))} · ${words} ${esc(T("words"))}</p>
   <div class="art">${pic(n)}</div><p class="cap" lang="en">${credit(n)}</p>
-  <div class="body">${v.b.map(p=>`<p>${esc(p)}</p>`).join("")}</div>
+  <div class="body">${v.b.map((p,i)=>`<p>${esc(p)}</p>`+(i===2&&v.b.length>4?ad("article"):"")).join("")}</div>
   ${l!=="en"?`<p class="note">${esc(T("transNote"))}</p>`:""}
   <div class="src"><h4>${esc(T("sources"))}</h4><p style="margin:0 0 6px">${esc(T("sourcesNote"))}</p><ul lang="en">${n.s.map(x=>`<li><a href="${esc(x.u)}" rel="noopener">${esc(x.n)}</a></li>`).join("")}</ul></div>
-  </article>`;
+  </article>${ad("end")}`;
 }
 function searchPage(q){
   const t=q.toLowerCase(), list=NEWS.filter(n=>[n.h,n.d,n.cat,...n.b,...(n.hi?[n.hi.h,n.hi.d,...n.hi.b]:[]),...(n.tr?[n.tr.h,n.tr.d]:[])].join(" ").toLowerCase().includes(t));
@@ -309,6 +343,7 @@ function route(){
     window.__keep=1; setLang(b.dataset.l,b.dataset.st||null); route(); window.__keep=0;
   }));
   if(!window.__keep) window.scrollTo(0,0);
+  fillAds(); consent();
 }
 $("#sf").addEventListener("submit",e=>{e.preventDefault();const q=$("#q").value.trim();if(q){rail("");$("#view").innerHTML=searchPage(q)}});
 $("#q").addEventListener("input",e=>{const q=e.target.value.trim();if(q.length>2){$("#view").innerHTML=searchPage(q)}else if(!q){route()}});
