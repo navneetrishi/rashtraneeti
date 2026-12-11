@@ -2265,6 +2265,16 @@
     "2026-12-11-morning.json: Bihar raises paddy procurement target to 50 lakh tonnes, giv: article too short (239 words)"
    ],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-11T04:52:53+00:00",
+   "mode": "manual",
+   "written": [
+    "bihar-raises-paddy-procurement-target-to-50-lakh-tonnes"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
   }
  ]
 }
