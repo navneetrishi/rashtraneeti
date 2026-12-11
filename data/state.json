@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
   {
@@ -2273,6 +2273,13 @@
     "bihar-raises-paddy-procurement-target-to-50-lakh-tonnes"
    ],
    "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-11T11:59:21+00:00",
+   "headlines": 260,
+   "written": [],
    "errors": [],
    "cost": 0.0
   }
