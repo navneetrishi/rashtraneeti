@@ -2247,6 +2247,24 @@
    "written": [],
    "errors": [],
    "cost": 0.0
+  },
+  {
+   "at": "2026-12-11T04:50:00+00:00",
+   "mode": "manual",
+   "written": [
+    "gukesh-loses-world-chess-crown-as-uzbekistan-s-javokhir",
+    "kharge-calls-the-planned-delimitation-commission-a-rubber",
+    "modi-lands-in-canada-on-his-four-nation-tour-as-rubio-says",
+    "no-confidence-motion-against-mohan-yadav-government-falls-on",
+    "row-over-friday-holiday-in-bihar-s-urdu-schools-giriraj",
+    "delhi-assembly-meets-today-to-ratify-the-women-s-quota-and",
+    "a-green-turban-doesn-t-make-anyone-a-farmer-bhagwant-mann"
+   ],
+   "archive": [],
+   "errors": [
+    "2026-12-11-morning.json: Bihar raises paddy procurement target to 50 lakh tonnes, giv: article too short (239 words)"
+   ],
+   "cost": 0.0
   }
  ]
 }
