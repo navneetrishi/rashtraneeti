@@ -133,6 +133,7 @@ def story_page(s, cfg, photo):
     if photo:
         cap = (f'<p class="cap">{esc(photo[0])} Photo: {esc(photo[1])}, '
                f'<a href="{esc(photo[3])}" rel="noopener">{esc(photo[2])}</a>.</p>')
+    srcs = "".join(f'<li><a href="{esc(x["u"])}" rel="noopener">{esc(x["n"])}</a></li>' for x in s.get("s", []))
     paras = "".join(f"<p>{esc(p)}</p>" for p in body)
     when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
     meta, arclink = f"Newswalas डेस्क · {esc(when)}", ""
@@ -149,6 +150,7 @@ def story_page(s, cfg, photo):
             f'<style>{SHARE_CSS}</style>{share_js(esc(s["id"]), s.get("st", ""))}')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
     inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{share_bar(h, url)}{pic}{cap}{paras}{share_bar(h, url, True)}'
+             f'<div class="src"><b>स्रोत</b><p style="margin:4px 0">यह ख़बर Newswalas ने इन रिपोर्टों में दी गई जानकारी के आधार पर अपने शब्दों में लिखी है।</p><ul>{srcs}</ul></div>'
              f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> {arclink}<a href="../#national">सभी ख़बरें</a></p></article>')
     return shell(h, d, url, lang, inner, head, depth=1)
 
@@ -196,22 +198,22 @@ def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=())
 POLICY = {
 "about": ("हमारे बारे में", "About us", """
 <p>Newswalas पर आपको रोज़ की हर ज़रूरी ख़बर एक जगह मिलती है: राजनीति, देश-दुनिया, कारोबार, खेल, मनोरंजन, टेक, सेहत और पढ़ाई-नौकरी, दिल्ली से लेकर हर राज्य और केंद्रशासित प्रदेश तक। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें उस राज्य की अपनी भाषा में भी।</p>
-<p>हमारी ख़बरें सार्वजनिक स्रोतों की जानकारी के आधार पर अपने शब्दों में लिखी जाती हैं। हम कैसे काम करते हैं, यह <a href="editorial-standards.html">संपादकीय मानक</a> में लिखा है।</p>
+<p>हमारी ख़बरें सार्वजनिक स्रोतों की जानकारी के आधार पर अपने शब्दों में लिखी जाती हैं और हर ख़बर के नीचे उसके स्रोतों के लिंक दिए जाते हैं। हम कैसे काम करते हैं, यह <a href="editorial-standards.html">संपादकीय मानक</a> में लिखा है।</p>
 <p>प्रकाशक: {publisher}। {contact_line}</p>
 """, """
 <p>Newswalas is an Indian daily news portal: politics, India and the world, business, sports, entertainment, tech, health, and education and jobs, from Delhi to every state and union territory. The site's main language is Hindi. Every story can also be read in English, and state stories in that state's own language.</p>
-<p>Our stories are written fresh from facts in public sources. How we work is set out in our <a href="editorial-standards.html">editorial standards</a>.</p>
+<p>Our stories are written fresh from facts in public sources, and every story links the sources it relied on. How we work is set out in our <a href="editorial-standards.html">editorial standards</a>.</p>
 <p>Publisher: {publisher}. {contact_line_en}</p>
 """),
 "editorial-standards": ("संपादकीय मानक", "Editorial standards", """
-<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद, विधानसभाओं और अदालतों के रिकॉर्ड, कंपनियों, खेल संस्थाओं और इसरो जैसी एजेंसियों की आधिकारिक जानकारी, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते।</p>
+<p><b>स्रोत।</b> हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद, विधानसभाओं और अदालतों के रिकॉर्ड, कंपनियों, खेल संस्थाओं और इसरो जैसी एजेंसियों की आधिकारिक जानकारी, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते। हर लेख के नीचे उसके स्रोतों की सूची और लिंक होते हैं।</p>
 <p><b>तकनीक का उपयोग।</b> ख़बरें लिखने, उनका सार बनाने और दूसरी भाषाओं में लिखने में एआई की मदद ली जाती है। छापने से पहले तथ्यों को स्रोतों से मिलाया जाता है, और नाम व आंकड़े सभी भाषाओं में एक जैसे रखे जाते हैं।</p>
 <p><b>निष्पक्षता।</b> हम किसी दल या सरकार के पक्ष में नहीं लिखते। आरोपों के साथ, जहां उपलब्ध हो, दूसरे पक्ष का जवाब भी देते हैं। हम भारतीय प्रेस परिषद के पत्रकारिता आचरण के मानदंडों का पालन करते हैं।</p>
 <p><b>विज्ञापन और ख़बरें अलग।</b> विज्ञापन हमेशा "विज्ञापन" लिखकर दिखाए जाते हैं। विज्ञापनदाता, सरकारी विज्ञापन देने वाले विभाग भी, हमारी ख़बरों के चयन या लेखन को प्रभावित नहीं करते।</p>
 <p><b>तस्वीरें।</b> तस्वीरें खुले लाइसेंस वाली होती हैं और हर तस्वीर के साथ श्रेय दिया जाता है। पुरानी तस्वीरों को "फ़ाइल फ़ोटो" लिखा जाता है।</p>
 <p><b>सुधार।</b> ग़लती बताने और शिकायत करने का तरीका <a href="corrections.html">सुधार और शिकायत</a> पेज पर है।</p>
 """, """
-<p><b>Sources.</b> Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislative and court records, and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI.</p>
+<p><b>Sources.</b> Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislative and court records, and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI. Each article lists and links its sources.</p>
 <p><b>Use of technology.</b> We use AI to help write, summarise and translate stories. Facts are checked against the sources before publication, and names and figures are kept the same in every language.</p>
 <p><b>Fairness.</b> We do not write for any party or government. Where a story carries an allegation, we include the other side's response where one is available. We follow the Press Council of India's Norms of Journalistic Conduct.</p>
 <p><b>Ads are kept apart from news.</b> Advertisements are always labelled "Advertisement". Advertisers, including government departments that place ads, have no say in what we cover or how.</p>

@@ -31,9 +31,8 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
 (one file per 4-5 stories is fine; a list of story objects per file).
 - Original writing, 350-450 English words (**at least 330**: the runner rejects bodies under ~290 words).
   Attribute facts ("according to...", "X told reporters"). Never copy wire (PTI/ANI) or outlet text.
-- 2-5 real source URLs from the search results. They stay in `data/` for fact-checking and corrections but are
-  not shown on the site: stories carry no sources box and no "written from public reports" disclaimer, and the
-  body must not add one either.
+- 2-5 real source URLs from the search results (shown in the Sources box under each story). Do not add a
+  "translated from the English original" or similar disclaimer to the Hindi or state-language text.
 - `"hindi"` {headline, dek, body} on every story: simple conversational Hindi written from the meaning
   (HINDI_STYLE.md). Headlines 8-12 words.
 - Non-Hindi states also need `"translation"` in the state's language (`pipeline/states.py`).
