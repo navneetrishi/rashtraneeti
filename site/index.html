@@ -93,6 +93,9 @@ main{padding-block:26px 40px}
 .cap{font-size:13px;color:var(--mute);margin:0 0 24px}.cap small{display:block;margin-top:2px}
 .body p{font-size:17px;margin:0 0 18px}
 .story[lang]:not([lang=en]) h1,.story[lang]:not([lang=en]) .lead h1{font-family:inherit;font-weight:700}
+/* Hindi and other Indic headlines: Noto Sans scripts (the serif has no Indic glyphs) and room for matras above and below */
+:is(.lead h1,.story h1,.shead h1,.page h1):not(:lang(en)){font-family:inherit;font-weight:700;line-height:1.42}
+:is(.card h3,.sec h2):not(:lang(en)){font-family:inherit;font-weight:700;line-height:1.45}
 .src{background:var(--card);border-radius:8px;padding:16px 18px;margin-top:26px;font-size:14px}
 .src h4{margin:0 0 6px;font-size:14px}
 .src ul{margin:0;padding-left:18px}
@@ -140,8 +143,8 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
   <div class="fbase"><span data-t="rights"></span><span data-t="photoRights"></span></div>
 </div></footer>
 
-<script src="config.js?v=202612120724"></script>
-<script src="news.js?v=202612120724" id="newsjs"></script>
+<script src="config.js?v=202612120729"></script>
+<script src="news.js?v=202612120729" id="newsjs"></script>
 <script>
 {
 const STATES=[
@@ -204,7 +207,7 @@ const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
 let ARC=null, arcWait=null;
 function loadArc(){
   if(ARC) return Promise.resolve(false);
-  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612120724"+encodeURIComponent(window.UPDATED||"");
+  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612120729"+encodeURIComponent(window.UPDATED||"");
     sc.onload=()=>{ARC=window.ARCHIVE||[];Object.assign(PHOTOS,window.ARCHIVE_PHOTOS||{});ok(true)};sc.onerror=()=>{ARC=[];ok(true)};document.head.appendChild(sc)});
   return arcWait;
 }
