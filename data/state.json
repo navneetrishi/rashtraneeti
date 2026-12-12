@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T13:38:25+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "prashant-kishor-wins-bankipur-bypoll-taking-a-bjp-stronghold",
-    "tejashwi-yadav-detained-in-patna-as-rjd-marches-over-ak-47",
-    "monsoon-session-ends-with-12-bills-passed-only-one-debated"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T13:42:12+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "delimitation-linked-women-s-quota-amendment-defeated-in-lok",
-    "india-rejects-court-of-arbitration-award-says-indus-waters",
-    "supreme-court-quashes-firs-against-neet-protesters-records"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T13:44:49+00:00",
    "mode": "manual",
@@ -2289,6 +2265,37 @@
   },
   {
    "at": "2026-12-12T12:40:59+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T18:30:10+00:00",
+   "mode": "manual",
+   "written": [
+    "mohan-yadav-to-send-rs-1-831-crore-to-1-25-crore-ladli-behna",
+    "copying-also-needs-brains-yogi-mocks-akhilesh-s-ayodhya-trip",
+    "yogi-in-kanpur-on-sunday-new-kanpur-city-launch-rs-1-100",
+    "surjewala-lands-in-patna-says-congress-was-shocked-by-rjd",
+    "south-delhi-to-get-a-rs-143-51-crore-mini-secretariat-in",
+    "bhagwant-mann-hands-out-641-government-job-letters-598-of",
+    "avalanche-alert-for-five-uttarakhand-districts-as-fresh-snow",
+    "winter-tightens-its-grip-imd-warns-of-very-dense-fog-in",
+    "india-hang-on-for-a-draw-in-gqeberha-women-s-test-after",
+    "eetha-s-second-saturday-beats-its-first-shraddha-kapoor-film",
+    "busy-week-for-ipos-svatantra-microfin-s-rs-2-116-crore-issue",
+    "pay-your-credit-card-bill-by-chatting-with-chatgpt-or-claude",
+    "ethel-caterham-the-world-s-oldest-person-and-the-oldest-ever",
+    "catalan-separatist-puigdemont-returns-to-spain-after-nine",
+    "thai-prime-minister-anutin-survives-no-confidence-vote-after"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T18:31:40+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
