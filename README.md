@@ -1,4 +1,4 @@
-# Deshdhara
+# Newswalas
 
 Indian daily news, from politics and business to sports, entertainment, tech, health and jobs, for the whole country and every state and union territory. Hindi first, with English and each state's own language.
 State stories can be read in English or in the state's own language.
