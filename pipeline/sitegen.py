@@ -317,7 +317,7 @@ def shell(title, desc, url, lang, inner, head="", depth=0):
 body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans Devanagari","Noto Sans",system-ui,sans-serif}}
 a{{color:inherit}}.w{{max-width:760px;margin:0 auto;padding:0 18px}}
 header{{background:var(--navy);border-bottom:3px solid var(--org);padding:12px 0}}header a{{display:inline-flex;align-items:center;gap:10px;text-decoration:none}}header img{{width:auto;border-radius:0;display:block}}header .lm{{height:30px;background:#fff;border-radius:8px;padding:4px 6px;box-sizing:content-box}}header .lw{{height:21px}}
-h1{{font-size:clamp(28px,4.4vw,42px);line-height:1.2;margin:22px 0 10px}}h2{{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}}
+h1{{font-size:clamp(28px,4.4vw,42px);line-height:1.42;margin:22px 0 10px}}h2{{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}}
 .dek{{font-size:19px;color:var(--mute)}}.meta,.cap{{font-size:13px;color:var(--mute)}}img{{width:100%;height:auto;border-radius:6px;display:block}}
 .src{{background:var(--card);border-radius:8px;padding:14px 18px;font-size:14px;margin:24px 0}}
 .langs a{{display:inline-block;margin:0 8px 8px 0;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}}
