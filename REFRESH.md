@@ -37,11 +37,21 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
   (HINDI_STYLE.md). Headlines 8-12 words.
 - Non-Hindi states also need `"translation"` in the state's language (`pipeline/states.py`).
 - `"section"` on every draft; for non-politics a short `"category"` label (Cricket, Markets, Films...).
-- **Photo:** a story about a person must show that person. Put `{"person": "Exact Wikipedia title", "caption": "..."}`
-  first in `photo.queries` (use "Name (politician)" titles when ambiguous). Known working files, use as `"file"`:
-  "Rahul Gandhi in Goa - 2016.jpg", "Dr. Mohan Yadav With Shri Rajnath Singh in New Delhi.jpg".
-  Other queries: specific multi-word text (full name, named building), never one word. If nothing matches, the runner
-  falls back to a labelled file photo of the state.
+- **Photo: show the event, not a stock portrait.** Navneet (12 Dec) does not want the same CM portrait or state
+  landmark on story after story. Give each draft photo queries that describe *this* event, most specific first:
+  1. the event, place or institution with its proper name: `{"q": "Kotdwar Bird Festival", "caption": "..."}`,
+     `{"q": "Silkyara tunnel"}`, `{"q": "Kuno National Park cheetah"}`, `{"q": "Magh Mela Prayagraj"}`;
+  2. the person *at* something related: `{"q": "Yogi Adityanath Gorakhpur"}`, `{"q": "Mohan Yadav cabinet meeting"}`;
+  3. last, `{"person": "Exact Wikipedia title", "caption": "..."}` for a story about one person (use
+     "Name (politician)" titles when ambiguous). The runner then also searches Commons for photos of that person at
+     events, and uses the Wikipedia portrait only if the state's stories are not already showing it.
+  Every word of a `q` query must appear in the photo's file name or description, so keep queries to 2-4 strong words
+  (never one generic word). The runner adds queries from the names in the headline, scores every candidate by how many
+  headline and dek words describe it, and pushes photos already used on the site down, so a fresh photo of the event
+  or place wins. Captions must say what the photo really shows and end "File photo." unless it is from this event.
+  If you can reach Commons from the session, `python3 pipeline/photo_search.py "query" ...` lists free photos with dates,
+  descriptions and `USED xN` marks; put a good unused one in `photo.file`. (Commons often rate-limits cloud
+  sessions with 429; then just give good queries.) Landmark fallback is the last resort.
 - `inbox/briefs.json`: 8-12 entries `[region, "English sentence", "Hindi sentence"]` for items too small for a story.
 - Validate every file with `python3 -c "import json,sys; json.load(open(sys.argv[1]))" <file>` before committing.
 
@@ -55,7 +65,12 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
 - If deploy fails with "Fetching artifact metadata failed", wait ~3 minutes and re-run it:
   `gh api -X POST repos/navneetrishi/rashtraneeti/actions/workflows/hourly.yml/dispatches -f ref=main`.
 - Bad or missing photo on a published story: push `inbox/photos.json`
-  `{"story-id": {"queries": [{"q": "...", "caption": "..."}], "crop": ""}}` the same way.
+  `{"story-id": {"queries": [{"q": "...", "caption": "..."}], "crop": ""}}` the same way (or `"file"` + `"caption"`
+  for an exact Commons file). With no `file`, the runner never puts back the photo being replaced.
+- Photo check, once a day is enough: `python3 pipeline/photo_search.py --used <state>` shows each state's most used
+  photos. To find replacements for photos shared by many stories, push `photo-review/request.json` `{"min_uses": 3}`
+  to your branch: the "Photo review" workflow searches Commons from GitHub and commits `photo-review/picks.json`
+  back to the branch. Check the picks, then apply the good ones with `inbox/photos.json`.
 
 ## 6. Report
 End with one short line: how many stories were published, any rejects, and the run's time in IST.

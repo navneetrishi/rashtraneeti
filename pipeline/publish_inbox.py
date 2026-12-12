@@ -34,21 +34,30 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 import update as U  # noqa: E402
 import timeline  # noqa: E402
+import photos  # noqa: E402
 
 INBOX = os.path.join(U.ROOT, "inbox")
 
 
-def find_photo(query):
-    """First freely licensed Commons photo whose file name contains every word of the query."""
-    cache = {}
-    U.commons_tool(cache)(query)
+def find_photo(query, region="national"):
+    """The least-used freely licensed Commons photo whose file name contains every word of the query."""
     words = [w.lower() for w in query.split()]
-    for name, meta in cache.items():  # dict keeps Commons' relevance order
-        if not name.lower().endswith((".jpg", ".jpeg")) or any(x in name.lower() for x in ("map", "constituenc", "locator")):
-            continue  # photographs only: no maps, diagrams or drawings
-        if all(w in name.lower() for w in words):
-            return name, meta
-    return None
+    hits = [c for c in photos.search(query) if all(w in c["file"].lower() for w in words)]
+    if not hits:
+        return None
+    best = min(enumerate(hits), key=lambda ic: used().penalty(ic[1]["file"], region) + ic[0] * 0.1)[1]
+    return best["file"], best["meta"]
+
+
+_used = None
+
+
+def used():
+    """Photos already on the site (built once per run, updated as photos are picked)."""
+    global _used
+    if _used is None:
+        _used = photos.Used()
+    return _used
 
 
 # Fallback photos when a draft's own queries find nothing: a well-known building or place in the region.
@@ -77,9 +86,10 @@ FALLBACK = {
 }
 
 
-def photo_for(d):
-    """Check the draft's photo on Commons, or find one from its queries. Returns {file name: meta} or {}."""
-    cache = {}
+def photo_for(d, avoid=()):
+    """Check the draft's photo on Commons, or find one for the event (see photos.py). Returns {file name: meta} or {}.
+    d: a draft (region, headline, dek, photo). avoid: file names not to use (e.g. the photo being replaced)."""
+    cache, region = {}, d.get("region", "national")
     if d["photo"].get("file"):
         meta = U.commons_file(d["photo"]["file"])
         if meta:
@@ -87,11 +97,21 @@ def photo_for(d):
         else:
             U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
     if not cache:
-        # People first: the photo on the person's Wikipedia page, e.g. {"person": "Laljit Singh Bhullar", "caption": "..."}
+        # Event-specific search: the draft's queries plus names from the headline, scored against the story,
+        # with photos already used elsewhere on the site pushed down.
+        found = photos.pick(d, used(), avoid)
+        if found:
+            name, meta, cap, crop = found
+            d["photo"]["file"], d["photo"]["caption"], d["photo"]["crop"] = name, cap, crop
+            cache[name] = meta
+    if not cache:
+        # The photo on the person's Wikipedia page, unless this state's stories already use it
         for q in d["photo"].get("queries", []):
             if isinstance(q, dict) and q.get("person"):
                 f = U.person_photo(q["person"])
-                meta = f and U.commons_file(f)
+                if not f or f in avoid or used().region[region][photos.Used.key(f)] >= 2:
+                    continue
+                meta = U.commons_file(f)
                 if meta:
                     d["photo"]["file"], d["photo"]["caption"] = f, q.get("caption") or d["photo"].get("caption", "")
                     d["photo"]["crop"] = d["photo"].get("crop") or "center 25%"
@@ -99,27 +119,17 @@ def photo_for(d):
                     U.log(f"  person photo for '{q['person']}': {f}")
                     break
     if not cache:
-        for q in d["photo"].get("queries", []):
-            if isinstance(q, dict) and not q.get("q"):
-                continue
-            q, cap = (q["q"], q.get("caption")) if isinstance(q, dict) else (q, None)
-            found = find_photo(q)
-            if found:
-                name, meta = found
-                d["photo"]["file"] = name
-                d["photo"]["caption"] = cap or d["photo"].get("caption", "")
-                cache[name] = meta
-                U.log(f"  photo for '{q}': {name}")
-                break
-    if not cache:
-        for q, cap in FALLBACK.get(d.get("region", "national"), []) + (FALLBACK["national"] if d.get("region") == "national" else []):
-            found = find_photo(q)
-            if found:
+        options = FALLBACK.get(region, []) + (FALLBACK["national"] if region != "national" else [])
+        for q, cap in options:
+            found = find_photo(q, region)
+            if found and found[0] not in avoid:
                 name, meta = found
                 d["photo"]["file"], d["photo"]["caption"], d["photo"]["crop"] = name, cap, ""
                 cache[name] = meta
                 U.log(f"  fallback photo for '{q}': {name}")
                 break
+    if cache:
+        used().add(d["photo"]["file"], region)
     return cache
 
 
@@ -138,14 +148,21 @@ def fix_photos(stories):
         if not s:
             U.log("  ! photo fix: no story", sid)
             continue
-        d = {"region": s.get("st") or "national", "photo": {"file": ph.get("file", ""), "queries": ph.get("queries", []),
-             "caption": ph.get("caption", ""), "crop": ph.get("crop", "")}}
-        cache = photo_for(d)
+        region = s.get("st") or "national"
+        d = {"region": region, "headline": s["h"], "dek": s.get("d", ""),
+             "photo": {"file": ph.get("file", ""), "queries": ph.get("queries", []),
+                       "caption": ph.get("caption", ""), "crop": ph.get("crop", "")}}
+        old = s["ph"][4].replace("_", " ") if s.get("ph") else None
+        if old:
+            used().remove(old, region)  # replacing it: don't count the story's own photo against the new one
+        cache = photo_for(d, avoid=(old,) if old and not ph.get("file") else ())
         new = U.save_photo(sid, d, cache)
         if new:
             s["ph"] = new
             U.log(f"  photo fixed for {sid}: {d['photo']['file']}")
         else:
+            if old:
+                used().add(old, region)
             U.log(f"  ! photo fix found nothing for {sid}")
     if any(k in {s["id"] for s in arc} for k in fixes):
         timeline.save_all(arc)

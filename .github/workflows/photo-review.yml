@@ -1,0 +1,40 @@
+name: Photo review (dry run)
+
+# Wikimedia Commons rate-limits Claude's cloud sessions, so photo searches for a review run here.
+# Push photo-review/request.json ({"min_uses": 3}) to a claude/... branch: this lists event-specific
+# replacements for photos that many stories share and commits photo-review/picks.json back to that branch.
+# Nothing on the site changes; apply the reviewed picks with inbox/photos.json.
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["photo-review/request.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photo-review-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Find replacements
+        run: |
+          n=$(python -c "import json;print(json.load(open('photo-review/request.json')).get('min_uses',3))")
+          python pipeline/rephoto.py "$n" > photo-review/picks.json
+      - name: Commit picks to the branch
+        run: |
+          git config user.name "Newswalas bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photo-review/picks.json
+          git commit -m "Photo review picks" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break; sleep 5; done

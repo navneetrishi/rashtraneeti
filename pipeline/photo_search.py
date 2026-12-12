@@ -1,0 +1,103 @@
+"""Search Wikimedia Commons for a free photo of a specific event, and show which photos the site already uses.
+
+Used by the scheduled refresh (REFRESH.md) to pick an event-specific photo before writing a draft:
+
+  python3 pipeline/photo_search.py "Pushkar Singh Dhami Silkyara tunnel" "Silkyara tunnel rescue"
+  python3 pipeline/photo_search.py --used uttarakhand      # photos already on Uttarakhand stories, most used first
+
+For each query it prints up to 12 freely licensed photos (JPEG, at least 800 px wide), newest first within
+Commons' relevance order, with the date taken, the description, and how many site stories already use it.
+Put the chosen name in the draft as photo.file (exactly as printed); the publisher re-checks the licence.
+"""
+import collections
+import glob
+import html
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+API = "https://commons.wikimedia.org/w/api.php?"
+LICENCE_OK = r"(?i)^(cc0|cc[ -]by|public domain|pd|godl|attribution)"
+SKIP = ("map", "constituenc", "locator", "logo", "flag", "emblem", "seal of", "coat of arms", "signature")
+
+
+def all_stories():
+    out = []
+    for f in [os.path.join(ROOT, "data", "stories.json")] + sorted(glob.glob(os.path.join(ROOT, "data", "timeline", "*.json"))):
+        try:
+            out += json.load(open(f, encoding="utf-8"))
+        except (OSError, ValueError):
+            pass
+    return out
+
+
+def used_counts(region=None):
+    """{Commons file name with spaces: number of stories using it}, optionally only for one region."""
+    c = collections.Counter()
+    for s in all_stories():
+        if region and (s.get("st") or "national") != region:
+            continue
+        if s.get("ph"):
+            c[s["ph"][4].replace("_", " ")] += 1
+    return c
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "NewswalasPhotoSearch/1.0 (news photo licence check)"})
+    return urllib.request.urlopen(req, timeout=30).read()
+
+
+def search(query, limit=30):
+    """Freely licensed Commons photos for a query: list of dicts in Commons' relevance order."""
+    params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
+              "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": str(limit), "prop": "imageinfo",
+              "iiprop": "url|extmetadata|size", "iiurlwidth": "1280"}
+    data = json.loads(get(API + urllib.parse.urlencode(params)))
+    out = []
+    for p in sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata", {})
+        v = lambda k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html.unescape(md.get(k, {}).get("value", "")))).strip()
+        name = p["title"].split(":", 1)[1]
+        lic = v("LicenseShortName")
+        if not name.lower().endswith((".jpg", ".jpeg")) or any(x in name.lower() for x in SKIP):
+            continue
+        if md.get("NonFree", {}).get("value") == "true" or not re.match(LICENCE_OK, lic):
+            continue
+        if ii.get("width", 0) < 800 or not ii.get("thumburl"):
+            continue
+        out.append({"file": name, "date": v("DateTimeOriginal")[:10], "licence": lic,
+                    "size": f"{ii['width']}x{ii['height']}", "description": v("ImageDescription")[:220],
+                    "author": v("Artist")[:80]})
+    return out
+
+
+def main(argv):
+    if not argv:
+        print(__doc__)
+        return
+    if argv[0] == "--used":
+        for name, n in used_counts(argv[1] if len(argv) > 1 else None).most_common(40):
+            print(f"{n:4}  {name}")
+        return
+    used = used_counts()
+    for q in argv:
+        print(f"\n== {q}")
+        try:
+            res = search(q)
+        except Exception as e:  # network or rate limit: the publisher's own query search still works
+            print("   search failed:", e)
+            continue
+        if not res:
+            print("   nothing free found; try other words (event, place, institution, year)")
+        for r in res[:12]:
+            tag = f"USED x{used[r['file']]}" if used[r["file"]] else "new"
+            print(f"   [{tag}] {r['file']}\n        {r['date']} {r['size']} {r['licence']} | {r['description'][:160]}")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
