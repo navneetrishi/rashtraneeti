@@ -1,3 +1,5 @@
+Scheduled refreshes every 2 hours follow REFRESH.md in the repo root.
+
 Drop story drafts here as JSON (see pipeline/publish_inbox.py for the format). Pushing them publishes the site.
 
 Archive drafts (stories about past events, from December 2025 on) go in inbox/timeline/ with an extra
