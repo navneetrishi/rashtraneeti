@@ -22,7 +22,8 @@ import update as U
 
 API = "https://commons.wikimedia.org/w/api.php?"
 SKIP = ("map", "constituenc", "locator", "logo", "flag of", "emblem", "seal of", "coat of arms", "signature",
-        "diagram", "chart", "graph", "poster", "stamp", "banknote", "screenshot")
+        "diagram", "chart", "graph", "poster", "stamp", "banknote", "screenshot", "mhnt", "specimen", "dorsal",
+        "ventral", "sculpture", "museum", "inscription", "census")
 STOP = set("""a an the and or of in on at to for from by with as is are was were be been it its this that these those
 into over under after before about than then their there they them his her he she we our you your who whom which
 what when where why how not no yes also more most less least very much many all any some each other such only own
@@ -200,6 +201,9 @@ def pick(d, used, avoid=()):
             event = len((story_w - person_w - region_w) & text_w) + len((head_w - person_w - region_w) & text_w)
             if kind != "person" and event < 2:
                 continue  # a headline phrase alone is not enough
+            if kind == "auto" and not (story_w - person_w - region_w - need - GENERIC) & text_w:
+                continue  # the photo must match something in the story besides the searched name
+                          # (stops a namesake, or any old photo of the town, from winning)
             score = 2 * event + (3 if kind == "q" else 1) + len(person_w & text_w) * 0.5
             score += 1.5 if c["date"][:4] >= "2023" else 0.5 if c["date"][:4] >= "2019" else 0
             score -= rank * 0.15 + used.penalty(name, region)

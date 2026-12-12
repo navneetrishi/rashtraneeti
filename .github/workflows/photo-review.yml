@@ -19,19 +19,27 @@ concurrency:
 
 jobs:
   review:
+    if: ${{ !github.event.deleted }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Stop if there is no request
+        id: req
+        run: test -f photo-review/request.json && echo go=true >> "$GITHUB_OUTPUT" || echo go=false >> "$GITHUB_OUTPUT"
+      - if: steps.req.outputs.go == 'true'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q -r requirements.txt
+      - if: steps.req.outputs.go == 'true'
+        run: pip install -q -r requirements.txt
       - name: Find replacements
+        if: steps.req.outputs.go == 'true'
         run: |
           n=$(python -c "import json;print(json.load(open('photo-review/request.json')).get('min_uses',3))")
           python pipeline/rephoto.py "$n" photo-review/picks.json
       - name: Commit picks to the branch
+        if: steps.req.outputs.go == 'true'
         run: |
           git config user.name "Newswalas bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
