@@ -160,11 +160,15 @@ def main():
     stories, briefs = U.load("stories.json", []), U.load("briefs.json", [])
     state = U.load("state.json", {})
     taken = {s["id"] for s in stories}
+    recent_heads = {s["h"].strip() for s in stories}  # never publish the same draft twice
     added, errors = [], []
     for f in files:
         drafts = json.load(open(f, encoding="utf-8"))
         for d in drafts if isinstance(drafts, list) else [drafts]:
             try:
+                if d.get("headline", "").strip() in recent_heads:
+                    U.log("  = already published, skipped:", d["headline"][:70])
+                    continue
                 if d["region"] not in U.REGIONS:
                     raise ValueError(f"unknown region {d['region']}")
                 d.setdefault("photo", {"file": "", "caption": "", "crop": ""})
