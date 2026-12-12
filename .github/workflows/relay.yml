@@ -1,0 +1,54 @@
+name: Relay drafts
+
+# Scheduled Claude refreshes push their drafts to a working branch (claude/...), not to main.
+# This copies the new inbox files from that branch onto main and starts "Publish news".
+
+on:
+  push:
+    branches: ["claude/**", "refresh/**"]
+    paths: ["inbox/**"]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: relay-drafts
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Copy new inbox files to main
+        id: copy
+        env:
+          SHA: ${{ github.sha }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git fetch -q origin "$SHA"
+          base=$(git merge-base origin/main "$SHA")
+          files=$(git diff --name-only --diff-filter=AM "$base" "$SHA" -- inbox/ | grep -v '^inbox/README.md$' || true)
+          if [ -z "$files" ]; then echo "No new drafts"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "$files"
+          for f in $files; do git checkout "$SHA" -- "$f"; done
+          git config user.name "Deshdhara bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Drafts from $BRANCH ($(echo "$files" | wc -l) files)"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push origin HEAD:main && break
+            sleep $((i * 5))
+          done
+          echo "go=true" >> "$GITHUB_OUTPUT"
+
+      - name: Start Publish news
+        if: steps.copy.outputs.go == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run hourly.yml --ref main
