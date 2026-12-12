@@ -1,6 +1,6 @@
-# Scheduled news refresh (every 2 hours)
+# Scheduled news refresh (every 6 hours)
 
-A scheduled Claude task runs this playbook every 2 hours on Navneet's Claude plan (no API key).
+A scheduled Claude task runs this playbook every 6 hours (5:47, 11:47, 17:47, 23:47 IST) on Navneet's Claude plan (no API key).
 Each run publishes **15-20 new stories** plus a fresh "In brief" list. Follow it exactly; do not ask questions,
 nobody is watching the run.
 
@@ -15,7 +15,7 @@ nobody is watching the run.
   section. Search Hindi-belt states by name in Hindi or by Chief Minister's name ("<state> news <today's date>"
   works better than English state names).
 - **Check dates.** Search often returns items that are weeks or months old. Only use events from the last ~24
-  hours, preferably since the previous run (2 hours ago).
+  hours, preferably since the previous run (6 hours ago).
 - WebFetch can't reach most Indian news sites from the cloud; search result snippets from several outlets are enough.
 
 ## 3. The mix for 15-20 stories

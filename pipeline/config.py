@@ -15,7 +15,7 @@ MAX_STORIES_PER_RUN = 6
 MAX_BRIEFS = 12
 
 # How many stories the site keeps on its pages (older ones stay in data/archive/).
-KEEP_ON_SITE = 200  # ~a day of stories at 15-20 every 2 hours
+KEEP_ON_SITE = 200  # ~2-3 days of stories at 15-20 every 6 hours
 
 # Word count for each article.
 MIN_WORDS, MAX_WORDS = 350, 450

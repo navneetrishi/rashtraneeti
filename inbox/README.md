@@ -1,4 +1,4 @@
-Scheduled refreshes every 2 hours follow REFRESH.md in the repo root.
+Scheduled refreshes every 6 hours follow REFRESH.md in the repo root.
 
 Drop story drafts here as JSON (see pipeline/publish_inbox.py for the format). Pushing them publishes the site.
 
