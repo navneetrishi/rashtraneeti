@@ -143,8 +143,8 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
   <div class="fbase"><span data-t="rights"></span><span data-t="photoRights"></span></div>
 </div></footer>
 
-<script src="config.js?v=202612120729"></script>
-<script src="news.js?v=202612120729" id="newsjs"></script>
+<script src="config.js?v=202612120732"></script>
+<script src="news.js?v=202612120732" id="newsjs"></script>
 <script>
 {
 const STATES=[
@@ -207,7 +207,7 @@ const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
 let ARC=null, arcWait=null;
 function loadArc(){
   if(ARC) return Promise.resolve(false);
-  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612120729"+encodeURIComponent(window.UPDATED||"");
+  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612120732"+encodeURIComponent(window.UPDATED||"");
     sc.onload=()=>{ARC=window.ARCHIVE||[];Object.assign(PHOTOS,window.ARCHIVE_PHOTOS||{});ok(true)};sc.onerror=()=>{ARC=[];ok(true)};document.head.appendChild(sc)});
   return arcWait;
 }
@@ -303,7 +303,7 @@ function home(){
   const counts={};NEWS.forEach(n=>{if(n.st)counts[n.st]=(counts[n.st]||0)+1});
   const [lv,ll]=V(lead);
   return `<div class="toolbar" style="margin:6px 0 8px"><span></span>${toggle(null)}</div>
-  <section class="lead"><div><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><p class="kick" style="margin-top:16px">${esc(kick(lead))}</p><h1 lang="${ll}"><a href="${href(lead)}">${esc(lv.h)}</a></h1><p class="dek" lang="${ll}">${esc(lv.d)}</p><p class="meta">${esc(when(lead))} · ${esc(T("fromPublic"))}</p></div><div class="side"><div class="sec" style="margin:0"><h2>${esc(T("top"))}</h2></div>${sideList.map(sideCard).join("")}</div></section>
+  <section class="lead"><div><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><p class="kick" style="margin-top:16px">${esc(kick(lead))}</p><h1 lang="${ll}"><a href="${href(lead)}">${esc(lv.h)}</a></h1><p class="dek" lang="${ll}">${esc(lv.d)}</p><p class="meta">${esc(when(lead))}</p></div><div class="side"><div class="sec" style="margin:0"><h2>${esc(T("top"))}</h2></div>${sideList.map(sideCard).join("")}</div></section>
   ${ad("top")}
   ${(()=>{const pol=more.filter(n=>secOf(n)==="politics").slice(0,9);return pol.length?`<div class="sec"><h2><a href="#sec-politics" style="text-decoration:none">${esc(secName("politics"))}</a></h2><span><a href="#sec-politics">${esc(T("seeAll"))} →</a></span></div><div class="grid">${pol.map(n=>card(n)).join("")}</div>`:""})()}
   ${ad("list")}
@@ -366,14 +366,11 @@ function storyPage(id){
   <div class="toolbar"><a class="back" href="${n.ev?"#archive-"+n.ev.slice(0,7):n.st?"#state-"+n.st:n.sec?"#sec-"+n.sec:"#national"}">← ${esc(n.ev?T("archive"):n.st||!n.sec?regionOf(n):secName(n.sec))}</a>${toggle(n.st||null)}</div>
   ${l!==want?`<p class="note">${esc(T("notYet"))}</p>`:""}
   <p class="kick">${esc(kick(n))}</p><h1>${esc(v.h)}</h1><p class="dek">${esc(v.d)}</p>
-  ${n.ev?`<p class="note">${esc(T("arcNote"))}</p>`:""}
   <p class="meta">${esc(T("desk3"))} · ${n.ev?`${esc(T("evDate"))}: ${esc(evDate(n))} · ${esc(T("compiled"))} ${esc(new Date(n.arc+"T12:00:00+05:30").toLocaleDateString(UL()==="hi"?"hi-IN":"en-IN",{month:"long",year:"numeric"}))}`:esc(when(n))} · ${esc(regionOf(n))} · ${words} ${esc(T("words"))}</p>
   ${shareBar(n,v)}
   <div class="art">${pic(n)}</div><p class="cap" lang="en">${credit(n)}</p>
   <div class="body">${v.b.map((p,i)=>`<p>${esc(p)}</p>`+(i===2&&v.b.length>4?ad("article"):"")).join("")}</div>
-  ${l!=="en"?`<p class="note">${esc(T("transNote"))}</p>`:""}
   ${shareBar(n,v,1)}
-  <div class="src"><h4>${esc(T("sources"))}</h4><p style="margin:0 0 6px">${esc(T("sourcesNote"))}</p><ul lang="en">${n.s.map(x=>`<li><a href="${esc(x.u)}" rel="noopener">${esc(x.n)}</a></li>`).join("")}</ul></div>
   </article>${ad("end")}`;
 }
 function searchPage(q){
@@ -395,7 +392,7 @@ function archivePage(month){
 }
 const PAGES={
 "about":()=>UL()==="hi"?`<h1>Newswalas के बारे में</h1><p>Newswalas पर आपको रोज़ की हर ज़रूरी ख़बर एक जगह मिलती है: राजनीति, देश-दुनिया, कारोबार, खेल, मनोरंजन, टेक, सेहत और पढ़ाई-नौकरी, दिल्ली से लेकर हर राज्य और केंद्रशासित प्रदेश तक। साइट की मुख्य भाषा हिन्दी है। हर ख़बर अंग्रेज़ी में भी पढ़ी जा सकती है, और राज्यों की ख़बरें वहां की अपनी भाषा में भी।</p><p>हमारा न्यूज़रूम दिन भर सार्वजनिक स्रोतों से नई ख़बरें जोड़ता रहता है।</p>`:`<h1>About Newswalas</h1><p>Newswalas brings all of your daily news to one place: politics, India and the world, business, sports, entertainment, tech, health, and education and jobs, from Delhi to every state and union territory. The site's main language is Hindi; every story can also be read in English, and state stories in that state's own language.</p><p>The newsroom adds new stories from public sources throughout the day.</p>`,
-"editorial-standards":()=>UL()==="hi"?`<h1>संपादकीय मानक</h1><p>हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद और विधानसभाओं के रिकॉर्ड, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते।</p><p>हर ख़बर के नीचे उन स्रोतों की सूची और लिंक होते हैं जिनसे जानकारी ली गई। हिन्दी और राज्य की भाषा वाली ख़बरें अंग्रेज़ी मूल ख़बर के आधार पर लिखी जाती हैं, और नाम व आंकड़े वही रहते हैं।</p>`:`<h1>Editorial standards</h1><p>Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislature records and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI.</p><p>Each article lists and links the sources it relied on. Hindi and state-language versions are translated from the English original, with names and figures kept the same.</p>`,
+"editorial-standards":()=>UL()==="hi"?`<h1>संपादकीय मानक</h1><p>हर ख़बर सार्वजनिक स्रोतों में मौजूद जानकारी के आधार पर अपने शब्दों में लिखी जाती है: सरकारी प्रेस रिलीज़ (पीआईबी, आकाशवाणी, चुनाव आयोग, राज्य सरकारें), संसद और विधानसभाओं के रिकॉर्ड, और खुले तौर पर छपी रिपोर्टें। पीटीआई या एएनआई जैसी पैसे लेकर ख़बर देने वाली एजेंसियों की ख़बरें हम कभी कॉपी नहीं करते।</p><p>हिन्दी और राज्य की भाषा वाली ख़बरें अंग्रेज़ी मूल ख़बर के आधार पर लिखी जाती हैं, और नाम व आंकड़े वही रहते हैं।</p>`:`<h1>Editorial standards</h1><p>Every story is written fresh from facts in public sources: government releases (PIB, AIR News, the Election Commission, state governments), legislature records and openly available reporting. We never copy wire text from paid agencies such as PTI or ANI.</p><p>Hindi and state-language versions are translated from the English original, with names and figures kept the same.</p>`,
 "photo-credits":()=>`<h1>${esc(T("credits"))}</h1><p>${UL()==="hi"?"तस्वीरें विकिमीडिया कॉमन्स और भारत सरकार की जारी की गई फ़ोटो से ली गई हैं। इन्हें खुले लाइसेंस (क्रिएटिव कॉमन्स और गवर्नमेंट ओपन डेटा लाइसेंस – इंडिया) के तहत इस्तेमाल किया जा सकता है। पुरानी तस्वीरों पर फ़ाइल फ़ोटो लिखा गया है।":"Photographs come from Wikimedia Commons and Government of India photo releases under open licences: Creative Commons and the Government Open Data Licence – India. Older pictures are marked as file photos."}</p><ul lang="en">${NEWS.filter(n=>PHOTOS[n.id]).map(n=>{const p=PHOTOS[n.id];return `<li>${esc(p[0])} Photo: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">source</a>.</li>`}).join("")}</ul>`
 };
 function chrome(){
