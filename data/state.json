@@ -1,41 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T13:21:27+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "nitish-kumar-says-he-will-give-up-bihar-s-top-job-and-move",
-    "lok-sabha-rejects-opposition-s-resolution-to-remove-speaker",
-    "four-states-and-puducherry-to-vote-in-april-bengal-in-two",
-    "nda-sweeps-bihar-s-five-rajya-sabha-seats-as-cross-voting",
-    "trinamool-names-291-candidates-drops-74-sitting-mlas-mamata",
-    "congress-and-akhil-gogoi-s-raijor-dal-seal-assam-poll-pact",
-    "aiadmk-to-contest-178-seats-gives-bjp-27-as-tamil-nadu-nda",
-    "parliament-clears-finance-bill-sitharaman-promises-cut-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T13:24:25+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "record-turnouts-in-assam-and-puducherry-as-kerala-assam-and",
-    "samrat-choudhary-sworn-in-as-bihar-s-first-bjp-chief",
-    "nine-judge-supreme-court-bench-begins-hearing-sabarimala",
-    "not-a-centre-state-dispute-supreme-court-on-ed-s-plea-over",
-    "tamil-nadu-votes-in-record-numbers-as-about-85-per-cent-turn",
-    "bengal-ends-two-phase-poll-with-turnout-above-91-per-cent"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T13:29:11+00:00",
    "mode": "manual",
@@ -2307,6 +2275,37 @@
   },
   {
    "at": "2026-12-12T10:28:11+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T12:30:18+00:00",
+   "mode": "manual",
+   "written": [
+    "sp-mla-swami-omvesh-breaks-ranks-to-back-delimitation-and",
+    "nine-wedding-guests-killed-in-two-up-road-crashes-bolero",
+    "congress-mlas-stopped-at-barricades-sit-outside-lok-bhavan",
+    "after-ratifying-women-s-quota-amendment-rajasthan-government",
+    "patna-s-moin-ul-haq-stadium-to-be-rebuilt-as-a-40-000-seat",
+    "pappu-yadav-acquitted-in-31-year-old-patna-house-case-as-his",
+    "bjp-plans-janadesh-parab-show-of-strength-in-raipur-as",
+    "rain-brings-delhi-some-relief-from-toxic-air-as-aqi-drops",
+    "blasts-at-explosives-factory-near-belgrade-kill-several",
+    "bhel-wins-its-biggest-ever-export-order-for-gas-turbines-up",
+    "khelo-india-youth-games-odisha-s-harsabardhan-sahu-lifts",
+    "amazon-brings-alexa-for-shopping-ai-assistant-to-india-and",
+    "diljit-dosanjh-meets-bhagwant-mann-before-his-aura-tour",
+    "gujarati-duo-has-caged-fadnavis-congress-s-wadettiwar-says",
+    "two-schoolchildren-die-of-a-mystery-illness-in-assam-s"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T12:31:45+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

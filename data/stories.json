@@ -1,5 +1,999 @@
 [
  {
+  "id": "two-schoolchildren-die-of-a-mystery-illness-in-assam-s",
+  "cat": "Outbreaks",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Two schoolchildren die of a mystery illness in Assam's Lakhimpur within a week; ICMR and health teams collect samples, no link to Nipah found so far",
+  "d": "The Class 3 and 4 students had rashes followed by stomach trouble and headaches; officials say early checks suggest the illness may not be contagious, but test results are awaited.",
+  "b": [
+   "Health officials in Assam are trying to find out what killed two primary school students in Lakhimpur district within about a week. The children, from Classes 3 and 4 at a school in the Chukulibharia area, died after falling ill with an illness that doctors have not yet identified, according to The Assam Tribune and Northeast Now.",
+   "The children first developed skin rashes, followed by stomach problems or headaches, the reports said. Some reports also mentioned breathing difficulties. One outlet said the rashes looked like chickenpox. Local reports spell the village name in different ways, including Chakulibharia and Chokulibhoria.",
+   "A joint team from the state health department, the district health department and the Indian Council of Medical Research (ICMR) has gone to the village, according to the reports. Doctors examined the affected children and their families, and medical teams visited the school this week to collect blood and other samples for testing. According to Northeast Live, the Union Health Ministry has also stepped up surveillance, testing and contact tracing in the affected areas, as a precaution while the cause is unknown.",
+   "Officials said early checks suggest the illness may not be contagious, but this has not been confirmed. Test reports are still awaited. Reports differ on how many other people are unwell. One outlet said more than 10 other people have symptoms, while another said seven to eight other children are getting medical care. A separate report said two children at another primary school nearby had also fallen ill.",
+   "The deaths have caused worry in the area, partly because of the Nipah outbreak in Telangana, where several people have died this month. However, there is no confirmation that the Lakhimpur illness is Nipah, and officials have not found any link between the two, the reports said.",
+   "Lakhimpur district lies on the north bank of the Brahmaputra and often sees outbreaks of diseases such as Japanese encephalitis during the monsoon. Experts say a quick diagnosis is important so that the right treatment and preventive steps can be taken.",
+   "Officials said they would share the cause once the laboratory results come in."
+  ],
+  "s": [
+   {
+    "n": "The Assam Tribune: North Lakhimpur on alert after two students die of mysterious illness",
+    "u": "https://assamtribune.com/assam/north-lakhimpur-on-alert-after-two-students-die-of-mysterious-illness-1623837"
+   },
+   {
+    "n": "Northeast Now: Two schoolchildren die within eight days amid suspected disease outbreak in Lakhimpur",
+    "u": "https://nenow.in/north-east-news/assam/assam-two-schoolchildren-die-within-eight-days-amid-suspected-disease-outbreak-in-lakhimpur.html"
+   },
+   {
+    "n": "Northeast Live: Mysterious illness claims two children's lives in Assam",
+    "u": "https://northeastlivetv.com/topnews/nipah-concerns-rise-in-northeast-mysterious-illness-claims-two-childrens-lives-in-assam/"
+   },
+   {
+    "n": "NKTV: Mysterious illness sparks panic in Lakhimpur",
+    "u": "https://www.nktv.in/mysterious-illness-sparks-panic-in-lakhimpurs-chokulibhoria-two-students-die-within-a-week/"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "असम के लखीमपुर में रहस्यमय बीमारी से एक हफ़्ते में दो बच्चों की मौत, जांच शुरू",
+   "d": "तीसरी और चौथी क्लास के बच्चों को पहले चकत्ते हुए, फिर पेट की परेशानी और सिरदर्द। ICMR और स्वास्थ्य टीमों ने सैंपल लिए, अब तक निपाह से कोई संबंध नहीं मिला।",
+   "b": [
+    "असम में स्वास्थ्य अधिकारी यह पता लगाने में जुटे हैं कि लखीमपुर ज़िले में करीब एक हफ़्ते के अंदर प्राइमरी स्कूल के दो बच्चों की मौत किस वजह से हुई। द असम ट्रिब्यून और नॉर्थईस्ट नाउ के मुताबिक चुकुलीभरिया इलाके के एक स्कूल में तीसरी और चौथी क्लास में पढ़ने वाले ये बच्चे एक ऐसी बीमारी से बीमार पड़े, जिसकी डॉक्टर अभी पहचान नहीं कर पाए हैं।",
+    "रिपोर्टों के मुताबिक बच्चों को पहले त्वचा पर चकत्ते हुए, फिर पेट की परेशानी या सिरदर्द हुआ। कुछ रिपोर्टों में सांस लेने में तकलीफ़ की बात भी है। एक रिपोर्ट के मुताबिक चकत्ते चिकनपॉक्स जैसे दिख रहे थे। स्थानीय रिपोर्टों में गांव का नाम अलग-अलग तरह से लिखा गया है, जैसे चकुलीभरिया और चोकुलीभोरिया।",
+    "रिपोर्टों के मुताबिक राज्य स्वास्थ्य विभाग, ज़िला स्वास्थ्य विभाग और भारतीय चिकित्सा अनुसंधान परिषद (ICMR) की संयुक्त टीम गांव पहुंची है। डॉक्टरों ने बीमार बच्चों और उनके परिवारों की जांच की। इस हफ़्ते मेडिकल टीमें स्कूल भी गईं और जांच के लिए ख़ून और दूसरे सैंपल लिए। नॉर्थईस्ट लाइव के मुताबिक केंद्रीय स्वास्थ्य मंत्रालय ने भी एहतियात के तौर पर प्रभावित इलाकों में निगरानी, जांच और संपर्क में आए लोगों की तलाश तेज़ कर दी है।",
+    "अधिकारियों के मुताबिक शुरुआती जांच से लगता है कि यह बीमारी शायद छूत की नहीं है, लेकिन अभी इसकी पुष्टि नहीं हुई है। जांच रिपोर्ट का इंतज़ार है। कितने और लोग बीमार हैं, इस पर रिपोर्टें अलग हैं। एक रिपोर्ट के मुताबिक 10 से ज़्यादा लोगों में लक्षण हैं, जबकि दूसरी के मुताबिक 7-8 और बच्चों का इलाज चल रहा है। एक और रिपोर्ट के मुताबिक पास के एक दूसरे प्राइमरी स्कूल के दो बच्चे भी बीमार पड़े हैं।",
+    "इन मौतों से इलाके में चिंता है। इसकी एक वजह तेलंगाना में निपाह का प्रकोप भी है, जहां इस महीने कई लोगों की मौत हुई है। लेकिन रिपोर्टों के मुताबिक इस बात की कोई पुष्टि नहीं है कि लखीमपुर की बीमारी निपाह है, और अधिकारियों को दोनों के बीच कोई संबंध नहीं मिला है।",
+    "लखीमपुर ज़िला ब्रह्मपुत्र के उत्तरी किनारे पर है और यहां मानसून में जापानी इंसेफ़ेलाइटिस जैसी बीमारियां अक्सर फैलती हैं। जानकारों का कहना है कि जल्दी पहचान ज़रूरी है, ताकि सही इलाज और बचाव के कदम उठाए जा सकें।",
+    "अधिकारियों ने कहा है कि लैब के नतीजे आने के बाद वे बीमारी की वजह बताएंगे।"
+   ]
+  },
+  "st": "assam",
+  "tr": {
+   "h": "লখিমপুৰত এসপ্তাহৰ ভিতৰত ৰহস্যজনক ৰোগত দুটা শিশুৰ মৃত্যু, ICMR আৰু স্বাস্থ্য দলে নমুনা সংগ্ৰহ কৰিলে",
+   "d": "তৃতীয় আৰু চতুৰ্থ শ্ৰেণীৰ ছাত্ৰ দুজনৰ প্ৰথমে ছালত গুটি ওলাইছিল, তাৰ পিছত পেটৰ সমস্যা আৰু মূৰৰ বিষ হৈছিল। এতিয়ালৈকে নিপাহৰ সৈতে কোনো সম্পৰ্ক পোৱা নাই।",
+   "b": [
+    "অসমৰ স্বাস্থ্য বিষয়াসকলে লখিমপুৰ জিলাত প্ৰায় এসপ্তাহৰ ভিতৰত প্ৰাথমিক বিদ্যালয়ৰ দুজন ছাত্ৰৰ মৃত্যুৰ কাৰণ বিচাৰি উলিয়াবলৈ চেষ্টা কৰিছে। দ্য আছাম ট্ৰিবিউন আৰু নৰ্থইষ্ট নাওৰ মতে চুকুলীভৰীয়া অঞ্চলৰ এখন বিদ্যালয়ৰ তৃতীয় আৰু চতুৰ্থ শ্ৰেণীৰ এই শিশু দুটি এনে এটা ৰোগত আক্ৰান্ত হৈছিল, যাক চিকিৎসকসকলে এতিয়াও চিনাক্ত কৰিব পৰা নাই।",
+    "প্ৰতিবেদন অনুসৰি শিশু দুটিৰ প্ৰথমে ছালত গুটি ওলাইছিল, তাৰ পিছত পেটৰ সমস্যা বা মূৰৰ বিষ হৈছিল। কিছুমান প্ৰতিবেদনত উশাহ লোৱাত কষ্ট হোৱাৰ কথাও উল্লেখ আছে। এটা সংবাদ মাধ্যমে কৈছে যে গুটিবোৰ চিকেনপক্সৰ দৰে দেখা গৈছিল। স্থানীয় প্ৰতিবেদনত গাঁওখনৰ নাম বেলেগ বেলেগ ধৰণে লিখা হৈছে, যেনে চকুলীভৰীয়া আৰু চোকুলীভোৰীয়া।",
+    "প্ৰতিবেদন অনুসৰি ৰাজ্যিক স্বাস্থ্য বিভাগ, জিলা স্বাস্থ্য বিভাগ আৰু ভাৰতীয় চিকিৎসা গৱেষণা পৰিষদ (ICMR)ৰ এটা যুটীয়া দল গাঁওখনলৈ গৈছে। চিকিৎসকসকলে আক্ৰান্ত শিশু আৰু তেওঁলোকৰ পৰিয়ালক পৰীক্ষা কৰিছে। এই সপ্তাহত চিকিৎসা দলে বিদ্যালয়লৈ গৈ পৰীক্ষাৰ বাবে তেজ আৰু অন্যান্য নমুনা সংগ্ৰহ কৰিছে। নৰ্থইষ্ট লাইভৰ মতে কেন্দ্ৰীয় স্বাস্থ্য মন্ত্ৰালয়েও সাৱধানতা হিচাপে আক্ৰান্ত অঞ্চলত নিৰীক্ষণ, পৰীক্ষা আৰু সংস্পৰ্শত অহা লোকৰ সন্ধান বঢ়াইছে।",
+    "বিষয়াসকলৰ মতে প্ৰাথমিক পৰীক্ষাত দেখা গৈছে যে ৰোগটো হয়তো সংক্ৰামক নহয়, কিন্তু এই কথা এতিয়াও নিশ্চিত হোৱা নাই। পৰীক্ষাৰ ফলাফললৈ অপেক্ষা কৰা হৈছে। আৰু কিমান লোক অসুস্থ, সেই বিষয়ে প্ৰতিবেদনসমূহ বেলেগ। এটা সংবাদ মাধ্যমৰ মতে ১০ জনতকৈ অধিক লোকৰ লক্ষণ দেখা গৈছে, আনটোৰ মতে আৰু ৭-৮টা শিশুৰ চিকিৎসা চলি আছে। আন এটা প্ৰতিবেদনত কোৱা হৈছে যে ওচৰৰ আন এখন প্ৰাথমিক বিদ্যালয়ৰ দুটা শিশুও অসুস্থ হৈছে।",
+    "এই মৃত্যুৱে অঞ্চলটোত চিন্তাৰ সৃষ্টি কৰিছে। ইয়াৰ এটা কাৰণ তেলেংগানাত নিপাহৰ প্ৰকোপ, য'ত এই মাহত কেইবাজনৰো মৃত্যু হৈছে। কিন্তু প্ৰতিবেদন অনুসৰি লখিমপুৰৰ ৰোগটো নিপাহ বুলি কোনো নিশ্চয়তা নাই আৰু বিষয়াসকলে দুয়োটাৰ মাজত কোনো সম্পৰ্ক পোৱা নাই।",
+    "লখিমপুৰ জিলা ব্ৰহ্মপুত্ৰৰ উত্তৰ পাৰত অৱস্থিত আৰু বাৰিষা ইয়াত জাপানীজ এনকেফেলাইটিছৰ দৰে ৰোগ প্ৰায়ে বিয়পে। বিশেষজ্ঞসকলে কয় যে সঠিক চিকিৎসা আৰু প্ৰতিৰোধৰ ব্যৱস্থা ল'বলৈ সোনকালে ৰোগ চিনাক্ত কৰাটো জৰুৰী।",
+    "বিষয়াসকলে কৈছে যে পৰীক্ষাগাৰৰ ফলাফল অহাৰ পিছত তেওঁলোকে ৰোগৰ কাৰণ জনাব।"
+   ]
+  },
+  "ph": [
+   "North Lakhimpur, Assam. File photo.",
+   "JyotiPN",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Wings_of_Wonder_27_-_A_Butterfly_of_Dullung_Reserve_Forest,_North_Lakhimpur,_Assam.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "gujarati-duo-has-caged-fadnavis-congress-s-wadettiwar-says",
+  "cat": "Maharashtra",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "'Gujarati duo has caged Fadnavis': Congress's Wadettiwar says BJP is stopping a Marathi leader from becoming Prime Minister",
+  "d": "The remark in Nagpur followed Fadnavis's statement that he will stay in state politics until 2029, amid talk of NCP (SP) moving closer to the NDA after backing the delimitation Bill.",
+  "b": [
+   "Senior Congress leader Vijay Wadettiwar on Saturday accused the BJP's central leadership of deliberately keeping Maharashtra Chief Minister Devendra Fadnavis out of national politics. Speaking in Nagpur, Wadettiwar alleged that the 'Gujarati duo' had kept Fadnavis 'trapped in a cage' so that a Marathi leader could not rise to the Prime Minister's post, according to ANI.",
+   "The 'Gujarati duo' was a clear reference to Prime Minister Narendra Modi and Union Home Minister Amit Shah. \"A Marathi man should sit in the PM's chair,\" Wadettiwar said, according to the ANI report. He added that Union minister Nitin Gadkari, another senior BJP leader from Nagpur, had his chance but lost it.",
+   "Wadettiwar was reacting to Fadnavis's recent statement on his own future. Fadnavis had dismissed talk of a leadership change in Maharashtra or a move to Delhi, saying the party had given him the responsibility of the state until 2029 and that he would move only after completing his term, the reports said.",
+   "Speculation about Fadnavis's next role has grown over the past year, as the BJP prepares for a generational change in its leadership. Fadnavis, who is from Nagpur like Gadkari, is seen as one of the party's most capable organisers, and is often named in discussions about the BJP's future national leaders.",
+   "The Congress leader's attack also came amid churn in Maharashtra's opposition camp. The NCP (SP), led by Sharad Pawar and Supriya Sule, supported the delimitation Bill in Parliament, which has set off talk of the party moving closer to the BJP-led NDA. Wadettiwar linked that support to what he called an effort to divide secular votes, according to WebIndia123.",
+   "Earlier this week, both Fadnavis and Sule were in Delhi on the same day, and an NCP (SP) MP publicly backed Sule as a future Chief Minister, adding to the buzz.",
+   "The BJP did not immediately respond to Wadettiwar's remarks. Party leaders in Maharashtra have in the past dismissed such comments as attempts to create a rift between Fadnavis and the central leadership.",
+   "Wadettiwar, a former Leader of the Opposition in the Maharashtra Assembly, is known for sharp attacks on the ruling alliance. His comments are likely to add to the war of words between the Congress and the BJP ahead of the local body polls in the state."
+  ],
+  "s": [
+   {
+    "n": "ANI: 'Marathi man should sit in PM's chair': Vijay Wadettiwar says BJP has 'caged' Fadnavis",
+    "u": "https://www.aninews.in/news/national/politics/congress-leader-vijay-wadettiwar-on-saturday-took-a-sharp-swipe-at-the-bharatiya-janata-partys-bjp-central-leadership-over-maharashtra-chief-minister-devendra-fadnaviss-assertion-that-he-would-remain-in-state-politics-until-2029-alleging-that-the-gujarati-duo-has-deliberately-kept-fadnavis-trapped-in-a-cage-to-prevent-a-marathi-leader-from-rising-to-the-prime-ministers-post20261212105853/"
+   },
+   {
+    "n": "WebIndia123: Wadettiwar swipe at BJP central leadership over Fadnavis",
+    "u": "https://news.webindia123.com/news/Articles/India/20261212/4531705.html"
+   },
+   {
+    "n": "Inshorts: BJP 'caged' Fadnavis to block Marathi PM: Wadettiwar",
+    "u": "https://inshorts.com/en/news/bjp--caged--fadnavis-to-block-marathi-pm--wadettiwar-1797065912188"
+   }
+  ],
+  "hi": {
+   "h": "'गुजराती जोड़ी ने फडणवीस को पिंजरे में रखा', वडेट्टीवार बोले- मराठी PM नहीं बनने दे रही भाजपा",
+   "d": "नागपुर में यह बयान फडणवीस के उस बयान के बाद आया कि वे 2029 तक राज्य की राजनीति में रहेंगे। परिसीमन बिल पर समर्थन के बाद NCP (SP) के NDA के क़रीब जाने की चर्चा भी है।",
+   "b": [
+    "कांग्रेस के वरिष्ठ नेता विजय वडेट्टीवार ने शनिवार को आरोप लगाया कि भाजपा का केंद्रीय नेतृत्व जानबूझकर महाराष्ट्र के मुख्यमंत्री देवेंद्र फडणवीस को राष्ट्रीय राजनीति से दूर रख रहा है। ANI के मुताबिक नागपुर में वडेट्टीवार ने कहा कि 'गुजराती जोड़ी' ने फडणवीस को 'पिंजरे में बंद' कर रखा है, ताकि कोई मराठी नेता प्रधानमंत्री न बन सके।",
+    "'गुजराती जोड़ी' से उनका इशारा साफ़ तौर पर प्रधानमंत्री नरेंद्र मोदी और गृह मंत्री अमित शाह की तरफ़ था। ANI के मुताबिक वडेट्टीवार ने कहा, \"मराठी आदमी को PM की कुर्सी पर बैठना चाहिए।\" उन्होंने यह भी कहा कि नागपुर के ही भाजपा के दूसरे बड़े नेता और केंद्रीय मंत्री नितिन गडकरी को मौका मिला था, लेकिन वे चूक गए।",
+    "वडेट्टीवार फडणवीस के अपने भविष्य पर दिए हालिया बयान पर बोल रहे थे। रिपोर्टों के मुताबिक फडणवीस ने महाराष्ट्र में नेतृत्व बदलने या दिल्ली जाने की अटकलों को ख़ारिज किया था। उन्होंने कहा था कि पार्टी ने उन्हें 2029 तक राज्य की ज़िम्मेदारी दी है और कार्यकाल पूरा होने के बाद ही वे कहीं जाएंगे।",
+    "पिछले एक साल में फडणवीस की अगली भूमिका पर अटकलें बढ़ी हैं, क्योंकि भाजपा अपने नेतृत्व में पीढ़ी बदलने की तैयारी कर रही है। गडकरी की तरह नागपुर से आने वाले फडणवीस को पार्टी के सबसे काबिल संगठनकर्ताओं में गिना जाता है। भाजपा के भविष्य के राष्ट्रीय नेताओं की चर्चा में अक्सर उनका नाम आता है।",
+    "कांग्रेस नेता का यह हमला महाराष्ट्र के विपक्षी खेमे में उथल-पुथल के बीच आया है। शरद पवार और सुप्रिया सुले की NCP (SP) ने संसद में परिसीमन बिल का समर्थन किया था। इसके बाद पार्टी के भाजपा की अगुवाई वाले NDA के क़रीब जाने की चर्चा शुरू हो गई। WebIndia123 के मुताबिक वडेट्टीवार ने इस समर्थन को सेक्युलर वोट बांटने की कोशिश से जोड़ा।",
+    "इसी हफ़्ते फडणवीस और सुले एक ही दिन दिल्ली में थे और NCP (SP) के एक सांसद ने सुले को भविष्य की मुख्यमंत्री के तौर पर खुलकर समर्थन दिया था। इससे चर्चाएं और तेज़ हो गईं।",
+    "भाजपा ने वडेट्टीवार के बयान पर फ़ौरन कोई जवाब नहीं दिया। महाराष्ट्र में भाजपा नेता पहले भी ऐसे बयानों को फडणवीस और केंद्रीय नेतृत्व के बीच दरार डालने की कोशिश बताते रहे हैं।",
+    "महाराष्ट्र विधानसभा में नेता प्रतिपक्ष रह चुके वडेट्टीवार सत्ताधारी गठबंधन पर तीखे हमलों के लिए जाने जाते हैं। उनके बयान से राज्य में स्थानीय निकाय चुनावों से पहले कांग्रेस और भाजपा के बीच ज़ुबानी जंग और तेज़ होने की उम्मीद है।"
+   ]
+  },
+  "st": "maharashtra",
+  "tr": {
+   "h": "'गुजराती जोडीने फडणवीसांना पिंजऱ्यात ठेवले', वडेट्टीवार म्हणाले- भाजप मराठी पंतप्रधान होऊ देत नाही",
+   "d": "फडणवीस 2029 पर्यंत राज्याच्या राजकारणात राहतील या त्यांच्या विधानानंतर नागपुरात हे वक्तव्य आले. परिसीमन विधेयकाला पाठिंबा दिल्यानंतर राष्ट्रवादी (शप) एनडीएच्या जवळ जात असल्याचीही चर्चा आहे.",
+   "b": [
+    "काँग्रेसचे ज्येष्ठ नेते विजय वडेट्टीवार यांनी शनिवारी आरोप केला की भाजपचे केंद्रीय नेतृत्व मुख्यमंत्री देवेंद्र फडणवीस यांना जाणूनबुजून राष्ट्रीय राजकारणापासून दूर ठेवत आहे. ANI नुसार नागपुरात वडेट्टीवार म्हणाले की 'गुजराती जोडी'ने फडणवीसांना 'पिंजऱ्यात कोंडून' ठेवले आहे, जेणेकरून कोणताही मराठी नेता पंतप्रधान होऊ नये.",
+    "'गुजराती जोडी' हा उल्लेख स्पष्टपणे पंतप्रधान नरेंद्र मोदी आणि केंद्रीय गृहमंत्री अमित शाह यांच्याकडे होता. ANI नुसार वडेट्टीवार म्हणाले, \"मराठी माणसाने पंतप्रधानांच्या खुर्चीत बसले पाहिजे.\" नागपूरचेच भाजपचे दुसरे मोठे नेते आणि केंद्रीय मंत्री नितीन गडकरी यांना संधी मिळाली होती, पण ती त्यांनी गमावली, असेही ते म्हणाले.",
+    "फडणवीस यांनी स्वतःच्या भविष्याबद्दल केलेल्या अलीकडच्या विधानावर वडेट्टीवार बोलत होते. वृत्तांनुसार फडणवीस यांनी महाराष्ट्रात नेतृत्वबदल किंवा दिल्लीला जाण्याच्या चर्चा फेटाळल्या होत्या. पक्षाने त्यांना 2029 पर्यंत राज्याची जबाबदारी दिली आहे आणि कार्यकाळ पूर्ण झाल्यानंतरच ते पुढे जातील, असे ते म्हणाले होते.",
+    "गेल्या वर्षभरात फडणवीस यांच्या पुढच्या भूमिकेबद्दल चर्चा वाढली आहे, कारण भाजप आपल्या नेतृत्वात पिढी बदलाची तयारी करत आहे. गडकरींप्रमाणेच नागपूरचे असलेले फडणवीस पक्षातील सर्वात सक्षम संघटकांपैकी एक मानले जातात. भाजपच्या भावी राष्ट्रीय नेत्यांच्या चर्चेत त्यांचे नाव अनेकदा येते.",
+    "काँग्रेस नेत्याचा हा हल्ला महाराष्ट्रातील विरोधी गोटातील उलथापालथीदरम्यान आला आहे. शरद पवार आणि सुप्रिया सुळे यांच्या राष्ट्रवादी (शप) पक्षाने संसदेत परिसीमन विधेयकाला पाठिंबा दिला. त्यानंतर हा पक्ष भाजपच्या नेतृत्वाखालील एनडीएच्या जवळ जात असल्याची चर्चा सुरू झाली. WebIndia123 नुसार वडेट्टीवार यांनी या पाठिंब्याचा संबंध धर्मनिरपेक्ष मतांमध्ये फूट पाडण्याच्या प्रयत्नाशी जोडला.",
+    "याच आठवड्यात फडणवीस आणि सुळे एकाच दिवशी दिल्लीत होते आणि राष्ट्रवादी (शप)च्या एका खासदाराने सुळे यांना भावी मुख्यमंत्री म्हणून उघड पाठिंबा दिला. त्यामुळे चर्चांना आणखी उधाण आले.",
+    "भाजपने वडेट्टीवार यांच्या वक्तव्यावर लगेच प्रतिक्रिया दिली नाही. महाराष्ट्रातील भाजप नेत्यांनी यापूर्वीही अशी वक्तव्ये फडणवीस आणि केंद्रीय नेतृत्वात फूट पाडण्याचा प्रयत्न असल्याचे म्हटले आहे.",
+    "महाराष्ट्र विधानसभेत विरोधी पक्षनेते राहिलेले वडेट्टीवार सत्ताधारी आघाडीवर धारदार टीकेसाठी ओळखले जातात. त्यांच्या वक्तव्यामुळे राज्यातील स्थानिक स्वराज्य संस्थांच्या निवडणुकांपूर्वी काँग्रेस आणि भाजपमधील शाब्दिक युद्ध आणखी तीव्र होण्याची शक्यता आहे."
+   ]
+  },
+  "ph": [
+   "Maharashtra Chief Minister Devendra Fadnavis. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_Prime_Minister,_Shri_Narendra_Modi_visiting_the_Koradi_Thermal_Power_Station,_in_Nagpur_on_April_14,_2017._The_Chief_Minister_of_Maharashtra,_Shri_Devendra_Fadnavis_is_also_seen.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "diljit-dosanjh-meets-bhagwant-mann-before-his-aura-tour",
+  "cat": "Music",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Diljit Dosanjh meets Bhagwant Mann before his Aura tour concert in Mullanpur; CM says the singer makes every Punjabi proud",
+  "d": "The singer performs at the PCA stadium in New Chandigarh on Saturday night, after a tour that has drawn objections in some cities over songs about alcohol and guns.",
+  "b": [
+   "Punjabi singer and actor Diljit Dosanjh met Punjab Chief Minister Bhagwant Mann on Saturday morning, hours before his concert at Mullanpur near Chandigarh. Mann shared a video of the meeting on his official X handle and praised the singer for making every Punjabi proud, according to ANI.",
+   "The Chief Minister's wife, Gurpreet Kaur Mann, also posted pictures from the meeting at the Chief Minister's residence, Social News XYZ reported. The pictures showed a relaxed and cheerful meeting, with the two sharing a laugh.",
+   "Diljit's concert is part of his 'Aura India Tour' and is being held on Saturday evening at the Maharaja Yadavindra Singh International Cricket Stadium, also called the PCA stadium, in Mullanpur, New Chandigarh. Some outlets have described it as the tour's Chandigarh stop, while others place it in Mullanpur in Punjab's Mohali district, where the stadium is located.",
+   "The tour has already been to Delhi, Indore, Ahmedabad, Mumbai, Bengaluru and Lucknow, according to the Free Press Journal. After Punjab, Diljit will perform in Kolkata on December 19, WebIndia123 reported.",
+   "The tour has not been free of controversy. Authorities in several cities have objected to some of Diljit's songs, saying certain tracks promote alcohol, drugs and gun culture, according to the reports. At his Lucknow concert on December 5, the singer spoke about the issue and asked for domestic artists to be treated in the same way as international performers, who rarely face such restrictions.",
+   "For Mann, the meeting is a chance to link himself with one of Punjab's most popular cultural figures as the state heads towards Assembly elections in early 2027. Mann, himself a former comedian and performer, has often spoken about Punjabi music and culture. On the same day, he also announced that his government would make a major announcement for women on Monday.",
+   "The singer is also busy with films. His Punjabi and Hindi releases have done well in recent years, and he remains one of the biggest names in Punjabi entertainment at home and abroad."
+  ],
+  "s": [
+   {
+    "n": "ANI: Diljit Dosanjh meets with Punjab CM Bhagwant Mann ahead of his concert in Mullanpur",
+    "u": "https://www.aninews.in/news/entertainment/out-of-box/diljit-dosanjh-meets-with-punjab-cm-bhagwant-mann-ahead-of-his-concert-in-mullanpur16020261212123506/"
+   },
+   {
+    "n": "Social News XYZ: Diljit Dosanjh gets a warm welcome at Bhagwant Mann's residence",
+    "u": "https://www.socialnews.xyz/2026/12/12/diljit-dosanjh-gets-a-warm-welcome-at-bhagwant-manns-residence-ahead-of-chandigarh-concert/"
+   },
+   {
+    "n": "Free Press Journal: Diljit Dosanjh meets Punjab CM ahead of his Chandigarh concert",
+    "u": "https://www.freepressjournal.in/entertainment/diljit-dosanjh-meets-punjab-cm-bhagwant-singh-mann-ahead-of-his-chandigarh-concert-watch-video"
+   },
+   {
+    "n": "WebIndia123: Diljit Dosanjh meets Punjab CM ahead of concert",
+    "u": "https://news.webindia123.com/news/Articles/Entertainment/20261212/4531730.html"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "मुल्लांपुर कॉन्सर्ट से पहले भगवंत मान से मिले दिलजीत दोसांझ, CM बोले- हर पंजाबी को गर्व",
+   "d": "दिलजीत शनिवार रात न्यू चंडीगढ़ के PCA स्टेडियम में परफ़ॉर्म कर रहे हैं। शराब और हथियारों वाले गानों पर उनके टूर को कुछ शहरों में आपत्तियों का सामना करना पड़ा है।",
+   "b": [
+    "पंजाबी सिंगर और एक्टर दिलजीत दोसांझ शनिवार सुबह पंजाब के मुख्यमंत्री भगवंत मान से मिले। कुछ घंटे बाद ही चंडीगढ़ के पास मुल्लांपुर में उनका कॉन्सर्ट है। ANI के मुताबिक मान ने अपने आधिकारिक X हैंडल पर मुलाक़ात का वीडियो शेयर किया और कहा कि दिलजीत ने हर पंजाबी का सिर गर्व से ऊंचा किया है।",
+    "सोशल न्यूज़ XYZ के मुताबिक मुख्यमंत्री की पत्नी गुरप्रीत कौर मान ने भी मुख्यमंत्री आवास पर हुई इस मुलाक़ात की तस्वीरें पोस्ट कीं। तस्वीरों में दोनों हंसते-मुस्कुराते और खुशनुमा माहौल में दिखे।",
+    "दिलजीत का यह कॉन्सर्ट उनके 'Aura India Tour' का हिस्सा है। यह शनिवार शाम न्यू चंडीगढ़ के मुल्लांपुर में महाराजा यादविंद्र सिंह इंटरनेशनल क्रिकेट स्टेडियम में है, जिसे PCA स्टेडियम भी कहते हैं। कुछ रिपोर्टों ने इसे टूर का चंडीगढ़ पड़ाव बताया है, जबकि कुछ ने इसे पंजाब के मोहाली ज़िले के मुल्लांपुर में बताया है, जहां यह स्टेडियम है।",
+    "फ़्री प्रेस जर्नल के मुताबिक यह टूर दिल्ली, इंदौर, अहमदाबाद, मुंबई, बेंगलुरु और लखनऊ हो चुका है। WebIndia123 के मुताबिक पंजाब के बाद दिलजीत 19 दिसंबर को कोलकाता में परफ़ॉर्म करेंगे।",
+    "यह टूर विवादों से अछूता नहीं रहा। रिपोर्टों के मुताबिक कई शहरों में प्रशासन ने दिलजीत के कुछ गानों पर आपत्ति जताई और कहा कि इनमें शराब, नशे और हथियारों को बढ़ावा दिया जाता है। 5 दिसंबर को लखनऊ कॉन्सर्ट में दिलजीत ने इस पर बात की और कहा कि देसी कलाकारों के साथ भी वैसा ही बर्ताव हो, जैसा विदेशी कलाकारों के साथ होता है, जिन पर ऐसी रोक कम ही लगती है।",
+    "मान के लिए यह मुलाक़ात पंजाब की सबसे लोकप्रिय हस्तियों में से एक के साथ दिखने का मौका है। राज्य 2027 की शुरुआत में विधानसभा चुनाव की तरफ़ बढ़ रहा है। मान ख़ुद पहले कॉमेडियन और कलाकार रहे हैं और पंजाबी संगीत और संस्कृति पर अक्सर बोलते हैं। इसी दिन उन्होंने यह भी कहा कि उनकी सरकार सोमवार को महिलाओं के लिए बड़ा ऐलान करेगी।",
+    "दिलजीत फ़िल्मों में भी व्यस्त हैं। हाल के सालों में उनकी पंजाबी और हिंदी फ़िल्मों ने अच्छा किया है और वे देश-विदेश में पंजाबी मनोरंजन के सबसे बड़े नामों में बने हुए हैं।"
+   ]
+  },
+  "st": "punjab",
+  "tr": {
+   "h": "ਮੁੱਲਾਂਪੁਰ ਕੰਸਰਟ ਤੋਂ ਪਹਿਲਾਂ ਦਿਲਜੀਤ ਦੋਸਾਂਝ ਨੇ ਭਗਵੰਤ ਮਾਨ ਨਾਲ ਕੀਤੀ ਮੁਲਾਕਾਤ, CM ਬੋਲੇ- ਹਰ ਪੰਜਾਬੀ ਨੂੰ ਮਾਣ",
+   "d": "ਦਿਲਜੀਤ ਸ਼ਨੀਵਾਰ ਰਾਤ ਨਿਊ ਚੰਡੀਗੜ੍ਹ ਦੇ PCA ਸਟੇਡੀਅਮ ਵਿੱਚ ਪਰਫਾਰਮ ਕਰ ਰਹੇ ਹਨ। ਸ਼ਰਾਬ ਅਤੇ ਹਥਿਆਰਾਂ ਵਾਲੇ ਗੀਤਾਂ ਕਾਰਨ ਉਨ੍ਹਾਂ ਦੇ ਟੂਰ 'ਤੇ ਕੁਝ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਇਤਰਾਜ਼ ਹੋਏ ਹਨ।",
+   "b": [
+    "ਪੰਜਾਬੀ ਗਾਇਕ ਅਤੇ ਅਦਾਕਾਰ ਦਿਲਜੀਤ ਦੋਸਾਂਝ ਸ਼ਨੀਵਾਰ ਸਵੇਰੇ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਭਗਵੰਤ ਮਾਨ ਨੂੰ ਮਿਲੇ। ਕੁਝ ਘੰਟਿਆਂ ਬਾਅਦ ਹੀ ਚੰਡੀਗੜ੍ਹ ਨੇੜੇ ਮੁੱਲਾਂਪੁਰ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਕੰਸਰਟ ਹੈ। ANI ਮੁਤਾਬਕ ਮਾਨ ਨੇ ਆਪਣੇ ਅਧਿਕਾਰਤ X ਹੈਂਡਲ 'ਤੇ ਮੁਲਾਕਾਤ ਦੀ ਵੀਡੀਓ ਸਾਂਝੀ ਕੀਤੀ ਅਤੇ ਕਿਹਾ ਕਿ ਦਿਲਜੀਤ ਨੇ ਹਰ ਪੰਜਾਬੀ ਦਾ ਸਿਰ ਮਾਣ ਨਾਲ ਉੱਚਾ ਕੀਤਾ ਹੈ।",
+    "ਸੋਸ਼ਲ ਨਿਊਜ਼ XYZ ਮੁਤਾਬਕ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਪਤਨੀ ਗੁਰਪ੍ਰੀਤ ਕੌਰ ਮਾਨ ਨੇ ਵੀ ਮੁੱਖ ਮੰਤਰੀ ਨਿਵਾਸ 'ਤੇ ਹੋਈ ਇਸ ਮੁਲਾਕਾਤ ਦੀਆਂ ਤਸਵੀਰਾਂ ਪੋਸਟ ਕੀਤੀਆਂ। ਤਸਵੀਰਾਂ ਵਿੱਚ ਦੋਵੇਂ ਹੱਸਦੇ-ਮੁਸਕਰਾਉਂਦੇ ਅਤੇ ਖੁਸ਼ਨੁਮਾ ਮਾਹੌਲ ਵਿੱਚ ਨਜ਼ਰ ਆਏ।",
+    "ਦਿਲਜੀਤ ਦਾ ਇਹ ਕੰਸਰਟ ਉਨ੍ਹਾਂ ਦੇ 'Aura India Tour' ਦਾ ਹਿੱਸਾ ਹੈ। ਇਹ ਸ਼ਨੀਵਾਰ ਸ਼ਾਮ ਨਿਊ ਚੰਡੀਗੜ੍ਹ ਦੇ ਮੁੱਲਾਂਪੁਰ ਵਿੱਚ ਮਹਾਰਾਜਾ ਯਾਦਵਿੰਦਰ ਸਿੰਘ ਇੰਟਰਨੈਸ਼ਨਲ ਕ੍ਰਿਕਟ ਸਟੇਡੀਅਮ ਵਿੱਚ ਹੈ, ਜਿਸ ਨੂੰ PCA ਸਟੇਡੀਅਮ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਕੁਝ ਰਿਪੋਰਟਾਂ ਨੇ ਇਸ ਨੂੰ ਟੂਰ ਦਾ ਚੰਡੀਗੜ੍ਹ ਪੜਾਅ ਦੱਸਿਆ ਹੈ, ਜਦਕਿ ਕੁਝ ਨੇ ਇਸ ਨੂੰ ਪੰਜਾਬ ਦੇ ਮੋਹਾਲੀ ਜ਼ਿਲ੍ਹੇ ਦੇ ਮੁੱਲਾਂਪੁਰ ਵਿੱਚ ਦੱਸਿਆ ਹੈ, ਜਿੱਥੇ ਇਹ ਸਟੇਡੀਅਮ ਹੈ।",
+    "ਫ੍ਰੀ ਪ੍ਰੈੱਸ ਜਰਨਲ ਮੁਤਾਬਕ ਇਹ ਟੂਰ ਦਿੱਲੀ, ਇੰਦੌਰ, ਅਹਿਮਦਾਬਾਦ, ਮੁੰਬਈ, ਬੈਂਗਲੁਰੂ ਅਤੇ ਲਖਨਊ ਹੋ ਚੁੱਕਾ ਹੈ। WebIndia123 ਮੁਤਾਬਕ ਪੰਜਾਬ ਤੋਂ ਬਾਅਦ ਦਿਲਜੀਤ 19 ਦਸੰਬਰ ਨੂੰ ਕੋਲਕਾਤਾ ਵਿੱਚ ਪਰਫਾਰਮ ਕਰਨਗੇ।",
+    "ਇਹ ਟੂਰ ਵਿਵਾਦਾਂ ਤੋਂ ਬਚਿਆ ਨਹੀਂ ਰਿਹਾ। ਰਿਪੋਰਟਾਂ ਮੁਤਾਬਕ ਕਈ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਪ੍ਰਸ਼ਾਸਨ ਨੇ ਦਿਲਜੀਤ ਦੇ ਕੁਝ ਗੀਤਾਂ 'ਤੇ ਇਤਰਾਜ਼ ਜਤਾਇਆ ਅਤੇ ਕਿਹਾ ਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚ ਸ਼ਰਾਬ, ਨਸ਼ੇ ਅਤੇ ਹਥਿਆਰਾਂ ਨੂੰ ਬੜ੍ਹਾਵਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। 5 ਦਸੰਬਰ ਨੂੰ ਲਖਨਊ ਕੰਸਰਟ ਵਿੱਚ ਦਿਲਜੀਤ ਨੇ ਇਸ ਬਾਰੇ ਗੱਲ ਕੀਤੀ ਅਤੇ ਕਿਹਾ ਕਿ ਦੇਸੀ ਕਲਾਕਾਰਾਂ ਨਾਲ ਵੀ ਉਹੋ ਜਿਹਾ ਸਲੂਕ ਹੋਵੇ, ਜਿਹੋ ਜਿਹਾ ਵਿਦੇਸ਼ੀ ਕਲਾਕਾਰਾਂ ਨਾਲ ਹੁੰਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ 'ਤੇ ਅਜਿਹੀ ਰੋਕ ਘੱਟ ਹੀ ਲੱਗਦੀ ਹੈ।",
+    "ਮਾਨ ਲਈ ਇਹ ਮੁਲਾਕਾਤ ਪੰਜਾਬ ਦੀਆਂ ਸਭ ਤੋਂ ਹਰਮਨਪਿਆਰੀਆਂ ਹਸਤੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਨਾਲ ਨਜ਼ਰ ਆਉਣ ਦਾ ਮੌਕਾ ਹੈ। ਸੂਬਾ 2027 ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਵੱਲ ਵਧ ਰਿਹਾ ਹੈ। ਮਾਨ ਖੁਦ ਪਹਿਲਾਂ ਕਾਮੇਡੀਅਨ ਅਤੇ ਕਲਾਕਾਰ ਰਹੇ ਹਨ ਅਤੇ ਪੰਜਾਬੀ ਸੰਗੀਤ ਅਤੇ ਸੱਭਿਆਚਾਰ ਬਾਰੇ ਅਕਸਰ ਬੋਲਦੇ ਹਨ। ਇਸੇ ਦਿਨ ਉਨ੍ਹਾਂ ਨੇ ਇਹ ਵੀ ਕਿਹਾ ਕਿ ਉਨ੍ਹਾਂ ਦੀ ਸਰਕਾਰ ਸੋਮਵਾਰ ਨੂੰ ਔਰਤਾਂ ਲਈ ਵੱਡਾ ਐਲਾਨ ਕਰੇਗੀ।",
+    "ਦਿਲਜੀਤ ਫਿਲਮਾਂ ਵਿੱਚ ਵੀ ਰੁੱਝੇ ਹੋਏ ਹਨ। ਪਿਛਲੇ ਕੁਝ ਸਾਲਾਂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀਆਂ ਪੰਜਾਬੀ ਅਤੇ ਹਿੰਦੀ ਫਿਲਮਾਂ ਨੇ ਚੰਗਾ ਕੀਤਾ ਹੈ ਅਤੇ ਉਹ ਦੇਸ਼-ਵਿਦੇਸ਼ ਵਿੱਚ ਪੰਜਾਬੀ ਮਨੋਰੰਜਨ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਨਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਬਣੇ ਹੋਏ ਹਨ।"
+   ]
+  },
+  "ph": [
+   "Singer and actor Diljit Dosanjh. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Diljit_Dosanjh_with_Prime_Minister_Modi.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "amazon-brings-alexa-for-shopping-ai-assistant-to-india-and",
+  "cat": "AI",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Amazon brings 'Alexa for Shopping' AI assistant to India and signs Railways deal to take parcels by train to nearly 200 cities",
+  "d": "At its Smbhav 2026 event in New Delhi, the company said shoppers had over 300 million AI interactions in a month and launched an AI workflow tool for sellers.",
+  "b": [
+   "Amazon has launched its AI shopping assistant, 'Alexa for Shopping', in India and signed a new agreement with Indian Railways to expand its rail delivery network, announcing both at its Smbhav 2026 summit in New Delhi this week, according to YourStory and ANI.",
+   "The assistant is live on Amazon.in and in the Amazon shopping app. It combines the product knowledge of Rufus, Amazon's earlier shopping chatbot, with the conversational features of the newer Alexa+. Users can ask it questions about products, see a year of price history, set alerts for deals and reorder regular purchases through a simple chat, according to the reports.",
+   "Amazon India's Kishore Thota said more than 50 per cent of customers in India have used Alexa for shopping since launch, and that people made more than 300 million interactions with it in a month, ANI reported. These figures come from Amazon itself and have not been independently checked.",
+   "For sellers, Amazon launched a tool called Seller Assistant Workflows. It uses AI to help small businesses carry out routine tasks such as managing listings, prices and stock with less manual work. Amazon has more than a million sellers in India, and many of them are small firms from smaller towns.",
+   "The Railways agreement will take Amazon's rail logistics network from about 100 cities to nearly 200, adding places such as Jammu and Kashmir, Aizawl, Silchar and Agartala, according to the reports. The company expects to double the number of packages it sends by train over the next three years. Moving parcels by rail is cheaper and produces less carbon than trucks for long distances.",
+   "Amazon tied the announcements to its plan to invest $48 billion in India between 2026 and 2030. The company also said it wants Indian sellers to export more through its platform, and set a goal of reaching 10 per cent of India's textile exports by 2030, Nation Press reported.",
+   "AI shopping assistants are becoming a key battleground in Indian e-commerce. Rival Flipkart has also added an AI chat assistant, as companies try to win over first-time online shoppers who prefer to ask questions in their own words, and often in their own languages.",
+   "Smbhav is Amazon's yearly event for small businesses in India."
+  ],
+  "s": [
+   {
+    "n": "YourStory: Amazon bets on AI, exports as it outlines India push at Smbhav 2026",
+    "u": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026"
+   },
+   {
+    "n": "ANI: Amazon India expands rail logistics network to 200 destinations, sees 300 million AI shopping interactions",
+    "u": "https://www.aninews.in/news/business/amazon-india-expands-rail-logistics-network-to-200-destinations-sees-300-million-ai-shopping-interactions20261210184338/"
+   },
+   {
+    "n": "The Mobile Indian: Amazon Smbhav 2026 new AI tools, export plans",
+    "u": "https://themobileindian.com/news/amazon-smbhav-2026-new-ai-tools-export-plans-logistics-expansion-announced-in-india"
+   },
+   {
+    "n": "Nation Press: Amazon eyes 10% of India's textile exports by 2030, rail MoU",
+    "u": "https://www.nationpress.com/business/amazons-10percent-textile-export-push-rail-mou"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "Amazon ने भारत में लॉन्च किया AI शॉपिंग असिस्टेंट, रेलवे से 200 शहरों तक पार्सल",
+   "d": "दिल्ली में Smbhav 2026 में कंपनी ने कहा कि एक महीने में ग्राहकों ने AI से 30 करोड़ से ज़्यादा बार बात की। सेलर्स के लिए भी नया AI टूल आया।",
+   "b": [
+    "Amazon ने भारत में अपना AI शॉपिंग असिस्टेंट 'Alexa for Shopping' लॉन्च कर दिया है। साथ ही कंपनी ने अपना रेल डिलीवरी नेटवर्क बढ़ाने के लिए भारतीय रेलवे से नया समझौता किया है। YourStory और ANI के मुताबिक दोनों ऐलान इसी हफ़्ते दिल्ली में कंपनी के Smbhav 2026 सम्मेलन में हुए।",
+    "यह असिस्टेंट Amazon.in और Amazon की शॉपिंग ऐप पर चालू है। इसमें Amazon के पुराने शॉपिंग चैटबॉट Rufus की प्रोडक्ट जानकारी और नए Alexa+ की बातचीत वाली ख़ूबियां जोड़ी गई हैं। रिपोर्टों के मुताबिक ग्राहक इससे प्रोडक्ट के बारे में सवाल पूछ सकते हैं, एक साल का दाम का इतिहास देख सकते हैं, डील का अलर्ट लगा सकते हैं और रोज़ की चीज़ें चैट करके दोबारा मंगा सकते हैं।",
+    "ANI के मुताबिक Amazon इंडिया के किशोर थोटा ने कहा कि लॉन्च के बाद से भारत में 50 फ़ीसदी से ज़्यादा ग्राहक शॉपिंग के लिए Alexa का इस्तेमाल कर चुके हैं। उन्होंने बताया कि एक महीने में लोगों ने इससे 30 करोड़ से ज़्यादा बार बात की। ये आंकड़े Amazon के अपने हैं, इनकी अलग से पुष्टि नहीं हुई है।",
+    "सेलर्स के लिए Amazon ने Seller Assistant Workflows नाम का टूल लॉन्च किया। यह AI की मदद से छोटे कारोबारियों के रोज़ के काम, जैसे लिस्टिंग, दाम और स्टॉक संभालना, आसान बनाता है। भारत में Amazon पर 10 लाख से ज़्यादा सेलर हैं और इनमें बहुत से छोटे शहरों की छोटी कंपनियां हैं।",
+    "रिपोर्टों के मुताबिक रेलवे के साथ समझौते से Amazon का रेल नेटवर्क करीब 100 शहरों से बढ़कर लगभग 200 शहरों तक पहुंच जाएगा। इसमें जम्मू-कश्मीर, आइज़ोल, सिलचर और अगरतला जैसी जगहें जुड़ेंगी। कंपनी को उम्मीद है कि अगले तीन साल में ट्रेन से भेजे जाने वाले पैकेट दोगुने हो जाएंगे। लंबी दूरी के लिए रेल से पार्सल भेजना ट्रक से सस्ता है और इससे प्रदूषण भी कम होता है।",
+    "Amazon ने इन ऐलानों को 2026 से 2030 के बीच भारत में 48 अरब डॉलर के निवेश की अपनी योजना से जोड़ा। नेशन प्रेस के मुताबिक कंपनी चाहती है कि भारतीय सेलर उसके प्लेटफ़ॉर्म से ज़्यादा एक्सपोर्ट करें। उसने 2030 तक भारत के कपड़ा एक्सपोर्ट में 10 फ़ीसदी हिस्सेदारी का लक्ष्य रखा है।",
+    "भारत के ई-कॉमर्स में AI शॉपिंग असिस्टेंट मुकाबले का नया मैदान बन रहे हैं। Flipkart ने भी AI चैट असिस्टेंट जोड़ा है। कंपनियां उन नए ऑनलाइन ग्राहकों को लुभाना चाहती हैं जो अपने शब्दों में, और अक्सर अपनी भाषा में, सवाल पूछना पसंद करते हैं।",
+    "Smbhav भारत के छोटे कारोबारियों के लिए Amazon का सालाना कार्यक्रम है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "An Amazon India office. File photo.",
+   "Nokib Sarkar",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Amazon_Office,_Gachobowli,_Hyderabad,_India.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "khelo-india-youth-games-odisha-s-harsabardhan-sahu-lifts",
+  "cat": "Khelo India",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Khelo India Youth Games: Odisha's Harsabardhan Sahu lifts 221kg for weightlifting gold as medal action spreads to five sports on day two",
+  "d": "Rajasthan's Priyanshu Jawa took silver and Maharashtra's Atharva Dhokate bronze in the boys' 55kg; swimming began at Gachibowli in Hyderabad.",
+  "b": [
+   "Odisha weightlifter Harsabardhan Sahu won the boys' 55kg gold at the Khelo India Youth Games in Hyderabad on Saturday, the second day of competition. Sahu lifted a total of 221kg, with 94kg in the snatch and 127kg in the clean and jerk, according to Telangana Today.",
+   "The gold was his second at the Khelo India Youth Games, the report said. Rajasthan's Priyanshu Jawa took the silver with a total of 202kg, and Maharashtra's Atharva Dhokate won bronze with 201kg, just a kilogram behind. Sahu's winning margin of 19kg showed how far ahead he was of the field in his weight class.",
+   "Saturday brought medal contests in five sports, according to Deccan Chronicle and UNI. Four gold medals each were on offer in weightlifting and cycling, and finals were also held in fencing and yogasana. Swimming events began at the Gachibowli Aquatic Stadium, one of the main venues of the Games.",
+   "The eighth edition of the Games opened in Hyderabad with a grand ceremony earlier this week. On the first day of competition, Rajasthan cyclist Lokesh Choudhary won the first gold of the Games in the boys' 1,000m individual time trial. Host Telangana opened its medal account when Hoorain Adeeba won bronze in the girls' individual epee fencing event.",
+   "Weightlifting has been a strong sport for Odisha, Manipur and Maharashtra at youth level, and Saturday's results kept up that trend. Coaches see the Khelo India Youth Games as an important step for young lifters on the path to national camps and international youth competitions.",
+   "The Games bring together thousands of athletes under 18 from all states and union territories. They are part of the Khelo India programme run by the Union sports ministry and the Sports Authority of India, which offers scholarships and training support to promising athletes. Many of India's recent international medal winners, in sports such as weightlifting, wrestling and athletics, first made their mark at these Games.",
+   "Competition continues over the coming days, with athletics, wrestling, boxing and other sports to follow. Maharashtra, Haryana and Tamil Nadu have finished at or near the top of the medal table in recent editions, and are expected to challenge again this year.",
+   "Newswalas will bring updates as the medal race picks up."
+  ],
+  "s": [
+   {
+    "n": "Telangana Today: Harsabardhan Sahu lifts 221kg to win second Khelo India Youth Games gold",
+    "u": "https://telanganatoday.com/harsabardhan-sahu-lifts-221kg-to-win-second-khelo-india-youth-games-gold"
+   },
+   {
+    "n": "Deccan Chronicle: Khelo India Day 2 brings five-sport medal action",
+    "u": "https://www.deccanchronicle.com/southern-states/telangana/khelo-india-day-2-brings-five-sport-medal-action-2013145"
+   },
+   {
+    "n": "UNI: Khelo India Youth Games medal contests in five sports",
+    "u": "https://www.uniindia.com/sports/sports-telangana-khelo-india-medal-contests/274560"
+   },
+   {
+    "n": "Telangana Today: Hoorain Adeeba wins Telangana's first medal",
+    "u": "https://telanganatoday.com/khelo-india-youth-games-2026-hoorain-adeeba-wins-telanganas-first-medal"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "खेलो इंडिया यूथ गेम्स: ओडिशा के हर्षबर्धन साहू ने 221 किलो उठाकर जीता गोल्ड",
+   "d": "लड़कों के 55 किलो वर्ग में राजस्थान के प्रियांशु जावा को सिल्वर और महाराष्ट्र के अथर्व धोकटे को ब्रॉन्ज़ मिला। हैदराबाद के गचीबावली में तैराकी भी शुरू हुई।",
+   "b": [
+    "ओडिशा के वेटलिफ़्टर हर्षबर्धन साहू ने शनिवार को हैदराबाद में खेलो इंडिया यूथ गेम्स में लड़कों के 55 किलो वर्ग का गोल्ड जीता। यह मुकाबलों का दूसरा दिन था। तेलंगाना टुडे के मुताबिक साहू ने कुल 221 किलो वज़न उठाया। उन्होंने स्नैच में 94 किलो और क्लीन एंड जर्क में 127 किलो उठाया।",
+    "रिपोर्ट के मुताबिक खेलो इंडिया यूथ गेम्स में यह उनका दूसरा गोल्ड है। राजस्थान के प्रियांशु जावा 202 किलो के साथ दूसरे नंबर पर रहे और सिल्वर जीता। महाराष्ट्र के अथर्व धोकटे ने 201 किलो उठाकर ब्रॉन्ज़ जीता, यानी सिर्फ़ एक किलो पीछे रहे। साहू 19 किलो आगे रहे, जिससे पता चलता है कि वे अपने वर्ग में बाकी सबसे कितने आगे थे।",
+    "डेक्कन क्रॉनिकल और UNI के मुताबिक शनिवार को पांच खेलों में मेडल के मुकाबले हुए। वेटलिफ़्टिंग और साइकलिंग में चार-चार गोल्ड दांव पर थे। फ़ेंसिंग और योगासन के फ़ाइनल भी हुए। गेम्स के मुख्य वेन्यू में से एक, गचीबावली एक्वेटिक स्टेडियम में तैराकी के मुकाबले शुरू हुए।",
+    "गेम्स का आठवां एडिशन इसी हफ़्ते हैदराबाद में शानदार समारोह के साथ शुरू हुआ था। मुकाबलों के पहले दिन राजस्थान के साइकलिस्ट लोकेश चौधरी ने लड़कों की 1,000 मीटर इंडिविजुअल टाइम ट्रायल में गेम्स का पहला गोल्ड जीता। मेज़बान तेलंगाना का खाता तब खुला जब हूरैन अदीबा ने लड़कियों की इंडिविजुअल एपे फ़ेंसिंग में ब्रॉन्ज़ जीता।",
+    "यूथ लेवल पर वेटलिफ़्टिंग में ओडिशा, मणिपुर और महाराष्ट्र मज़बूत रहे हैं, और शनिवार के नतीजों में भी यही दिखा। कोच मानते हैं कि नेशनल कैंप और इंटरनेशनल यूथ मुकाबलों तक पहुंचने के लिए युवा वेटलिफ़्टरों के लिए ये गेम्स अहम सीढ़ी हैं।",
+    "इन गेम्स में सभी राज्यों और केंद्र शासित प्रदेशों के 18 साल से कम उम्र के हज़ारों खिलाड़ी हिस्सा लेते हैं। ये केंद्रीय खेल मंत्रालय और भारतीय खेल प्राधिकरण के खेलो इंडिया प्रोग्राम का हिस्सा हैं, जिसमें होनहार खिलाड़ियों को स्कॉलरशिप और ट्रेनिंग मिलती है। वेटलिफ़्टिंग, कुश्ती और एथलेटिक्स में देश के कई हालिया इंटरनेशनल मेडल विजेताओं ने पहली बार इन्हीं गेम्स में पहचान बनाई थी।",
+    "आने वाले दिनों में एथलेटिक्स, कुश्ती, बॉक्सिंग और दूसरे खेलों के मुकाबले होंगे। पिछले एडिशनों में महाराष्ट्र, हरियाणा और तमिलनाडु मेडल टेबल में सबसे ऊपर या उसके क़रीब रहे हैं, और इस बार भी उनसे कड़ी टक्कर की उम्मीद है।",
+    "मेडल की होड़ तेज़ होने के साथ Newswalas अपडेट देता रहेगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Athletes at an earlier edition of the Khelo India Youth Games. File photo.",
+   "Government of Odisha",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "Jagadish_Barik_at_khelo_India.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "bhel-wins-its-biggest-ever-export-order-for-gas-turbines-up",
+  "cat": "Companies",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "BHEL wins its biggest-ever export order for gas turbines: up to Rs 2,500 crore from Dangote for fertiliser plants in Nigeria and Ethiopia",
+  "d": "The state-run engineering firm will supply nine gas turbine generator packages within 32 months, its second large Dangote order this year after eight units for the Lagos refinery.",
+  "b": [
+   "State-run Bharat Heavy Electricals Ltd (BHEL) has won what it describes as its largest-ever export order for gas turbines, a contract worth up to Rs 2,500 crore from Nigeria's Dangote group. The order is for nine gas turbine generator packages for fertiliser plants in Nigeria and Ethiopia, according to reports by PSU Watch, Indian Masterminds and Megaproject.",
+   "The buyer is Dangote Projects Free Zone Enterprise, a company of Africa's largest industrial group, founded by billionaire Aliko Dangote. One report said the contract was signed on December 11, 2026 and must be completed within 32 months. Reports put the value between about Rs 2,000 crore and Rs 2,500 crore.",
+   "Under the deal, BHEL will design, make and supply the equipment up to Mumbai port. It will also supervise the installation, commissioning and performance tests at the sites. Civil works are not part of BHEL's scope, according to the reports.",
+   "This is BHEL's second big order from the Dangote group this year. In mid-2026, the company won a contract to supply eight gas turbine generator packages for the Dangote Petroleum Refinery in Nigeria, Business Standard reported at the time. Some reports had called that the largest single supply order of its kind, so the two deals are being described in slightly different ways.",
+   "The orders matter for BHEL, which has been trying to grow its overseas business after years of depending mostly on Indian power projects. Africa has become an important market for Indian engineering companies, helped by government credit lines and long political ties. BHEL has supplied equipment in Nigeria before, including a gas turbine generator for the Cross River State government.",
+   "For Dangote, the fertiliser plants are part of a push to make Africa less dependent on imported urea. The group already runs a large urea plant in Lagos and has announced a fertiliser project in Ethiopia.",
+   "At home, BHEL has been winning orders for new thermal power units as India adds coal-based capacity to meet rising electricity demand. Export orders such as this one help the company spread its business across more markets."
+  ],
+  "s": [
+   {
+    "n": "PSU Watch: BHEL bags largest-ever export order for 9 gas turbine generator packages",
+    "u": "https://psuwatch.com/newsupdates/bhel-bags-largest-ever-export-order-for-9-gas-turbine-generator-packages"
+   },
+   {
+    "n": "Indian Masterminds: BHEL bags largest-ever export order from Dangote Group",
+    "u": "https://indianmasterminds.com/news/bhel-bags-largest-ever-export-order-for-9-gas-turbine-packages-from-dangote-257514/"
+   },
+   {
+    "n": "Megaproject: BHEL wins Rs 2,500 crore gas turbine order from Dangote Projects",
+    "u": "https://megaproject.com/news/electrical/bhel-wins-rs-2500-crore-gas-turbine-order-from-dangote-projects"
+   },
+   {
+    "n": "Business Standard: BHEL bags order from Nigerian firm to supply 8 gas turbine generators",
+    "u": "https://www.business-standard.com/companies/news/bhel-bags-order-from-nigerian-firm-to-supply-8-gas-turbine-generators-126072900356_1.html"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "BHEL को गैस टर्बाइन का अब तक का सबसे बड़ा एक्सपोर्ट ऑर्डर, डांगोटे से 2,500 करोड़ तक की डील",
+   "d": "सरकारी इंजीनियरिंग कंपनी नाइजीरिया और इथियोपिया के फ़र्टिलाइज़र प्लांट के लिए 32 महीने में 9 गैस टर्बाइन जनरेटर पैकेज देगी। इस साल डांगोटे से यह उसका दूसरा बड़ा ऑर्डर है।",
+   "b": [
+    "सरकारी कंपनी भारत हैवी इलेक्ट्रिकल्स लिमिटेड यानी BHEL को गैस टर्बाइन का अब तक का सबसे बड़ा एक्सपोर्ट ऑर्डर मिला है। यह नाइजीरिया के डांगोटे ग्रुप से 2,500 करोड़ रुपये तक का कॉन्ट्रैक्ट है। PSU वॉच, इंडियन मास्टरमाइंड्स और मेगाप्रोजेक्ट की रिपोर्टों के मुताबिक यह ऑर्डर नाइजीरिया और इथियोपिया के फ़र्टिलाइज़र प्लांट के लिए 9 गैस टर्बाइन जनरेटर पैकेज का है।",
+    "ख़रीदार डांगोटे प्रोजेक्ट्स फ़्री ज़ोन एंटरप्राइज़ है। यह अफ़्रीका के सबसे बड़े औद्योगिक समूह की कंपनी है, जिसे अरबपति अलिको डांगोटे ने बनाया। एक रिपोर्ट के मुताबिक कॉन्ट्रैक्ट पर 11 दिसंबर 2026 को दस्तख़त हुए और काम 32 महीने में पूरा करना है। रिपोर्टों में इसकी क़ीमत करीब 2,000 करोड़ से 2,500 करोड़ रुपये के बीच बताई गई है।",
+    "इस डील में BHEL उपकरणों का डिज़ाइन बनाएगी, उन्हें तैयार करेगी और मुंबई पोर्ट तक पहुंचाएगी। साइट पर इन्हें लगाने, चालू करने और परफ़ॉर्मेंस टेस्ट की निगरानी भी BHEL करेगी। रिपोर्टों के मुताबिक सिविल काम इसमें शामिल नहीं है।",
+    "इस साल डांगोटे ग्रुप से BHEL का यह दूसरा बड़ा ऑर्डर है। 2026 के बीच में कंपनी को नाइजीरिया की डांगोटे पेट्रोलियम रिफ़ाइनरी के लिए 8 गैस टर्बाइन जनरेटर पैकेज का ऑर्डर मिला था, बिज़नेस स्टैंडर्ड ने तब यह ख़बर दी थी। कुछ रिपोर्टों ने उसे भी अपनी तरह का सबसे बड़ा ऑर्डर कहा था, इसलिए दोनों डील को थोड़े अलग तरीक़े से बताया जा रहा है।",
+    "ये ऑर्डर BHEL के लिए अहम हैं। कंपनी सालों तक ज़्यादातर भारत के बिजली प्रोजेक्ट पर निर्भर रही और अब विदेश में कारोबार बढ़ाने की कोशिश कर रही है। सरकारी क़र्ज़ और पुराने राजनीतिक रिश्तों की वजह से अफ़्रीका भारतीय इंजीनियरिंग कंपनियों के लिए बड़ा बाज़ार बन गया है। BHEL पहले भी नाइजीरिया में उपकरण दे चुकी है, जिसमें क्रॉस रिवर स्टेट सरकार के लिए एक गैस टर्बाइन जनरेटर शामिल है।",
+    "डांगोटे के लिए ये फ़र्टिलाइज़र प्लांट अफ़्रीका की आयातित यूरिया पर निर्भरता घटाने की कोशिश का हिस्सा हैं। ग्रुप लागोस में पहले से बड़ा यूरिया प्लांट चलाता है और इथियोपिया में फ़र्टिलाइज़र प्रोजेक्ट का ऐलान कर चुका है।",
+    "देश में बिजली की बढ़ती मांग पूरी करने के लिए कोयले से चलने वाली नई यूनिटें लग रही हैं और BHEL को इनके ऑर्डर मिलते रहे हैं। ऐसे एक्सपोर्ट ऑर्डर से कंपनी का कारोबार ज़्यादा बाज़ारों में फैलता है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Vessel at Dangote refinery at Lekki Lagos Nigeria (2018). File photo.",
+   "GodwinPaya",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Vessel_at_Dangote_refinery.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "blasts-at-explosives-factory-near-belgrade-kill-several",
+  "cat": "Europe",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Blasts at explosives factory near Belgrade kill several, including a firefighter; Serbia says more than 1,000 hurt and does not rule out sabotage",
+  "d": "A state of emergency was declared in Obrenovac after the explosions at the Prva Iskra plant in Baric damaged homes and forced evacuations early on Saturday.",
+  "b": [
+   "A series of explosions tore through an explosives factory near Serbia's capital Belgrade early on Saturday, killing several people and injuring hundreds of others. The blasts hit the Prva Iskra plant in Baric, about 30 km from Belgrade, according to Reuters, RTE and ABC News.",
+   "Luka Causic, head of the emergency sector at Serbia's interior ministry, confirmed that several people had been killed, including a firefighter, ABC News reported. Early reports had said at least one person died, and officials warned the toll could rise as rescue teams searched the area.",
+   "The number of injured has changed through the day. Reuters first reported about 700 people hurt. The health ministry said more than 600 people were treated in Belgrade hospitals, and later said more than 1,000 people had been injured, of whom 122 remained in hospital, according to ABC News. Many of the injuries were reportedly caused by broken glass and debris thrown out by the blasts.",
+   "Houses near the plant were damaged and residents were evacuated. The authorities declared a state of emergency in the municipality of Obrenovac, which includes Baric, France 24 reported. Television pictures showed thick smoke rising over the area and damaged roofs and windows in nearby streets.",
+   "The cause of the first explosion is not yet known. Serbian officials have said they do not rule out sabotage, according to Ukrainian news agency UNN, which cited Serbian statements. Investigators are expected to examine the plant once the site is safe. Prva Iskra makes industrial explosives and other chemical products, and Serbia's defence industry has expanded sharply in recent years as demand for ammunition has grown in Europe.",
+   "This is not the first deadly incident at a Serbian explosives or ammunition plant. Blasts at other factories in recent years have killed workers, and safety at the country's arms and chemical plants has been debated before.",
+   "None of the reports available on Saturday mentioned Indian nationals among the dead or injured. Serbia has a small Indian community, mostly workers and students.",
+   "Rescue work and the investigation were continuing late on Saturday, and officials said they would give an updated toll once the search of the site is complete."
+  ],
+  "s": [
+   {
+    "n": "RTE: 700 hurt, others dead in Serbian explosives factory blast",
+    "u": "https://www.rte.ie/news/2026/1212/1602670-serbia-explosion/"
+   },
+   {
+    "n": "ABC News: At least one killed, 1,000 injured in Serbian explosives factory blast",
+    "u": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+   },
+   {
+    "n": "France 24: Hundreds injured, evacuations ordered after blasts near Belgrade",
+    "u": "https://www.france24.com/en/live-news/20261212-hundreds-injured-evacuations-ordered-after-blasts-near-belgrade"
+   },
+   {
+    "n": "UNN: Serbia does not rule out sabotage",
+    "u": "https://unn.ua/en/news/serbia-does-not-rule-out-sabotage-after-an-explosion-at-an-explosives-factory-near-belgrade"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "सर्बिया में बेलग्रेड के पास विस्फोटक फ़ैक्ट्री में धमाके, कई की मौत, 1,000 से ज़्यादा घायल",
+   "d": "शनिवार सुबह बारिच के प्रवा इस्क्रा प्लांट में धमाकों से घरों को नुकसान हुआ। ओब्रेनोवाच में इमरजेंसी लगाई गई, सरकार ने साज़िश से इनकार नहीं किया।",
+   "b": [
+    "सर्बिया की राजधानी बेलग्रेड के पास शनिवार सुबह एक विस्फोटक फ़ैक्ट्री में एक के बाद एक कई धमाके हुए। इनमें कई लोगों की मौत हो गई और सैकड़ों घायल हुए। रॉयटर्स, RTE और ABC न्यूज़ के मुताबिक धमाके बेलग्रेड से करीब 30 किलोमीटर दूर बारिच में प्रवा इस्क्रा प्लांट में हुए।",
+    "ABC न्यूज़ के मुताबिक सर्बिया के गृह मंत्रालय के आपातकालीन विभाग के प्रमुख लुका चाउशिच ने बताया कि कई लोगों की मौत हुई है, जिनमें एक फ़ायरफ़ाइटर भी है। शुरुआती रिपोर्टों में कम से कम एक मौत की बात थी। अधिकारियों ने कहा कि राहत टीमों की तलाश के साथ यह संख्या बढ़ सकती है।",
+    "घायलों की संख्या दिन भर बदलती रही। रॉयटर्स ने पहले करीब 700 घायलों की ख़बर दी। स्वास्थ्य मंत्रालय ने कहा कि बेलग्रेड के अस्पतालों में 600 से ज़्यादा लोगों का इलाज हुआ। ABC न्यूज़ के मुताबिक बाद में मंत्रालय ने बताया कि 1,000 से ज़्यादा लोग घायल हुए हैं और इनमें से 122 अब भी अस्पताल में हैं। ज़्यादातर लोग धमाकों से उड़े कांच और मलबे से घायल हुए।",
+    "प्लांट के पास के घरों को नुकसान पहुंचा और लोगों को वहां से निकाला गया। फ़्रांस 24 के मुताबिक बारिच जिस ओब्रेनोवाच नगरपालिका में आता है, वहां इमरजेंसी लगा दी गई है। टीवी तस्वीरों में इलाके के ऊपर काला धुआं और आसपास की गलियों में टूटी छतें और खिड़कियां दिखीं।",
+    "पहले धमाके की वजह अभी पता नहीं है। यूक्रेन की समाचार एजेंसी UNN ने सर्बियाई बयानों के हवाले से बताया कि अधिकारी साज़िश की आशंका से इनकार नहीं कर रहे। जगह सुरक्षित होने के बाद जांच टीमें प्लांट की पड़ताल करेंगी। प्रवा इस्क्रा उद्योगों के लिए विस्फोटक और दूसरे केमिकल बनाती है। यूरोप में गोला-बारूद की मांग बढ़ने के साथ हाल के सालों में सर्बिया का रक्षा उद्योग तेज़ी से बढ़ा है।",
+    "सर्बिया में किसी विस्फोटक या गोला-बारूद फ़ैक्ट्री में यह पहला जानलेवा हादसा नहीं है। पिछले कुछ सालों में दूसरी फ़ैक्ट्रियों में हुए धमाकों में भी मज़दूरों की जान गई है और वहां हथियार और केमिकल प्लांटों की सुरक्षा पर पहले भी सवाल उठे हैं।",
+    "शनिवार की रिपोर्टों में मरने वालों या घायलों में किसी भारतीय का ज़िक्र नहीं है। सर्बिया में भारतीयों की संख्या कम है, जिनमें ज़्यादातर मज़दूर और छात्र हैं।",
+    "शनिवार देर तक राहत का काम और जांच जारी थी। अधिकारियों ने कहा कि जगह की पूरी तलाशी के बाद मौतों और घायलों की नई संख्या बताई जाएगी।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Prva Iskra plant in Baric, Serbia. File photo.",
+   "U.S. Department of Defense",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_990503-O-9999M-002.jpg",
+   "Defense.gov_News_Photo_990503-O-9999M-002.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "rain-brings-delhi-some-relief-from-toxic-air-as-aqi-drops",
+  "cat": "Environment",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Rain brings Delhi some relief from toxic air as AQI drops from 345 to 214 in a day, but some monitors still show 'very poor'",
+  "d": "IMD expects more showers on Saturday; readings differ widely across monitors, from 172 at Geeta Colony to a citywide 307 reported by another outlet.",
+  "b": [
+   "Overnight rain gave Delhi a welcome break from its toxic winter air on Saturday. According to Business Standard, the city's air quality index fell to 214 on Saturday morning, compared with 345 at the same time a day earlier, based on figures from the private monitoring platform AQI.in.",
+   "Some parts of the city recorded even cleaner air. Geeta Colony had an AQI of 172 and Okhla stood at 186, the report said. Those numbers fall in the 'moderate' and 'poor' range, a big change from the 'very poor' and 'severe' levels that Delhi residents have lived with for much of November and early December.",
+   "Not every reading was so positive. Zee Business reported that the citywide early-morning AQI was 307, which is still in the 'very poor' category, and said the rain had not been enough to pull the air out of that band. Different monitors use different stations and methods, so the numbers often vary. Residents are advised to check the official CPCB readings for their area.",
+   "Rain helps clean the air by washing dust and pollutants out of the atmosphere. But the relief often lasts only a day or two. Once the rain stops and the winds die down, cold and still air near the ground traps pollution again, especially at night and in the early morning.",
+   "The India Meteorological Department expected more showers in the city during the day, Business Standard reported. Temperatures are likely to drop after the rain, and the IMD has already issued snowfall alerts for the hill states, where Himachal Pradesh and Uttarakhand have seen heavy snow this week.",
+   "The Delhi government has kept its strict anti-pollution measures in place. Earlier this week it banned all construction and demolition work in the city until January 20, as air quality stayed in the 'poor' range or worse. Officials have said the curbs will be reviewed based on how the air behaves in the coming weeks.",
+   "Doctors continue to advise children, older people and those with breathing problems to limit time outdoors on high-pollution days and to use masks when going out."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: Delhi air quality improves after rain; IMD predicts more showers today",
+    "u": "https://www.business-standard.com/india-news/delhi-air-quality-improves-after-rain-imd-predicts-more-showers-today-126121200098_1.html"
+   },
+   {
+    "n": "Zee Business: Rainfall brings relief, but 'very poor' AQI persists at 307",
+    "u": "https://www.zeebiz.com/india/news-delhi-weather-today-rainfall-brings-relief-but-very-poor-aqi-persists-at-307-406914"
+   },
+   {
+    "n": "AQI.in: Delhi air quality dashboard",
+    "u": "https://www.aqi.in/in/dashboard/india/delhi"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "बारिश से दिल्ली को ज़हरीली हवा से राहत, एक दिन में AQI 345 से 214 पर आया",
+   "d": "मौसम विभाग ने शनिवार को और बारिश का अनुमान जताया है। अलग-अलग मॉनिटर के आंकड़ों में बड़ा फ़र्क है, गीता कॉलोनी में 172 तो एक रिपोर्ट में पूरे शहर का AQI 307 बताया गया।",
+   "b": [
+    "रात भर हुई बारिश से शनिवार को दिल्ली वालों को सर्दियों की ज़हरीली हवा से कुछ राहत मिली। बिज़नेस स्टैंडर्ड के मुताबिक प्राइवेट मॉनिटरिंग प्लेटफ़ॉर्म AQI.in के आंकड़ों में शनिवार सुबह शहर का एयर क्वालिटी इंडेक्स 214 रहा। एक दिन पहले इसी समय यह 345 था।",
+    "शहर के कुछ इलाकों में हवा और साफ़ रही। रिपोर्ट के मुताबिक गीता कॉलोनी में AQI 172 और ओखला में 186 रहा। ये आंकड़े 'मध्यम' और 'ख़राब' श्रेणी में आते हैं। नवंबर और दिसंबर की शुरुआत में ज़्यादातर दिन दिल्ली की हवा 'बहुत ख़राब' और 'गंभीर' श्रेणी में रही थी, इसलिए यह बड़ा बदलाव है।",
+    "हालांकि सभी आंकड़े इतने अच्छे नहीं थे। ज़ी बिज़नेस के मुताबिक सुबह पूरे शहर का AQI 307 था, जो अब भी 'बहुत ख़राब' श्रेणी में है। रिपोर्ट में कहा गया कि बारिश हवा को इस श्रेणी से बाहर निकालने के लिए काफ़ी नहीं रही। अलग-अलग मॉनिटर अलग स्टेशन और तरीक़े इस्तेमाल करते हैं, इसलिए आंकड़ों में फ़र्क रहता है। अपने इलाके के लिए CPCB के सरकारी आंकड़े देखना बेहतर है।",
+    "बारिश हवा से धूल और प्रदूषण को धो देती है। लेकिन यह राहत अक्सर एक-दो दिन ही टिकती है। बारिश रुकने और हवा थमने के बाद ज़मीन के पास ठंडी और ठहरी हुई हवा फिर से प्रदूषण को रोक लेती है, ख़ासकर रात और सुबह के वक़्त।",
+    "बिज़नेस स्टैंडर्ड के मुताबिक मौसम विभाग ने दिन में और बारिश का अनुमान जताया है। बारिश के बाद तापमान गिरने की उम्मीद है। पहाड़ी राज्यों के लिए बर्फ़बारी का अलर्ट पहले से है। इस हफ़्ते हिमाचल प्रदेश और उत्तराखंड में भारी बर्फ़ गिरी है।",
+    "दिल्ली सरकार ने प्रदूषण रोकने के सख़्त उपाय जारी रखे हैं। इसी हफ़्ते सरकार ने हवा 'ख़राब' या उससे बुरी रहने की वजह से 20 जनवरी तक शहर में हर तरह के निर्माण और तोड़फोड़ पर रोक लगा दी थी। अधिकारियों का कहना है कि आने वाले हफ़्तों में हवा देखकर इन पाबंदियों की समीक्षा होगी।",
+    "डॉक्टर सलाह दे रहे हैं कि ज़्यादा प्रदूषण वाले दिनों में बच्चे, बुज़ुर्ग और सांस के मरीज़ कम से कम बाहर निकलें और बाहर जाते समय मास्क पहनें।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "Winter smog in Delhi. File photo.",
+   "Prami.ap90",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Delhi_air_pollution_2019.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "bjp-plans-janadesh-parab-show-of-strength-in-raipur-as",
+  "cat": "Chhattisgarh",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "BJP plans 'Janadesh Parab' show of strength in Raipur as Vishnu Deo Sai government turns three; Smriti Irani arrives, Nitin Nabin due on Sunday",
+  "d": "The rally at the Science College ground marks three years since Sai took oath on December 13, 2023; it will be the BJP president's first Chhattisgarh visit since taking charge.",
+  "b": [
+   "The BJP is preparing a big show of strength in Raipur on Sunday to mark three years of the Vishnu Deo Sai government in Chhattisgarh. The event, called 'Janadesh Parab', will be held at the Science College ground, according to Dainik Jagran and other local reports.",
+   "Sai took oath as Chief Minister on December 13, 2023, after the BJP unseated Bhupesh Baghel's Congress government in a result that surprised many. The party had chosen Sai, a tribal leader from Jashpur and a former Union minister, as the state's first tribal Chief Minister from the BJP.",
+   "Smriti Irani, the BJP's state in-charge for Chhattisgarh, reached Raipur on Saturday for a three-day visit to review the preparations, Patrika and Tarun Mitra reported. She is expected to meet party office-bearers, check arrangements for the rally and speak with 'seva doots', the party's volunteers from all 90 Assembly constituencies.",
+   "BJP national president Nitin Nabin will attend the event on Sunday as the chief guest, according to People's Update and Media24 News. It will be his first visit to Chhattisgarh since he became the party's national president. Nabin was in Uttarakhand on Friday and Saturday, where he launched the party's booth-level campaign ahead of the 2027 Assembly election there.",
+   "The government is expected to present a report card of its three years. Sai has often pointed to the paddy procurement at Rs 3,100 a quintal, the Mahtari Vandan scheme that pays married women Rs 1,000 a month, and security operations against Maoists in Bastar.",
+   "The Congress has questioned the celebrations. Its leaders say the government has failed on jobs and law and order, and point to recent arrests in alleged scams as signs of a vendetta against the previous government. The Opposition has also attacked the state over the urban body elections, where rebel candidates are testing both parties in places such as Bhilai.",
+   "In other news from Raipur on Saturday, IG Ramgopal Garg was named the city's second police commissioner, according to local reports.",
+   "Newswalas will report on the Janadesh Parab rally and the report card on Sunday."
+  ],
+  "s": [
+   {
+    "n": "Dainik Jagran: Janadesh Parab on December 13 in Chhattisgarh",
+    "u": "https://www.dainikjagranmpcg.com/state/chhattisgarh/raipur/chhattisgarh-will-be-decorated-with-janadesh-parab-on-13th-december/article-77031"
+   },
+   {
+    "n": "Patrika: Smriti Irani to arrive in Raipur",
+    "u": "https://www.patrika.com/raipur-news/smriti-irani-raipur-visit-21192125"
+   },
+   {
+    "n": "People's Update: BJP show of strength on three years of Sai government",
+    "u": "https://peoplesupdate.com/chhattisgarh-bjp-government-3-years-nitin-nabin-smriti-irani-raipur-visit-143517"
+   },
+   {
+    "n": "Tarun Mitra: Smriti Irani to review Janadesh Parab preparations",
+    "u": "https://www.tarunmitra.in/state/chhattisgarh/smriti-irani-will-reach-raipur-to-take-stock-of-the/article-176233"
+   }
+  ],
+  "hi": {
+   "h": "साय सरकार के 3 साल पर रायपुर में 'जनादेश परब', स्मृति ईरानी पहुंचीं, कल आएंगे नितिन नबीन",
+   "d": "साइंस कॉलेज मैदान में होने वाला यह कार्यक्रम 13 दिसंबर 2023 को साय के शपथ लेने के तीन साल पूरे होने पर है। राष्ट्रीय अध्यक्ष बनने के बाद नबीन का यह पहला छत्तीसगढ़ दौरा होगा।",
+   "b": [
+    "छत्तीसगढ़ में विष्णुदेव साय सरकार के तीन साल पूरे होने पर भाजपा रविवार को रायपुर में बड़ा शक्ति प्रदर्शन करने जा रही है। दैनिक जागरण और दूसरी स्थानीय रिपोर्टों के मुताबिक 'जनादेश परब' नाम का यह कार्यक्रम साइंस कॉलेज मैदान में होगा।",
+    "साय ने 13 दिसंबर 2023 को मुख्यमंत्री पद की शपथ ली थी। तब भाजपा ने भूपेश बघेल की कांग्रेस सरकार को हराया था और यह नतीजा कई लोगों के लिए चौंकाने वाला था। पार्टी ने जशपुर के आदिवासी नेता और पूर्व केंद्रीय मंत्री साय को मुख्यमंत्री बनाया था। वे राज्य में भाजपा के पहले आदिवासी मुख्यमंत्री हैं।",
+    "पत्रिका और तरुण मित्र के मुताबिक भाजपा की छत्तीसगढ़ प्रभारी स्मृति ईरानी शनिवार को तीन दिन के दौरे पर रायपुर पहुंचीं। वे पार्टी पदाधिकारियों से मिलेंगी, रैली की तैयारियां देखेंगी और सभी 90 विधानसभा क्षेत्रों के 'सेवा दूतों' से बात करेंगी।",
+    "पीपुल्स अपडेट और मीडिया24 न्यूज़ के मुताबिक भाजपा के राष्ट्रीय अध्यक्ष नितिन नबीन रविवार को मुख्य अतिथि होंगे। राष्ट्रीय अध्यक्ष बनने के बाद यह उनका पहला छत्तीसगढ़ दौरा होगा। नबीन शुक्रवार और शनिवार को उत्तराखंड में थे, जहां उन्होंने 2027 विधानसभा चुनाव के लिए पार्टी का बूथ स्तर का अभियान शुरू किया।",
+    "उम्मीद है कि सरकार अपने तीन साल का रिपोर्ट कार्ड पेश करेगी। साय अक्सर 3,100 रुपये क्विंटल पर धान ख़रीद, शादीशुदा महिलाओं को हर महीने 1,000 रुपये देने वाली महतारी वंदन योजना और बस्तर में माओवादियों के ख़िलाफ़ अभियान को अपनी बड़ी उपलब्धि बताते हैं।",
+    "कांग्रेस ने इस जश्न पर सवाल उठाए हैं। उसके नेताओं का कहना है कि सरकार नौकरियों और क़ानून-व्यवस्था पर नाकाम रही है। वे कथित घोटालों में हाल की गिरफ़्तारियों को पिछली सरकार से बदला बताते हैं। नगरीय निकाय चुनाव को लेकर भी विपक्ष सरकार पर हमलावर है, जहां भिलाई जैसी जगहों पर बागी उम्मीदवार दोनों पार्टियों की परीक्षा ले रहे हैं।",
+    "रायपुर से शनिवार की एक और ख़बर: स्थानीय रिपोर्टों के मुताबिक IG रामगोपाल गर्ग को शहर का दूसरा पुलिस कमिश्नर बनाया गया है।",
+    "Newswalas रविवार को जनादेश परब रैली और रिपोर्ट कार्ड की ख़बर देगा।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "BJP leader Smriti Irani. File photo.",
+   "Ministry of Education",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_Union_Minister_for_Human_Resource_Development,_Smt._Smriti_Irani_addressing_the_Mahila_Sashaktikaran_Utsav,_on_the_occasion_of_the_International_Women's_Day,_in_Raipur_on_March_08,_2015.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "pappu-yadav-acquitted-in-31-year-old-patna-house-case-as-his",
+  "cat": "Bihar",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Pappu Yadav acquitted in 31-year-old Patna house case as his plea for Z-plus security over 'bounty' threats awaits Delhi High Court",
+  "d": "A special MP-MLA court cleared the Purnia MP for lack of evidence in a 1995 case; separately he says he has received death threats after the delimitation Bill vote, which he says was wrongly recorded.",
+  "b": [
+   "Purnia MP Rajesh Ranjan, better known as Pappu Yadav, has had a mixed week in the courts. A special MP-MLA court in Patna acquitted him in a 31-year-old case, while his petition seeking Z-plus security across India is pending before the Delhi High Court.",
+   "According to Prabhat Khabar and News4Nation, the special court on December 10 acquitted the independent MP in Gardanibagh police station case number 552 of 1995 because there was not enough evidence against him. The case was about a house in the Punaichak area of Patna. The complainant, Vinod Bihari Lal, had alleged that facts were hidden when the house was taken on rent and that it was later used as an office.",
+   "The old case had landed Pappu Yadav in jail earlier this year. He was arrested on February 6 and later got bail. Reports at that time said he stayed in custody for some more days because of two other cases.",
+   "The bigger worry for the MP now is his safety. On December 10, he moved the Delhi High Court seeking Z-plus security anywhere in India, according to India TV. He says he and his family have received death threats, and that a bounty has been announced for his killing, after the vote on the delimitation-linked Constitution amendment in the Lok Sabha.",
+   "Pappu Yadav has made an unusual claim about that vote. He says he voted against the Bill, but the automatic vote recording system wrongly showed his vote as a 'Yes'. His petition also mentions an alleged physical attack on August 2 and threats against his family, according to the reports.",
+   "He currently has Y-plus security in Bihar, granted after a Patna High Court order of May 14, 2026, and has asked that it continue until the court decides. Reports differ on the hearing date. India TV said Justice Sachin Datta was to hear the matter on December 11, while Patna Press said the hearing is on December 14. No order had been reported by Saturday.",
+   "Pappu Yadav, a five-time MP, won Purnia as an independent in 2024 after the seat went to the RJD in the INDIA bloc's seat-sharing. He remains close to the Congress and is a frequent critic of both the BJP and the RJD leadership."
+  ],
+  "s": [
+   {
+    "n": "Prabhat Khabar: MP Pappu Yadav acquitted in 31-year-old case",
+    "u": "https://www.prabhatkhabar.com/state/bihar/patna/pappu-yadav-acquitted-31-year-old-case-2026-12-10"
+   },
+   {
+    "n": "News4Nation: Pappu Yadav acquitted by MP-MLA court",
+    "u": "https://news4nation.com/bharat/bihar/purnia-mp-pappu-yadav-acquitted-in-31-year-old-property-case-from-patna-court-713515"
+   },
+   {
+    "n": "India TV: Pappu Yadav moves Delhi High Court for Z+ security",
+    "u": "https://www.indiatvnews.com/news/india/pappu-yadav-moves-delhi-high-court-for-z-security-2026-12-10-1061547"
+   },
+   {
+    "n": "Patna Press: Pappu Yadav seeks Z+ security, hearing on December 14",
+    "u": "https://patnapress.com/pappu-yadav-seeks-z-plus-security-delhi-high-court/"
+   }
+  ],
+  "hi": {
+   "h": "पप्पू यादव 31 साल पुराने केस में बरी, Z+ सुरक्षा की अर्ज़ी पर हाईकोर्ट के फ़ैसले का इंतज़ार",
+   "d": "पटना की MP-MLA कोर्ट ने सबूत न होने पर पूर्णिया सांसद को 1995 के केस से बरी किया। उधर उनका कहना है कि परिसीमन बिल पर वोट के बाद उन्हें जान से मारने की धमकियां मिल रही हैं।",
+   "b": [
+    "पूर्णिया के सांसद राजेश रंजन उर्फ़ पप्पू यादव के लिए यह हफ़्ता अदालतों में मिला-जुला रहा। पटना की MP-MLA स्पेशल कोर्ट ने उन्हें 31 साल पुराने एक केस में बरी कर दिया। वहीं पूरे देश में Z+ सुरक्षा की उनकी याचिका दिल्ली हाईकोर्ट में अटकी है।",
+    "प्रभात ख़बर और न्यूज़4नेशन के मुताबिक स्पेशल कोर्ट ने 10 दिसंबर को गर्दनीबाग थाने के 1995 के केस नंबर 552 में निर्दलीय सांसद को सबूतों की कमी के आधार पर बरी कर दिया। यह मामला पटना के पुनाईचक इलाके के एक मकान से जुड़ा था। शिकायत करने वाले विनोद बिहारी लाल का आरोप था कि मकान किराये पर लेते समय बातें छिपाई गईं और बाद में उसे दफ़्तर की तरह इस्तेमाल किया गया।",
+    "इसी पुराने केस में इस साल पप्पू यादव को जेल भी जाना पड़ा था। उन्हें 6 फ़रवरी को गिरफ़्तार किया गया और बाद में ज़मानत मिली। उस समय की रिपोर्टों के मुताबिक दो और केसों की वजह से वे कुछ दिन और हिरासत में रहे।",
+    "अब सांसद की बड़ी चिंता उनकी सुरक्षा है। इंडिया टीवी के मुताबिक 10 दिसंबर को उन्होंने दिल्ली हाईकोर्ट में याचिका दायर कर पूरे देश में Z+ सुरक्षा मांगी। उनका कहना है कि लोकसभा में परिसीमन से जुड़े संविधान संशोधन पर वोट के बाद उन्हें और उनके परिवार को जान से मारने की धमकियां मिल रही हैं और उन पर इनाम तक रखा गया है।",
+    "इस वोट को लेकर पप्पू यादव का दावा भी अलग है। उनका कहना है कि उन्होंने बिल के ख़िलाफ़ वोट दिया था, लेकिन ऑटोमैटिक वोट रिकॉर्डिंग सिस्टम ने ग़लती से उनका वोट 'हां' में दिखा दिया। रिपोर्टों के मुताबिक याचिका में 2 अगस्त को उन पर कथित हमले और परिवार को मिली धमकियों का भी ज़िक्र है।",
+    "अभी उन्हें बिहार में Y+ सुरक्षा मिली है, जो 14 मई 2026 को पटना हाईकोर्ट के आदेश के बाद दी गई थी। उन्होंने मांग की है कि फ़ैसला आने तक यह जारी रहे। सुनवाई की तारीख़ पर रिपोर्टें अलग हैं। इंडिया टीवी के मुताबिक जस्टिस सचिन दत्ता को 11 दिसंबर को सुनवाई करनी थी, जबकि पटना प्रेस के मुताबिक सुनवाई 14 दिसंबर को है। शनिवार तक कोई आदेश सामने नहीं आया था।",
+    "पांच बार के सांसद पप्पू यादव ने 2024 में पूर्णिया सीट निर्दलीय जीती थी, जब INDIA गठबंधन में यह सीट RJD को चली गई थी। वे कांग्रेस के क़रीब माने जाते हैं और भाजपा व RJD नेतृत्व दोनों पर हमला करते रहे हैं।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Purnia MP Pappu Yadav. File photo.",
+   "Ministry of Railways",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_Member_of_Parliament_(Lok_Sabha),_Shri_Pappu_Yadav_calling_on_the_Union_Minister_for_Railways,_Shri_Suresh_Prabhakar_Prabhu,_in_New_Delhi_on_February_22,_2016.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "patna-s-moin-ul-haq-stadium-to-be-rebuilt-as-a-40-000-seat",
+  "cat": "Cricket",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Patna's Moin-ul-Haq Stadium to be rebuilt as a 40,000-seat international cricket ground at Rs 500 crore; Amit Shah's Bihar visit includes the foundation stone",
+  "d": "The plan for the 1996 World Cup venue includes nine main pitches, 18 practice pitches, floodlights, an indoor academy and a hotel, with work to finish in 24 months.",
+  "b": [
+   "Patna's old Moin-ul-Haq Stadium, which once hosted a 1996 World Cup match but has not seen international cricket for decades, is set for a complete makeover. Union Home Minister Amit Shah's programme in Bihar on Saturday included laying the foundation stone for its redevelopment into a modern international cricket stadium, according to Deccan Herald and Prabhat Khabar.",
+   "The project is expected to cost around Rs 500 crore. According to Patna Press, the new stadium will seat about 40,000 people and will be built across 29.11 acres. The plan includes modern stands, nine main pitches, 18 practice pitches, floodlights for day-night matches, an indoor cricket academy and a hotel. Construction is targeted to finish within 24 months.",
+   "Chief Minister Samrat Choudhary had announced the plan on December 2, while opening the Bihar State Games 2026, Prabhat Khabar reported. The Bihar Cricket Association holds the ground on a 30-year lease from the state government.",
+   "For Bihar's cricket fans, the project carries emotional weight. The state has produced players for the national team and the IPL, but it has long lacked a venue fit to host top matches. Bihar was also out of the domestic first-class circuit for years after the state was divided in 2000, and returned only in 2018. Players and officials have often said that a proper stadium is the missing piece.",
+   "Shah's two-day Bihar visit also includes giving the President's Colour to Bihar Police and laying the foundation for sugar mills at Rayam and Sakri in the Mithila region. Bihar became the 18th state to receive the President's Colour, the highest honour given to a police force, Prabhat Khabar reported. Patna's traffic was diverted for about six hours because of his programmes.",
+   "The redevelopment is part of a wider push by the state government on sports infrastructure. Bihar hosted the Khelo India Youth Games in 2025 and the government has promised more facilities at the district level.",
+   "Whether the stadium is finished on time will be closely watched, since several big stadium projects in India have taken far longer than planned. If the 24-month target is met, Patna could be ready to bid for top-level matches by early 2029.",
+   "Newswalas will update this story as details of the ceremony become available."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Amit Shah to arrive in Bihar, stadium renovation launch on agenda",
+    "u": "https://www.deccanherald.com/india/bihar/amit-shah-to-arrive-in-bihar-stadium-renovation-launch-foundation-stones-for-sugar-mills-on-agenda-4250223"
+   },
+   {
+    "n": "Patna Press: Patna to get Rs 500 crore international cricket stadium",
+    "u": "https://patnapress.com/patna-rs-500-crore-international-cricket-stadium-amit-shah-foundation/"
+   },
+   {
+    "n": "Prabhat Khabar: Amit Shah to lay foundation for Patna stadium",
+    "u": "https://www.prabhatkhabar.com/state/bihar/patna/amit-shah-to-lay-foundation-for-rs-500-crore-international-cricket-stadium-in-patna"
+   },
+   {
+    "n": "Prabhat Khabar: Amit Shah in Bihar, programmes in Patna and Darbhanga",
+    "u": "https://www.prabhatkhabar.com/state/bihar/patna/amit-shah-in-bihar-presidents-standard-for-police-darbhanga-events-today"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "पटना का मोइनुल हक़ स्टेडियम 500 करोड़ में बनेगा इंटरनेशनल क्रिकेट मैदान, 40 हज़ार सीटें",
+   "d": "1996 वर्ल्ड कप का मैच देख चुके इस मैदान में 9 मुख्य पिच, 18 प्रैक्टिस पिच, फ्लडलाइट, इंडोर एकेडमी और होटल होगा। काम 24 महीने में पूरा करने का लक्ष्य है।",
+   "b": [
+    "पटना का पुराना मोइनुल हक़ स्टेडियम अब पूरी तरह बदलने जा रहा है। यहां 1996 वर्ल्ड कप का एक मैच हुआ था, लेकिन दशकों से कोई इंटरनेशनल मैच नहीं हुआ। डेक्कन हेराल्ड और प्रभात ख़बर के मुताबिक केंद्रीय गृह मंत्री अमित शाह के शनिवार के बिहार कार्यक्रम में इस स्टेडियम को नया बनाने का शिलान्यास भी शामिल था।",
+    "इस प्रोजेक्ट पर करीब 500 करोड़ रुपये ख़र्च होने का अनुमान है। पटना प्रेस के मुताबिक नए स्टेडियम में करीब 40 हज़ार दर्शक बैठ सकेंगे और यह 29.11 एकड़ में बनेगा। इसमें नए स्टैंड, 9 मुख्य पिच, 18 प्रैक्टिस पिच, डे-नाइट मैचों के लिए फ्लडलाइट, इंडोर क्रिकेट एकेडमी और एक होटल होगा। काम 24 महीने में पूरा करने का लक्ष्य है।",
+    "प्रभात ख़बर के मुताबिक मुख्यमंत्री सम्राट चौधरी ने 2 दिसंबर को बिहार राज्य खेल 2026 के उद्घाटन पर इसकी घोषणा की थी। बिहार क्रिकेट एसोसिएशन के पास यह मैदान राज्य सरकार से 30 साल की लीज़ पर है।",
+    "बिहार के क्रिकेट प्रेमियों के लिए यह बड़ी बात है। राज्य ने टीम इंडिया और IPL को खिलाड़ी दिए हैं, लेकिन बड़े मैचों के लायक मैदान कभी नहीं रहा। 2000 में राज्य के बंटवारे के बाद बिहार सालों तक घरेलू फ़र्स्ट क्लास क्रिकेट से भी बाहर रहा और 2018 में लौटा। खिलाड़ी और अधिकारी कहते रहे हैं कि एक अच्छा स्टेडियम ही सबसे बड़ी कमी है।",
+    "शाह के दो दिन के बिहार दौरे में बिहार पुलिस को राष्ट्रपति निशान देना और मिथिला में रैयाम और सकरी चीनी मिलों का शिलान्यास भी शामिल है। प्रभात ख़बर के मुताबिक बिहार यह सम्मान पाने वाला देश का 18वां राज्य बन गया। उनके कार्यक्रमों की वजह से पटना में करीब छह घंटे ट्रैफ़िक बदला रहा।",
+    "यह स्टेडियम खेलों के इंफ्रास्ट्रक्चर पर राज्य सरकार की बड़ी योजना का हिस्सा है। बिहार ने 2025 में खेलो इंडिया यूथ गेम्स की मेज़बानी की थी और सरकार ने ज़िलों में भी नई सुविधाएं बनाने का वादा किया है।",
+    "स्टेडियम समय पर बनता है या नहीं, इस पर सबकी नज़र रहेगी, क्योंकि देश में कई बड़े स्टेडियम प्रोजेक्ट तय समय से काफ़ी देर से पूरे हुए हैं। अगर 24 महीने का लक्ष्य पूरा हुआ, तो 2029 की शुरुआत तक पटना बड़े मैचों की दावेदारी के लिए तैयार हो सकता है।",
+    "समारोह की और जानकारी मिलने पर Newswalas इस ख़बर को अपडेट करेगा।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "The Bihar Vidhan Sabha, Patna. File photo.",
+   "Itcell.bla",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Bihar_vidhan_sabha_1.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "after-ratifying-women-s-quota-amendment-rajasthan-government",
+  "cat": "Rajasthan",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "After ratifying women's quota amendment, Rajasthan government gears up to take up Uniform Civil Code Bill when Assembly meets on Monday",
+  "d": "Law minister Jogaram Patel called it a very significant Bill; the draft, first tabled amid Congress protests in August, bans polygamy, makes marriage registration compulsory and leaves out Scheduled Tribes.",
+  "b": [
+   "A day after the Rajasthan Assembly ratified the women's reservation and delimitation amendment, the Bhajanlal Sharma government has turned its attention to its next big item: the Uniform Civil Code. According to reports on Saturday, the government plans to take up the UCC Bill when the House meets again on Monday, December 14.",
+   "Parliamentary Affairs and Law Minister Jogaram Patel described the UCC Bill as a very significant Bill, according to Social News XYZ and Asianet Newsable. Ministers said the law was needed so that people across the state are governed by uniform rules on personal matters such as marriage, divorce and inheritance.",
+   "The Bill has a history. The state cabinet cleared the Rajasthan Uniform Civil Code Bill, 2026 earlier this year, and reports from August 21 said it was tabled in the Assembly's monsoon session amid slogans and a walkout by Congress MLAs. It was not put to a vote then. Reports this week did not explain whether the government will move the same Bill for debate and passage or bring a fresh version, so the exact procedure on Monday is not yet clear.",
+   "According to the Free Press Journal, the draft follows Article 44 of the Constitution, which asks the state to try to secure a uniform civil code for all citizens. It makes registration of marriages compulsory and bans polygamy. Like the law in Uttarakhand, it leaves out Scheduled Tribes, a significant group in southern Rajasthan.",
+   "If the Bill is passed, Rajasthan would join Uttarakhand, Gujarat and Madhya Pradesh in moving towards a common civil code. Madhya Pradesh received the President's assent for its UCC this week, and Chief Minister Mohan Yadav has said it will come into force from January 1.",
+   "The ruling BJP has a comfortable majority in the 200-member House, so passage is expected. The Congress, led in the Assembly by Tikaram Jully, has opposed the Bill, and its MLAs shouted slogans and walked out when it was tabled in August.",
+   "On Friday, Chief Minister Bhajanlal Sharma celebrated the ratification of the women's quota amendment with former Chief Minister Vasundhara Raje and Deputy Chief Minister Diya Kumari. On Saturday, Union Railways Minister Ashwini Vaishnaw congratulated the Chief Minister on the passage."
+  ],
+  "s": [
+   {
+    "n": "Social News XYZ: Rajasthan govt gears up to table UCC Bill on Monday after delimitation bill's passage",
+    "u": "https://www.socialnews.xyz/2026/12/12/rajasthan-govt-gears-up-to-table-ucc-bill-on-monday-after-delimitation-bills-passage/"
+   },
+   {
+    "n": "Asianet Newsable: Rajasthan passes landmark women reservation bill, UCC Bill next week",
+    "u": "https://newsable.asianetnews.com/india/rajasthan-passes-landmark-women-reservation-bill-ucc-bill-next-week-articleshow-2wi9d45"
+   },
+   {
+    "n": "Free Press Journal: Rajasthan Cabinet clears UCC Bill 2026",
+    "u": "https://www.freepressjournal.in/india/rajasthan-cabinet-clears-ucc-bill-2026-to-be-tabled-in-assembly"
+   },
+   {
+    "n": "Omm Com News: Rajasthan govt tables UCC Bill in Assembly amid protest",
+    "u": "https://ommcomnews.com/india-news/rajasthan-govt-tables-ucc-bill-in-assembly-amid-protest-sloganeering-by-cong-mlas/"
+   },
+   {
+    "n": "WebIndia123: Ashwini Vaishnaw hails Rajasthan on ratification",
+    "u": "https://news.webindia123.com/news/Articles/India/20261212/4531690.html"
+   }
+  ],
+  "hi": {
+   "h": "महिला आरक्षण के बाद अब UCC की बारी, सोमवार को विधानसभा में आएगा बिल",
+   "d": "क़ानून मंत्री जोगाराम पटेल ने इसे बेहद अहम बिल बताया। ड्राफ़्ट में बहुविवाह पर रोक और शादी का रजिस्ट्रेशन ज़रूरी है, अनुसूचित जनजातियां इससे बाहर हैं।",
+   "b": [
+    "राजस्थान विधानसभा ने महिला आरक्षण और परिसीमन वाले संशोधन को मंज़ूरी दे दी है। अब भजनलाल शर्मा सरकार का अगला बड़ा एजेंडा समान नागरिक संहिता यानी UCC है। शनिवार की रिपोर्टों के मुताबिक सरकार सोमवार, 14 दिसंबर को सदन की बैठक में UCC बिल लाने की तैयारी में है।",
+    "सोशल न्यूज़ XYZ और एशियानेट न्यूज़ेबल के मुताबिक संसदीय कार्य और क़ानून मंत्री जोगाराम पटेल ने UCC बिल को बेहद अहम बताया। मंत्रियों का कहना है कि शादी, तलाक़ और विरासत जैसे निजी मामलों में पूरे प्रदेश के लोगों के लिए एक जैसे नियम होने चाहिए।",
+    "इस बिल की अपनी कहानी है। राज्य कैबिनेट ने इसी साल राजस्थान समान नागरिक संहिता बिल, 2026 को मंज़ूरी दी थी। 21 अगस्त की रिपोर्टों के मुताबिक मानसून सत्र में कांग्रेस विधायकों की नारेबाज़ी और वॉकआउट के बीच इसे सदन में पेश किया गया था, लेकिन तब इस पर वोटिंग नहीं हुई। इस हफ़्ते की रिपोर्टों में यह साफ़ नहीं है कि सरकार उसी बिल को बहस और पास कराने के लिए लाएगी या नया बिल लाएगी।",
+    "फ़्री प्रेस जर्नल के मुताबिक यह ड्राफ़्ट संविधान के अनुच्छेद 44 पर आधारित है, जिसमें सभी नागरिकों के लिए एक जैसा नागरिक क़ानून बनाने की बात है। इसमें शादी का रजिस्ट्रेशन ज़रूरी किया गया है और बहुविवाह पर रोक है। उत्तराखंड के क़ानून की तरह इसमें भी अनुसूचित जनजातियों को बाहर रखा गया है। दक्षिणी राजस्थान में इनकी बड़ी आबादी है।",
+    "बिल पास हुआ तो राजस्थान भी उत्तराखंड, गुजरात और मध्य प्रदेश की राह पर चल पड़ेगा। इसी हफ़्ते मध्य प्रदेश के UCC को राष्ट्रपति की मंज़ूरी मिली है। मुख्यमंत्री मोहन यादव ने कहा है कि वहां यह 1 जनवरी से लागू होगा।",
+    "200 सीटों वाली विधानसभा में भाजपा के पास आराम का बहुमत है, इसलिए बिल का पास होना तय माना जा रहा है। नेता प्रतिपक्ष टीकाराम जूली की अगुवाई में कांग्रेस इस बिल का विरोध करती रही है। अगस्त में बिल पेश होने पर उसके विधायकों ने नारेबाज़ी की थी और वॉकआउट किया था।",
+    "शुक्रवार को मुख्यमंत्री भजनलाल शर्मा ने महिला आरक्षण संशोधन की मंज़ूरी का जश्न पूर्व मुख्यमंत्री वसुंधरा राजे और उपमुख्यमंत्री दीया कुमारी के साथ मनाया था। शनिवार को केंद्रीय रेल मंत्री अश्विनी वैष्णव ने मुख्यमंत्री को इसके लिए बधाई दी।"
+   ]
+  },
+  "st": "rajasthan",
+  "ph": [
+   "The Rajasthan Vidhan Sabha, Jaipur. File photo.",
+   "Rajeshjoshi12",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Rajasthan_Vidhan_Sabha.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "congress-mlas-stopped-at-barricades-sit-outside-lok-bhavan",
+  "cat": "Madhya Pradesh",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Congress MLAs stopped at barricades, sit outside Lok Bhavan in Bhopal to demand special session on no-confidence motion",
+  "d": "Umang Singhar led the protest two days after the motion against the Mohan Yadav government was declared defeated by voice vote; reports differ on whether the Governor met them.",
+  "b": [
+   "The Congress kept up its protest against the Mohan Yadav government in Bhopal on Saturday, with party MLAs sitting outside the Governor's residence after they were stopped at barricades. The residence, earlier known as Raj Bhavan, is now called Lok Bhavan.",
+   "Leader of the Opposition Umang Singhar led the Congress Legislature Party to Lok Bhavan to meet Governor Mangubhai Patel, according to Deccan Herald and Amar Ujala. The MLAs wanted the Governor to direct the state government to call a special Assembly session to debate their no-confidence motion. When they were stopped at the gate, they sat down outside the premises.",
+   "\"Despite the Governor being present at Raj Bhavan, we were not being given an appointment,\" Singhar said, according to an IANS report. The same report said the delegation was later allowed to meet the Governor and handed over a memorandum. Deccan Herald, however, described the MLAs as being barred from meeting him, so accounts of how the day ended differ.",
+   "The protest is the latest round in a fight that began in the Assembly's winter session. The Congress no-confidence motion against the government was declared defeated by a voice vote on Thursday night amid noisy scenes. Speaker Narendra Singh Tomar ruled that the motion had fallen. The Congress says it was not given a proper debate or a division of votes.",
+   "Congress MLAs then stayed inside the Assembly late into the night even after the session was adjourned sine die, according to the Free Press Journal. Singhar said the protest would go on until the government answered questions on corruption, unemployment, farmers' problems and reservation. He also told reporters that the situation in the state was like an emergency, mpbreakingnews reported.",
+   "The government has a large majority in the House, and the motion was always expected to fail. The Mohan Yadav government also completed three years in office this week and is planning a series of programmes to showcase its record.",
+   "The Governor's office had not made any public comment on the Congress demand by Saturday evening. A special session can be called only on the advice of the state government, which makes it unlikely that the demand will be accepted. Still, the Congress hopes the street protests will keep its issues in the news."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Congress MLAs barred from meeting MP Governor, stage protest outside Lok Bhavan",
+    "u": "https://www.deccanherald.com/india/madhya-pradesh/congress-mlas-barred-from-meeting-mp-governor-stage-protest-outside-lok-bhavan-4251626"
+   },
+   {
+    "n": "Amar Ujala: Congress protests outside Raj Bhavan in Bhopal",
+    "u": "https://www.amarujala.com/madhya-pradesh/bhopal-congress-protests-outside-raj-bhavan-mlas-demand-governor-s-meeting-and-special-assembly-session-2026-12-12"
+   },
+   {
+    "n": "The Hans India (IANS): Congress MLAs stage protest outside Lok Bhavan, seek special MP Assembly session",
+    "u": "https://www.thehansindia.com/news/national/congress-mlas-stage-protest-outside-lok-bhavan-seek-special-mp-assembly-session-1150819"
+   },
+   {
+    "n": "Free Press Journal: Congress MLAs stage overnight dharna in Assembly",
+    "u": "https://www.freepressjournal.in/bhopal/mp-assembly-winter-session-2026-congress-mlas-stage-overnight-dharna-in-assembly-over-no-confidence-motion-lop-singhar-accuses-bjp-govt-of-corruption-video"
+   }
+  ],
+  "hi": {
+   "h": "भोपाल में लोक भवन के बाहर धरने पर बैठे कांग्रेस विधायक, अविश्वास प्रस्ताव पर विशेष सत्र की मांग",
+   "d": "उमंग सिंघार की अगुवाई में विधायक राज्यपाल से मिलने पहुंचे, लेकिन बैरिकेड पर रोक दिए गए। राज्यपाल से मुलाक़ात हुई या नहीं, इस पर रिपोर्टें अलग हैं।",
+   "b": [
+    "मध्य प्रदेश में मोहन यादव सरकार के ख़िलाफ़ कांग्रेस का विरोध शनिवार को भी जारी रहा। कांग्रेस विधायक राज्यपाल से मिलने भोपाल में उनके निवास पहुंचे, लेकिन बैरिकेड पर रोक दिए गए। इसके बाद वे वहीं बाहर धरने पर बैठ गए। राज्यपाल का यह निवास पहले राजभवन कहलाता था, अब इसे लोक भवन कहा जाता है।",
+    "डेक्कन हेराल्ड और अमर उजाला के मुताबिक नेता प्रतिपक्ष उमंग सिंघार कांग्रेस विधायकों को लेकर राज्यपाल मंगूभाई पटेल से मिलने गए थे। विधायक चाहते थे कि राज्यपाल सरकार से विधानसभा का विशेष सत्र बुलाने को कहें, ताकि अविश्वास प्रस्ताव पर ठीक से बहस हो सके। गेट पर रोके जाने पर वे बाहर ही बैठ गए।",
+    "IANS की रिपोर्ट के मुताबिक सिंघार ने कहा, \"राज्यपाल राजभवन में मौजूद हैं, फिर भी हमें मिलने का समय नहीं दिया जा रहा।\" इसी रिपोर्ट में कहा गया कि बाद में प्रतिनिधिमंडल को राज्यपाल से मिलने दिया गया और उन्होंने ज्ञापन सौंपा। लेकिन डेक्कन हेराल्ड ने लिखा कि विधायकों को मिलने से रोका गया। यानी दिन के आख़िर में क्या हुआ, इस पर रिपोर्टें अलग-अलग हैं।",
+    "यह लड़ाई विधानसभा के शीतकालीन सत्र से शुरू हुई। गुरुवार रात भारी हंगामे के बीच कांग्रेस का अविश्वास प्रस्ताव ध्वनिमत से गिरा दिया गया। स्पीकर नरेंद्र सिंह तोमर ने प्रस्ताव गिरने का ऐलान किया। कांग्रेस का कहना है कि उसे न तो ठीक से बहस करने दी गई और न ही वोटिंग कराई गई।",
+    "फ़्री प्रेस जर्नल के मुताबिक सत्र अनिश्चितकाल के लिए स्थगित होने के बाद भी कांग्रेस विधायक देर रात तक विधानसभा के अंदर धरने पर बैठे रहे। सिंघार ने कहा कि जब तक सरकार भ्रष्टाचार, बेरोज़गारी, किसानों की परेशानी और आरक्षण पर जवाब नहीं देती, विरोध जारी रहेगा। mpbreakingnews के मुताबिक उन्होंने यह भी कहा कि प्रदेश में इमरजेंसी जैसे हालात हैं।",
+    "सदन में सरकार के पास बड़ा बहुमत है, इसलिए प्रस्ताव का गिरना पहले से तय माना जा रहा था। मोहन यादव सरकार ने इसी हफ़्ते तीन साल भी पूरे किए हैं और अपने काम को दिखाने के लिए कई कार्यक्रम करने जा रही है।",
+    "शनिवार शाम तक राज्यपाल के दफ़्तर ने कांग्रेस की मांग पर कोई बयान नहीं दिया था। विशेष सत्र सरकार की सलाह पर ही बुलाया जा सकता है, इसलिए इस मांग के माने जाने की उम्मीद कम है। फिर भी कांग्रेस को लगता है कि सड़क पर विरोध से उसके मुद्दे चर्चा में बने रहेंगे।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "Leader of the Opposition Umang Singhar. File photo.",
+   "Oathmen",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Umang_Singhar.jpg",
+   "center 25%"
+  ]
+ },
+ {
+  "id": "nine-wedding-guests-killed-in-two-up-road-crashes-bolero",
+  "cat": "Accidents",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Nine wedding guests killed in two UP road crashes: Bolero hits sleeper bus in Lalitpur, dumper ploughs into baraatis in Jalaun",
+  "d": "Five people returning from a wedding died near Mahrauni in Lalitpur, hours after a dumper driven by a helper ran over guests outside a wedding venue in Jalaun.",
+  "b": [
+   "Two road accidents in the Bundelkhand region of Uttar Pradesh left nine people dead and more than a dozen injured between Friday night and Saturday morning. In both cases, the victims were linked to weddings, a reminder of how dangerous the roads become during the busy winter wedding season.",
+   "The deadlier of the two crashes happened in Lalitpur district on Saturday. A Bolero carrying people back from a wedding collided head-on with a sleeper bus near Kuan Ghoshi village in the Mahrauni area, according to Aaj Tak and The Statesman. The Bolero was travelling from Mahrauni towards Madawara. Five people died, and seven to eight others were injured. Reports differ slightly on the number of injured.",
+   "The injured were taken to hospitals in Lalitpur and Jhansi. According to reports, the group in the Bolero was returning from Kakarwa in Madhya Pradesh's Tikamgarh district. One report said four of the dead were from Madawara in Lalitpur and one was from Madhya Pradesh. Police said they were investigating what caused the collision. The front of the Bolero was badly crushed in the impact, pictures from the spot showed.",
+   "Hours earlier, at around 12.30 am on Saturday, a dumper truck ran into wedding guests in Jalaun district. According to reports in Tarun Mitra and Hindustan Times, the empty dumper veered off the road near a petrol pump next to a wedding venue in Sheikhpur Buzurg in the Kuthaund area and hit members of a baraat. Four guests died on the spot and four others were seriously injured. The victims were from Bhind district in Madhya Pradesh.",
+   "Police said the dumper was being driven by the helper, not the assigned driver, and that he may have fallen asleep at the wheel. The driver, Sumit Kumar, and the helper, Sumit Pal, have been detained, police said. Investigators are also checking whether a mechanical fault played a part. The injured were taken to the Government Medical College in Orai.",
+   "Both crashes happened on roads close to the UP-Madhya Pradesh border, where heavy vehicles and overnight buses share narrow highways with local traffic. Road safety experts have long pointed to speeding, tired drivers and poor lighting as the main causes of such accidents.",
+   "Officials in both districts said further action would follow once the police investigations are complete."
+  ],
+  "s": [
+   {
+    "n": "Aaj Tak: Lalitpur Bolero collides with sleeper bus, five killed",
+    "u": "https://aajtak.in/uttar-pradesh/story/uttar-pradesh-lalitpur-road-accident-bolero-collides-with-sleeper-bus-five-killed-seven-injured-ntc-apdy-rptc-2720070-2026-12-12"
+   },
+   {
+    "n": "The Statesman: Five killed, eight injured as Bolero collides head-on with bus in Lalitpur",
+    "u": "https://www.thestatesman.com/cities/lucknow/uttar-pradesh-five-killed-eight-injured-as-bolero-collides-head-on-with-bus-in-lalitpur-1503673730.html"
+   },
+   {
+    "n": "Tarun Mitra: Dumper crushes wedding guests in Jalaun",
+    "u": "https://www.tarunmitra.in/state/uttar-pradesh/dumper-crushed-jalaun-wedding-procession-four-killed-and-four-injured/article-176215"
+   },
+   {
+    "n": "Newstrack: Jalaun accident, four wedding guests killed",
+    "u": "https://english.newstrack.com/uttar-pradesh/jalaun-accident-four-wedding-guests-killed-as-dumper-runs-over-baraatis-in-up-four-injured-654439"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "यूपी में शादी से लौट रहे 9 लोगों की सड़क हादसों में मौत, ललितपुर और जालौन में कहर",
+   "d": "ललितपुर के महरौनी में बोलेरो और स्लीपर बस की टक्कर में 5 की जान गई। इससे कुछ घंटे पहले जालौन में डंपर ने बारातियों को रौंद दिया।",
+   "b": [
+    "उत्तर प्रदेश के बुंदेलखंड इलाके में शुक्रवार रात से शनिवार सुबह के बीच दो सड़क हादसों में 9 लोगों की मौत हो गई और एक दर्जन से ज़्यादा लोग घायल हुए। दोनों हादसों के शिकार लोग शादी समारोह से जुड़े थे। सर्दियों में शादियों के इस मौसम में सड़कें कितनी ख़तरनाक हो जाती हैं, ये हादसे इसकी याद दिलाते हैं।",
+    "बड़ा हादसा शनिवार को ललितपुर ज़िले में हुआ। आजतक और द स्टेट्समैन के मुताबिक शादी से लौट रहे लोगों की बोलेरो महरौनी इलाके के कुआं घोषी गांव के पास एक स्लीपर बस से आमने-सामने टकरा गई। बोलेरो महरौनी से मड़ावरा की तरफ़ जा रही थी। इस हादसे में 5 लोगों की मौत हो गई और 7-8 लोग घायल हुए। घायलों की संख्या को लेकर रिपोर्टों में थोड़ा फ़र्क है।",
+    "घायलों को ललितपुर और झांसी के अस्पतालों में भेजा गया। रिपोर्टों के मुताबिक बोलेरो में सवार लोग मध्य प्रदेश के टीकमगढ़ ज़िले के ककरवा से लौट रहे थे। एक रिपोर्ट के मुताबिक मरने वालों में चार ललितपुर के मड़ावरा के थे और एक मध्य प्रदेश का था। पुलिस हादसे की वजह की जांच कर रही है। मौके की तस्वीरों में बोलेरो का अगला हिस्सा पूरी तरह पिचका दिखा।",
+    "इससे कुछ घंटे पहले, शनिवार रात करीब साढ़े बारह बजे जालौन ज़िले में एक डंपर बारातियों पर चढ़ गया। तरुण मित्र और हिंदुस्तान टाइम्स की रिपोर्ट के मुताबिक कुठौंद इलाके के शेखपुर बुज़ुर्ग में एक शादी घर के पास पेट्रोल पंप के नज़दीक ख़ाली डंपर सड़क से उतर गया और बारातियों को कुचल दिया। चार बारातियों की मौके पर ही मौत हो गई और चार गंभीर रूप से घायल हुए। ये सभी मध्य प्रदेश के भिंड ज़िले के रहने वाले थे।",
+    "पुलिस के मुताबिक डंपर ड्राइवर नहीं, बल्कि उसका हेल्पर चला रहा था और शायद उसे नींद आ गई थी। ड्राइवर सुमित कुमार और हेल्पर सुमित पाल को हिरासत में ले लिया गया है। पुलिस यह भी देख रही है कि कहीं गाड़ी में कोई तकनीकी ख़राबी तो नहीं थी। घायलों को उरई के राजकीय मेडिकल कॉलेज में भर्ती कराया गया।",
+    "दोनों हादसे यूपी और मध्य प्रदेश की सीमा के पास की सड़कों पर हुए। यहां भारी गाड़ियां और रात की बसें संकरे हाईवे पर लोकल ट्रैफ़िक के साथ चलती हैं। सड़क सुरक्षा के जानकार ऐसे हादसों के पीछे तेज़ रफ़्तार, थके हुए ड्राइवर और कम रोशनी को बड़ी वजह मानते हैं।",
+    "दोनों ज़िलों के अधिकारियों ने कहा है कि पुलिस जांच पूरी होने के बाद आगे की कार्रवाई होगी।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "A road in Lalitpur district, Uttar Pradesh. File photo.",
+   "Rajesh Dhungana",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Ganesh_Temple_Chaughal_Patan_Lalitpur_Rajesh_Dhungana.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "sp-mla-swami-omvesh-breaks-ranks-to-back-delimitation-and",
+  "cat": "Uttar Pradesh",
+  "t": "12 Dec, 6:00 PM",
+  "ts": "2026-12-12T18:00:18+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "SP MLA Swami Omvesh breaks ranks to back delimitation and women's quota Bill in UP Assembly; Yogi says he sent a message to the socialists",
+  "d": "The Chandpur MLA said he fully supports the Constitution (132nd Amendment) Bill even as his party protested in the House, handing the BJP a talking point against Akhilesh Yadav.",
+  "b": [
+   "The Samajwadi Party faced an embarrassing moment in the Uttar Pradesh Assembly on Saturday when one of its own MLAs, Swami Omvesh, stood up to support the delimitation and women's reservation Bill that his party was opposing. Chief Minister Yogi Adityanath had moved the motion to ratify the Constitution (132nd Amendment) Bill, which links a fresh delimitation of seats with 33 per cent reservation for women.",
+   "\"I fully support this bill,\" Omvesh, who represents Chandpur in Bijnor district, told the House, according to ANI. His statement came while SP members were protesting against the motion. Several reports said the opposition wanted delimitation to be carried out only after a caste census.",
+   "Yogi Adityanath was quick to use the moment. Welcoming the MLA's stand during his speech, the Chief Minister said Omvesh had sent a message to the socialists, ANI reported. Aaj Tak and IANS quoted him as offering the MLA his heartfelt greetings and taking a dig at the SP, saying that if the party would not listen to the government, it should at least listen to its own MLA.",
+   "India TV reported that the UP Assembly approved the women's reservation and delimitation Bill, joining a list of states that have ratified it this week. Under the amendment, the state's Assembly could grow considerably in size, a point Yogi had made while moving the resolution on Friday.",
+   "The episode had an unusual side to it. IANS reported that Omvesh felt dizzy in the House because of low blood sugar, and marshals helped him to the SP's room. Royal Bulletin reported that he also accused party leaders of not giving him a chance to speak in the House, which may explain why he chose this moment to break ranks.",
+   "For Akhilesh Yadav, the timing is awkward. The SP has been trying to present a united front against the BJP's handling of delimitation, and has been negotiating with the Congress on a possible tie-up for the 2027 Assembly election. Rahul Gandhi's Mathura rally on Friday had already raised questions about whether the two parties will fight together.",
+   "The SP had not issued a formal response to Omvesh's stand by Saturday evening, according to the reports available. Whether the party takes disciplinary action against him, or tries to play the matter down, will be watched closely in the run-up to the election season.",
+   "Newswalas will follow the SP's response and the next steps on the Bill in other states."
+  ],
+  "s": [
+   {
+    "n": "ANI: SP MLA Swami Omvesh backs Delimitation Bill in UP Assembly, draws praise from CM Yogi Adityanath",
+    "u": "https://www.aninews.in/news/national/politics/sp-mla-swami-omvesh-backs-delimitation-bill-in-up-assembly-draws-praise-from-cm-yogi-adityanath20261212170755/"
+   },
+   {
+    "n": "Aaj Tak: SP MLA Swami Omvesh supports delimitation bill",
+    "u": "https://www.aajtak.in/uttar-pradesh/story/up-assembly-winter-session-samajwadi-party-mla-swami-omvesh-supports-delimitation-cm-yogi-say-thanks-ntc-acwi-rptc-2720254-2026-12-12"
+   },
+   {
+    "n": "India TV Hindi: UP Assembly approves women's reservation and delimitation bill",
+    "u": "https://www.indiatv.in/uttar-pradesh/uttar-pradesh-assembly-ratifies-delimitation-linked-women-reservation-bill-2026-12-12-1259417"
+   },
+   {
+    "n": "IANS Hindi: Rebellion in SP on women's reservation",
+    "u": "https://hindi.ianslive.in/mahila-arakshan-par-sp-mein-bagawat-vidhayak-swami-omvesh-ne-sarkar-ke-sur-mein-milaye-sur-to-cm-yogi-ne-li-chutki--20261212161721"
+   },
+   {
+    "n": "Royal Bulletin: Rebellion in SP on women's reservation",
+    "u": "https://royalbulletin.in/uttar-pradesh/lucknow/rebellion-in-sp-on-womens-reservation-mla-swami-omvesh-joined/article-268045"
+   }
+  ],
+  "hi": {
+   "h": "सपा विधायक स्वामी ओमवेश ने महिला आरक्षण बिल का किया समर्थन, योगी बोले- समाजवादियों को संदेश",
+   "d": "विधानसभा में सपा हंगामा कर रही थी, तभी चांदपुर के विधायक ने कहा- मैं इस बिल का पूरा समर्थन करता हूं। भाजपा को अखिलेश पर निशाना साधने का मौका मिल गया।",
+   "b": [
+    "उत्तर प्रदेश विधानसभा में शनिवार को समाजवादी पार्टी के लिए अजीब स्थिति बन गई। पार्टी जिस परिसीमन और महिला आरक्षण बिल का विरोध कर रही थी, उसी का समर्थन सपा विधायक स्वामी ओमवेश ने कर दिया। मुख्यमंत्री योगी आदित्यनाथ ने संविधान (132वां संशोधन) बिल को मंज़ूरी देने का प्रस्ताव रखा था। यह बिल सीटों के नए परिसीमन को महिलाओं के 33 फ़ीसदी आरक्षण से जोड़ता है।",
+    "ANI के मुताबिक बिजनौर की चांदपुर सीट से विधायक ओमवेश ने सदन में कहा, \"मैं इस बिल का पूरा समर्थन करता हूं।\" उस वक़्त सपा के बाकी विधायक प्रस्ताव के ख़िलाफ़ हंगामा कर रहे थे। कई रिपोर्टों के मुताबिक विपक्ष चाहता है कि परिसीमन जातीय जनगणना के बाद ही हो।",
+    "योगी आदित्यनाथ ने यह मौका हाथ से नहीं जाने दिया। ANI के मुताबिक उन्होंने अपने भाषण में विधायक के फ़ैसले का स्वागत किया और कहा कि ओमवेश ने समाजवादियों को संदेश दे दिया है। आजतक और IANS के मुताबिक योगी ने उनका हृदय से अभिनंदन किया और सपा पर तंज कसा कि हमारी बात नहीं सुनते तो कम से कम अपने विधायक की ही सुन लेते।",
+    "इंडिया टीवी के मुताबिक यूपी विधानसभा ने महिला आरक्षण और परिसीमन बिल को मंज़ूरी दे दी। इस हफ़्ते कई राज्य इसे मंज़ूरी दे चुके हैं। शुक्रवार को प्रस्ताव रखते हुए योगी ने कहा था कि इस संशोधन के बाद यूपी विधानसभा का आकार काफ़ी बढ़ सकता है।",
+    "इस पूरे घटनाक्रम में एक और बात हुई। IANS के मुताबिक शुगर लेवल कम होने से ओमवेश को सदन में चक्कर आ गया और मार्शल उन्हें सपा के कमरे तक ले गए। रॉयल बुलेटिन के मुताबिक उन्होंने पार्टी के नेताओं पर आरोप लगाया कि उन्हें सदन में बोलने का मौका नहीं दिया जाता। शायद इसी नाराज़गी में उन्होंने पार्टी से अलग राह पकड़ी।",
+    "अखिलेश यादव के लिए यह वक़्त ठीक नहीं है। सपा परिसीमन के मुद्दे पर भाजपा के ख़िलाफ़ एकजुट दिखने की कोशिश कर रही है। 2027 के विधानसभा चुनाव के लिए कांग्रेस से गठबंधन की बात भी चल रही है। शुक्रवार को मथुरा में राहुल गांधी की रैली के बाद यह सवाल पहले ही उठ रहा था कि दोनों पार्टियां साथ लड़ेंगी या नहीं।",
+    "शनिवार शाम तक की रिपोर्टों में ओमवेश के रुख़ पर सपा का कोई औपचारिक बयान नहीं आया था। पार्टी उन पर कार्रवाई करती है या मामले को ठंडा करने की कोशिश करती है, इस पर सबकी नज़र रहेगी।",
+    "Newswalas सपा के जवाब और दूसरे राज्यों में बिल की आगे की प्रक्रिया पर नज़र रखेगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Lucknow. File photo.",
+   "Slyronit",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Bara_Imambara,_Lucknow_5.jpg",
+   ""
+  ],
+  "lead": 1
+ },
+ {
   "id": "maatrubhumi-earns-just-rs-80-lakh-on-day-8-as-eetha-crosses",
   "cat": "Box office",
   "t": "12 Dec, 3:58 PM",
@@ -945,8 +1939,7 @@
    "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
    "Yogi_Adityanath_2026.jpg",
    "center 25%"
-  ],
-  "lead": 1
+  ]
  },
  {
   "id": "modi-meets-carney-in-ottawa-as-both-sides-eye-trade-deal",
