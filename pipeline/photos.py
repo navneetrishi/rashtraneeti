@@ -140,7 +140,7 @@ def headline_queries(headline, region):
     return out
 
 
-def pick(d, used, extra_avoid=()):
+def pick(d, used, avoid=()):
     """Best candidate for draft d: (file name, meta, caption, crop) or None. d needs region, headline, photo."""
     region = d.get("region") or "national"
     story = (d.get("headline") or "") + " " + (d.get("dek") or "")
@@ -160,7 +160,7 @@ def pick(d, used, extra_avoid=()):
     for q in headline_queries(d.get("headline") or "", region):
         jobs.append((q, None, words(q), "auto"))
     best = None
-    seen = {Used.key(x) for x in extra_avoid}
+    seen = {Used.key(x) for x in avoid if x}
     for q, cap, need, kind in jobs:
         for rank, c in enumerate(search(q)):
             name = c["file"]
