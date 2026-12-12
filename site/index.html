@@ -143,8 +143,8 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
   <div class="fbase"><span data-t="rights"></span><span data-t="photoRights"></span></div>
 </div></footer>
 
-<script src="config.js?v=202612120859"></script>
-<script src="news.js?v=202612120859" id="newsjs"></script>
+<script src="config.js?v=202612121028"></script>
+<script src="news.js?v=202612121028" id="newsjs"></script>
 <script>
 {
 const STATES=[
@@ -207,7 +207,7 @@ const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
 let ARC=null, arcWait=null;
 function loadArc(){
   if(ARC) return Promise.resolve(false);
-  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612120859"+encodeURIComponent(window.UPDATED||"");
+  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612121028"+encodeURIComponent(window.UPDATED||"");
     sc.onload=()=>{ARC=window.ARCHIVE||[];Object.assign(PHOTOS,window.ARCHIVE_PHOTOS||{});ok(true)};sc.onerror=()=>{ARC=[];ok(true)};document.head.appendChild(sc)});
   return arcWait;
 }
