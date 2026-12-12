@@ -21,6 +21,23 @@ PEOPLE = {"dhami": "Pushkar Singh Dhami", "vishnu_deo_sai": "Vishnu Deo Sai", "y
           "bhajan_lal_sharma": "Bhajan Lal Sharma", "rahul_gandhi": "Rahul Gandhi", "kharge": "Mallikarjun Kharge"}
 
 
+def candidates(queries_by_story, out_file):
+    """For hand-written queries {"story-id": ["query", ...]}: every free photo found, with how often the site uses it."""
+    used = photos.Used()
+    out = {}
+    for sid, qs in queries_by_story.items():
+        seen, rows = set(), []
+        for q in qs:
+            for c in photos.search(q)[:8]:
+                if c["file"] in seen:
+                    continue
+                seen.add(c["file"])
+                rows.append({"q": q, "file": c["file"], "date": c["date"], "desc": c["desc"][:200],
+                             "used": used.all[photos.Used.key(c["file"])]})
+        out[sid] = rows
+    json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main(min_uses=3, out_file="photo-review/picks.json"):
     stories = photos.all_stories()
     used = photos.Used(stories)
@@ -52,4 +69,8 @@ def main(min_uses=3, out_file="photo-review/picks.json"):
 
 
 if __name__ == "__main__":
+    req = os.path.join(U.ROOT, "photo-review", "request.json")
+    if os.path.exists(req) and json.load(open(req)).get("stories"):
+        candidates(json.load(open(req))["stories"], os.path.join(U.ROOT, "photo-review", "picks.json"))
+        sys.exit()
     main(int(sys.argv[1]) if len(sys.argv) > 1 else 3, *sys.argv[2:3])
