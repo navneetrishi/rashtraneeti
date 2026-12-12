@@ -30,7 +30,7 @@ jobs:
       - name: Find replacements
         run: |
           n=$(python -c "import json;print(json.load(open('photo-review/request.json')).get('min_uses',3))")
-          python pipeline/rephoto.py "$n" > photo-review/picks.json
+          python pipeline/rephoto.py "$n" photo-review/picks.json
       - name: Commit picks to the branch
         run: |
           git config user.name "Newswalas bot"

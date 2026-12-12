@@ -1,6 +1,6 @@
 """Find event-specific replacements for photos that many stories share (dry run: nothing is downloaded or changed).
 
-  python pipeline/rephoto.py [min_uses] > picks.json
+  python pipeline/rephoto.py [min_uses] [out.json]
 
 A photo used by min_uses or more stories (default 3) is kept on one story and replaced on the others.
 For each such story it prints the photo photos.pick() would choose now, with a caption, so a person or a
@@ -21,7 +21,7 @@ PEOPLE = {"dhami": "Pushkar Singh Dhami", "vishnu_deo_sai": "Vishnu Deo Sai", "y
           "bhajan_lal_sharma": "Bhajan Lal Sharma", "rahul_gandhi": "Rahul Gandhi", "kharge": "Mallikarjun Kharge"}
 
 
-def main(min_uses=3):
+def main(min_uses=3, out_file="photo-review/picks.json"):
     stories = photos.all_stories()
     used = photos.Used(stories)
     seen, out = set(), []
@@ -48,8 +48,8 @@ def main(min_uses=3):
                     "new": found[0] if found else None, "caption": found[2] if found else None,
                     "crop": found[3] if found else None})
         print(f"{s['id'][:40]:40} -> {found[0] if found else 'NOTHING'}", file=sys.stderr)
-    json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
+    json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 3)
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 3, *sys.argv[2:3])

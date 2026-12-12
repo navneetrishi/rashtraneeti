@@ -140,6 +140,28 @@ def headline_queries(headline, region):
     return out
 
 
+GENERIC = set("""supreme high court courts assembly vidhan sabha cabinet police board airport budget bill bills session
+mission policy election elections polls party congress bjp council house parliament lok rajya ministry department
+office committee commission university school schools college hospital temple festival mela fair day""".split())
+ABROAD = re.compile(r"(?i)\b(australia|united kingdom|london|brazil|brasil|united states|u\.s\.|usa|america|nepal|pakistan|"
+                    r"bangladesh|sri lanka|canada|germany|france|china|japan|africa|egypt|europe|darwin|canberra)\b")
+
+
+def anchors(headline, region):
+    """Words that tie a photo to this story's place: the state's name, and names in the headline that are not
+    generic institutions ('Kuno', 'Khajuraho', 'Auqib Nabi'). A photo must contain at least one."""
+    out = []
+    if region != "national":
+        out.append(words((U.BY_KEY.get(region) or ["", ""])[1]))
+    else:
+        out += [{"india"}, {"indian"}, {"delhi"}, {"bharat"}]
+    for p in headline_queries(headline, "national"):
+        w = words(p)
+        if w and not w <= GENERIC:
+            out.append(w - GENERIC)
+    return [a for a in out if a]
+
+
 def pick(d, used, avoid=()):
     """Best candidate for draft d: (file name, meta, caption, crop) or None. d needs region, headline, photo."""
     region = d.get("region") or "national"
@@ -159,6 +181,8 @@ def pick(d, used, avoid=()):
         jobs.append((p, cap, words(p), "person"))
     for q in headline_queries(d.get("headline") or "", region):
         jobs.append((q, None, words(q), "auto"))
+    region_w = words((U.BY_KEY.get(region) or ["", ""])[1]) | {"india", "indian"}
+    anchor = anchors(d.get("headline") or "", region)
     best = None
     seen = {Used.key(x) for x in avoid if x}
     for q, cap, need, kind in jobs:
@@ -169,11 +193,15 @@ def pick(d, used, avoid=()):
             text_w = words(name + " " + c["desc"])
             if need and not need <= text_w:
                 continue  # every word of the query must describe the photo
-            event = len((story_w - person_w) & text_w) + len((head_w - person_w) & text_w)
-            if kind == "auto" and event < 2:
+            if not any(a <= text_w for a in anchor) and not (kind == "person" and need <= text_w):
+                continue  # not this state's or story's place or person
+            if ABROAD.search(name + " " + c["desc"][:200]) and not ABROAD.search(story):
+                continue
+            event = len((story_w - person_w - region_w) & text_w) + len((head_w - person_w - region_w) & text_w)
+            if kind != "person" and event < 2:
                 continue  # a headline phrase alone is not enough
             score = 2 * event + (3 if kind == "q" else 1) + len(person_w & text_w) * 0.5
-            score += 1 if c["date"][:4] >= "2022" else 0
+            score += 1.5 if c["date"][:4] >= "2023" else 0.5 if c["date"][:4] >= "2019" else 0
             score -= rank * 0.15 + used.penalty(name, region)
             if not best or score > best[0]:
                 crop = "center 25%" if kind == "person" and event == 0 else ""
@@ -188,7 +216,7 @@ def pick(d, used, avoid=()):
 def caption_from(c):
     """A short factual caption from the photo's Commons description, labelled as a file photo."""
     t = re.sub(r"\s+", " ", c["desc"] or "").strip()
-    t = re.split(r"(?<=[a-z0-9\)])\.\s", t)[0].strip().rstrip(".")
+    t = re.split(r"(?<=[a-z0-9\)]{4})\.\s|(?<=\d)\.\s", t)[0].strip().rstrip(".")
     if not t or len(t) < 12 or not re.search(r"[A-Za-z]{3}", t) or re.search(r"[ऀ-෿]", t):
         t = re.sub(r"\.(jpe?g)$", "", c["file"], flags=re.I).replace("_", " ")
         t = re.sub(r"\s*\(\d+\)$|\s+\d+$", "", t)
