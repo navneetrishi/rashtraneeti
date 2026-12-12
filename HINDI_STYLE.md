@@ -1,4 +1,4 @@
-# Deshdhara Hindi style guide
+# Newswalas Hindi style guide
 
 Hindi is the site's main language. Write it the way a popular Hindi news site or channel talks to its
 readers: simple, everyday, conversational Hindi (बोलचाल की हिन्दी), not the formal Hindi of government
@@ -72,6 +72,6 @@ These are well known and fine as they are: सरकार, चुनाव, व
 
 - Use nukta where Hindi news sites do: ख़बर, फ़ैसला, ज़्यादा, क़ानून.
 - Numbers as digits with Indian grouping: 30,000 करोड़ रुपये, 2.89 करोड़.
-- Write "देशधारा" for the site's name, and "देशधारा इस मामले पर नज़र रखेगी" type endings
+- Write the site's name in English letters, "Newswalas", and treat it as masculine: "Newswalas इस मामले पर नज़र रखेगा" type endings
   briefly, not as a formal promise.
 - Read the paragraph aloud in your head. If it does not sound like a person talking, simplify it.

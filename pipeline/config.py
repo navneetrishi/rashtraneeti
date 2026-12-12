@@ -1,4 +1,4 @@
-"""Settings for the hourly Deshdhara update. Change these, commit, and the next run uses them."""
+"""Settings for the hourly Newswalas update. Change these, commit, and the next run uses them."""
 
 # Claude model that researches, writes and translates the stories.
 # claude-opus-5-5 gives the best writing; claude-sonnet-5-5 costs about half as much per story,
