@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T08:45:20+00:00",
-   "mode": "manual",
-   "written": [
-    "no-guarantee-i-ll-be-cm-for-five-years-samrat-choudhary",
-    "karnataka-moves-to-repeal-bjp-era-anti-conversion-law-ashoka",
-    "fadnavis-and-supriya-sule-both-in-delhi-as-ncp-sp-mp-backs"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T12:18:03+00:00",
-   "mode": "manual",
-   "written": [
-    "calcutta-high-court-to-hear-trinamool-challenge-to-ritabrata",
-    "karnataka-bill-to-regulate-gatherings-on-public-property",
-    "cabinet-clears-rs-30-000-crore-northeast-package-sagarmala-2"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T12:38:24+00:00",
    "headlines": 160,
@@ -2312,6 +2290,39 @@
   },
   {
    "at": "2026-12-12T08:28:12+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T08:31:36+00:00",
+   "mode": "manual",
+   "written": [
+    "yogi-moves-women-s-quota-and-delimitation-resolution-amid-sp-2",
+    "amit-shah-hands-bihar-police-the-president-s-colour-says-2",
+    "congress-sends-surjewala-to-patna-as-cracks-with-rjd-widen-2",
+    "bihar-sacks-11-government-doctors-who-skipped-duty-for-five-2",
+    "haryana-assembly-backs-women-s-quota-amendment-49-38-2",
+    "haryana-issues-nipah-alert-after-three-sirsa-residents-die-2",
+    "mohan-yadav-government-turns-three-cm-to-hand-report-card-to-2",
+    "bhagwant-mann-promises-a-major-announcement-for-women-on-2",
+    "hemant-soren-says-the-centre-owes-jharkhand-rs-1-36-lakh-2",
+    "heavy-snow-shuts-264-roads-in-himachal-atal-tunnel-closed-to-2",
+    "bjp-chief-nitin-nabin-prays-at-kainchi-dham-with-dhami-then-2",
+    "dmf-scam-retired-ias-officer-anil-tuteja-sent-to-jail-till-2",
+    "tamil-nadu-must-not-fall-below-39-lok-sabha-seats-says-2",
+    "forex-reserves-slip-for-a-second-week-to-698-6-billion-as-2",
+    "indian-ai-startups-keep-raising-money-curium-gets-9-million-2",
+    "khelo-india-youth-games-open-in-hyderabad-rajasthan-cyclist-2",
+    "modi-meets-carney-in-ottawa-as-both-sides-eye-trade-deal-2"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T08:31:51+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
