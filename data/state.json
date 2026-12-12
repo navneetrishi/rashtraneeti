@@ -1,25 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T14:36:06+00:00",
-   "mode": "manual",
-   "written": [
-    "bihar-drug-inspectors-stop-sale-of-83-medicines-at-shops-in",
-    "signing-a-no-claim-paper-does-not-end-a-family-s-right-to",
-    "delhi-bans-all-construction-and-demolition-till-january-20",
-    "mp-assembly-admits-congress-no-confidence-motion-against",
-    "cheaper-tickets-from-january-as-railways-drops-superfast-tag",
-    "fresh-snow-at-gangotri-kedarnath-and-badrinath-yellow-alert",
-    "up-approves-master-plan-for-new-industrial-city-near-jhansi"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T14:40:23+00:00",
    "mode": "manual",
@@ -2270,6 +2254,13 @@
   },
   {
    "at": "2026-12-12T18:46:23+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T21:58:25+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
