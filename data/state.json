@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T13:44:49+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "india-bloc-holds-symbolic-public-impeachment-of-chief",
-    "calcutta-high-court-quashes-speaker-s-recognition-of"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T14:02:41+00:00",
    "mode": "manual",
@@ -2296,6 +2285,13 @@
   },
   {
    "at": "2026-12-12T18:31:40+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-12T18:37:24+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
