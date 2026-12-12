@@ -1,0 +1,231 @@
+"""Choose an event-specific, freely licensed photo for a story, without reusing the site's photos.
+
+How a photo is chosen (publish_inbox.photo_for calls pick()):
+  1. photo.file named in the draft: used as is, if Commons confirms it is free (the writer looked at it).
+  2. Otherwise every query is searched on Wikimedia Commons: the draft's own queries ({"q"} and {"person"}),
+     then queries made from the names in the headline (places, events, schemes, institutions).
+     Each candidate photo is scored by how many words of the headline and dek appear in its file name and
+     description, so a photo of the event or place in the story beats a generic portrait.
+     A photo already used by another story scores much lower (and one used in the same state lower still),
+     so stories stop sharing the same few portraits and landmarks.
+  3. Only then the landmark list for the story's state (publish_inbox.FALLBACK), least-used first.
+"""
+import collections
+import glob
+import json
+import os
+import re
+import time
+import urllib.parse
+
+import update as U
+
+API = "https://commons.wikimedia.org/w/api.php?"
+SKIP = ("map", "constituenc", "locator", "logo", "flag of", "emblem", "seal of", "coat of arms", "signature",
+        "diagram", "chart", "graph", "poster", "stamp", "banknote", "screenshot", "mhnt", "specimen", "dorsal",
+        "ventral", "sculpture", "museum", "inscription", "census")
+STOP = set("""a an the and or of in on at to for from by with as is are was were be been it its this that these those
+into over under after before about than then their there they them his her he she we our you your who whom which
+what when where why how not no yes also more most less least very much many all any some each other such only own
+same so too can will would should could may might must shall do does did done has have had having says said say
+tells told asks asked calls called wants new first last one two three four five six seven eight nine ten lakh
+crore rs per cent percent year years day days today week month govt government state states chief minister cm
+union centre central national india indian launches launch opens open lays laid stone works worth projects
+project scheme schemes plan plans meets meet amid gets get set sets takes take makes make goes back up down
+out off still just like near among under via news report reports latest live update file photo photos jpg jpeg
+png image india's state's shri smt dr hon hon'ble jan feb mar apr may jun jul aug sep oct nov dec""".split())
+
+
+def words(text):
+    return {w for w in re.findall(r"[a-z][a-z'\-]{2,}", (text or "").lower().replace("_", " ")) if w not in STOP}
+
+
+def all_stories():
+    out = U.load("stories.json", [])
+    for f in sorted(glob.glob(os.path.join(U.DATA, "timeline", "*.json"))):
+        try:
+            out += json.load(open(f, encoding="utf-8"))
+        except (OSError, ValueError):
+            pass
+    return out
+
+
+class Used:
+    """How often each Commons file is already used on the site, overall and per region."""
+
+    def __init__(self, stories=None):
+        self.all, self.region = collections.Counter(), collections.defaultdict(collections.Counter)
+        for s in stories if stories is not None else all_stories():
+            if s.get("ph"):
+                self.add(s["ph"][4], s.get("st") or "national")
+
+    @staticmethod
+    def key(name):
+        return name.replace("_", " ").strip()
+
+    def add(self, name, region):
+        k = self.key(name)
+        self.all[k] += 1
+        self.region[region][k] += 1
+
+    def remove(self, name, region):
+        k = self.key(name)
+        self.all[k] -= 1
+        self.region[region][k] -= 1
+
+    def penalty(self, name, region):
+        k = self.key(name)
+        return 6 * self.region[region][k] + 3 * (self.all[k] - self.region[region][k])
+
+
+_cache = {}
+
+
+def search(query, limit=25):
+    """Freely licensed Commons JPEG photos for a query, in Commons' relevance order (cached per run)."""
+    if query in _cache:
+        return _cache[query]
+    params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
+              "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": str(limit), "prop": "imageinfo",
+              "iiprop": "url|extmetadata|size", "iiurlwidth": "1280"}
+    data = None
+    for wait in (0, 5, 20):
+        time.sleep(wait or 0.3)
+        try:
+            data = json.loads(U.http_get(API + urllib.parse.urlencode(params)))
+            break
+        except Exception as e:
+            U.log(f"  commons search '{query}' failed: {e}")
+    out = []
+    for p in sorted(((data or {}).get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+        ii = (p.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata", {})
+        v = lambda k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", U.html.unescape(md.get(k, {}).get("value", "")))).strip()
+        name = p["title"].split(":", 1)[1]
+        lic = v("LicenseShortName")
+        if not name.lower().endswith((".jpg", ".jpeg")) or any(x in name.lower() for x in SKIP):
+            continue
+        if md.get("NonFree", {}).get("value") == "true" or not re.match(U.LICENCE_OK, lic):
+            continue
+        if ii.get("width", 0) < 800 or not ii.get("thumburl") or ii.get("height", 0) > 2.2 * ii.get("width", 1):
+            continue
+        out.append({"file": name, "desc": v("ImageDescription")[:400], "date": v("DateTimeOriginal")[:10],
+                    "meta": {"url": ii["thumburl"], "author": v("Artist")[:120] or "Unknown", "licence": lic,
+                             "licence_url": md.get("LicenseUrl", {}).get("value", "") or
+                             ("https://www.data.gov.in/Godl" if "GODL" in lic.upper() else
+                              "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(name.replace(" ", "_")))}})
+    _cache[query] = out
+    return out
+
+
+def headline_queries(headline, region):
+    """Search phrases made from the names in a headline: runs of capitalised words, e.g. 'Kotdwar Bird Festival'."""
+    region_name = (U.BY_KEY.get(region) or ["", "India"])[1]
+    toks = re.findall(r"[A-Za-z][A-Za-z'\-\.]*|[^A-Za-z\s]+", headline)
+    phrases, cur = [], []
+    for i, t in enumerate(toks):
+        cap = t[:1].isupper() and t.lower().replace("'s", "") not in STOP and (not t.isupper() or len(t) >= 3)
+        if cap or (cur and t.lower() in ("of", "ki", "ka", "de")):
+            cur.append(t.replace("'s", "").strip("'"))
+        else:
+            if cur:
+                phrases.append(" ".join(cur))
+            cur = []
+    if cur:
+        phrases.append(" ".join(cur))
+    phrases = [p for p in dict.fromkeys(p.strip(" .") for p in phrases)
+               if len(p) >= 3 and p.lower() not in STOP and p.lower() != region_name.lower()]
+    out = []
+    for p in sorted(phrases, key=lambda p: -len(p.split()))[:3]:
+        out.append(p if len(p.split()) > 1 or region == "national" else f"{p} {region_name}")
+    return out
+
+
+GENERIC = set("""supreme high court courts assembly vidhan sabha cabinet police board airport budget bill bills session
+mission policy election elections polls party congress bjp council house parliament lok rajya ministry department
+office committee commission university school schools college hospital temple festival mela fair day""".split())
+ABROAD = re.compile(r"(?i)\b(australia|united kingdom|london|brazil|brasil|united states|u\.s\.|usa|america|nepal|pakistan|"
+                    r"bangladesh|sri lanka|canada|germany|france|china|japan|africa|egypt|europe|darwin|canberra)\b")
+
+
+def anchors(headline, region):
+    """Words that tie a photo to this story's place: the state's name, and names in the headline that are not
+    generic institutions ('Kuno', 'Khajuraho', 'Auqib Nabi'). A photo must contain at least one."""
+    out = []
+    if region != "national":
+        out.append(words((U.BY_KEY.get(region) or ["", ""])[1]))
+    else:
+        out += [{"india"}, {"indian"}, {"delhi"}, {"bharat"}]
+    for p in headline_queries(headline, "national"):
+        w = words(p)
+        if w and not w <= GENERIC:
+            out.append(w - GENERIC)
+    return [a for a in out if a]
+
+
+def pick(d, used, avoid=()):
+    """Best candidate for draft d: (file name, meta, caption, crop) or None. d needs region, headline, photo."""
+    region = d.get("region") or "national"
+    story = (d.get("headline") or "") + " " + (d.get("dek") or "")
+    head_w, story_w = words(d.get("headline")), words(story)
+    queries = d["photo"].get("queries", [])
+    people = [q["person"] for q in queries if isinstance(q, dict) and q.get("person")]
+    person_w = set().union(*[words(p) for p in people]) if people else set()
+    jobs = []  # (query, caption, required words, kind)
+    for q in queries:
+        if isinstance(q, dict) and q.get("q"):
+            jobs.append((q["q"], q.get("caption"), words(q["q"]), "q"))
+        elif isinstance(q, str) and q.strip():
+            jobs.append((q, None, words(q), "q"))
+    for p in people:
+        cap = next((q.get("caption") for q in queries if isinstance(q, dict) and q.get("person") == p), None)
+        jobs.append((p, cap, words(p), "person"))
+    for q in headline_queries(d.get("headline") or "", region):
+        jobs.append((q, None, words(q), "auto"))
+    region_w = words((U.BY_KEY.get(region) or ["", ""])[1]) | {"india", "indian"}
+    anchor = anchors(d.get("headline") or "", region)
+    best = None
+    seen = {Used.key(x) for x in avoid if x}
+    for q, cap, need, kind in jobs:
+        for rank, c in enumerate(search(q)):
+            name = c["file"]
+            if Used.key(name) in seen:
+                continue
+            text_w = words(name + " " + c["desc"])
+            if need and not need <= text_w:
+                continue  # every word of the query must describe the photo
+            if not any(a <= text_w for a in anchor) and not (kind == "person" and need <= text_w):
+                continue  # not this state's or story's place or person
+            if ABROAD.search(name + " " + c["desc"][:200]) and not ABROAD.search(story):
+                continue
+            event = len((story_w - person_w - region_w) & text_w) + len((head_w - person_w - region_w) & text_w)
+            if kind != "person" and event < 2:
+                continue  # a headline phrase alone is not enough
+            if kind == "auto" and not (story_w - person_w - region_w - need - GENERIC) & text_w:
+                continue  # the photo must match something in the story besides the searched name
+                          # (stops a namesake, or any old photo of the town, from winning)
+            score = 2 * event + (3 if kind == "q" else 1) + len(person_w & text_w) * 0.5
+            score += 1.5 if c["date"][:4] >= "2023" else 0.5 if c["date"][:4] >= "2019" else 0
+            score -= rank * 0.15 + used.penalty(name, region)
+            if not best or score > best[0]:
+                crop = "center 25%" if kind == "person" and event == 0 else ""
+                caption = cap if cap and kind != "auto" else caption_from(c)
+                best = (score, name, c["meta"], caption, crop)
+    if best and best[0] > -4:
+        U.log(f"  photo pick {best[1]} (score {best[0]:.1f})")
+        return best[1:]
+    return None
+
+
+def caption_from(c):
+    """A short factual caption from the photo's Commons description, labelled as a file photo."""
+    t = re.sub(r"\s+", " ", c["desc"] or "").strip()
+    t = re.split(r"(?<=[a-z0-9\)]{4})\.\s|(?<=\d)\.\s", t)[0].strip().rstrip(".")
+    if not t or len(t) < 12 or not re.search(r"[A-Za-z]{3}", t) or re.search(r"[ऀ-෿]", t):
+        t = re.sub(r"\.(jpe?g)$", "", c["file"], flags=re.I).replace("_", " ")
+        t = re.sub(r"\s*\(\d+\)$|\s+\d+$", "", t)
+    if len(t) > 170:
+        t = t[:170].rsplit(" ", 1)[0] + "…"
+    year = c["date"][:4]
+    when = f" ({year})" if year.isdigit() and year not in t else ""
+    return f"{t}{when}. File photo."
