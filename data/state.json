@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:10:04+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "ed-arrests-saumya-chaurasia-former-deputy-secretary-to",
-    "chhattisgarh-cabinet-clears-excise-policy-for-2026-27-and-40",
-    "chhattisgarh-cabinet-approves-vb-g-ram-g-rural-jobs-scheme",
-    "bjp-wins-three-of-five-nagar-panchayat-chief-posts-in",
-    "chhattisgarh-will-bring-a-uniform-civil-code-bill-in-the"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:12:37+00:00",
    "mode": "manual",
@@ -2260,6 +2246,13 @@
   },
   {
    "at": "2026-12-13T00:36:03+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T06:25:22+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
