@@ -284,6 +284,9 @@ def pick(d, used, avoid=()):
                 continue  # the photo must match something in the story besides the searched name
                           # (stops a namesake, or any old photo of the town, from winning)
             score = 2 * event + (3 if kind == "q" else 1) + len(person_w & text_w) * 0.5
+            if kind == "q" and not (story_w - person_w - region_w - need) & text_w:
+                score -= 6  # only the searched place matches (a village well in the town the story names):
+                            # a photo of the story's people or event should win over it
             year = c["date"][:4]
             score += 1.5 if year >= "2023" else 0.5 if year >= "2019" else -1.5 if year[:1] in ("1", "2") else 0
                      # an old photo shows people in jobs they no longer hold
