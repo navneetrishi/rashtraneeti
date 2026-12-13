@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:39:41+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "markram-s-century-beats-kohli-and-gaikwad-hundreds-as-south",
-    "ishan-kishan-and-suryakumar-yadav-power-india-to-209-in-15-2",
-    "raipur-s-first-ipl-game-in-a-decade-bhuvneshwar-and-krunal"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T15:41:10+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "new-zealand-win-first-odi-series-in-india-as-mitchell-and",
-    "gill-and-kishan-hundreds-take-india-to-402-as-afghanistan",
-    "dhami-honours-uttarakhand-s-commonwealth-games-medallists"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:44:12+00:00",
    "mode": "manual",
@@ -2210,6 +2186,40 @@
   },
   {
    "at": "2026-12-13T13:08:38+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T18:29:39+00:00",
+   "mode": "manual",
+   "written": [
+    "rohit-and-kohli-hit-centuries-but-sri-lanka-chase-341-with",
+    "khelo-india-youth-games-maharashtra-win-five-of-nine",
+    "25-years-after-the-parliament-attack-murmu-modi-and-leaders",
+    "iran-says-five-tankers-hit-naval-mines-and-caught-fire-in",
+    "netanyahu-supporters-block-tel-aviv-s-ayalon-highway-for",
+    "mera-up-mera-sujhav-yogi-launches-bjp-drive-to-write-its",
+    "rajnath-singh-watches-overhauled-an-32-transport-aircraft",
+    "saini-gives-barwala-rs-183-crore-of-projects-including-a-50",
+    "delhi-declares-public-holiday-on-monday-so-people-can-join",
+    "du-drops-best-of-four-cuet-rule-from-2027-undergraduate",
+    "bhagwant-mann-teases-a-big-surprise-for-punjab-s-women-and",
+    "i-am-a-tamilian-not-by-birth-but-by-death-rahul-gandhi",
+    "bsf-finds-150-metre-cross-border-tunnel-in-samba-a-day-after",
+    "reliance-to-pay-the-centre-rs-16-371-crore-in-two",
+    "dhami-hands-out-blankets-late-at-night-in-haridwar-and",
+    "cold-returns-to-madhya-pradesh-after-a-two-day-break-fog-and",
+    "hemant-soren-takes-a-boat-ride-at-khunti-s-latratu-dam-with",
+    "serbia-factory-blast-toll-rises-to-13-as-two-more-bodies-are"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T18:31:18+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
