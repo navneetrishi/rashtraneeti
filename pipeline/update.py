@@ -422,12 +422,15 @@ def save_photo(sid, art, cache):
         from PIL import Image
         im = Image.open(io.BytesIO(http_get(meta["url"], 60))).convert("RGB")
         im.thumbnail((1280, 1280))
-        im.save(os.path.join(SITE, "img", sid + ".jpg"), "JPEG", quality=80, optimize=True, progressive=True)
+        path = os.path.join(SITE, "img", sid + ".jpg")
+        im.save(path, "JPEG", quality=80, optimize=True, progressive=True)
     except Exception as e:
         log("photo download failed", e)
         return None
+    import focus  # keep the faces in the cropped 16:9 picture; the writer's crop only when no face is found
+    crop = focus.focus(path, p.get("crop", ""))
     return [p["caption"].strip(), meta["author"], meta["licence"], meta["licence_url"],
-            p["file"].replace(" ", "_"), p.get("crop", "")]
+            p["file"].replace(" ", "_"), crop]
 
 
 def to_story(art, pick, cache, taken):

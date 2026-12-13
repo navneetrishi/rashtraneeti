@@ -52,6 +52,12 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
   If you can reach Commons from the session, `python3 pipeline/photo_search.py "query" ...` lists free photos with dates,
   descriptions and `USED xN` marks; put a good unused one in `photo.file`. (Commons often rate-limits cloud
   sessions with 429; then just give good queries.) Landmark fallback is the last resort.
+  Navneet (13 Dec): the photo must show the story's own people or event, never someone else. The runner now rejects
+  a photo whose description names other people (another CM, a past President) but none of the story's, prefers
+  recent photos (pre-2019 ones score lower, since people change jobs), and when a headline names a person it also
+  searches for that person at any event before falling back to a landmark. If you set `photo.file` yourself, check
+  that the first person its description names is in the story. Crops are automatic now: the runner finds the faces
+  (pipeline/focus.py) and sets `crop` so heads show in the 16:9 picture, so leave `crop` empty.
 - `inbox/briefs.json`: 8-12 entries `[region, "English sentence", "Hindi sentence"]` for items too small for a story.
 - Validate every file with `python3 -c "import json,sys; json.load(open(sys.argv[1]))" <file>` before committing.
 
