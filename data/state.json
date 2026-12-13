@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:32:01+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-orders-statewide-probe-into-family-registers",
-    "dhami-recommends-cbi-inquiry-into-ankita-bhandari-murder",
-    "uttarakhand-clears-rs-1-252-crore-of-works-as-haridwar"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:33:11+00:00",
    "mode": "manual",
@@ -2229,6 +2217,13 @@
   },
   {
    "at": "2026-12-13T12:30:28+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T12:33:33+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
