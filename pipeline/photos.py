@@ -186,6 +186,27 @@ def named_people(text):
     return [(n, st) for _, n, st in sorted(out)]
 
 
+PORTRAIT = re.compile(r"^((?:[A-Z][a-z]+\.?\s){1,3}[A-Z][a-z]+)((?:\s+(?:[A-Z]{2,6}|\(?\w*crop\w*\)?|\(?\d{1,4}\)?|"
+                      r"MP|MLA|IAS|IPS|in \d{4}))*)\s*$")
+PLACEISH = set("""city town village district fort palace temple mandir masjid church river ghat lake dam bhavan bhawan
+sabha house station airport road bridge market chowk gate tomb hill hills park stadium college university hospital
+court building office tower nagar pur ganj ashram soudha mahal kund falls valley sanctuary""".split())
+
+
+def portrait_of(file_name):
+    """The person a portrait-style file name is of: 'Raj Kumar Singh JDU (cropped).jpg' -> 'raj kumar singh'.
+    A crop of a group photo keeps the group's description, so the file name is the only true account of who is
+    in it. None when the name is not just a person's name (a place, an event, a sentence)."""
+    stem = re.sub(r"\.(jpe?g)$", "", file_name.replace("_", " "), flags=re.I).strip()
+    m = PORTRAIT.match(stem)
+    if not m:
+        return None
+    w = m.group(1).lower().split()
+    if set(w) & PLACEISH or set(w) & STOP:
+        return None
+    return " ".join(x.strip(".") for x in w)
+
+
 def norm(text):
     return " " + " ".join(re.findall(r"[a-z]+", (text or "").lower().replace("_", " "))) + " "
 
@@ -249,6 +270,9 @@ def pick(d, used, avoid=()):
             names = named_people(name + " . " + c["desc"][:300])
             who = [in_story(n, full_w | person_w) for n, _ in names]
             strong = [ok for (n, st), ok in zip(names, who) if st]
+            sitter = portrait_of(name)
+            if sitter and not (kind == "q" and need <= words(sitter)) and not in_story(sitter, full_w | person_w) and not any(norm(h) in norm(sitter) for h in head_names):
+                continue  # a portrait (or a crop) of someone else, whatever its copied description says
             if strong and not any(who) and not any(phrase_in(h, text_n) for h in head_names):
                 continue  # a photo of other people (another CM, a past President), not this story's
             if kind == "name" and not any(strong):
