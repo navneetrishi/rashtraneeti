@@ -1,39 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:12:37+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-marks-first-ucc-day-as-dhami-says-the-civil-code",
-    "dhami-presents-uttarakhand-s-largest-budget-rs-1-11-lakh",
-    "dhami-fills-cabinet-to-full-strength-of-12-inducting-madan",
-    "uttarakhand-cabinet-clears-18-proposals-including-haridwar",
-    "kedarnath-opens-for-the-2026-yatra-with-over-19-lakh",
-    "char-dham-yatra-2026-crosses-56-lakh-pilgrims-beating-the"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T15:16:45+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "madhya-pradesh-presents-rs-4-38-lakh-crore-budget-with-no",
-    "uttar-pradesh-presents-rs-9-13-lakh-crore-budget-its-last",
-    "mp-cabinet-approves-rs-30-055-crore-including-pensions-crop",
-    "mp-cabinet-approves-rs-25-500-crore-for-cm-rise-schools-10",
-    "allahabad-high-court-orders-up-panchayat-polls-within-three",
-    "mp-cabinet-scraps-two-child-rule-for-government-employees-at"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:19:08+00:00",
    "mode": "manual",
@@ -2253,6 +2223,37 @@
   },
   {
    "at": "2026-12-13T06:25:22+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T06:30:26+00:00",
+   "mode": "manual",
+   "written": [
+    "bhagwant-mann-meets-governor-kataria-over-gujarat-gurdwara",
+    "bhajanlal-sharma-flags-off-15-day-road-safety-drive-in",
+    "yogi-launches-rani-laxmibai-scooty-scheme-in-lucknow-25-561",
+    "supreme-court-sets-up-special-three-judge-bench-under",
+    "sukhu-orders-warm-clothing-boots-and-rain-gear-for-police-on",
+    "over-600-new-officers-pass-out-of-ima-dehradun-in-the-rain",
+    "vaishali-buddhist-conference-ends-today-with-monks-and",
+    "lakhimpur-children-s-deaths-tests-rule-out-a-virus-and-find",
+    "belgian-prime-minister-bart-de-wever-resigns-after-coalition",
+    "gunman-wearing-swastika-on-body-armour-attacks-milwaukee",
+    "sachin-bansal-s-navi-files-for-rs-3-000-crore-ipo-its-second",
+    "week-ahead-for-markets-november-inflation-data-on-monday",
+    "shah-rukh-khan-s-king-trailer-expected-on-monday-ten-days",
+    "ugc-net-december-2026-exams-begin-monday-and-run-till",
+    "khelo-india-youth-games-titli-maji-wins-45kg-weightlifting"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T06:31:38+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
