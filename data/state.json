@@ -1,35 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:28:05+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "up-draft-voter-list-drops-2-89-crore-names-after-special",
-    "over-three-crore-pilgrims-bathe-at-the-sangam-on-mauni",
-    "first-commercial-flight-lands-at-noida-international-airport"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T15:30:25+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "supreme-court-sends-madhya-pradesh-s-27-per-cent-obc-quota",
-    "up-s-final-voter-list-after-sir-has-13-39-crore-electors-2",
-    "akhilesh-yadav-says-sp-will-fight-2027-up-election-with",
-    "madhya-pradesh-approves-over-rs-25-000-crore-of-works-for",
-    "madhya-pradesh-high-court-strikes-down-27-per-cent-obc-quota"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:32:01+00:00",
    "mode": "manual",
@@ -2224,6 +2198,37 @@
   },
   {
    "at": "2026-12-13T09:35:32+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T12:29:00+00:00",
+   "mode": "manual",
+   "written": [
+    "nitish-kumar-steps-aside-as-jd-u-chief-sanjay-jha-takes-over",
+    "ab-na-sahibo-nitin-nabin-recalls-2023-pledge-at-raipur-s",
+    "rs-1-831-crore-reaches-1-25-crore-ladli-behna-accounts-as",
+    "yogi-gives-kanpur-285-projects-worth-rs-2-940-crore-hands",
+    "dhami-raises-journalists-pension-to-rs-10-000-a-month-lays",
+    "satheesan-launches-clean-keralam-green-keralam-with",
+    "udaipur-tense-after-road-rage-killing-of-20-year-old-auto",
+    "india-s-first-military-drone-technology-hub-opens-at-iit",
+    "modi-trump-and-xi-head-for-miami-g20-summit-growth-energy",
+    "india-us-trade-deal-goyal-says-consensus-near-on-almost-all",
+    "japan-s-princess-aiko-barred-from-the-throne-by-new-law-her",
+    "eetha-closes-in-on-rs-100-crore-worldwide-as-shraddha-kapoor",
+    "kohli-s-136-and-rohit-s-116-power-india-past-320-in-vizag",
+    "cbse-board-exams-2027-75-attendance-rule-enforced-shortage",
+    "no-more-trips-to-munger-for-every-hearing-samrat-choudhary"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T12:30:28+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
