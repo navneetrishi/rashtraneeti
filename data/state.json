@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:34:55+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "nine-cheetahs-from-botswana-reach-kuno-taking-india-s-count",
-    "amit-shah-declares-bastar-free-of-naxalism-launches-plan-to",
-    "madhya-pradesh-assembly-passes-uniform-civil-code-bill-amid"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:38:09+00:00",
    "mode": "manual",
@@ -2220,6 +2208,13 @@
   },
   {
    "at": "2026-12-13T12:35:41+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-13T12:57:51+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
