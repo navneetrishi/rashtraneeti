@@ -169,6 +169,31 @@ def fix_photos(stories):
     os.remove(f)
 
 
+FOCUS_VERSION = 1  # raise to recompute every published photo's crop after changing focus.py
+
+
+def refocus(stories, state):
+    """Once per FOCUS_VERSION: recompute every published photo's crop with face detection (focus.py), so the
+    pictures show faces, not bodies. Photos without a face keep their crop. New photos get theirs in save_photo."""
+    if state.get("focus_version") == FOCUS_VERSION:
+        return
+    import focus
+    arc = timeline.load_all()
+    changed = 0
+    for s in list(stories) + arc:
+        path = os.path.join(U.SITE, "img", s["id"] + ".jpg")
+        if not s.get("ph") or not os.path.exists(path):
+            continue
+        old = s["ph"][5] if len(s["ph"]) > 5 else ""
+        new = focus.focus(path, old)
+        if new != old:
+            s["ph"] = (s["ph"] + [""] * 6)[:5] + [new] + s["ph"][6:]
+            changed += 1
+    timeline.save_all(arc)
+    state["focus_version"] = FOCUS_VERSION
+    U.log(f"  refocused {changed} photos on faces")
+
+
 def main():
     files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith(("briefs.json", "photos.json")))
     bfile = os.path.join(INBOX, "briefs.json")
@@ -204,6 +229,7 @@ def main():
                 U.log("  ! skipped:", errors[-1])
         os.remove(f)
     fix_photos(stories)
+    refocus(stories, state)
     arc_added, arc_errors = timeline.publish(taken, photo_for)
     errors += arc_errors
     if os.path.exists(bfile):

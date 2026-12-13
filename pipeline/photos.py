@@ -163,11 +163,52 @@ def anchors(headline, region):
     return [a for a in out if a]
 
 
+_NAME = r"((?:(?!(?:With|And|At|In|On|Of|The|During|Shri|Smt|During|Addressing|Meeting|Lok|Rajya|Vidhan|Bharatiya|Janata|National|Indian|India|Party|Uttar|Madhya|Andhra|Himachal|Arunachal|Tamil|West)\b)(?:[A-Z][a-z]+|[A-Z]\.)\s?){2,4})"
+HONORIFIC = re.compile(r"(?:\b(?:Shri|Smt|Sh|Shrimati|Kumari|Dr|Mr|Mrs|Ms|Sardar|Sushri)\.?\s+|"
+                       r"\b(?:President|Prime Minister|Vice[ -]President|Governor|Chief Minister|Minister|Speaker)"
+                       r"(?:\s+of\s+[A-Z][a-z]+(?:\s[A-Z][a-z]+)?)?\s+)" + _NAME)
+ALONGSIDE = re.compile(r"\b(?:with|and|&)\s+" + _NAME)
+
+
+def named_people(text):
+    """People a photo's file name or description names, in order, as (name, strong): 'Smt. Meira Kumar' ->
+    ('meira kumar', True). Strong names follow an honorific or office (Shri, Smt., Chief Minister), so they
+    are people; names after 'with' or 'and' may be anything ('Apple Pay'), so they only ever count in favour."""
+    text = (text or "").replace("_", " ")
+    out, seen = [], set()
+    for rx, strong in ((HONORIFIC, True), (ALONGSIDE, False)):
+        for m in rx.finditer(text):
+            w = [x for x in re.findall(r"[a-z]{3,}", m.group(1).lower()) if x not in STOP and x not in ("prime", "minister")]
+            name = " ".join(w)
+            if w and name not in seen:
+                seen.add(name)
+                out.append((m.start(), name, strong))
+    return [(n, st) for _, n, st in sorted(out)]
+
+
+def norm(text):
+    return " " + " ".join(re.findall(r"[a-z]+", (text or "").lower().replace("_", " "))) + " "
+
+
+def phrase_in(phrase, text_n):
+    """Whether a name appears as written (its words together, in order) in normed text: 'Mohan Yadav' is in
+    'Dr. Mohan Yadav with...' but not in 'Krishna Mohan Adhikari ... Ramdular Yadav'."""
+    return norm(phrase) in text_n
+
+
+def in_story(name, story_w):
+    """Whether a named person is someone the story is about: two of their names, or their only name."""
+    w = name.split()
+    return sum(x in story_w for x in w) >= min(2, len(w))
+
+
 def pick(d, used, avoid=()):
     """Best candidate for draft d: (file name, meta, caption, crop) or None. d needs region, headline, photo."""
     region = d.get("region") or "national"
     story = (d.get("headline") or "") + " " + (d.get("dek") or "")
     head_w, story_w = words(d.get("headline")), words(story)
+    body = d.get("body") or []
+    full_w = story_w | words(" ".join(body) if isinstance(body, list) else str(body))
     queries = d["photo"].get("queries", [])
     people = [q["person"] for q in queries if isinstance(q, dict) and q.get("person")]
     person_w = set().union(*[words(p) for p in people]) if people else set()
@@ -182,6 +223,10 @@ def pick(d, used, avoid=()):
         jobs.append((p, cap, words(p), "person"))
     for q in headline_queries(d.get("headline") or "", region):
         jobs.append((q, None, words(q), "auto"))
+    head_names = [p for p in headline_queries(d.get("headline") or "", "national") if len(words(p)) >= 2]
+    for p in head_names:  # a person the headline names, at any recent event, beats a generic landmark
+        if not any(norm(p) == norm(x) for x in people):
+            jobs.append((p, None, words(p), "name"))
     region_w = words((U.BY_KEY.get(region) or ["", ""])[1]) | {"india", "indian"}
     anchor = anchors(d.get("headline") or "", region)
     best = None
@@ -192,23 +237,37 @@ def pick(d, used, avoid=()):
             if Used.key(name) in seen:
                 continue
             text_w = words(name + " " + c["desc"])
+            text_n = norm(name + " . " + c["desc"])
             if need and not need <= text_w:
                 continue  # every word of the query must describe the photo
-            if not any(a <= text_w for a in anchor) and not (kind == "person" and need <= text_w):
+            if kind in ("person", "name") and not phrase_in(q, text_n):
+                continue  # the person's name as written, not its words scattered over other people's names
+            if not any(a <= text_w for a in anchor) and kind not in ("person", "name"):
                 continue  # not this state's or story's place or person
             if ABROAD.search(name + " " + c["desc"][:200]) and not ABROAD.search(story):
                 continue
+            names = named_people(name + " . " + c["desc"][:300])
+            who = [in_story(n, full_w | person_w) for n, _ in names]
+            strong = [ok for (n, st), ok in zip(names, who) if st]
+            if strong and not any(who) and not any(phrase_in(h, text_n) for h in head_names):
+                continue  # a photo of other people (another CM, a past President), not this story's
+            if kind == "name" and not any(strong):
+                continue  # only a photo that names this person as a person (Shri ..., Chief Minister ...)
             event = len((story_w - person_w - region_w) & text_w) + len((head_w - person_w - region_w) & text_w)
-            if kind != "person" and event < 2:
+            if kind not in ("person", "name") and event < 2:
                 continue  # a headline phrase alone is not enough
             if kind == "auto" and not (story_w - person_w - region_w - need - GENERIC) & text_w:
                 continue  # the photo must match something in the story besides the searched name
                           # (stops a namesake, or any old photo of the town, from winning)
             score = 2 * event + (3 if kind == "q" else 1) + len(person_w & text_w) * 0.5
-            score += 1.5 if c["date"][:4] >= "2023" else 0.5 if c["date"][:4] >= "2019" else 0
+            year = c["date"][:4]
+            score += 1.5 if year >= "2023" else 0.5 if year >= "2019" else -1.5 if year[:1] in ("1", "2") else 0
+                     # an old photo shows people in jobs they no longer hold
+            if names:  # the story's own people in the photo, the first-named (the main person) most of all
+                score += 2 * sum(who) + (-5 if strong and not strong[0] and not who[0] else 0)
             score -= rank * 0.15 + used.penalty(name, region)
             if not best or score > best[0]:
-                crop = "center 25%" if kind == "person" and event == 0 else ""
+                crop = "center 25%" if kind in ("person", "name") and event == 0 else ""
                 caption = cap if cap and kind != "auto" else caption_from(c)
                 best = (score, name, c["meta"], caption, crop)
     if best and best[0] > -4:
