@@ -1,24 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:16:17+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-cabinet-approves-equal-pay-for-equal-work-for",
-    "uttarakhand-cabinet-gives-anti-drug-task-force-its-own-staff",
-    "mp-high-court-orders-state-to-reopen-closed-rto-check-posts",
-    "uttarakhand-high-court-allows-eid-namaz-at-nainital-s-flats",
-    "justice-krushna-ram-mohapatra-sworn-in-as-chhattisgarh-high",
-    "vice-president-radhakrishnan-tells-aiims-raipur-graduates-to"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:19:21+00:00",
    "mode": "manual",
@@ -2208,6 +2193,13 @@
   },
   {
    "at": "2026-12-14T12:34:27+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T12:37:54+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
