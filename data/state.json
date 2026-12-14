@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:24:03+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mp-cabinet-meets-in-khajuraho-nauradehi-to-be-third-cheetah",
-    "mp-takes-396-hectares-of-pachmarhi-town-out-of-the-sanctuary",
-    "mp-raises-dearness-allowance-by-3-points-to-58-for-about-10"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:26:23+00:00",
    "mode": "manual",
@@ -2202,6 +2190,13 @@
   },
   {
    "at": "2026-12-14T18:29:07+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T18:34:30+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
