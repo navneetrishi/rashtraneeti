@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:13:03+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "magh-mela-over-1-crore-devotees-bathe-at-prayagraj-sangam-on",
-    "banda-hits-48-2-c-as-heatwave-grips-uttar-pradesh-imd-issues",
-    "allahabad-high-court-orders-up-to-pay-rs-2-lakh-to-prayagraj"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:16:17+00:00",
    "mode": "manual",
@@ -2213,6 +2201,13 @@
   },
   {
    "at": "2026-12-14T12:29:01+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T12:34:27+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
