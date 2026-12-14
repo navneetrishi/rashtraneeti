@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:55:05+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "bjp-will-fight-2027-uttarakhand-election-with-dhami-as-its",
-    "indore-metro-grows-from-6-km-to-17-km-as-radisson-square",
-    "allahabad-high-court-bars-hookah-service-in-up-restaurants"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:56:47+00:00",
    "mode": "manual",
@@ -2213,6 +2201,13 @@
   },
   {
    "at": "2026-12-14T00:33:55+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T00:37:05+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
