@@ -1,32 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:20:57+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-forms-cabinet-sub-committee-to-review-criminal",
-    "raipur-to-get-police-commissioner-system-from-january-23",
-    "mohan-yadav-government-completes-two-years-in-madhya-pradesh"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T16:22:27+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-doubles-payment-for-land-under-power-towers",
-    "uttarakhand-cuts-vat-on-cng-and-piped-gas-from-20-to-5"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:24:03+00:00",
    "mode": "manual",
@@ -2193,6 +2170,38 @@
   },
   {
    "at": "2026-12-14T17:14:13+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T18:28:12+00:00",
+   "mode": "manual",
+   "written": [
+    "amit-shah-reaches-kanpur-for-a-two-day-up-push-meets-yogi",
+    "supreme-court-refuses-anand-mohan-more-time-tells-former",
+    "samrat-choudhary-announces-india-s-tallest-ram-statue-at",
+    "mohan-yadav-sets-2028-deadline-for-a-medical-or-ayurveda",
+    "rekha-gupta-s-budget-wish-list-debt-relief-metro-money-and",
+    "no-more-tehsil-trips-saini-to-launch-bhu-mitra-app-digital",
+    "ranchi-pocso-court-jails-two-for-four-years-for-selling",
+    "dhami-opens-rs-107-crore-power-project-in-khatima-his-home",
+    "asansol-mine-rescue-teams-reach-level-19-of-32-as-cm-suvendu",
+    "thoroughly-useless-supreme-court-slams-pollution-boards",
+    "fssai-orders-recall-of-one-india-gate-basmati-batch-after",
+    "sensex-ends-flat-at-84-602-after-recovering-from-a-500-point",
+    "bcci-tells-gambhir-and-india-players-to-stick-to-cricket-at",
+    "iran-s-revolutionary-guards-claim-drone-strike-on-us",
+    "modi-s-g20-day-in-miami-talks-with-merz-on-a-10-year-roadmap",
+    "salman-khan-s-monster-moves-out-of-eid-2027-as-shoot-runs"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T18:29:07+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
