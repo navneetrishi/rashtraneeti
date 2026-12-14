@@ -1,35 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:50:51+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "president-murmu-installs-shri-ram-yantra-on-top-floor-of",
-    "tigress-and-cub-die-in-kanha-quarantine-taking-madhya",
-    "yogi-launches-cashless-treatment-of-up-to-rs-5-lakh-for-up",
-    "heavy-rain-kills-at-least-seven-in-uttarakhand-as-house"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T15:53:32+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "in-sukma-s-dorlapara-where-maoists-once-ran-a-parallel",
-    "supreme-court-grants-interim-bail-to-congress-mla-kawasi",
-    "electric-light-reaches-sukma-s-gogunda-hill-village-for-the",
-    "centre-gives-in-principle-forest-clearance-for-kente"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:55:05+00:00",
    "mode": "manual",
@@ -2207,6 +2181,38 @@
   },
   {
    "at": "2026-12-13T18:39:31+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T00:32:33+00:00",
+   "mode": "manual",
+   "written": [
+    "sanjay-nishad-breaks-down-again-tells-bjp-no-reservation-no",
+    "sanjay-jha-takes-jd-u-chair-with-nitish-as-guide-party",
+    "congress-releases-60-point-chargesheet-against-mohan-yadav",
+    "saini-announces-rs-172-crore-of-projects-for-nilokheri-at",
+    "modi-lands-in-miami-for-g20-trump-confirms-one-on-one",
+    "congress-and-bjp-target-mann-s-office-over-rs-1-000-crore",
+    "four-years-on-sukhu-bets-on-kishau-dam-and-bbmb-wins-to-fix",
+    "their-mindset-wasn-t-even-to-fight-naxalism-sai-hits-out-at",
+    "runaway-tiger-t37-caught-alive-after-eight-day-hunt-around",
+    "nipah-in-telangana-all-75-samples-tested-on-sunday-negative",
+    "rajasthan-opens-an-innovation-portal-for-young-people-s",
+    "pepsico-aims-to-double-its-india-business-in-five-years",
+    "ipl-auction-in-goa-on-wednesday-marsh-pulls-out-jansen-quits",
+    "400-was-on-gill-blames-late-collapse-and-leaky-bowling-for",
+    "pope-leo-names-his-first-seven-cardinals-from-new-york-to",
+    "israel-s-new-eisenkot-cabinet-set-to-approve-a-state"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T00:33:55+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
