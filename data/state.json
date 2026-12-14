@@ -1,32 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:58:26+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "nanda-devi-raj-jat-the-himalayan-pilgrimage-held-about-once",
-    "uttarakhand-halves-ministers-vehicle-fleets-and-brings"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T15:59:57+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "vishnu-deo-sai-cuts-his-convoy-and-asks-people-to-save",
-    "mohan-yadav-cuts-his-convoy-from-13-vehicles-to-8-and-bans",
-    "yogi-orders-50-cut-in-official-convoys-pushes-work-from-home"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:02:44+00:00",
    "mode": "manual",
@@ -2203,6 +2180,39 @@
   },
   {
    "at": "2026-12-14T01:47:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T06:30:40+00:00",
+   "mode": "manual",
+   "written": [
+    "mann-s-big-surprise-for-women-turns-out-to-be-a-video",
+    "rajasthan-assembly-takes-up-uniform-civil-code-bill-today",
+    "there-are-no-deadlines-in-politics-akhilesh-brushes-off",
+    "chhattisgarh-assembly-returns-after-four-day-break-op",
+    "time-runs-out-for-misa-bharti-and-two-rjd-mps-to-explain",
+    "haryana-assembly-session-extended-to-december-18-with-four",
+    "karnataka-s-belagavi-session-ends-with-21-of-23-bills-passed",
+    "the-centre-owes-jharkhand-rs-1-36-lakh-crore-hemant-soren",
+    "cm-kamal-yojana-form-camps-open-across-up-today-for-women-s",
+    "fog-grips-north-india-alert-for-26-up-districts-and-bihar",
+    "g20-opens-at-trump-s-doral-resort-modi-to-press-global-south",
+    "magnitude-5-8-earthquake-in-china-s-gansu-kills-at-least-61",
+    "indigo-cancels-over-250-monday-flights-as-microsoft-cloud",
+    "what-broke-microsoft-s-cloud-a-crashing-server-agent-in",
+    "king-trailer-day-shah-rukh-khan-s-4-minute-21-second-action",
+    "ipl-auction-countdown-282-players-chase-66-slots-in-goa-on",
+    "free-dialysis-has-saved-poor-families-rs-11-736-crore-says"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T06:32:08+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
