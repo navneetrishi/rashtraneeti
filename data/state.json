@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T15:56:47+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "farmers-march-on-cm-s-house-in-bhopal-demanding-full-moong",
-    "lucknow-kanpur-expressway-opens-63-km-six-lane-road-with",
-    "bhopal-hosts-brics-culture-ministers-as-india-s-chairship"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T15:58:26+00:00",
    "mode": "manual",
@@ -2208,6 +2196,13 @@
   },
   {
    "at": "2026-12-14T00:37:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-14T01:47:05+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
