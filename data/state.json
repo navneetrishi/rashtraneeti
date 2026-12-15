@@ -1,29 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:49:43+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "three-drg-jawans-and-at-least-12-maoists-killed-in-day-long"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T16:50:35+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "yogi-hands-appointment-letters-to-936-police-telecom"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:52:11+00:00",
    "mode": "manual",
@@ -2184,6 +2164,38 @@
   },
   {
    "at": "2026-12-15T13:51:42+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T16:22:11+00:00",
+   "mode": "manual",
+   "written": [
+    "what-has-india-conceded-kharge-and-rahul-gandhi-demand-full",
+    "bhajanlal-sharma-brings-three-year-report-card-and-dares",
+    "haryana-to-bring-its-own-uniform-civil-code-saini-tells",
+    "congress-releases-19-point-chargesheet-against-dhami",
+    "dhami-cabinet-clears-26-proposals-rs-20-000-for-hill-women",
+    "hemant-soren-cabinet-clears-32-proposals-revised-pay-for-180",
+    "mohan-yadav-cabinet-clears-rs-45-300-crore-of-projects-an",
+    "bihar-s-first-forestry-university-will-come-up-in-munger",
+    "uttarakhand-board-exams-2027-to-begin-on-february-22-and-end",
+    "cold-wave-shuts-schools-in-bareilly-lakhimpur-kheri-and",
+    "delhi-cabinet-to-go-paperless-rekha-gupta-approves-rs-29-20",
+    "wholesale-inflation-eases-to-11-92-in-november-as-food-and",
+    "us-supreme-court-refuses-to-hear-ten-commandments-cases",
+    "us-senate-democrats-turn-to-the-defence-bill-to-curb-trump-s",
+    "ajay-devgn-and-sanjay-dutt-s-ranger-moves-to-may-14-2027-for",
+    "must-win-in-bengaluru-india-need-victory-over-sri-lanka-at"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T16:22:58+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
