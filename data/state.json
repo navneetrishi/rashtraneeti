@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:00:42+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-marks-four-years-of-second-term-with-dhami-ki-dhamak"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:01:42+00:00",
    "mode": "manual",
@@ -2198,6 +2188,13 @@
   },
   {
    "at": "2026-12-15T18:39:02+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T18:49:16+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
