@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:46:32+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-high-court-grants-bail-to-saumya-chaurasia-in",
-    "on-women-s-day-vishnu-deo-sai-sends-the-25th-mahtari-vandan"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:47:34+00:00",
    "mode": "manual",
@@ -2194,6 +2183,13 @@
   },
   {
    "at": "2026-12-15T12:32:00+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T12:35:20+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
