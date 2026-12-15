@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:57:09+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "seven-killed-12-hurt-as-bus-bound-for-ramnagar-falls-into",
-    "modi-unveils-rs-6-350-crore-of-projects-in-varanasi-at-women"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T16:58:36+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mp-assembly-ends-winter-session-after-passing-second",
-    "up-tables-rs-59-020-crore-supplementary-budget-amid-sp"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:59:46+00:00",
    "mode": "manual",
@@ -2193,6 +2171,37 @@
   },
   {
    "at": "2026-12-15T16:35:56+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T18:30:55+00:00",
+   "mode": "manual",
+   "written": [
+    "asansol-mine-toll-rises-to-five-as-ndrf-finds-four-bodies",
+    "after-tribal-protesters-ransack-assembly-sai-government",
+    "akhilesh-and-rahul-should-stay-ready-on-counting-day-shah",
+    "delhi-raises-farm-land-circle-rate-nearly-fourfold-to-rs-2",
+    "relief-for-samrat-choudhary-munger-court-acquits-the-chief",
+    "mauritius-president-dharambeer-gokhool-addresses-haryana",
+    "situation-of-tribal-people-is-dire-across-india-hemant-soren",
+    "up-pgt-exam-for-2-607-lecturer-posts-opens-with-77-74",
+    "king-trailer-finally-out-a-day-late-fans-hail-shah-rukh-khan",
+    "on-g20-s-final-day-trump-signs-trump-route-corridor",
+    "atomberg-ipo-closes-with-about-132-times-subscription-as-big",
+    "nipah-alert-spreads-beyond-telangana-karnataka-puts-border",
+    "dhami-becomes-first-chief-minister-to-reach-kartik-swami",
+    "iran-threatens-to-strike-any-location-used-for-us-attacks",
+    "cold-wave-grips-up-yogi-government-readies-1-278-night"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T18:35:38+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
