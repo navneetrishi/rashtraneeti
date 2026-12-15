@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:34:29+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "elephant-tramples-farmer-to-death-in-korba-as-chhattisgarh-s",
-    "leopard-kills-four-year-old-in-pauri-angry-villagers-hold"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:36:05+00:00",
    "mode": "manual",
@@ -2190,6 +2179,13 @@
   },
   {
    "at": "2026-12-15T00:50:56+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T00:54:37+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
