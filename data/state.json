@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:41:51+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "up-cabinet-approves-mukhyamantri-gram-parivahan-yojana-to",
-    "mp-cabinet-clears-rs-29-540-crore-rs-6-900-crore-for-city",
-    "mp-cabinet-approves-kavach-scheme-for-5-000-farmers-stuck-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:43:22+00:00",
    "mode": "manual",
@@ -2190,6 +2178,13 @@
   },
   {
    "at": "2026-12-15T06:37:34+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T06:39:56+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
