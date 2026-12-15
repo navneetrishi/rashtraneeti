@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T16:29:49+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-launches-devbhoomi-parivar-portal-every-uttarakhand",
-    "up-raises-dearness-allowance-to-63-for-state-employees-ahead"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T16:32:14+00:00",
    "mode": "manual",
@@ -2203,6 +2192,13 @@
   },
   {
    "at": "2026-12-15T00:30:41+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-15T00:40:45+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
