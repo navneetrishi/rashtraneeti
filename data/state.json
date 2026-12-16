@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:25:43+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "allahabad-high-court-orders-rs-2-lakh-for-man-held-illegally"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:26:26+00:00",
    "mode": "manual",
@@ -2183,6 +2173,13 @@
   },
   {
    "at": "2026-12-16T06:37:13+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T06:57:17+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
