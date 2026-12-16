@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:19:59+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "madhya-pradesh-high-court-declares-dhar-s-bhojshala-a-temple"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:22:26+00:00",
    "mode": "manual",
@@ -2183,6 +2173,13 @@
   },
   {
    "at": "2026-12-16T00:45:51+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T00:49:48+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
