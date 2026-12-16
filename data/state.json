@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:28:52+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "52nd-khajuraho-dance-festival-opens-with-kathak-beside-the",
-    "botswana-cheetah-radha-released-at-gandhi-sagar-as-mohan"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:29:53+00:00",
    "mode": "manual",
@@ -2192,6 +2181,13 @@
   },
   {
    "at": "2026-12-16T12:33:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T17:54:02+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
