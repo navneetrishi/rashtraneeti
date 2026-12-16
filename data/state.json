@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:34:33+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "auli-opens-four-day-national-skiing-championship-and-winter",
-    "uttarakhand-stf-busts-fake-medicine-racket-with-links-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:35:53+00:00",
    "mode": "manual",
@@ -2193,6 +2182,13 @@
   },
   {
    "at": "2026-12-16T18:38:22+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T18:41:00+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
