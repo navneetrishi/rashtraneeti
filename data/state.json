@@ -1,29 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:29:53+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "up-warriorz-knocked-out-of-wpl-2026-after-five-wicket-loss"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T17:30:43+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mahadev-betting-app-promoter-sourabh-chandrakar-extradited"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:31:30+00:00",
    "mode": "manual",
@@ -2188,6 +2168,37 @@
   },
   {
    "at": "2026-12-16T17:54:02+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T18:31:33+00:00",
+   "mode": "manual",
+   "written": [
+    "india-and-eu-sign-free-trade-agreement-in-brussels-after",
+    "mohali-congress-chief-kamal-kishore-sharma-shot-dead-outside",
+    "bjp-names-state-election-committee-for-up-2027-under-pankaj",
+    "sai-briefs-governor-ramen-deka-on-assembly-vandalism-as",
+    "balaghat-video-of-tribal-women-made-to-do-sit-ups-for",
+    "after-chhattisgarh-assembly-storming-mohan-yadav-gives-mp",
+    "samrat-choudhary-launches-mashaal-2026-talent-hunt-for-over",
+    "delhi-short-of-250-mgd-of-raw-water-rekha-gupta-tells-upper",
+    "aap-alleges-rs-882-crore-vacuum-cleaner-scam-in-delhi-says",
+    "harmanpreet-s-110-and-spinners-squeeze-give-india-an-80-run",
+    "rohit-sharma-s-179-powers-india-to-397-and-a-96-run-win-over",
+    "iran-orders-its-forces-to-break-the-us-naval-blockade-ships",
+    "spicejet-extends-flight-cancellations-to-december-31-as",
+    "balakrishna-s-dada-trailer-launched-at-a-packed-kadapa-event",
+    "yogi-hands-out-free-tablets-to-over-50-000-students-from"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T18:32:42+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
