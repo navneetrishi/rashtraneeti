@@ -1,30 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:01:42+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-launches-2026-as-krishak-kalyan-varsh-with-a"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T17:02:56+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "about-4-5-lakh-chhattisgarh-government-employees-begin-three",
-    "chhattisgarh-pays-a-record-rs-23-448-crore-to-17-77-lakh"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:08:17+00:00",
    "mode": "manual",
@@ -2195,6 +2174,37 @@
   },
   {
    "at": "2026-12-15T18:49:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T00:32:27+00:00",
+   "mode": "manual",
+   "written": [
+    "india-and-eu-set-to-sign-their-long-awaited-free-trade",
+    "vijay-diwas-india-marks-55-years-since-the-1971-victory-that",
+    "president-murmu-begins-nine-day-southern-tour-with-prayers",
+    "sara-duterte-s-impeachment-trial-reaches-final-arguments",
+    "high-court-orders-1-220-hrtc-buses-back-on-routes-after-a",
+    "kanpur-s-rs-55-lakh-road-starts-peeling-within-48-hours-of",
+    "yogi-government-moves-29-ips-officers-months-before-the-2027",
+    "relief-for-uppsc-allahabad-high-court-stays-single-judge",
+    "vinesh-phogat-cleared-for-haryana-state-trials-as-delhi-high",
+    "punjab-assembly-meets-today-in-special-session-over-gujarat",
+    "after-ujjain-bhopal-bans-chinese-manjha-ahead-of-the",
+    "telangana-nipah-no-new-case-or-death-for-another-day-as-all",
+    "eu-countries-vote-to-approve-tesla-s-supervised-assisted",
+    "oyo-parent-prism-s-rs-3-350-crore-ipo-scrapes-through-on-the",
+    "avengers-doomsday-opens-in-india-on-thursday-a-day-before"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T00:33:47+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
