@@ -1,5 +1,3 @@
 {
- "eu-countries-vote-to-approve-tesla-s-supervised-assisted": {"queries": [{"q": "Tesla Model Y", "caption": "A Tesla Model Y. File photo."}, {"q": "Tesla Model 3", "caption": "A Tesla Model 3. File photo."}, {"q": "Tesla Supercharger", "caption": "Tesla cars at a Supercharger station. File photo."}], "crop": ""},
- "kanpur-s-rs-55-lakh-road-starts-peeling-within-48-hours-of": {"queries": [{"q": "Kanpur road", "caption": "A road in Kanpur. File photo."}, {"q": "Kanpur Mall Road", "caption": "Mall Road, Kanpur. File photo."}, {"q": "Kanpur city", "caption": "Kanpur. File photo."}], "crop": ""},
- "president-murmu-begins-nine-day-southern-tour-with-prayers": {"queries": [{"q": "Ramanathaswamy Temple", "caption": "The Ramanathaswamy temple in Rameswaram. File photo."}, {"q": "Rameswaram temple", "caption": "The temple at Rameswaram. File photo."}, {"q": "Meenakshi Amman Temple", "caption": "The Meenakshi Amman temple in Madurai. File photo."}], "crop": ""}
+ "eu-countries-vote-to-approve-tesla-s-supervised-assisted": {"queries": [{"person": "Tesla Model Y", "caption": "A Tesla Model Y. File photo."}, {"person": "Tesla Model 3", "caption": "A Tesla Model 3. File photo."}, {"q": "Tesla car", "caption": "A Tesla car. File photo."}], "crop": ""}
 }
