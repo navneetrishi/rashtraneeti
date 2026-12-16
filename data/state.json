@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:35:53+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "cgpsc-recruitment-scam-ed-files-money-laundering-complaint"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:38:23+00:00",
    "mode": "manual",
@@ -2189,6 +2179,13 @@
   },
   {
    "at": "2026-12-16T18:41:00+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-16T18:43:29+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
