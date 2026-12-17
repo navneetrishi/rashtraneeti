@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:09:18+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "yogi-announces-digital-entrepreneurs-in-8-000-nyaya",
-    "president-murmu-attends-muria-darbar-at-bastar-dussehra"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:11:14+00:00",
    "mode": "manual",
@@ -2182,6 +2171,13 @@
   },
   {
    "at": "2026-12-17T18:48:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T22:44:41+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
