@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:39:51+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "101st-tansen-samaroh-opens-in-gwalior-santoor-player-tarun",
-    "amit-shah-opens-uttar-pradesh-diwas-in-lucknow-launches-one"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T17:41:22+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "six-workers-killed-several-badly-burnt-in-blast-at-steel",
-    "boiler-blast-at-vedanta-power-plant-in-chhattisgarh-s-sakti"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:42:13+00:00",
    "mode": "manual",
@@ -2182,6 +2160,38 @@
   },
   {
    "at": "2026-12-16T23:57:45+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T00:30:55+00:00",
+   "mode": "manual",
+   "written": [
+    "election-commission-sets-january-7-poll-for-12-up",
+    "amit-shah-meets-5-506-shakti-kendra-workers-in-varanasi-sets",
+    "chhattisgarh-assembly-vandalism-intelligence-chief-raipur",
+    "kamal-kishore-sharma-murder-chandigarh-police-identify-two",
+    "j-k-lg-manoj-sinha-nominates-five-members-to-the-assembly",
+    "himachal-spends-rs-1-000-crore-a-year-on-treatment-outside",
+    "delhi-to-host-the-world-robot-olympiad-international-final",
+    "bhajan-lal-sharma-tours-mewar-reviews-haldighati-memorial",
+    "ayushman-row-in-haryana-assembly-saini-says-no-poor-family",
+    "silkyara-hero-arnold-dix-joins-chinakuri-mine-rescue-as-toll",
+    "ipl-auction-ends-with-68-players-sold-for-rs-223-25-crore",
+    "rupee-slips-12-paise-to-92-11-a-dollar-as-oil-climbs-and-the",
+    "nvidia-buys-a-14-04-stake-in-l-t-s-ai-infrastructure-arm-ltn",
+    "avengers-doomsday-opens-in-india-today-with-about-rs-225",
+    "miami-g20-ends-with-a-doral-declaration-that-leaves-out",
+    "health-ministry-year-end-review-full-immunisation-at-98-for"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T00:31:50+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
