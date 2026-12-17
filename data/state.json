@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:07:47+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "truck-hits-tractor-trolley-of-sharda-devi-pilgrims-in-maihar",
-    "dhami-opens-science-museum-in-pauri-hands-over-19-projects"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:09:18+00:00",
    "mode": "manual",
@@ -2186,6 +2175,13 @@
   },
   {
    "at": "2026-12-17T18:45:54+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T18:48:05+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
