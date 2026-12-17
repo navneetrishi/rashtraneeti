@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:59:23+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-s-first-post-naxal-investor-meet-in-hyderabad"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:01:02+00:00",
    "mode": "manual",
@@ -2187,6 +2177,13 @@
   },
   {
    "at": "2026-12-17T12:51:32+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T12:53:39+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
