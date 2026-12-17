@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:58:13+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-to-hire-5-000-teachers-through-vyapam-exams-set",
-    "about-22-lakh-sit-up-police-constable-exam-for-32-679-posts"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:59:23+00:00",
    "mode": "manual",
@@ -2191,6 +2180,13 @@
   },
   {
    "at": "2026-12-17T12:50:01+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T12:51:32+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
