@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:06:12+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "fog-pile-up-on-yamuna-expressway-in-mathura-seven-buses-and",
-    "sai-unveils-rs-510-crore-of-works-in-rajnandgaon-promises-rs"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:07:47+00:00",
    "mode": "manual",
@@ -2190,6 +2179,13 @@
   },
   {
    "at": "2026-12-17T18:32:10+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T18:45:54+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
