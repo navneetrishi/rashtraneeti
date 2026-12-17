@@ -1,32 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:52:40+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-opens-eight-new-cyber-police-stations-as-sai",
-    "mohan-yadav-lays-foundation-of-rs-1-133-crore-water-project",
-    "mohan-yadav-announces-rs-1-000-crore-of-works-for"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T17:54:19+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "yogi-opens-siddharthnagar-mahotsav-launches-229-projects",
-    "sushasan-tihar-2026-sai-ends-district-tour-in-janjgir-champa"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:56:03+00:00",
    "mode": "manual",
@@ -2191,6 +2168,37 @@
   },
   {
    "at": "2026-12-17T06:50:53+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T12:33:01+00:00",
+   "mode": "manual",
+   "written": [
+    "yogi-government-tables-rs-80-447-crore-supplementary-budget",
+    "at-saharanpur-rally-rahul-gandhi-says-he-is-looking-for",
+    "chhattisgarh-assembly-vandalism-two-aap-leaders-held-along",
+    "jharkhand-assembly-winter-session-opens-with-bjp-protest",
+    "rekha-gupta-sets-up-task-force-under-kapil-mishra-to-speed",
+    "samrat-choudhary-orders-steps-to-restore-the-closed-motihari",
+    "bhajan-lal-sharma-pitches-rajasthan-as-a-global-stone-hub-at",
+    "sensex-ends-49-points-higher-at-83-586-after-a-weak-start-it",
+    "philippine-senate-convicts-vice-president-sara-duterte-on",
+    "four-nepalese-un-peacekeepers-killed-as-israeli-shell-hits",
+    "eu-fines-tiktok-a-record-eur-1-91-billion-over-addictive",
+    "bengaluru-start-up-vyomic-raises-usd-11-5-million-in",
+    "ailet-2027-results-out-nlu-delhi-releases-scorecards-and",
+    "does-practice-in-high-courts-and-the-supreme-court-count-for",
+    "dense-fog-delays-119-flights-and-cancels-33-at-delhi-airport"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T12:33:58+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

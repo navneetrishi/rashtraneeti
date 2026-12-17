@@ -1,5 +1,946 @@
 [
  {
+  "id": "dense-fog-delays-119-flights-and-cancels-33-at-delhi-airport",
+  "cat": "Weather",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Dense fog delays 119 flights and cancels 33 at Delhi airport; over 40 trains run late as IMD extends fog alert in UP to December 21",
+  "d": "Cold-wave conditions grip the north with little change in night temperatures expected; snow has fallen in parts of Kashmir, Himachal and Uttarakhand.",
+  "b": [
+   "Thick fog covered large parts of north India on Thursday morning, disrupting air and rail travel and slowing traffic on highways. At Delhi's Indira Gandhi International Airport, 119 flights were delayed and 33 were cancelled as of 8 am, according to Flightradar24 data cited by Business Today. An earlier count at 7 am had put the figure at 103 delayed flights.",
+   "Trains were also hit. Around 42 trains were running behind schedule across the region, Business Today reported, while Dainik Jagran said more than 40 trains and 10 flights were delayed in Uttar Pradesh alone. DD News reported similar disruption across the Indo-Gangetic plains, where visibility dropped sharply in the early hours.",
+   "The India Meteorological Department has issued a five-day alert for dense fog in Delhi and Uttar Pradesh and has extended its dense fog warning for both East and West UP until December 21. It forecast dense fog in the morning hours over Punjab, Haryana, Chandigarh, Delhi, Uttarakhand and parts of Uttar Pradesh, according to Business Standard.",
+   "Night temperatures are not expected to rise much in the coming days. The IMD said there would be little change in minimum temperatures across north-west India until December 18. Delhi recorded a minimum of 6.7 degrees Celsius on Wednesday, Business Standard reported. In the hills, snow fell in parts of Kashmir, Himachal Pradesh and Uttarakhand, Dainik Jagran said, and a fresh western disturbance is expected to bring more snow from Friday.",
+   "The south is seeing a different kind of weather. Dynamite News reported that the IMD has warned of rain in parts of Tamil Nadu even as the north shivers.",
+   "Airlines and railways have advised passengers to check the status of their flights and trains before leaving home. Airports in the north switch to low-visibility procedures during heavy fog, and only pilots and aircraft certified for such landings can operate, which is why delays pile up through the morning.",
+   "Doctors also advise caution during foggy, cold mornings, especially for the elderly, young children and people with heart or lung problems, since cold air and trapped pollution can worsen breathing difficulties. Drivers are urged to use fog lights, keep a safe distance and slow down on expressways, where fog has caused several pile-ups in past winters."
+  ],
+  "s": [
+   {
+    "n": "Business Today: Dense fog disrupts flights and trains across North India; IMD issues 5-day alert",
+    "u": "https://www.businesstoday.in/india/story/dense-fog-disrupts-flights-trains-across-north-india-imd-issues-5-day-alert-across-delhi-up-573855-2026-12-17"
+   },
+   {
+    "n": "Business Standard: Dense fog, cold wave sweep Delhi-NCR",
+    "u": "https://www.business-standard.com/amp/india-news/dense-fog-cold-wave-sweep-delhi-ncr-as-winter-intensifies-in-north-india-126121700157_1.html"
+   },
+   {
+    "n": "DD News: Dense fog disrupts flights, trains across North India",
+    "u": "https://ddnews.gov.in/en/dense-fog-disrupts-flights-trains-across-north-india/"
+   },
+   {
+    "n": "Dainik Jagran (English): Dense fog disrupts North India, 40 trains, 10 flights delayed",
+    "u": "https://english.dainikjagranmpcg.com/states/delhi/weather-news-dense-fog-delays-40-trains-10-flights/article-52066"
+   },
+   {
+    "n": "Dynamite News: Cold wave in north, rain in south",
+    "u": "https://www.dynamitenews.com/national/weather-today-december-17-imd-forecast-delhi-up-bihar-tamil-nadu"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "घने कोहरे से दिल्ली एयरपोर्ट पर 119 उड़ानें लेट, 33 रद्द; 40 से ज़्यादा ट्रेनें देर से",
+   "d": "उत्तर भारत में शीतलहर है और रात का पारा ख़ास बढ़ने की उम्मीद नहीं। यूपी में कोहरे का अलर्ट 21 दिसंबर तक बढ़ा, पहाड़ों पर बर्फ़बारी।",
+   "b": [
+    "गुरुवार सुबह उत्तर भारत के बड़े हिस्से में घना कोहरा छाया रहा। इससे हवाई और रेल सफ़र बिगड़ा और हाईवे पर गाड़ियां रेंगती रहीं। बिज़नेस टुडे ने फ़्लाइटराडार24 के आंकड़ों के हवाले से बताया कि सुबह 8 बजे तक दिल्ली के इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डे पर 119 उड़ानें लेट थीं और 33 रद्द हो चुकी थीं। सुबह 7 बजे तक 103 उड़ानें लेट थीं।",
+    "ट्रेनों पर भी असर पड़ा। बिज़नेस टुडे के मुताबिक़ पूरे इलाक़े में क़रीब 42 ट्रेनें देर से चल रही थीं। दैनिक जागरण ने बताया कि अकेले उत्तर प्रदेश में 40 से ज़्यादा ट्रेनें और 10 उड़ानें लेट हुईं। डीडी न्यूज़ के मुताबिक़ गंगा के मैदानी इलाक़ों में तड़के दृश्यता बहुत कम हो गई और हर तरफ़ ऐसी ही दिक़्क़त रही।",
+    "मौसम विभाग (IMD) ने दिल्ली और उत्तर प्रदेश के लिए घने कोहरे का पांच दिन का अलर्ट जारी किया है। पूर्वी और पश्चिमी यूपी दोनों के लिए कोहरे की चेतावनी 21 दिसंबर तक बढ़ा दी गई है। बिज़नेस स्टैंडर्ड के मुताबिक़ पंजाब, हरियाणा, चंडीगढ़, दिल्ली, उत्तराखंड और यूपी के कुछ हिस्सों में सुबह घना कोहरा रहने का अनुमान है।",
+    "आने वाले दिनों में रात का तापमान ज़्यादा बढ़ने की उम्मीद नहीं है। IMD के मुताबिक़ 18 दिसंबर तक उत्तर-पश्चिम भारत में न्यूनतम तापमान में ख़ास बदलाव नहीं होगा। बिज़नेस स्टैंडर्ड के अनुसार बुधवार को दिल्ली का न्यूनतम तापमान 6.7 डिग्री सेल्सियस रहा। दैनिक जागरण के मुताबिक़ पहाड़ों में कश्मीर, हिमाचल और उत्तराखंड के कुछ हिस्सों में बर्फ़ गिरी है। शुक्रवार से एक नया पश्चिमी विक्षोभ और बर्फ़बारी ला सकता है।",
+    "दक्षिण में मौसम का मिज़ाज अलग है। डायनामाइट न्यूज़ के मुताबिक़ उत्तर में ठिठुरन के बीच IMD ने तमिलनाडु के कुछ हिस्सों में बारिश की चेतावनी दी है।",
+    "एयरलाइंस और रेलवे ने यात्रियों से कहा है कि घर से निकलने से पहले अपनी फ़्लाइट और ट्रेन का स्टेटस देख लें। घने कोहरे में उत्तर भारत के हवाई अड्डे कम दृश्यता वाले नियमों पर चलते हैं। ऐसे में सिर्फ़ वही पायलट और विमान उतर सकते हैं जिनके पास इसकी ख़ास ट्रेनिंग और मंज़ूरी है, इसलिए सुबह भर देरी बढ़ती जाती है।",
+    "डॉक्टर भी कोहरे और ठंड वाली सुबहों में सावधानी की सलाह देते हैं, ख़ासकर बुज़ुर्गों, छोटे बच्चों और दिल या फेफड़ों के मरीज़ों के लिए। ठंडी हवा और उसमें फंसा प्रदूषण सांस की तकलीफ़ बढ़ा सकता है। गाड़ी चलाने वालों से कहा गया है कि फ़ॉग लाइट जलाएं, दूरी बनाए रखें और एक्सप्रेसवे पर रफ़्तार कम रखें। पिछली सर्दियों में कोहरे की वजह से कई गाड़ियों के आपस में टकराने के हादसे हो चुके हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Dense fog over the Indian subcontinent on 23 December 2012. File photo.",
+   "NASA Earth Data - LANCE Web Mapping Service, MODIS Rapid Response System",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Dense_fog_over_Indian_Subcontinent.jpg",
+   "Dense_fog_over_Indian_Subcontinent.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "does-practice-in-high-courts-and-the-supreme-court-count-for",
+  "cat": "Jobs",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Does practice in High Courts and the Supreme Court count for civil judge exams? Supreme Court reserves order on the one-year rule",
+  "d": "The court cut the practice requirement for junior civil judges from three years to one earlier this year; a High Court has asked it to clarify which courts count.",
+  "b": [
+   "The Supreme Court on Thursday reserved its order on whether time spent practising in the High Courts and the Supreme Court counts towards the one year of practice that lawyers now need before they can sit for the civil judge (junior division) examination, according to Verdictum, ThePrint and LiveLaw.",
+   "The question was raised by a High Court, which asked the court to clarify its own earlier judgment. A bench led by Chief Justice Surya Kant, with Justices Joymalya Bagchi and V Mohana, heard the application. 'We will clarify,' the Chief Justice said before reserving the order.",
+   "The background matters for thousands of young lawyers. In May 2025 the Supreme Court had brought back a rule requiring at least three years of practice before a lawyer could become a junior civil judge, the entry level of the district judiciary. On review, in a ruling reported by ANI in August 2026 and known as the Bhumika Trust judgment, the court reduced that requirement to one year. For recruitment notifications issued on or after April 1, 2027, every candidate must have at least one year of actual practice.",
+   "The trouble is that the Bhumika Trust direction speaks of practice in the district courts. It did not expressly remove the earlier references to practice in the Supreme Court and the High Courts, leaving recruiters unsure whether lawyers who started their careers in the higher courts qualify.",
+   "During the hearing, the Chief Justice suggested that the focus on district courts had been deliberate, saying that practice in the Supreme Court would not help someone working as a judge at the taluka level, LiveLaw reported. But he also noted the other side of the argument: if High Court and Supreme Court practice were excluded, young law graduates who join those bars would be shut out of judicial service unless the position was clarified.",
+   "Reports differ on some details of the earlier judgment, including the make-up of the bench and whether a training period was also required, so candidates should read the court's final order once it is published.",
+   "For students preparing for judicial service exams, the order will decide whether they need to start practice in a district court to be eligible. State public service commissions and High Courts are expected to follow the clarification when they issue notifications for 2027."
+  ],
+  "s": [
+   {
+    "n": "Verdictum: Supreme Court reserves order on whether HC and SC practice counts towards one-year eligibility",
+    "u": "https://www.verdictum.in/supreme-court/order-reserved-whether-hc-sc-practice-counts-towards-one-year-eligibility-civil-judge-exams-1627962"
+   },
+   {
+    "n": "ThePrint: SC reserves order on whether HC, SC practice qualifies for civil judge exam eligibility",
+    "u": "https://theprint.in/india/sc-reserves-order-on-whether-hc-sc-practice-qualifies-for-civil-judge-exam-eligibility/3129393/"
+   },
+   {
+    "n": "LiveLaw: Civil judge exam, Supreme Court to clarify if practice in SC and HCs will qualify",
+    "u": "https://www.livelaw.in/top-stories/civil-judge-exam-supreme-court-to-clarify-if-practice-in-sc-hcs-will-qualify-for-practice-rule-562982"
+   },
+   {
+    "n": "ANI: SC reduces 3-year practice requirement for lawyers to join judicial services to one",
+    "u": "https://aninews.in/news/national/general-news/sc-reduces-3-year-practice-requirement-for-lawyers-to-join-judicial-services-to-one20260821212354/"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "सिविल जज परीक्षा: हाईकोर्ट-सुप्रीम कोर्ट की वकालत गिनी जाएगी या नहीं, फ़ैसला सुरक्षित",
+   "d": "सुप्रीम कोर्ट ने इस साल जूनियर सिविल जज के लिए वकालत की शर्त तीन साल से घटाकर एक साल की थी। अब एक हाईकोर्ट ने पूछा है कि कौन-सी अदालत की प्रैक्टिस मानी जाएगी।",
+   "b": [
+    "सुप्रीम कोर्ट ने गुरुवार को इस सवाल पर अपना आदेश सुरक्षित रख लिया कि हाईकोर्ट और सुप्रीम कोर्ट में की गई वकालत, सिविल जज (जूनियर डिवीज़न) परीक्षा के लिए ज़रूरी एक साल की प्रैक्टिस में गिनी जाएगी या नहीं। वर्डिक्टम, द प्रिंट और लाइव लॉ ने यह जानकारी दी।",
+    "यह सवाल एक हाईकोर्ट ने उठाया था और सुप्रीम कोर्ट से उसके पुराने फ़ैसले पर सफ़ाई मांगी थी। चीफ़ जस्टिस सूर्यकांत, जस्टिस जॉयमाल्य बागची और जस्टिस वी मोहना की बेंच ने अर्ज़ी सुनी। आदेश सुरक्षित रखने से पहले चीफ़ जस्टिस ने कहा, 'हम साफ़ कर देंगे।'",
+    "यह मामला हज़ारों युवा वकीलों के लिए अहम है। मई 2025 में सुप्रीम कोर्ट ने नियम फिर लागू किया था कि जूनियर सिविल जज बनने से पहले कम से कम तीन साल की वकालत ज़रूरी है। यह ज़िला अदालतों में जज की पहली सीढ़ी है। बाद में पुनर्विचार पर भूमिका ट्रस्ट फ़ैसले में, जिसकी ख़बर एएनआई ने अगस्त 2026 में दी, कोर्ट ने यह शर्त घटाकर एक साल कर दी। 1 अप्रैल 2027 या उसके बाद निकलने वाली भर्तियों में हर उम्मीदवार के पास कम से कम एक साल की असली प्रैक्टिस होनी चाहिए।",
+    "दिक़्क़त यह है कि भूमिका ट्रस्ट फ़ैसले में ज़िला अदालतों में प्रैक्टिस की बात है। उसमें सुप्रीम कोर्ट और हाईकोर्ट में प्रैक्टिस वाली पुरानी बातों को साफ़ तौर पर हटाया नहीं गया। इसलिए भर्ती करने वाली संस्थाएं तय नहीं कर पा रहीं कि ऊपरी अदालतों से करियर शुरू करने वाले वकील योग्य हैं या नहीं।",
+    "लाइव लॉ के मुताबिक़ सुनवाई में चीफ़ जस्टिस ने इशारा किया कि ज़िला अदालतों पर ज़ोर जानबूझकर दिया गया था। उन्होंने कहा कि सुप्रीम कोर्ट की प्रैक्टिस तालुका स्तर पर जज का काम करने में मदद नहीं करेगी। लेकिन उन्होंने दूसरा पहलू भी माना। अगर हाईकोर्ट और सुप्रीम कोर्ट की प्रैक्टिस नहीं गिनी गई, तो वहां वकालत शुरू करने वाले युवा लॉ ग्रेजुएट न्यायिक सेवा से बाहर हो जाएंगे, जब तक स्थिति साफ़ न हो।",
+    "पुराने फ़ैसले की कुछ बातों पर रिपोर्टों में फ़र्क़ है, जैसे बेंच में कौन-कौन था और क्या ट्रेनिंग की अवधि भी ज़रूरी थी। इसलिए उम्मीदवार कोर्ट का आख़िरी आदेश आने पर उसे ख़ुद पढ़ें।",
+    "न्यायिक सेवा परीक्षा की तैयारी कर रहे छात्रों के लिए यह आदेश तय करेगा कि योग्य होने के लिए उन्हें ज़िला अदालत में प्रैक्टिस शुरू करनी होगी या नहीं। राज्यों के लोक सेवा आयोग और हाईकोर्ट 2027 की भर्तियां निकालते समय इसी सफ़ाई को मानेंगे।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Supreme Court of India, New Delhi. File photo.",
+   "Pinakpani",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Building_of_The_Supreme_Court_of_India.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "ailet-2027-results-out-nlu-delhi-releases-scorecards-and",
+  "cat": "Exams",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "AILET 2027 results out: NLU Delhi releases scorecards and final answer key; coaching institutes name Karnataka's Shridulla Amarnath as rank 1",
+  "d": "About 26,000 candidates took the law entrance for BA LLB and LLM; NLU Delhi will notify shortlisted candidates for online counselling, while the CLAT result is still awaited.",
+  "b": [
+   "National Law University Delhi on Thursday declared the results of the All India Law Entrance Test (AILET) 2027, along with the final answer key, on its website nationallawuniversitydelhi.in, according to Shiksha and Collegedunia. AILET is the entrance exam for NLU Delhi's five-year BA LLB (Hons) and its LLM programmes, and is separate from CLAT, which is used by most other national law universities.",
+   "Candidates can download their scorecards by logging in with the email address and password they used to register. Collegedunia reported that 26,242 candidates appeared for the BA LLB and LLM papers this year.",
+   "Several coaching institutes and education websites have named Shridulla Amarnath from Karnataka as the All India Rank 1 holder, with 126.5 marks out of 149, and Careers360 listed another candidate at rank 6. However, Shiksha's live coverage pointed out that NLU Delhi does not officially publish a list of toppers, and that the top rank had not been confirmed by the university. Students should rely on their own scorecards rather than lists circulated online.",
+   "NLU Delhi will now notify candidates shortlisted for online counselling through its website. Seats are allotted on the basis of rank, category and preferences, and candidates who are offered a seat must pay a fee within a fixed time to confirm it, according to previous years' rules. Students should check the counselling schedule regularly, since missing a deadline can mean losing a seat.",
+   "NLU Delhi is among the most sought-after law schools in the country, and its undergraduate programme has only a small number of seats, which makes AILET one of the most competitive entrance tests for students after Class 12.",
+   "Many AILET candidates also took CLAT 2027, conducted by the Consortium of National Law Universities. Live blogs on Shiksha and Careers360 said the CLAT result was expected soon, but the consortium had not officially announced a date by Thursday. Results will be published on consortiumofnlus.ac.in.",
+   "For students who do not get a seat at NLU Delhi or the other national law universities, private law schools and state universities run their own admissions and accept CLAT or their own test scores, so the coming weeks will be busy for law aspirants."
+  ],
+  "s": [
+   {
+    "n": "Shiksha: AILET 2027 result live updates",
+    "u": "https://www.shiksha.com/news/law-ailet-2027-result-live-final-answer-key-cutoff-updates-blogId-249490"
+   },
+   {
+    "n": "Collegedunia: AILET 2027 result out; 26,242 candidates appeared",
+    "u": "https://collegedunia.com/news/ailet-2027-result-out-26242-candidates-appeared-for-ba-llb-and-llm-alertid-191433"
+   },
+   {
+    "n": "Careers360: AILET 2027 AIR 1",
+    "u": "https://law.careers360.com/articles/ailet-2027-air-1"
+   },
+   {
+    "n": "Careers360: CLAT 2027 result date live",
+    "u": "https://news.careers360.com/clat-2027-result-out-live-download-nlus-scorecard-link-consortiumofnlus-ac-in-toppers-name-cut-off-marks-latest-updates"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "AILET 2027 का रिज़ल्ट जारी, NLU दिल्ली ने स्कोरकार्ड और फ़ाइनल आंसर की जारी की",
+   "d": "BA LLB और LLM के लिए क़रीब 26 हज़ार छात्रों ने परीक्षा दी थी। अब ऑनलाइन काउंसलिंग होगी। CLAT के नतीजे का इंतज़ार जारी है।",
+   "b": [
+    "नेशनल लॉ यूनिवर्सिटी दिल्ली ने गुरुवार को ऑल इंडिया लॉ एंट्रेंस टेस्ट (AILET) 2027 का रिज़ल्ट और फ़ाइनल आंसर की अपनी वेबसाइट nationallawuniversitydelhi.in पर जारी कर दी। शिक्षा डॉट कॉम और कॉलेजदुनिया के मुताबिक़ यह परीक्षा NLU दिल्ली के पांच साल के BA LLB (ऑनर्स) और LLM कोर्स में दाख़िले के लिए होती है। ज़्यादातर दूसरी नेशनल लॉ यूनिवर्सिटी CLAT से दाख़िला देती हैं, AILET उससे अलग है।",
+    "छात्र रजिस्ट्रेशन के समय इस्तेमाल किए गए ईमेल और पासवर्ड से लॉग-इन करके अपना स्कोरकार्ड डाउनलोड कर सकते हैं। कॉलेजदुनिया के मुताबिक़ इस साल BA LLB और LLM की परीक्षा में 26,242 छात्र बैठे थे।",
+    "कई कोचिंग संस्थानों और एजुकेशन वेबसाइटों ने कर्नाटक की श्रीदुल्ला अमरनाथ को ऑल इंडिया रैंक 1 बताया है, जिनके 149 में से 126.5 नंबर बताए गए हैं। करियर्स360 ने रैंक 6 पर भी एक छात्रा का नाम दिया है। लेकिन शिक्षा डॉट कॉम की लाइव कवरेज में बताया गया कि NLU दिल्ली टॉपर्स की कोई आधिकारिक सूची जारी नहीं करती और यूनिवर्सिटी ने पहली रैंक की पुष्टि नहीं की है। छात्रों को इंटरनेट पर घूम रही सूचियों की जगह अपने स्कोरकार्ड पर भरोसा करना चाहिए।",
+    "अब NLU दिल्ली ऑनलाइन काउंसलिंग के लिए चुने गए छात्रों की सूचना अपनी वेबसाइट पर देगी। पिछले सालों के नियमों के मुताबिक़ सीटें रैंक, कैटेगरी और पसंद के आधार पर मिलती हैं। जिसे सीट मिलती है, उसे तय समय में फ़ीस भरकर सीट पक्की करनी होती है। छात्र काउंसलिंग का शेड्यूल लगातार देखते रहें, क्योंकि आख़िरी तारीख़ छूटने पर सीट भी जा सकती है।",
+    "NLU दिल्ली देश के सबसे पसंदीदा लॉ स्कूलों में है। इसके अंडरग्रेजुएट कोर्स में सीटें बहुत कम हैं, इसलिए 12वीं के बाद की सबसे कड़ी प्रवेश परीक्षाओं में AILET गिनी जाती है।",
+    "AILET देने वाले कई छात्रों ने CLAT 2027 भी दिया है, जो कंसोर्टियम ऑफ़ नेशनल लॉ यूनिवर्सिटीज़ कराता है। शिक्षा डॉट कॉम और करियर्स360 के लाइव ब्लॉग के मुताबिक़ CLAT का नतीजा जल्द आ सकता है, लेकिन गुरुवार तक कंसोर्टियम ने कोई तारीख़ घोषित नहीं की थी। नतीजा consortiumofnlus.ac.in पर आएगा।",
+    "जिन छात्रों को NLU दिल्ली या दूसरी नेशनल लॉ यूनिवर्सिटी में सीट नहीं मिलती, उनके लिए निजी लॉ कॉलेज और राज्य यूनिवर्सिटी अपने दाख़िले करती हैं। ये CLAT या अपनी परीक्षा के अंक मानती हैं। यानी आने वाले हफ़्ते लॉ की तैयारी करने वालों के लिए काफ़ी व्यस्त रहेंगे।"
+   ]
+  },
+  "nat": 1
+ },
+ {
+  "id": "bengaluru-start-up-vyomic-raises-usd-11-5-million-in",
+  "cat": "Space",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bengaluru start-up VyomIC raises USD 11.5 million in Rainmatter-led round to build an Indian satellite navigation network in low orbit",
+  "d": "The company wants a home-grown alternative to GPS-style positioning from low Earth orbit, with a ground demonstration planned and its first satellite targeted for 2027.",
+  "b": [
+   "VyomIC, a Bengaluru space technology start-up, has raised about USD 11.5 million, roughly Rs 106.5 crore, in a funding round led by Rainmatter, the investment arm of stockbroking firm Zerodha, according to Deccan Herald, Inc42 and Analytics India Magazine. The deal was reported on Wednesday.",
+   "Existing investors Speciale Invest, BYT Capital and DeVC also took part, and Inc42 reported that the Gujarat Venture Finance Limited fund joined as well. With this round, VyomIC's total funding comes to about USD 14.5 million, including a round of about USD 1.6 million led by Speciale Invest in September 2025 and around USD 1.4 million from the Technology Adoption Fund of IN-SPACe, the government's space promotion body.",
+   "The company is working on what is called LEO-PNT: positioning, navigation and timing services delivered from satellites in low Earth orbit. Today most phones, vehicles, banks and power grids rely on signals from satellite systems such as the American GPS, which fly much higher. India has its own regional system, NavIC, but VyomIC says satellites in lower orbits can give stronger signals that are harder to jam and work better in cities and indoors.",
+   "VyomIC plans to demonstrate an integrated ground-based navigation payload by the end of 2026. Reports say its first satellite is planned for launch in 2027, and one outlet said the long-term goal is a constellation of 250 satellites by 2033.",
+   "Explaining the investment, Rainmatter's Dinesh Pai pointed to India's dependence on imported technology in this field, according to reports. Navigation and timing signals are considered strategic, because they are used by the armed forces, telecom networks and financial systems, and an outage or deliberate jamming can disrupt all of them.",
+   "The funding comes as private space companies in India attract more money after the government opened the sector to private players in 2020. The same week, another Bengaluru start-up, SpaceRelays, raised Rs 8.58 crore in pre-seed funding led by Campus Fund, according to a tice.news roundup.",
+   "Building and launching a large constellation will need far more money than VyomIC has raised so far, and the company will have to win government and commercial customers to get there."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Bengaluru-based VyomIC raises $11.5 million in Rainmatter-led round",
+    "u": "https://www.deccanherald.com/business/companies/bengaluru-based-vyomic-raises-115-million-in-rainmatter-led-round-4256704"
+   },
+   {
+    "n": "Analytics India Magazine: VyomIC raises $11.5 Mn to build India's own satellite navigation network",
+    "u": "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network"
+   },
+   {
+    "n": "Inc42: VyomIC bags $11.5 Mn to manufacture satellites",
+    "u": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites"
+   },
+   {
+    "n": "The Terminal: VyomIC raises $11.5M led by Rainmatter for LEO navigation",
+    "u": "https://theterminal.space/startups/vyomic-11-5-million-rainmatter-leo-pnt-250-satellites-2033"
+   },
+   {
+    "n": "tice.news: India's deep-tech start-ups attract big bets",
+    "u": "https://www.tice.news/tice-trending/india-deep-tech-startups-vyomic-spacerelays-funding-december-2026-12916799"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "बेंगलुरु के स्टार्टअप VyomIC को 11.5 मिलियन डॉलर, बनाएगा देसी सैटेलाइट नेविगेशन नेटवर्क",
+   "d": "कंपनी कम ऊंचाई वाली कक्षा से GPS जैसी सेवा का देसी विकल्प बनाना चाहती है। पहला सैटेलाइट 2027 में भेजने का लक्ष्य है।",
+   "b": [
+    "बेंगलुरु की स्पेस टेक कंपनी VyomIC ने क़रीब 11.5 मिलियन डॉलर, यानी लगभग 106.5 करोड़ रुपये जुटाए हैं। डेक्कन हेराल्ड, इंक42 और एनालिटिक्स इंडिया मैगज़ीन के मुताबिक़ इस फ़ंडिंग की अगुवाई स्टॉकब्रोकिंग कंपनी ज़ेरोधा की निवेश शाखा रेनमैटर ने की। यह सौदा बुधवार को सामने आया।",
+    "पहले से निवेश कर रहे स्पेशियल इन्वेस्ट, बीवाईटी कैपिटल और डीवीसी ने भी इसमें हिस्सा लिया। इंक42 के मुताबिक़ गुजरात वेंचर फ़ाइनेंस लिमिटेड का फ़ंड भी जुड़ा है। इस राउंड के बाद VyomIC की कुल फ़ंडिंग क़रीब 14.5 मिलियन डॉलर हो गई है। इसमें सितंबर 2025 में स्पेशियल इन्वेस्ट की अगुवाई में मिले क़रीब 1.6 मिलियन डॉलर और सरकार की अंतरिक्ष संस्था इन-स्पेस के टेक्नोलॉजी अडॉप्शन फ़ंड से मिले लगभग 1.4 मिलियन डॉलर शामिल हैं।",
+    "कंपनी LEO-PNT पर काम कर रही है, यानी पृथ्वी की निचली कक्षा में घूमने वाले सैटेलाइट से जगह, रास्ता और सही समय बताने की सेवा। आज ज़्यादातर फ़ोन, गाड़ियां, बैंक और बिजली ग्रिड अमेरिकी GPS जैसे सिस्टम के सिग्नल पर चलते हैं, जिनके सैटेलाइट काफ़ी ऊंचाई पर हैं। भारत का अपना क्षेत्रीय सिस्टम NavIC है। लेकिन VyomIC का कहना है कि कम ऊंचाई वाले सैटेलाइट के सिग्नल ज़्यादा मज़बूत होते हैं, उन्हें जाम करना मुश्किल होता है और वे शहरों व इमारतों के अंदर भी बेहतर काम करते हैं।",
+    "VyomIC 2026 के आख़िर तक ज़मीन पर अपने नेविगेशन पेलोड का प्रदर्शन करना चाहती है। रिपोर्टों के मुताबिक़ पहला सैटेलाइट 2027 में लॉन्च करने की योजना है। एक रिपोर्ट के अनुसार कंपनी का लंबा लक्ष्य 2033 तक 250 सैटेलाइट का नेटवर्क बनाना है।",
+    "रिपोर्टों के मुताबिक़ रेनमैटर के दिनेश पई ने कहा कि इस क्षेत्र में भारत अभी विदेशी तकनीक पर निर्भर है, इसलिए यह निवेश किया गया। नेविगेशन और टाइमिंग सिग्नल रणनीतिक रूप से अहम माने जाते हैं, क्योंकि सेना, टेलीकॉम नेटवर्क और बैंकिंग सिस्टम सब इन पर टिके हैं। इनके बंद होने या जानबूझकर जाम किए जाने से सब कुछ ठप हो सकता है।",
+    "2020 में सरकार ने अंतरिक्ष क्षेत्र निजी कंपनियों के लिए खोला था। तब से भारत की निजी स्पेस कंपनियों में निवेश बढ़ रहा है। tice.news के मुताबिक़ इसी हफ़्ते बेंगलुरु के एक और स्टार्टअप SpaceRelays ने कैंपस फ़ंड की अगुवाई में 8.58 करोड़ रुपये की शुरुआती फ़ंडिंग जुटाई।",
+    "बड़ा सैटेलाइट नेटवर्क बनाने और लॉन्च करने में अब तक जुटाई रक़म से कहीं ज़्यादा पैसा लगेगा। इसके लिए VyomIC को सरकारी और कारोबारी ग्राहक भी जुटाने होंगे।"
+   ]
+  },
+  "st": "karnataka",
+  "tr": {
+   "h": "ಬೆಂಗಳೂರಿನ ಸ್ಟಾರ್ಟ್‌ಅಪ್ VyomIC ಗೆ 11.5 ಮಿಲಿಯನ್ ಡಾಲರ್ ಹೂಡಿಕೆ: ಕೆಳ ಕಕ್ಷೆಯಲ್ಲಿ ಭಾರತೀಯ ಉಪಗ್ರಹ ನ್ಯಾವಿಗೇಶನ್ ಜಾಲ ನಿರ್ಮಾಣ",
+   "d": "ಕೆಳ ಭೂಕಕ್ಷೆಯಿಂದ GPS ಮಾದರಿಯ ಸ್ಥಳ ಸೇವೆಗೆ ದೇಶೀಯ ಪರ್ಯಾಯ ನಿರ್ಮಿಸುವುದು ಕಂಪನಿಯ ಗುರಿ; ಮೊದಲ ಉಪಗ್ರಹವನ್ನು 2027ರಲ್ಲಿ ಉಡಾಯಿಸುವ ಯೋಜನೆ ಇದೆ.",
+   "b": [
+    "ಬೆಂಗಳೂರಿನ ಬಾಹ್ಯಾಕಾಶ ತಂತ್ರಜ್ಞಾನ ಸ್ಟಾರ್ಟ್‌ಅಪ್ VyomIC ಸುಮಾರು 11.5 ಮಿಲಿಯನ್ ಡಾಲರ್, ಅಂದರೆ ಸುಮಾರು 106.5 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆ ಸಂಗ್ರಹಿಸಿದೆ. ಡೆಕ್ಕನ್ ಹೆರಾಲ್ಡ್, ಇಂಕ್42 ಮತ್ತು ಅನಾಲಿಟಿಕ್ಸ್ ಇಂಡಿಯಾ ಮ್ಯಾಗಜಿನ್ ವರದಿಗಳ ಪ್ರಕಾರ, ಈ ಸುತ್ತಿನ ನೇತೃತ್ವವನ್ನು ಝೆರೋಧಾದ ಹೂಡಿಕೆ ವಿಭಾಗ ರೇನ್‌ಮ್ಯಾಟರ್ ವಹಿಸಿದೆ. ಈ ಒಪ್ಪಂದ ಬುಧವಾರ ವರದಿಯಾಯಿತು.",
+    "ಈಗಾಗಲೇ ಹೂಡಿಕೆ ಮಾಡಿರುವ ಸ್ಪೆಷಿಯಲ್ ಇನ್ವೆಸ್ಟ್, ಬಿವೈಟಿ ಕ್ಯಾಪಿಟಲ್ ಮತ್ತು ಡಿವಿಸಿ ಕೂಡ ಭಾಗವಹಿಸಿವೆ. ಗುಜರಾತ್ ವೆಂಚರ್ ಫೈನಾನ್ಸ್ ಲಿಮಿಟೆಡ್ ನಿಧಿಯೂ ಸೇರಿದೆ ಎಂದು ಇಂಕ್42 ವರದಿ ಮಾಡಿದೆ. ಈ ಸುತ್ತಿನೊಂದಿಗೆ ಕಂಪನಿಯ ಒಟ್ಟು ಹೂಡಿಕೆ ಸುಮಾರು 14.5 ಮಿಲಿಯನ್ ಡಾಲರ್ ಆಗಿದೆ. ಇದರಲ್ಲಿ 2025ರ ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಸಿಕ್ಕ ಸುಮಾರು 1.6 ಮಿಲಿಯನ್ ಡಾಲರ್ ಮತ್ತು ಸರ್ಕಾರದ ಇನ್-ಸ್ಪೇಸ್ ಸಂಸ್ಥೆಯ ತಂತ್ರಜ್ಞಾನ ಅಳವಡಿಕೆ ನಿಧಿಯಿಂದ ಬಂದ ಸುಮಾರು 1.4 ಮಿಲಿಯನ್ ಡಾಲರ್ ಸೇರಿವೆ.",
+    "ಕಂಪನಿ LEO-PNT ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ. ಅಂದರೆ ಕೆಳ ಭೂಕಕ್ಷೆಯಲ್ಲಿರುವ ಉಪಗ್ರಹಗಳಿಂದ ಸ್ಥಳ, ದಾರಿ ಮತ್ತು ನಿಖರ ಸಮಯದ ಸೇವೆ. ಇಂದು ಹೆಚ್ಚಿನ ಫೋನ್‌ಗಳು, ವಾಹನಗಳು, ಬ್ಯಾಂಕುಗಳು ಮತ್ತು ವಿದ್ಯುತ್ ಜಾಲಗಳು ಅಮೆರಿಕದ GPS ನಂತಹ ವ್ಯವಸ್ಥೆಗಳ ಸಂಕೇತಗಳನ್ನು ಅವಲಂಬಿಸಿವೆ. ಭಾರತಕ್ಕೆ ತನ್ನದೇ ಆದ ಪ್ರಾದೇಶಿಕ ವ್ಯವಸ್ಥೆ NavIC ಇದೆ. ಆದರೆ ಕೆಳ ಕಕ್ಷೆಯ ಉಪಗ್ರಹಗಳ ಸಂಕೇತ ಹೆಚ್ಚು ಬಲವಾಗಿದ್ದು, ಜಾಮ್ ಮಾಡುವುದು ಕಷ್ಟ ಮತ್ತು ನಗರಗಳಲ್ಲಿ ಹಾಗೂ ಕಟ್ಟಡಗಳ ಒಳಗೂ ಉತ್ತಮವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು VyomIC ಹೇಳುತ್ತದೆ.",
+    "2026ರ ಅಂತ್ಯದೊಳಗೆ ನೆಲದ ಮೇಲೆ ತನ್ನ ನ್ಯಾವಿಗೇಶನ್ ಪೇಲೋಡ್ ಪ್ರದರ್ಶಿಸಲು ಕಂಪನಿ ಯೋಜಿಸಿದೆ. ಮೊದಲ ಉಪಗ್ರಹವನ್ನು 2027ರಲ್ಲಿ ಉಡಾಯಿಸುವ ಯೋಜನೆ ಇದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. 2033ರೊಳಗೆ 250 ಉಪಗ್ರಹಗಳ ಜಾಲ ನಿರ್ಮಿಸುವುದು ದೀರ್ಘಾವಧಿ ಗುರಿ ಎಂದು ಒಂದು ವರದಿ ತಿಳಿಸಿದೆ.",
+    "ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ ಭಾರತ ಆಮದು ತಂತ್ರಜ್ಞಾನದ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುವುದನ್ನು ರೇನ್‌ಮ್ಯಾಟರ್‌ನ ದಿನೇಶ್ ಪೈ ಹೂಡಿಕೆಯ ಕಾರಣವಾಗಿ ಉಲ್ಲೇಖಿಸಿದ್ದಾರೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ನ್ಯಾವಿಗೇಶನ್ ಮತ್ತು ಸಮಯದ ಸಂಕೇತಗಳು ಸೇನೆ, ದೂರಸಂಪರ್ಕ ಜಾಲಗಳು ಮತ್ತು ಹಣಕಾಸು ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಅತ್ಯಗತ್ಯ. ಅವು ನಿಂತರೆ ಅಥವಾ ಜಾಮ್ ಆದರೆ ಎಲ್ಲವೂ ಅಸ್ತವ್ಯಸ್ತವಾಗಬಹುದು.",
+    "2020ರಲ್ಲಿ ಸರ್ಕಾರ ಬಾಹ್ಯಾಕಾಶ ಕ್ಷೇತ್ರವನ್ನು ಖಾಸಗಿ ಕಂಪನಿಗಳಿಗೆ ತೆರೆದ ಬಳಿಕ ಭಾರತದ ಖಾಸಗಿ ಬಾಹ್ಯಾಕಾಶ ಕಂಪನಿಗಳಿಗೆ ಹೆಚ್ಚು ಹೂಡಿಕೆ ಬರುತ್ತಿದೆ. ಇದೇ ವಾರ ಬೆಂಗಳೂರಿನ ಮತ್ತೊಂದು ಸ್ಟಾರ್ಟ್‌ಅಪ್ SpaceRelays ಕ್ಯಾಂಪಸ್ ಫಂಡ್ ನೇತೃತ್ವದಲ್ಲಿ 8.58 ಕೋಟಿ ರೂಪಾಯಿ ಆರಂಭಿಕ ಹೂಡಿಕೆ ಪಡೆದಿದೆ.",
+    "ದೊಡ್ಡ ಉಪಗ್ರಹ ಜಾಲ ನಿರ್ಮಿಸಿ ಉಡಾಯಿಸಲು ಈವರೆಗೆ ಸಂಗ್ರಹಿಸಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು ಹಣ ಬೇಕಾಗುತ್ತದೆ. ಅದಕ್ಕಾಗಿ VyomIC ಸರ್ಕಾರಿ ಮತ್ತು ವಾಣಿಜ್ಯ ಗ್ರಾಹಕರನ್ನು ಗಳಿಸಬೇಕಾಗುತ್ತದೆ."
+   ]
+  },
+  "ph": [
+   "Attur Lake in Bengaluru (Yelahanka New Town Area, Bangalore), Karnataka, India, shown in an aerial view (2025). File photo.",
+   "Vraj Acharya, WELL Labs",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Attur_Lake_Bengaluru_urban_lake_Karnataka_India_aerial_view.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "eu-fines-tiktok-a-record-eur-1-91-billion-over-addictive",
+  "cat": "Social media",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "EU fines TikTok a record EUR 1.91 billion over 'addictive design', orders it to switch off infinite scroll and autoplay",
+  "d": "The penalty is the largest yet under Europe's Digital Services Act; TikTok says it strongly disagrees and will appeal. The app has been banned in India since 2020.",
+  "b": [
+   "The European Commission on Thursday fined TikTok EUR 1.91 billion, a little over USD 2 billion, for what it called harmful addictive design, the largest penalty so far under the European Union's Digital Services Act, according to Euronews, Reuters reports carried by Yahoo Finance, and other outlets.",
+   "The Commission said TikTok had failed to 'diligently assess risks of addictive design' on its platform and to reduce those risks. It split the fine into EUR 317 million for breaking Article 34 of the law, which requires large platforms to assess systemic risks, and EUR 1.59 billion for breaking Article 35, which requires them to act on those risks.",
+   "Along with the fine, regulators ordered TikTok to change how the app works in Europe. According to Euronews, the company must disable features such as infinite scroll, introduce effective screen-time breaks, including at night, stop minors from using the app late at night, and turn off autoplay by default.",
+   "TikTok has until the end of May 2027 to submit an action plan. If it fails to comply, the Commission can impose further fines of up to 5 per cent of the company's average daily worldwide turnover for every day of delay. The Commission says TikTok has 189 million users in the EU, many of them minors.",
+   "TikTok said it 'strongly disagrees' with the decision and would challenge it in the EU courts. A spokesperson described the ruling as politically motivated, according to several reports.",
+   "The case is being closely watched by other social media companies, whose apps use similar features to keep people scrolling. Child-safety groups in Europe have long argued that endless feeds and autoplay videos are designed to keep young users hooked, and the decision gives regulators a model they may now apply to other platforms.",
+   "TikTok has been banned in India since June 2020, when the government blocked it along with dozens of other Chinese apps on security grounds, so Indian users are not directly affected. But the debate over screen time and children's mental health is a live one in India too, where short-video apps such as Instagram Reels and YouTube Shorts now dominate. Indian rules on online platforms do not yet include design-based duties of the kind Europe is now enforcing."
+  ],
+  "s": [
+   {
+    "n": "Euronews: EU fines TikTok EUR 1.91 billion and orders overhaul of addictive features",
+    "u": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+   },
+   {
+    "n": "Yahoo Finance: EU fines TikTok EUR 1.91 billion over 'addictive design'",
+    "u": "https://finance.yahoo.com/media-advertising/articles/eu-fines-tiktok-1-91-111830904.html"
+   },
+   {
+    "n": "New Straits Times: TikTok hit with record EUR 1.91 billion EU fine",
+    "u": "https://www.nst.com.my/world/world/2026/12/1601354/tiktok-hit-record-%E2%82%AC191-billion-eu-fine-over-addictive-design"
+   },
+   {
+    "n": "Free Malaysia Today: EU fines TikTok for 'harmful impact' on users",
+    "u": "https://www.freemalaysiatoday.com/category/business/2026/12/17/eu-fines-tiktok-1-9bil-for-harmful-impact-on-users"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "यूरोपीय संघ ने TikTok पर लगाया 1.91 अरब यूरो का रिकॉर्ड जुर्माना, लत लगाने वाले डिज़ाइन पर कार्रवाई",
+   "d": "यूरोप के डिजिटल सर्विसेज़ एक्ट में अब तक का यह सबसे बड़ा जुर्माना है। TikTok ने कहा कि वह फ़ैसले को चुनौती देगा। भारत में यह ऐप 2020 से बैन है।",
+   "b": [
+    "यूरोपीय आयोग ने गुरुवार को TikTok पर 1.91 अरब यूरो, यानी 2 अरब डॉलर से कुछ ज़्यादा का जुर्माना लगाया। यूरोन्यूज़ और याहू फ़ाइनेंस पर छपी रॉयटर्स की रिपोर्ट समेत कई ख़बरों के मुताबिक़ यह कार्रवाई ऐप के 'लत लगाने वाले' डिज़ाइन पर हुई है। यूरोपीय संघ के डिजिटल सर्विसेज़ एक्ट में अब तक का यह सबसे बड़ा जुर्माना है।",
+    "आयोग ने कहा कि TikTok ने अपने ऐप के लत लगाने वाले डिज़ाइन के ख़तरों को ठीक से नहीं परखा और उन्हें कम करने के क़दम नहीं उठाए। जुर्माने के दो हिस्से हैं। 31.7 करोड़ यूरो क़ानून के आर्टिकल 34 को तोड़ने के लिए, जिसमें बड़े प्लेटफ़ॉर्म को ख़तरों का आकलन करना होता है। 1.59 अरब यूरो आर्टिकल 35 के लिए, जिसमें उन ख़तरों पर कार्रवाई करनी होती है।",
+    "जुर्माने के साथ आयोग ने यूरोप में ऐप के काम करने का तरीक़ा बदलने का आदेश भी दिया है। यूरोन्यूज़ के मुताबिक़ कंपनी को इनफ़िनिट स्क्रॉल जैसे फ़ीचर बंद करने होंगे, रात समेत स्क्रीन टाइम ब्रेक देने होंगे, नाबालिगों को देर रात ऐप चलाने से रोकना होगा और ऑटोप्ले अपने-आप बंद रखना होगा।",
+    "TikTok को मई 2027 के आख़िर तक एक एक्शन प्लान देना है। ऐसा न करने पर आयोग देरी के हर दिन के लिए कंपनी के रोज़ाना के औसत वैश्विक कारोबार के 5 फ़ीसदी तक का और जुर्माना लगा सकता है। आयोग के मुताबिक़ यूरोपीय संघ में TikTok के 18.9 करोड़ यूज़र हैं, जिनमें बड़ी संख्या में नाबालिग हैं।",
+    "TikTok ने कहा कि वह इस फ़ैसले से 'पूरी तरह असहमत' है और यूरोपीय संघ की अदालतों में इसे चुनौती देगा। कई रिपोर्टों के मुताबिक़ कंपनी के एक प्रवक्ता ने फ़ैसले को सियासत से प्रेरित बताया।",
+    "दूसरी सोशल मीडिया कंपनियां भी इस मामले पर नज़र रखे हुए हैं, क्योंकि उनके ऐप भी लोगों को स्क्रॉल करते रहने के लिए ऐसे ही फ़ीचर इस्तेमाल करते हैं। यूरोप में बच्चों की सुरक्षा के लिए काम करने वाले संगठन लंबे समय से कहते रहे हैं कि कभी न ख़त्म होने वाली फ़ीड और अपने-आप चलने वाले वीडियो बच्चों को आदी बनाने के लिए बनाए गए हैं। अब नियामक यही तरीक़ा दूसरे प्लेटफ़ॉर्म पर भी अपना सकते हैं।",
+    "भारत में TikTok जून 2020 से बैन है, जब सरकार ने सुरक्षा कारणों से इसे दर्जनों दूसरे चीनी ऐप के साथ ब्लॉक कर दिया था। इसलिए भारतीय यूज़र पर इसका सीधा असर नहीं है। लेकिन स्क्रीन टाइम और बच्चों की मानसिक सेहत पर बहस भारत में भी चल रही है, जहां अब इंस्टाग्राम रील्स और यूट्यूब शॉर्ट्स जैसे शॉर्ट वीडियो ऐप छाए हुए हैं। भारत के ऑनलाइन प्लेटफ़ॉर्म नियमों में अभी ऐप के डिज़ाइन से जुड़ी ऐसी ज़िम्मेदारियां नहीं हैं, जैसी यूरोप अब लागू कर रहा है।"
+   ]
+  },
+  "nat": 1
+ },
+ {
+  "id": "four-nepalese-un-peacekeepers-killed-as-israeli-shell-hits",
+  "cat": "West Asia",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Four Nepalese UN peacekeepers killed as Israeli shell hits UN post in southern Syria; Nepal PM calls it 'unacceptable'",
+  "d": "Israel says the shell strayed from its target and has expressed regret; Nepal wants a prompt investigation, and Indian soldiers in the area are reported safe.",
+  "b": [
+   "Four Nepalese soldiers serving with the United Nations were killed when an Israeli artillery shell struck a UN facility in southern Syria on Wednesday, according to Al Jazeera, The Times of Israel and other outlets. Reports put the number of injured at between six and 15.",
+   "The Israeli military said the shell had deviated from its intended path and hit the UN post by mistake. Israel's foreign ministry said the government deeply regretted the 'tragic incident' and offered condolences to Nepal, The Times of Israel reported.",
+   "Nepal reacted sharply. Prime Minister Balendra Shah called the strike unacceptable in a post on social media, saying the peacekeepers had stood on the front line to protect world peace, Irish broadcaster RTE reported. Nepal's foreign ministry called the attack a grave violation of international law and the UN Charter, and asked both the United Nations and Israel for a prompt and thorough investigation, according to Arab News and Free Malaysia Today.",
+   "UN Secretary-General Antonio Guterres said he was deeply saddened. His first statement mentioned two deaths, but most later reports gave the toll as four. Syria's foreign ministry condemned the strike as a violation of its sovereignty and urged the international community to act.",
+   "Nepal is one of the largest contributors of troops to UN peacekeeping missions, and its soldiers have served for decades in Lebanon and on the Golan Heights. India also has troops in UN missions in the region. Business Standard reported that Indian soldiers serving there were safe.",
+   "Southern Syria has seen repeated Israeli military activity since the fall of the Assad government in late 2024, and the UN has complained several times that its positions have been hit or put at risk. Peacekeepers are supposed to be protected under international law, and attacks on them can be treated as serious violations.",
+   "The incident also comes at a tense time across the wider region, with the standoff between Iran and the United States over the Strait of Hormuz still unresolved and ships being attacked in the Gulf and the Red Sea. The bodies of the four soldiers are expected to be flown home to Kathmandu after formalities are completed."
+  ],
+  "s": [
+   {
+    "n": "RTE: Strike on UN peacekeepers 'unacceptable', Nepali PM",
+    "u": "https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/"
+   },
+   {
+    "n": "Al Jazeera: Israeli fire kills at least four UN peacekeepers in southern Syria",
+    "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+   },
+   {
+    "n": "The Times of Israel: Errant Israeli shell hits UN site in Syria, killing 4 Nepalese peacekeepers",
+    "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+   },
+   {
+    "n": "Free Malaysia Today: Nepal calls for investigation of deadly Israeli strike on UN peacekeepers",
+    "u": "https://www.freemalaysiatoday.com/category/world/2026/12/17/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria"
+   },
+   {
+    "n": "Business Standard: Israeli shelling kills 4 UN peacekeepers in Syria; Indian soldiers safe",
+    "u": "https://www.business-standard.com/amp/world-news/israeli-shelling-kills-4-un-peacekeepers-in-syria-indian-soldiers-safe-126121601716_1.html"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "सीरिया में UN चौकी पर इसराइली गोला गिरा, नेपाल के चार शांति सैनिक मारे गए",
+   "d": "इसराइल ने कहा कि गोला निशाने से भटक गया और अफ़सोस जताया। नेपाल ने जल्द जांच की मांग की। इलाक़े में तैनात भारतीय सैनिक सुरक्षित बताए गए हैं।",
+   "b": [
+    "दक्षिणी सीरिया में बुधवार को संयुक्त राष्ट्र की एक चौकी पर इसराइली तोप का गोला गिरा, जिसमें UN के साथ तैनात नेपाल के चार सैनिक मारे गए। अल जज़ीरा, द टाइम्स ऑफ़ इसराइल और दूसरी रिपोर्टों में घायलों की संख्या 6 से 15 के बीच बताई गई है।",
+    "इसराइली सेना ने कहा कि गोला अपने रास्ते से भटक गया और ग़लती से UN चौकी पर जा गिरा। द टाइम्स ऑफ़ इसराइल के मुताबिक़ इसराइल के विदेश मंत्रालय ने इस 'दुखद घटना' पर गहरा अफ़सोस जताया और नेपाल के प्रति संवेदना जताई।",
+    "नेपाल ने कड़ी प्रतिक्रिया दी। आयरलैंड के प्रसारक आरटीई के मुताबिक़ प्रधानमंत्री बालेंद्र शाह ने सोशल मीडिया पर इस हमले को अस्वीकार्य बताया। उन्होंने कहा कि ये सैनिक दुनिया में शांति बचाने के लिए सबसे आगे खड़े थे। अरब न्यूज़ और फ़्री मलेशिया टुडे के अनुसार नेपाल के विदेश मंत्रालय ने इसे अंतरराष्ट्रीय क़ानून और UN चार्टर का गंभीर उल्लंघन बताया और संयुक्त राष्ट्र व इसराइल दोनों से फ़ौरन और पूरी जांच की मांग की।",
+    "UN महासचिव एंटोनियो गुटेरेस ने गहरा दुख जताया। उनके पहले बयान में दो मौतों का ज़िक्र था, लेकिन बाद की ज़्यादातर रिपोर्टों में चार मौतें बताई गईं। सीरिया के विदेश मंत्रालय ने हमले को अपनी संप्रभुता का उल्लंघन बताया और दुनिया से कार्रवाई की अपील की।",
+    "नेपाल UN शांति मिशनों में सबसे ज़्यादा सैनिक भेजने वाले देशों में है। उसके सैनिक दशकों से लेबनान और गोलान हाइट्स में तैनात रहे हैं। भारत के सैनिक भी इस इलाक़े के UN मिशनों में हैं। बिज़नेस स्टैंडर्ड के मुताबिक़ वहां तैनात भारतीय सैनिक सुरक्षित हैं।",
+    "2024 के आख़िर में असद सरकार गिरने के बाद से दक्षिणी सीरिया में इसराइली सेना की गतिविधियां बार-बार हुई हैं। UN कई बार शिकायत कर चुका है कि उसकी चौकियों पर हमले हुए या वे ख़तरे में आईं। अंतरराष्ट्रीय क़ानून के तहत शांति सैनिकों को सुरक्षा मिलती है और उन पर हमला गंभीर उल्लंघन माना जाता है।",
+    "यह घटना ऐसे समय हुई है जब पूरे इलाक़े में तनाव है। होर्मुज़ जलडमरूमध्य पर ईरान और अमेरिका का टकराव अब तक नहीं सुलझा है और खाड़ी व लाल सागर में जहाज़ों पर हमले हो रहे हैं। औपचारिकताएं पूरी होने के बाद चारों सैनिकों के शव काठमांडू भेजे जाने की उम्मीद है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Nepalese soldiers serving with the United Nations. File photo.",
+   "MONUSCO Photos",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "Bogoro,_Ituri,_RDC_PHOTO_DU_JOUR_DU_JEUDI_20_JANVIER_2022.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "philippine-senate-convicts-vice-president-sara-duterte-on",
+  "cat": "Philippines",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Philippine Senate convicts Vice President Sara Duterte on unexplained wealth charge; she is removed and barred from public office",
+  "d": "Fifteen of 20 senator-judges voted guilty, just enough for the two-thirds needed; Duterte becomes the first Philippine vice president convicted through impeachment.",
+  "b": [
+   "The Philippine Senate, sitting as an impeachment court, on Thursday convicted Vice President Sara Duterte on the charge that she had amassed wealth she could not explain, removing her from office and barring her from holding any public office in the future, according to The Philippine Star, the Philippine Daily Inquirer and GMA News.",
+   "Fifteen of the 20 senator-judges eligible to vote found her guilty under Article II of the impeachment complaint, which dealt with unexplained wealth and irregularities in her statements of assets, liabilities and net worth. That was exactly the two-thirds majority required. Most reports say four senators voted to acquit and one abstained, though one Manila Bulletin item reversed those two numbers.",
+   "Reports named Senators Bong Go, Imee Marcos, Robin Padilla and Camille Villar as the votes for acquittal. The surprise of the day was Senator Pia Cayetano, who broke with her minority bloc to vote for conviction. GMA News reported the moment the count reached the 14 votes earlier described as needed, before a 15th guilty vote sealed the outcome.",
+   "Duterte, the daughter of former President Rodrigo Duterte, is the first vice president in the Philippines to be convicted through impeachment. During the trial, prosecutors argued that she could not account for about 817 million pesos in wealth, while her defence said the case had not been proved and that the charges were politically driven.",
+   "The verdict ends, at least for now, the political career of a leader who was widely seen as a future presidential contender and whose family has long been a dominant force in Mindanao. It is also a major moment in the bitter feud between the Duterte family and President Ferdinand Marcos Jr, whose alliance with Sara Duterte, formed for the 2022 election, collapsed in 2024.",
+   "Duterte's camp is expected to challenge the verdict, possibly before the Supreme Court. Her supporters had argued throughout that the impeachment was an attempt to keep her out of the 2028 presidential race.",
+   "For India, which has been building closer defence and trade ties with Manila, the verdict is unlikely to change relations directly, but it adds to political uncertainty in an important partner in the South China Sea."
+  ],
+  "s": [
+   {
+    "n": "The Philippine Star: Sara Duterte convicted, barred from office in historic impeachment vote",
+    "u": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+   },
+   {
+    "n": "Inquirer: Live updates, Sara Duterte impeachment verdict",
+    "u": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+   },
+   {
+    "n": "Manila Bulletin: Guilty! Sara Duterte's political future collapses",
+    "u": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+   },
+   {
+    "n": "GMA News: Senate reaches 14 votes to convict Sara Duterte",
+    "u": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+   },
+   {
+    "n": "Cebu Daily News: Sara Duterte convicted, 15 senator-judges vote guilty",
+    "u": "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "फ़िलीपींस की उपराष्ट्रपति सारा दुतेर्ते दोषी करार, पद गया और चुनाव लड़ने पर भी रोक",
+   "d": "20 में से 15 सीनेटरों ने दोषी माना, जो ज़रूरी दो-तिहाई बहुमत के बराबर था। महाभियोग से हटाई जाने वाली वे फ़िलीपींस की पहली उपराष्ट्रपति हैं।",
+   "b": [
+    "फ़िलीपींस की सीनेट ने महाभियोग अदालत के तौर पर गुरुवार को उपराष्ट्रपति सारा दुतेर्ते को आमदनी से ज़्यादा संपत्ति के आरोप में दोषी ठहराया। द फ़िलीपीन स्टार, फ़िलीपीन डेली इन्क्वायरर और जीएमए न्यूज़ के मुताबिक़ इस फ़ैसले से वे पद से हट गई हैं और आगे कोई भी सरकारी पद नहीं संभाल सकेंगी।",
+    "वोट देने के हक़दार 20 सीनेटरों में से 15 ने उन्हें महाभियोग शिकायत के आर्टिकल II में दोषी माना। यह आरोप बेहिसाब संपत्ति और संपत्ति-देनदारी के ब्योरे में गड़बड़ी से जुड़ा था। 15 वोट ठीक उतने थे जितना दो-तिहाई बहुमत चाहिए था। ज़्यादातर रिपोर्टों के मुताबिक़ चार सीनेटरों ने उन्हें बरी करने के पक्ष में वोट दिया और एक ने वोट नहीं दिया। मनीला बुलेटिन की एक रिपोर्ट में ये दोनों आंकड़े उलटे बताए गए।",
+    "रिपोर्टों के मुताबिक़ बॉन्ग गो, इमी मार्कोस, रॉबिन पदिल्ला और कैमिल विलार ने बरी करने के पक्ष में वोट दिया। सबसे चौंकाने वाला वोट सीनेटर पिया कायेतानो का रहा, जिन्होंने अपने अल्पमत गुट से अलग होकर दोषी के पक्ष में वोट दिया। जीएमए न्यूज़ ने बताया कि गिनती पहले 14 वोट तक पहुंची, फिर 15वें वोट से फ़ैसला पक्का हुआ।",
+    "सारा दुतेर्ते पूर्व राष्ट्रपति रोड्रिगो दुतेर्ते की बेटी हैं। वे महाभियोग में दोषी ठहराई जाने वाली फ़िलीपींस की पहली उपराष्ट्रपति हैं। सुनवाई के दौरान अभियोजन पक्ष ने कहा था कि वे क़रीब 81.7 करोड़ पेसो की संपत्ति का हिसाब नहीं दे पाईं। उनके वकीलों का कहना था कि आरोप साबित नहीं हुए और मामला सियासी बदले की कार्रवाई है।",
+    "इस फ़ैसले से फ़िलहाल उस नेता का राजनीतिक सफ़र रुक गया है जिन्हें भविष्य की राष्ट्रपति उम्मीदवार माना जा रहा था। उनका परिवार लंबे समय से मिंडानाओ की राजनीति पर हावी रहा है। यह दुतेर्ते परिवार और राष्ट्रपति फ़र्डिनेंड मार्कोस जूनियर के बीच कड़वी लड़ाई का भी बड़ा मोड़ है। 2022 का चुनाव दोनों ने साथ लड़ा था, लेकिन 2024 में यह गठबंधन टूट गया।",
+    "माना जा रहा है कि दुतेर्ते का खेमा इस फ़ैसले को चुनौती देगा, शायद सुप्रीम कोर्ट में। उनके समर्थक शुरू से कहते रहे हैं कि महाभियोग उन्हें 2028 के राष्ट्रपति चुनाव से बाहर रखने की कोशिश है।",
+    "भारत हाल के सालों में फ़िलीपींस के साथ रक्षा और व्यापार के रिश्ते मज़बूत कर रहा है। इस फ़ैसले से रिश्तों पर सीधा असर पड़ने की उम्मीद नहीं है, लेकिन दक्षिण चीन सागर में एक अहम साझेदार देश में सियासी अनिश्चितता ज़रूर बढ़ी है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Philippine Vice President Sara Duterte (seated, far right) was the lone resource person not to take an oath to tell the truth during the House Committee on Good… (2024). File photo.",
+   "House Press and Public Affairs Bureau, House of Representatives of the Philippines",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Duterte_refuses_to_take_an_oath_at_a_congressional_budget_hearing.jpg",
+   "Vice_President_Sara_Duterte_refuses_to_take_an_oath_at_a_congressional_budget_hearing.jpg",
+   "50% 22%"
+  ],
+  "lead": 1
+ },
+ {
+  "id": "sensex-ends-49-points-higher-at-83-586-after-a-weak-start-it",
+  "cat": "Markets",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Sensex ends 49 points higher at 83,586 after a weak start; IT shares fall about 2% as Nifty slips to 25,660",
+  "d": "Midcaps and smallcaps gained while Infosys led the IT sell-off; traders weighed high interest rates and rising oil prices after Wednesday's 923-point fall.",
+  "b": [
+   "Indian shares ended almost unchanged on Thursday after a nervous session, with gains in smaller companies offsetting a sharp fall in technology stocks. The BSE Sensex closed up 49.23 points, or 0.06 per cent, at 83,586.55, while the NSE Nifty 50 slipped 6.45 points, or 0.03 per cent, to 25,660.25, according to IANS figures carried by The Hawk and NationPress.",
+   "The day began on a weak note. The Sensex opened 129.75 points lower at 83,407.57 and the Nifty started at 25,596.20, down 70.50 points, as investors stayed cautious after Wednesday's heavy losses, when the Sensex fell 923 points in a global sell-off. India TV reported that the Sensex was down about 129 points in early trade, with Infosys losing around 2 per cent.",
+   "Information technology was the weakest sector of the day, with the Nifty IT index down about 2 per cent, HDFC Sky's market report said. IT companies earn most of their revenue in the United States and Europe, and worries about slower spending by overseas clients in a high-interest-rate world have weighed on the sector for weeks.",
+   "The broader market told a different story. The Nifty Midcap index rose 0.4 per cent and the Nifty Smallcap index gained 0.9 per cent, suggesting that some investors used the recent fall to buy shares of smaller companies at lower prices.",
+   "Two global worries hung over the market. The first is interest rates, which remain high after the US Federal Reserve's recent hike and make bonds more attractive than shares for many investors. The second is crude oil. Prices have been rising because of the standoff between Iran and the United States over the Strait of Hormuz, and India imports most of the oil it uses, so higher prices raise costs for companies and can push up inflation.",
+   "The rupee has also come under pressure this week as oil climbed, and is trading weaker than 92 to the dollar.",
+   "Market watchers say the coming days will depend on news from West Asia and on foreign investors, who have been selling Indian shares on bad days. For small investors, analysts generally advise against reacting to a single day's move."
+  ],
+  "s": [
+   {
+    "n": "HDFC Sky: Market close report, December 17, 2026",
+    "u": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
+   },
+   {
+    "n": "India TV: 17 December 2026 stock market updates",
+    "u": "https://www.indiatvnews.com/business/markets/17-december-2026-stock-market-updates-sensex-falls-129-points-nifty-below-25-600-infosys-drops-2-pc-2026-12-17-1062094"
+   },
+   {
+    "n": "The Hawk: Sensex and Nifty on 17 December 2026",
+    "u": "https://www.thehawk.in/share-market-today/2026-12-17"
+   },
+   {
+    "n": "NationPress: Sensex gains 49 points, Nifty ends below 25,700",
+    "u": "https://www.nationpress.com/business/sensex-gains-49-nifty-ends-below-25700"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "कमज़ोर शुरुआत के बाद सेंसेक्स 49 अंक चढ़कर बंद, IT शेयर 2% टूटे",
+   "d": "मिडकैप और स्मॉलकैप शेयर चढ़े, इंफ़ोसिस की अगुवाई में IT शेयर गिरे। बुधवार की 923 अंकों की गिरावट के बाद निवेशक ब्याज दरों और तेल पर नज़र रखे रहे।",
+   "b": [
+    "गुरुवार को घबराहट भरे कारोबार के बाद शेयर बाज़ार लगभग वहीं बंद हुआ जहां से चला था। छोटी कंपनियों के शेयरों में तेज़ी ने टेक शेयरों की गिरावट की भरपाई कर दी। द हॉक और नेशनप्रेस में छपे आईएएनएस के आंकड़ों के मुताबिक़ बीएसई सेंसेक्स 49.23 अंक यानी 0.06 फ़ीसदी चढ़कर 83,586.55 पर बंद हुआ। एनएसई का निफ़्टी 50 6.45 अंक यानी 0.03 फ़ीसदी गिरकर 25,660.25 पर रहा।",
+    "दिन की शुरुआत कमज़ोर रही। सेंसेक्स 129.75 अंक नीचे 83,407.57 पर खुला और निफ़्टी 70.50 अंक गिरकर 25,596.20 पर खुला। बुधवार को दुनिया भर के बाज़ारों में बिकवाली के बीच सेंसेक्स 923 अंक टूटा था, इसलिए निवेशक सतर्क थे। इंडिया टीवी के मुताबिक़ शुरुआती कारोबार में सेंसेक्स क़रीब 129 अंक नीचे था और इंफ़ोसिस क़रीब 2 फ़ीसदी गिरा।",
+    "एचडीएफ़सी स्काई की रिपोर्ट के मुताबिक़ दिन में सबसे कमज़ोर IT सेक्टर रहा। निफ़्टी IT इंडेक्स क़रीब 2 फ़ीसदी गिरा। IT कंपनियां अपनी ज़्यादातर कमाई अमेरिका और यूरोप से करती हैं। ऊंची ब्याज दरों के दौर में विदेशी ग्राहक ख़र्च घटा सकते हैं, इसी डर से कई हफ़्तों से इस सेक्टर पर दबाव है।",
+    "बाक़ी बाज़ार की तस्वीर अलग रही। निफ़्टी मिडकैप इंडेक्स 0.4 फ़ीसदी और निफ़्टी स्मॉलकैप इंडेक्स 0.9 फ़ीसदी चढ़ा। इससे लगता है कि कुछ निवेशकों ने हाल की गिरावट में छोटी कंपनियों के शेयर सस्ते में ख़रीदे।",
+    "बाज़ार पर दो बड़ी चिंताएं रहीं। पहली ब्याज दरें, जो अमेरिकी फ़ेडरल रिज़र्व की हालिया बढ़ोतरी के बाद ऊंची बनी हुई हैं। इससे कई निवेशकों को शेयरों से ज़्यादा बॉन्ड फ़ायदेमंद लगते हैं। दूसरी चिंता कच्चा तेल है। होर्मुज़ जलडमरूमध्य को लेकर ईरान और अमेरिका के टकराव से तेल महंगा हो रहा है। भारत अपनी ज़रूरत का ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए महंगा तेल कंपनियों का ख़र्च और महंगाई दोनों बढ़ा सकता है।",
+    "तेल चढ़ने से इस हफ़्ते रुपया भी दबाव में है और डॉलर के मुक़ाबले 92 से नीचे चल रहा है।",
+    "जानकारों का कहना है कि आने वाले दिनों में बाज़ार की चाल पश्चिम एशिया की ख़बरों और विदेशी निवेशकों पर टिकी रहेगी, जो कमज़ोर दिनों में भारतीय शेयर बेचते रहे हैं। छोटे निवेशकों को आम तौर पर सलाह दी जाती है कि एक दिन की चाल देखकर घबराकर फ़ैसला न लें।"
+   ]
+  },
+  "nat": 1
+ },
+ {
+  "id": "bhajan-lal-sharma-pitches-rajasthan-as-a-global-stone-hub-at",
+  "cat": "Industry",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bhajan Lal Sharma pitches Rajasthan as a global stone hub at Udaipur forum; state has over 20,000 stone units employing 10 lakh people",
+  "d": "The Chief Minister spoke of stone parks and a stone mandi at Sikandra in Dausa; earlier in the day he walked through Delwara village meeting residents.",
+  "b": [
+   "Rajasthan Chief Minister Bhajan Lal Sharma said his government wants to turn the state into a major global hub for stone processing, technology, design, value addition and exports, speaking at the 11th Global Stone Technology Forum in Udaipur, according to NationPress and a press release carried by Udaipur Times.",
+   "Sharma said Rajasthan contributes more to India's total stone production than any other state, and that more than 20,000 stone units are now working in the state, giving jobs to over 10 lakh people. The state is famous for marble from Makrana and Rajsamand, granite from Jalore and sandstone from Dholpur and Karauli, which are used in buildings across India and abroad.",
+   "To grow the industry, Sharma said, the government is developing dedicated stone parks, and work is under way on a stone mandi, or market, at Sikandra in Dausa district. He called for wider use of modern technology, innovation and fresh investment so that more of the value from Rajasthan's stone stays in the state rather than going to processing centres elsewhere.",
+   "The forum was organised by the Centre for Development of Stones, set up by the state industrial body RIICO, along with Laghu Udyog Bharti. Organisers expected around 1,000 delegates, including experts from Italy, Germany and China, countries known for stone-cutting machinery and design. Reports differ on whether the Chief Minister spoke on Wednesday or Thursday.",
+   "The stone trade is a big employer in southern and western Rajasthan, but it has also faced criticism over illegal mining, dust-related lung disease among workers, and damage to the Aravalli hills. Sharma's speech focused on growth and exports; he did not announce new rules on mining or worker safety.",
+   "The Chief Minister has spent the past few days in the Mewar region. On Thursday morning he walked through the lanes of Delwara village in Rajsamand district, meeting elderly residents and children and hearing their complaints, according to Pratahkal. A day earlier, after a request from a local NCC cadet at a village meeting, he had ordered a Rajasthan Roadways bus for the village, and reports say a shuttle service has now been approved.",
+   "In February, Sharma had said his government was committed to making Rajasthan's stone industry the largest in the country."
+  ],
+  "s": [
+   {
+    "n": "NationPress: Rajasthan CM Sharma calls for stone industry technology push",
+    "u": "https://www.nationpress.com/national/rajasthan-cms-stone-industry-push"
+   },
+   {
+    "n": "Udaipur Times: Rajasthan CM highlights mineral sector",
+    "u": "https://udaipurtimes.com/press-release/rajasthan-cm-highlights-mineral-sector/cid19731061.htm"
+   },
+   {
+    "n": "NationPress: Rajasthan CM opens stone technology forum in Udaipur",
+    "u": "https://www.nationpress.com/national/rajasthan-cm-opens-udaipur-stone-forum"
+   },
+   {
+    "n": "Pratahkal: CM Bhajanlal Sharma in Delwara, roadways shuttle service approved",
+    "u": "https://www.pratahkal.com/jaipur/rajasthan-cm-bhajanlal-sharma-delwara-visit-roadways-shuttle-service-1661680"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "भजनलाल का एलान- राजस्थान को बनाएंगे पत्थर उद्योग का ग्लोबल हब",
+   "d": "उदयपुर में मुख्यमंत्री ने कहा कि राज्य में 20 हज़ार से ज़्यादा स्टोन यूनिट 10 लाख लोगों को रोज़गार दे रही हैं। दौसा के सिकंदरा में स्टोन मंडी बन रही है।",
+   "b": [
+    "राजस्थान के मुख्यमंत्री भजनलाल शर्मा ने कहा है कि उनकी सरकार राज्य को पत्थर की प्रोसेसिंग, तकनीक, डिज़ाइन, वैल्यू एडिशन और एक्सपोर्ट का बड़ा ग्लोबल हब बनाना चाहती है। नेशनप्रेस और उदयपुर टाइम्स में छपी प्रेस रिलीज़ के मुताबिक़ वे उदयपुर में 11वें ग्लोबल स्टोन टेक्नोलॉजी फ़ोरम में बोल रहे थे।",
+    "शर्मा ने कहा कि देश के कुल पत्थर उत्पादन में राजस्थान का हिस्सा सबसे ज़्यादा है। राज्य में 20 हज़ार से ज़्यादा स्टोन यूनिट चल रही हैं, जिनसे 10 लाख से ज़्यादा लोगों को काम मिला है। मकराना और राजसमंद का मार्बल, जालोर का ग्रेनाइट और धौलपुर-करौली का सैंडस्टोन देश-विदेश की इमारतों में लगता है।",
+    "मुख्यमंत्री ने बताया कि उद्योग को बढ़ाने के लिए सरकार ख़ास स्टोन पार्क बना रही है। दौसा ज़िले के सिकंदरा में स्टोन मंडी का काम चल रहा है। उन्होंने नई तकनीक, इनोवेशन और नए निवेश पर ज़ोर दिया, ताकि राजस्थान के पत्थर की असली कमाई राज्य में ही रहे और प्रोसेसिंग के लिए माल बाहर न जाए।",
+    "फ़ोरम का आयोजन राज्य की औद्योगिक संस्था रीको के सेंटर फ़ॉर डेवलपमेंट ऑफ़ स्टोन्स और लघु उद्योग भारती ने मिलकर किया। आयोजकों को क़रीब 1,000 प्रतिनिधियों के आने की उम्मीद थी। इनमें इटली, जर्मनी और चीन के विशेषज्ञ भी शामिल थे, जो पत्थर काटने की मशीनों और डिज़ाइन के लिए जाने जाते हैं। मुख्यमंत्री बुधवार को बोले या गुरुवार को, इस पर रिपोर्टों में फ़र्क़ है।",
+    "पत्थर का कारोबार दक्षिणी और पश्चिमी राजस्थान में बड़ा रोज़गार देता है। लेकिन अवैध खनन, मज़दूरों में धूल से होने वाली फेफड़ों की बीमारी और अरावली को हो रहे नुक़सान को लेकर इस पर सवाल भी उठते रहे हैं। शर्मा का भाषण विकास और एक्सपोर्ट पर रहा। खनन या मज़दूरों की सुरक्षा पर उन्होंने कोई नया नियम घोषित नहीं किया।",
+    "मुख्यमंत्री पिछले कुछ दिनों से मेवाड़ इलाक़े में हैं। प्रातःकाल के मुताबिक़ गुरुवार सुबह वे राजसमंद ज़िले के देलवाड़ा गांव की गलियों में पैदल घूमे और बुज़ुर्गों व बच्चों से मिलकर उनकी समस्याएं सुनीं। एक दिन पहले गांव की चौपाल में एक एनसीसी कैडेट की मांग पर उन्होंने गांव के लिए रोडवेज़ बस चलाने को कहा था। रिपोर्टों के मुताबिक़ अब शटल सेवा को मंज़ूरी मिल गई है।",
+    "फ़रवरी में भी शर्मा ने कहा था कि उनकी सरकार राजस्थान के पत्थर उद्योग को देश में सबसे बड़ा बनाने के लिए पूरी तरह तैयार है।"
+   ]
+  },
+  "st": "rajasthan",
+  "ph": [
+   "Rajasthan Chief Minister Bhajan Lal Sharma. File photo.",
+   "Vice President's Secretariat",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Bhajan_Lal_Sharma_and_deputies_meets_VP_of_India.jpg",
+   "50% 38%"
+  ]
+ },
+ {
+  "id": "samrat-choudhary-orders-steps-to-restore-the-closed-motihari",
+  "cat": "Industry",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Samrat Choudhary orders steps to restore the closed Motihari sugar mill, links revival to farm incomes and jobs",
+  "d": "The Chief Minister gave the direction at a review of the sugarcane industries department; no timeline or budget has been announced yet.",
+  "b": [
+   "Bihar Chief Minister Samrat Choudhary has directed officials to take the steps needed to restore the closed sugar mill in Motihari, the headquarters of East Champaran district, according to UNI and NationPress. He gave the instruction on Thursday during a review of the state's sugarcane industries department.",
+   "The Chief Minister tied the revival to two of his government's main promises: higher incomes for farmers and jobs for young people. Sugarcane is one of the main cash crops in north Bihar's Champaran belt, and the closure of mills over the years has left many growers dependent on factories farther away or on selling to local jaggery units at lower prices.",
+   "This is not the first time the Motihari mill has been promised a second life. At the Bapudham Mahotsav in Motihari on September 1 this year, Choudhary said work to restart the mill would begin soon, while announcing 145 schemes worth Rs 285 crore for the district, according to reports at the time.",
+   "The latest reports do not give a timeline, a budget or details of how the mill will be run. That last question is important: an earlier report by the trade publication ChiniMandi said the Motihari mill was in the private sector, which could complicate any state-led revival. The same report said the government planned to reopen nine closed sugar mills in Bihar in phases. That report is close to a year old, and it is not clear how far that plan has moved.",
+   "Bihar was once among India's larger sugar producers, but dozens of mills shut down from the 1990s onwards because of losses, old machinery and unpaid dues. Reviving them has been a promise of successive governments, and the NDA has repeated it since winning last year's Assembly election.",
+   "The direction comes a day after Choudhary launched the Navgati scholarship for children of transport workers in Patna and repeated his government's target of providing jobs and work to one crore people by 2030. Restarting closed industries such as the Motihari mill is part of that plan, officials say.",
+   "Farmers' groups in Champaran are likely to watch closely for a firm date. Until the government announces funds and an operator, the revival will remain a promise rather than a project."
+  ],
+  "s": [
+   {
+    "n": "UNI: News digest, December 17, 2026",
+    "u": "https://www.uniindia.com/national/uni-news-digest-at-1700-hrs/280418"
+   },
+   {
+    "n": "NationPress: Bihar CM orders action to restore Motihari sugar mill",
+    "u": "https://www.nationpress.com/national/bihar-cm-orders-motihari-mill-action"
+   },
+   {
+    "n": "Asianet Newsable: Bihar CM vows to restart Motihari sugar mill, unveils Rs 285 cr projects",
+    "u": "https://newsable.asianetnews.com/india/bihar-cm-vows-to-restart-motihari-sugar-mill-unveils-rs-285cr-projects-articleshow-2gri08g"
+   },
+   {
+    "n": "ChiniMandi: Bihar govt to reopen closed nine sugar mills in phases",
+    "u": "https://www.chinimandi.com/bihar-govt-to-reopen-closed-nine-sugar-mills-in-phases-deputy-cm-samarth-choudhary/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "मोतिहारी की बंद चीनी मिल फिर चलाने की तैयारी, सम्राट चौधरी ने दिए निर्देश",
+   "d": "मुख्यमंत्री ने गन्ना उद्योग विभाग की समीक्षा में यह आदेश दिया। अभी न कोई तारीख़ तय है, न बजट।",
+   "b": [
+    "बिहार के मुख्यमंत्री सम्राट चौधरी ने अफ़सरों से कहा है कि पूर्वी चंपारण के ज़िला मुख्यालय मोतिहारी की बंद चीनी मिल को फिर से चालू करने के लिए ज़रूरी क़दम उठाए जाएं। यूएनआई और नेशनप्रेस के मुताबिक़ उन्होंने गुरुवार को गन्ना उद्योग विभाग की समीक्षा बैठक में यह निर्देश दिया।",
+    "मुख्यमंत्री ने मिल को दोबारा चलाने को अपनी सरकार के दो बड़े वादों से जोड़ा, किसानों की आमदनी बढ़ाना और युवाओं को रोज़गार देना। उत्तर बिहार के चंपारण इलाक़े में गन्ना किसानों की बड़ी नक़दी फ़सल है। मिलें बंद होने से कई किसानों को दूर की फ़ैक्ट्रियों पर या कम दाम में गुड़ बनाने वालों पर निर्भर रहना पड़ता है।",
+    "मोतिहारी मिल को फिर चलाने का वादा पहली बार नहीं हुआ है। इस साल 1 सितंबर को मोतिहारी के बापूधाम महोत्सव में चौधरी ने कहा था कि मिल चालू करने का काम जल्द शुरू होगा। उस समय उन्होंने ज़िले के लिए 285 करोड़ रुपये की 145 योजनाओं का एलान भी किया था।",
+    "ताज़ा रिपोर्टों में कोई समय-सीमा, बजट या मिल चलाने के तरीक़े का ब्योरा नहीं है। यह आख़िरी सवाल अहम है। चीनी कारोबार की पत्रिका चीनीमंडी की एक पुरानी रिपोर्ट के मुताबिक़ मोतिहारी मिल निजी क्षेत्र की है, इसलिए सरकार के लिए इसे चलाना आसान नहीं होगा। उसी रिपोर्ट में कहा गया था कि सरकार बिहार की नौ बंद चीनी मिलों को चरणों में खोलना चाहती है। वह रिपोर्ट क़रीब एक साल पुरानी है और साफ़ नहीं है कि वह योजना कहां तक पहुंची।",
+    "एक समय बिहार देश के बड़े चीनी उत्पादक राज्यों में था। लेकिन 1990 के दशक से घाटे, पुरानी मशीनों और बक़ाया भुगतान की वजह से दर्जनों मिलें बंद हो गईं। हर सरकार ने इन्हें फिर चलाने का वादा किया है। पिछले साल विधानसभा चुनाव जीतने के बाद एनडीए भी यह वादा दोहराता रहा है।",
+    "यह निर्देश ऐसे समय आया है जब एक दिन पहले ही चौधरी ने पटना में ट्रांसपोर्ट कामगारों के बच्चों के लिए नवगति स्कॉलरशिप शुरू की थी। उन्होंने 2030 तक एक करोड़ लोगों को नौकरी और रोज़गार देने का लक्ष्य भी दोहराया था। अफ़सरों का कहना है कि मोतिहारी मिल जैसी बंद फ़ैक्ट्रियों को फिर चलाना इसी योजना का हिस्सा है।",
+    "चंपारण के किसान संगठन अब पक्की तारीख़ का इंतज़ार करेंगे। जब तक सरकार पैसे और मिल चलाने वाली कंपनी का एलान नहीं करती, तब तक यह एक वादा ही रहेगा, प्रोजेक्ट नहीं।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Bihar Chief Minister Samrat Choudhary. File photo.",
+   "Information and public relations department Government of Bihar",
+   "Attribution",
+   "https://commons.wikimedia.org/wiki/File:Samrat_Chaudhary_in_Rajgir.jpg",
+   "Samrat_Chaudhary_in_Rajgir.jpg",
+   "50% 25%"
+  ]
+ },
+ {
+  "id": "rekha-gupta-sets-up-task-force-under-kapil-mishra-to-speed",
+  "cat": "Housing",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Rekha Gupta sets up task force under Kapil Mishra to speed up property registration in Delhi's unauthorised colonies; free registry for women under study",
+  "d": "Thousands of PM-UDAY applications are stuck between agencies; the government wants registrations to move faster from the new year and is weighing lower fees.",
+  "b": [
+   "Delhi Chief Minister Rekha Gupta has ordered a special task force to clear the backlog under PM-UDAY, the scheme that gives residents of the capital's unauthorised colonies ownership rights over their homes, according to reports in The Statesman, ThePrint and Millennium Post. The task force will be headed by Cabinet Minister Kapil Mishra.",
+   "The decision came after a review meeting at the Delhi Secretariat on Wednesday with MLAs and officials. Reports said the scheme had been slowed by a system in which several agencies handle different stages of the work, and by a shortage of staff to process applications.",
+   "The task force has been asked to clear pending applications and remove technical and administrative hurdles. It will coordinate with the Revenue Department and the agencies concerned, look into problems raised by MLAs from their constituencies, and meet regularly so that issues do not pile up, The Statesman reported.",
+   "The government is also considering cutting the cost for families. According to ThePrint, the Chief Minister said Delhi was looking at waiving property registration charges for women and reducing the fees for others under the scheme. No final decision has been announced.",
+   "Officials want registrations to move faster from the start of the new year. The issue of conveyance deeds and authorisation slips, the two documents residents need to register their property under PM-UDAY, has been extended until January 2027.",
+   "The scale of the task is large. Of the 1,731 unauthorised colonies identified in 2019, 1,511 had been notified for regularisation as of April 6, 2026, according to earlier figures cited by the Chief Minister. The remaining 220 are held up because they fall on forest land, in the Yamuna's O-Zone, or close to protected monuments.",
+   "Unauthorised colonies are home to a large share of Delhi's population, and ownership papers have been a political promise in every recent election in the city. Residents without registered titles often struggle to get bank loans against their homes or to sell them at a fair price.",
+   "Kapil Mishra is expected to hold the task force's first meeting soon. Newswalas will report on any change in fees once the government announces it."
+  ],
+  "s": [
+   {
+    "n": "The Statesman: Delhi govt to simplify PM-UDAY rules for families in unauthorised colonies",
+    "u": "https://www.thestatesman.com/cities/delhi/delhi-govt-to-simplify-pm-uday-rules-for-families-living-in-unauthorised-colonies-to-secure-ownership-rights-of-their-homes-cm-1503675156.html"
+   },
+   {
+    "n": "ThePrint: Delhi govt mulls free property registration for women in unauthorised colonies",
+    "u": "https://theprint.in/india/delhi-govt-mulls-free-property-registration-for-women-in-unauthorised-colones-cm-gupta/3128661/"
+   },
+   {
+    "n": "Millennium Post: Delhi mulls free property registration for women",
+    "u": "https://www.millenniumpost.in/delhi/delhi-mulls-free-property-registration-for-women-in-unauthorised-colonies-gupta-687194"
+   },
+   {
+    "n": "The Statesman: 1,511 unauthorised colonies regularised under PM UDAY",
+    "u": "https://www.thestatesman.com/india/1511-unauthorised-colonies-regularised-under-pm-uday-scheme-in-delhi-cm-gupta-1503579035.html"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "कच्ची कॉलोनियों में रजिस्ट्री तेज़ करने को कपिल मिश्रा की अगुवाई में टास्क फ़ोर्स",
+   "d": "PM-UDAY की हज़ारों अर्ज़ियां अलग-अलग विभागों में अटकी हैं। सरकार नए साल से काम तेज़ करना चाहती है और महिलाओं के लिए मुफ़्त रजिस्ट्री पर विचार कर रही है।",
+   "b": [
+    "दिल्ली की मुख्यमंत्री रेखा गुप्ता ने PM-UDAY योजना का अटका काम निपटाने के लिए एक ख़ास टास्क फ़ोर्स बनाने का आदेश दिया है। इस योजना से राजधानी की कच्ची (अनधिकृत) कॉलोनियों में रहने वालों को उनके घरों का मालिकाना हक़ मिलता है। द स्टेट्समैन, द प्रिंट और मिलेनियम पोस्ट की रिपोर्टों के मुताबिक़ टास्क फ़ोर्स की कमान कैबिनेट मंत्री कपिल मिश्रा को दी गई है।",
+    "यह फ़ैसला बुधवार को दिल्ली सचिवालय में विधायकों और अफ़सरों के साथ हुई समीक्षा बैठक के बाद आया। रिपोर्टों के मुताबिक़ योजना की रफ़्तार इसलिए धीमी है क्योंकि अलग-अलग काम अलग-अलग एजेंसियों के पास हैं और अर्ज़ियां निपटाने के लिए स्टाफ़ भी कम है।",
+    "टास्क फ़ोर्स से कहा गया है कि वह अटकी अर्ज़ियां निपटाए और तकनीकी व प्रशासनिक अड़चनें दूर करे। द स्टेट्समैन के मुताबिक़ यह राजस्व विभाग और दूसरी एजेंसियों के साथ तालमेल रखेगी, विधायकों के इलाक़ों की दिक़्क़तें देखेगी और नियमित बैठकें करेगी ताकि मामले जमा न हों।",
+    "सरकार लोगों का ख़र्च घटाने पर भी सोच रही है। द प्रिंट के मुताबिक़ मुख्यमंत्री ने कहा कि दिल्ली इस योजना में महिलाओं के लिए प्रॉपर्टी रजिस्ट्री फ़ीस माफ़ करने और बाक़ी लोगों के लिए फ़ीस घटाने पर विचार कर रही है। अभी इस पर आख़िरी फ़ैसला नहीं हुआ है।",
+    "अफ़सर चाहते हैं कि नए साल की शुरुआत से रजिस्ट्री का काम तेज़ हो। PM-UDAY में रजिस्ट्री के लिए दो काग़ज़ चाहिए, कन्वेयंस डीड और ऑथराइज़ेशन स्लिप। इन्हें जारी करने की मियाद जनवरी 2027 तक बढ़ा दी गई है।",
+    "काम बहुत बड़ा है। मुख्यमंत्री के बताए पुराने आंकड़ों के मुताबिक़ 2019 में पहचानी गई 1,731 कच्ची कॉलोनियों में से 1,511 को 6 अप्रैल 2026 तक नियमित करने की अधिसूचना जारी हो चुकी थी। बाक़ी 220 इसलिए अटकी हैं क्योंकि वे जंगल की ज़मीन पर, यमुना के ओ-ज़ोन में या संरक्षित स्मारकों के पास बसी हैं।",
+    "दिल्ली की बड़ी आबादी कच्ची कॉलोनियों में रहती है। हर चुनाव में यहां मालिकाना हक़ के काग़ज़ देने का वादा होता रहा है। रजिस्ट्री न होने से लोगों को घर पर बैंक लोन लेने या उसे सही दाम पर बेचने में मुश्किल होती है।",
+    "कपिल मिश्रा जल्द ही टास्क फ़ोर्स की पहली बैठक कर सकते हैं। फ़ीस में बदलाव का एलान होते ही Newswalas इसकी ख़बर देगा।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "Delhi Cabinet Minister Kapil Mishra. File photo.",
+   "delhi.gov.in",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Kapil_Mishra.jpg",
+   "50% 1%"
+  ]
+ },
+ {
+  "id": "jharkhand-assembly-winter-session-opens-with-bjp-protest",
+  "cat": "Jharkhand",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Jharkhand Assembly winter session opens with BJP protest over JPSC and JSSC recruitment; opposition wants a longer sitting",
+  "d": "BJP MLAs raised the demands of job aspirants outside the House as the six-day session began; a vote on the delimitation bill is set for December 22.",
+  "b": [
+   "The winter session of the Jharkhand Assembly opened on Thursday with BJP legislators protesting outside the House over jobs and the state's recruitment examinations, according to IANS. The opposition MLAs took up the demands of candidates preparing for the Jharkhand Public Service Commission (JPSC) and the Jharkhand Staff Selection Commission (JSSC) exams, accusing the Hemant Soren government of delays and irregularities in hiring.",
+   "Recruitment has been one of the most sensitive issues in Jharkhand for years, in a state where government jobs remain the main hope for many educated young people. Young aspirants have often complained of exams being postponed, results held up and cases ending up in court, and the BJP has made the issue a central part of its attack on the JMM-led alliance.",
+   "Inside the House, the opening day was largely ceremonial. Chief Minister Hemant Soren welcomed Speaker Rabindranath Mahato at the start of the session, his office said in a post on social media, without giving details of the agenda.",
+   "The session is scheduled to run from December 17 to December 23, NationPress reported. The government is expected to present a supplementary budget on Friday, and extra time has been set aside on December 22 for a special debate and vote on the delimitation bill, which would change the number of seats in the Assembly. Soren had called a meeting of INDIA bloc legislators earlier this week to plan the alliance's strategy on the bill.",
+   "The BJP says the session is too short for the issues before the state. Its chief whip demanded that the session be extended to at least 15 days, UNI reported, so that the House can discuss unemployment, law and order and the recruitment exams in detail.",
+   "Jharkhand's ruling alliance has a comfortable majority in the 81-member House, so the government's business is not in danger. But with a vote on delimitation and a supplementary budget both due within a week, the opposition is expected to use every sitting to press its demands.",
+   "Newswalas will follow the debate on the delimitation bill and the supplementary budget as the session goes on."
+  ],
+  "s": [
+   {
+    "n": "The Hawk (IANS): BJP stages protest on first day of Jharkhand Assembly's Winter Session",
+    "u": "https://www.thehawk.in/news/states-and-uts/jharkhand/bjp-stages-protest-on-first-day-of-jharkhand-assemblys-winter-session-raises-jobs-recruitment-issues"
+   },
+   {
+    "n": "UNI: Jharkhand winter session opens amid BJP protest",
+    "u": "https://www.uniindia.com/east-india/agitation-jharkhand-student/280144"
+   },
+   {
+    "n": "NationPress: Soren welcomes Speaker as session begins",
+    "u": "https://www.nationpress.com/national/soren-welcomes-speaker-as-session-begins"
+   },
+   {
+    "n": "NationPress: Jharkhand Assembly session: delimitation vote on 22 December",
+    "u": "https://www.nationpress.com/all/jharkhand-delimitation-vote-on-22-december"
+   }
+  ],
+  "hi": {
+   "h": "झारखंड विधानसभा का शीतकालीन सत्र शुरू, JPSC-JSSC भर्ती पर भाजपा का प्रदर्शन",
+   "d": "छह दिन के सत्र के पहले दिन भाजपा विधायकों ने सदन के बाहर नौकरी की मांग उठाई। परिसीमन बिल पर 22 दिसंबर को वोटिंग होगी।",
+   "b": [
+    "झारखंड विधानसभा का शीतकालीन सत्र गुरुवार को शुरू हुआ और पहले ही दिन भाजपा विधायकों ने सदन के बाहर प्रदर्शन किया। आईएएनएस के मुताबिक़ विपक्षी विधायकों ने नौकरियों और भर्ती परीक्षाओं का मुद्दा उठाया। उन्होंने झारखंड लोक सेवा आयोग (JPSC) और झारखंड कर्मचारी चयन आयोग (JSSC) की परीक्षाओं की तैयारी कर रहे युवाओं की मांगें रखीं और हेमंत सोरेन सरकार पर भर्ती में देरी और गड़बड़ी का आरोप लगाया।",
+    "झारखंड में भर्ती का मुद्दा सालों से सबसे संवेदनशील रहा है। युवा अक्सर शिकायत करते हैं कि परीक्षाएं टलती हैं, नतीजे अटकते हैं और मामले अदालत तक पहुंच जाते हैं। भाजपा ने इसे झामुमो के नेतृत्व वाले गठबंधन पर हमले का बड़ा हथियार बना रखा है।",
+    "सदन के अंदर पहला दिन ज़्यादातर औपचारिक रहा। मुख्यमंत्री कार्यालय ने सोशल मीडिया पर बताया कि हेमंत सोरेन ने सत्र की शुरुआत में स्पीकर रवींद्रनाथ महतो का स्वागत किया। पोस्ट में कामकाज का ब्योरा नहीं दिया गया।",
+    "नेशनप्रेस के मुताबिक़ सत्र 17 से 23 दिसंबर तक चलेगा। सरकार शुक्रवार को अनुपूरक बजट पेश कर सकती है। 22 दिसंबर को परिसीमन बिल पर ख़ास बहस और वोटिंग के लिए अलग से समय रखा गया है। इस बिल से विधानसभा की सीटों की संख्या बदलेगी। सोरेन ने इसी हफ़्ते इंडिया गठबंधन के विधायकों की बैठक बुलाकर बिल पर रणनीति बनाई थी।",
+    "भाजपा का कहना है कि राज्य के मुद्दों के लिहाज़ से सत्र बहुत छोटा है। यूएनआई के मुताबिक़ पार्टी के चीफ़ व्हिप ने मांग की कि सत्र कम से कम 15 दिन का हो, ताकि बेरोज़गारी, क़ानून-व्यवस्था और भर्ती परीक्षाओं पर खुलकर चर्चा हो सके।",
+    "81 सदस्यों वाली विधानसभा में सत्ताधारी गठबंधन के पास आराम से बहुमत है, इसलिए सरकार के कामकाज पर कोई ख़तरा नहीं है। लेकिन एक हफ़्ते के अंदर परिसीमन पर वोटिंग और अनुपूरक बजट दोनों होने हैं, इसलिए विपक्ष हर बैठक में अपनी मांगें ज़ोर-शोर से उठा सकता है।",
+    "सत्र आगे बढ़ने के साथ Newswalas परिसीमन बिल और अनुपूरक बजट पर बहस की ख़बर देता रहेगा।"
+   ]
+  },
+  "st": "jharkhand",
+  "ph": [
+   "Jharkhand Chief Minister Hemant Soren. File photo.",
+   "Jharkhand Legislative Assembly",
+   "Attribution",
+   "https://commons.wikimedia.org/wiki/File:Kalpana_Soren_in_Jharkhand_Legislative_Assembly.jpg",
+   "Kalpana_Soren_in_Jharkhand_Legislative_Assembly.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "chhattisgarh-assembly-vandalism-two-aap-leaders-held-along",
+  "cat": "Chhattisgarh",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Chhattisgarh Assembly vandalism: two AAP leaders held along with Chitrakot sarpanch as police register four FIRs",
+  "d": "Arrests were made in Bastar; the BJP calls the storming of the Assembly a conspiracy and blames the Congress, which denies a role.",
+  "b": [
+   "Police in Chhattisgarh have arrested three people, including two local Aam Aadmi Party leaders, in the investigation into the vandalism at the state Assembly complex on December 15, according to Dainik Jagran. Besides Chitrakot sarpanch Bhanwar Maurya, whose arrest was reported on Thursday morning, the paper named AAP leaders Mansingh Netam and Birju Ram Salam. All three were picked up in the Bastar region, it said.",
+   "A report by IANS was more cautious, saying that three people had been arrested but that police had not yet officially confirmed that the arrests were linked to the Assembly incident.",
+   "Police have so far registered four FIRs at the Abhanpur and Rakhi police stations, IANS reported. The cases relate to the gherao of the Assembly by the Sarva Adivasi Samaj and the damage that followed, and include charges under the law on damage to public property among other sections.",
+   "Chief Minister Vishnu Deo Sai has told the police to identify those involved from video footage and arrest them immediately, ANI reported, and has ordered a full review of security arrangements at the Assembly. Earlier this week the state removed the state intelligence chief, the Raipur Collector and the Raipur Rural SP over the security lapse, and said it would try to recover the cost of the damage from those responsible.",
+   "The incident has quickly turned into a political fight. BJP state president Kiran Singh Deo told a press conference that the vandalism was part of a larger conspiracy. Deputy Chief Minister Arun Sao went further and accused the Congress of organising the protest that spilled into the Assembly complex. The Congress, whose state chief Deepak Baij was seen in a viral photograph with the arrested sarpanch, has rejected the charge and announced protests of its own across the state.",
+   "The arrest of AAP functionaries drags yet another party into the row. AAP had not responded to the arrests in detail by Thursday evening, and police have not said what role they believe the two leaders played on December 15.",
+   "The tribal groups behind the protest have been demanding action on land and forest rights. With more arrests expected, the police say the investigation into who planned the gherao is continuing."
+  ],
+  "s": [
+   {
+    "n": "Dainik Jagran (English): Chhattisgarh Assembly case: 3 arrested from Bastar",
+    "u": "https://english.dainikjagranmpcg.com/states/chhattisgarh/chhattisgarh-assembly-vandalism-aap%E2%80%99s-two-leaders-sarpanch-arrested/article-52083"
+   },
+   {
+    "n": "The Hawk (IANS): Police register four FIRs in Chhattisgarh Assembly vandalism case",
+    "u": "https://www.thehawk.in/news/states-and-uts/chhattisgarh/police-register-four-firs-in-chhattisgarh-assembly-vandalism-case"
+   },
+   {
+    "n": "ANI: Chhattisgarh CM orders strict action over Assembly vandalism",
+    "u": "https://www.aninews.in/news/national/general-news/chhattisgarh-cm-orders-strict-action-over-assembly-vandalism-directs-immediate-arrest-of-those-involved20261216202214/"
+   },
+   {
+    "n": "NationPress: Sai orders arrests after Assembly vandalism",
+    "u": "https://www.nationpress.com/national/sai-orders-arrests-after-assembly-vandalism"
+   }
+  ],
+  "hi": {
+   "h": "छत्तीसगढ़ विधानसभा में तोड़फोड़: सरपंच के साथ AAP के दो नेता गिरफ़्तार, चार FIR",
+   "d": "गिरफ़्तारियां बस्तर से हुईं। भाजपा ने इसे साज़िश बताया और कांग्रेस पर आरोप लगाया, कांग्रेस ने इनकार किया।",
+   "b": [
+    "छत्तीसगढ़ पुलिस ने 15 दिसंबर को विधानसभा परिसर में हुई तोड़फोड़ की जांच में तीन लोगों को गिरफ़्तार किया है। इनमें आम आदमी पार्टी के दो स्थानीय नेता भी हैं। दैनिक जागरण के मुताबिक़ चित्रकोट के सरपंच भंवर मौर्य के अलावा AAP नेता मानसिंह नेताम और बिरजू राम सलाम पकड़े गए हैं। मौर्य की गिरफ़्तारी की ख़बर गुरुवार सुबह आई थी। अख़बार के मुताबिक़ तीनों को बस्तर इलाक़े से पकड़ा गया।",
+    "आईएएनएस की रिपोर्ट थोड़ी सतर्क है। उसके मुताबिक़ तीन लोग गिरफ़्तार हुए हैं, लेकिन पुलिस ने अभी आधिकारिक तौर पर यह नहीं कहा है कि ये गिरफ़्तारियां विधानसभा वाली घटना से जुड़ी हैं।",
+    "आईएएनएस के अनुसार पुलिस अब तक अभनपुर और राखी थानों में चार एफ़आईआर दर्ज कर चुकी है। ये मामले सर्व आदिवासी समाज के विधानसभा घेराव और उसके बाद हुई तोड़फोड़ से जुड़े हैं। इनमें सरकारी संपत्ति को नुक़सान पहुंचाने वाले क़ानून समेत कई धाराएं लगाई गई हैं।",
+    "एएनआई के मुताबिक़ मुख्यमंत्री विष्णुदेव साय ने पुलिस से कहा है कि वीडियो फ़ुटेज से आरोपियों की पहचान करके उन्हें फ़ौरन गिरफ़्तार किया जाए। उन्होंने विधानसभा की सुरक्षा की पूरी समीक्षा के आदेश भी दिए हैं। इसी हफ़्ते सरकार ने सुरक्षा में चूक पर ख़ुफ़िया प्रमुख, रायपुर कलेक्टर और रायपुर ग्रामीण एसपी को हटा दिया था। सरकार ने यह भी कहा था कि नुक़सान की भरपाई दोषियों से की जाएगी।",
+    "यह मामला जल्दी ही सियासी लड़ाई बन गया है। भाजपा प्रदेश अध्यक्ष किरण सिंह देव ने प्रेस कॉन्फ़्रेंस में कहा कि तोड़फोड़ एक बड़ी साज़िश का हिस्सा थी। उपमुख्यमंत्री अरुण साव ने सीधे कांग्रेस पर आरोप लगाया कि उसी ने यह आंदोलन कराया जो विधानसभा परिसर तक पहुंच गया। कांग्रेस ने आरोप को ख़ारिज किया है और पूरे राज्य में विरोध प्रदर्शन का एलान किया है। गिरफ़्तार सरपंच की प्रदेश कांग्रेस अध्यक्ष दीपक बैज के साथ एक तस्वीर वायरल हुई थी।",
+    "AAP नेताओं की गिरफ़्तारी से इस विवाद में एक और पार्टी जुड़ गई है। गुरुवार शाम तक AAP ने इन गिरफ़्तारियों पर विस्तार से कुछ नहीं कहा था। पुलिस ने भी अभी नहीं बताया है कि 15 दिसंबर को इन दोनों नेताओं की क्या भूमिका थी।",
+    "इस आंदोलन के पीछे के आदिवासी संगठन ज़मीन और जंगल के अधिकारों पर कार्रवाई की मांग कर रहे हैं। पुलिस का कहना है कि घेराव की योजना किसने बनाई, इसकी जांच जारी है और आगे और गिरफ़्तारियां हो सकती हैं।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "Chhattisgarh Chief Minister Vishnu Deo Sai. File photo.",
+   "Ministry of Steel",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Vishnu_Deo_Sai_at_the_launch_of_the_MSTC_Metal_Mandi_“M3”_Portal,_on_the_occasion_of_the_National_seminar_on_“Steel_making_through_Induction_furnace_route_current_challenges_and_future_prospects”_(1).jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "at-saharanpur-rally-rahul-gandhi-says-he-is-looking-for",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "At Saharanpur rally, Rahul Gandhi says he is 'looking for fearless people', claims Congress has 'spies' even in the PM's house",
+  "d": "In their first joint UP rally before 2027, Rahul and Priyanka Gandhi put on a show of strength as seat-sharing talks with the Samajwadi Party hit their deadline day.",
+  "b": [
+   "Congress leader Rahul Gandhi used a large rally in Saharanpur on Thursday to attack Prime Minister Narendra Modi and the BJP, telling the crowd that his fight was against fear rather than any one person and that he was 'looking for fearless people in politics', according to UNI. He shared the stage with Priyanka Gandhi Vadra in what was billed as the siblings' first joint public meeting in Uttar Pradesh ahead of the 2027 Assembly election.",
+   "The remark that drew the most attention came when Gandhi claimed that his party had 'spies' in many government offices, including the Prime Minister's residence and agencies such as the ED, CBI and the Income Tax Department, The Statesman reported. The BJP has not yet responded in detail to the claim, which Gandhi offered without evidence.",
+   "Gandhi also turned on other opposition parties. According to National Herald and The Statesman, he criticised the DMK, Sharad Pawar's NCP (SP), the RJD, Asaduddin Owaisi and Chandrashekhar Azad over their stand on the delimitation bill, and said not a single Congress MP had backed down when the bill was put to vote in Parliament.",
+   "He also defended the party's UP in-charge Rajendra Pal Gautam over a recent remark about Jinnah. Gautam had made a mistake, admitted it and apologised, Gandhi said, but was still being attacked because he is a Dalit, ANI reported.",
+   "The rally came on the day the Congress had set as its own deadline for a seat-sharing deal with Akhilesh Yadav's Samajwadi Party. Reports say the Congress has turned down the SP's reported offer of 26 seats, and that Saharanpur became an early sore point after the SP named candidates for the Saharanpur Dehat and Behat seats. Daily Jagran described the rally as a message to the SP before final talks, with a meeting between the Gandhis and Akhilesh Yadav possible.",
+   "Local MP Imran Masood said before the rally that the BJP could not be defeated in UP without Rahul Gandhi, and accused the SP of stalling even though the Congress has accepted Akhilesh as the alliance's chief ministerial face. Suheldev Bharatiya Samaj Party chief Om Prakash Rajbhar mocked the two leaders as 'two princes of fallen kingdoms'.",
+   "Not all coverage was kind to the speech. The Hans India said Gandhi spent most of his time attacking Modi and offered little on a development agenda for the state's voters."
+  ],
+  "s": [
+   {
+    "n": "UNI: Looking for fearless people in politics: Rahul",
+    "u": "https://www.uniindia.com/north-india/politics-up-rahul-gandhi-saharanpur/280387"
+   },
+   {
+    "n": "The Statesman: Rahul Gandhi at Saharanpur rally",
+    "u": "https://www.thestatesman.com/india/we-have-spies-everywhere-inside-pms-house-in-ed-cbi-and-it-dept-rahul-gandhi-at-saharanpur-rally-1503675542.html"
+   },
+   {
+    "n": "National Herald: At Saharanpur rally, Rahul takes dig at NCP-SP, DMK, RJD, Owaisi, Azad",
+    "u": "https://www.nationalheraldindia.com/politics/rahul-gandhi-saharanpur-rally-targets-opposition-leaders-delimitation-bill"
+   },
+   {
+    "n": "Daily Jagran: Saharanpur rally a show of strength before seat-sharing talks",
+    "u": "https://www.thedailyjagran.com/india/news/up-poll-rahul-priyanka-gandhi-saharanpur-rally-show-of-strength-to-samajwadi-party-final-talks-on-seat-sharing-10340224"
+   },
+   {
+    "n": "Outlook: Rajbhar takes a dig at Akhilesh over Congress-SP seat talks",
+    "u": "https://www.outlookindia.com/elections/up-elections-2027-om-prakash-rajbhar-akhilesh-yadav-congress-sp-seat-sharing-rahul-gandhi"
+   }
+  ],
+  "hi": {
+   "h": "सहारनपुर में राहुल बोले- निडर लोगों की तलाश है, PM के घर तक हमारे जासूस",
+   "d": "2027 से पहले यूपी में राहुल और प्रियंका की पहली साझा रैली। उसी दिन सपा से सीट बंटवारे की कांग्रेस की डेडलाइन भी थी।",
+   "b": [
+    "कांग्रेस नेता राहुल गांधी ने गुरुवार को सहारनपुर की बड़ी रैली में प्रधानमंत्री नरेंद्र मोदी और भाजपा पर जमकर निशाना साधा। यूएनआई के मुताबिक़ उन्होंने कहा कि उनकी लड़ाई किसी एक व्यक्ति से नहीं, डर से है, और उन्हें राजनीति में निडर लोगों की तलाश है। मंच पर प्रियंका गांधी वाड्रा भी थीं। 2027 के विधानसभा चुनाव से पहले यूपी में यह दोनों भाई-बहन की पहली साझा जनसभा बताई जा रही थी।",
+    "सबसे ज़्यादा चर्चा उस बयान की हुई जिसमें राहुल ने दावा किया कि कांग्रेस के 'जासूस' कई सरकारी दफ़्तरों में हैं। द स्टेट्समैन के मुताबिक़ उन्होंने प्रधानमंत्री आवास, ईडी, सीबीआई और आयकर विभाग का नाम लिया। राहुल ने इस दावे का कोई सबूत नहीं दिया। भाजपा की ओर से अभी इस पर विस्तार से जवाब नहीं आया है।",
+    "राहुल ने दूसरी विपक्षी पार्टियों को भी नहीं छोड़ा। नेशनल हेराल्ड और द स्टेट्समैन के अनुसार उन्होंने परिसीमन बिल पर रुख़ को लेकर डीएमके, शरद पवार की एनसीपी (एसपी), आरजेडी, असदुद्दीन ओवैसी और चंद्रशेखर आज़ाद पर सवाल उठाए। उन्होंने कहा कि संसद में इस बिल पर वोटिंग के वक़्त कांग्रेस का एक भी सांसद पीछे नहीं हटा।",
+    "उन्होंने यूपी प्रभारी राजेंद्र पाल गौतम का भी बचाव किया, जिन्होंने हाल में जिन्ना पर बयान दिया था। एएनआई के मुताबिक़ राहुल ने कहा कि गौतम से ग़लती हुई, उन्होंने उसे माना और माफ़ी भी मांगी, फिर भी उन पर हमले हो रहे हैं क्योंकि वे दलित हैं।",
+    "यह रैली उसी दिन हुई जिसे कांग्रेस ने अखिलेश यादव की समाजवादी पार्टी से सीट बंटवारे की आख़िरी तारीख़ बताया था। रिपोर्टों के मुताबिक़ कांग्रेस ने सपा की कथित 26 सीटों की पेशकश ठुकरा दी है। सपा ने सहारनपुर देहात और बेहट सीटों पर उम्मीदवार घोषित कर दिए थे, जिससे सहारनपुर शुरू से विवाद की जड़ बना। दैनिक जागरण ने रैली को आख़िरी दौर की बातचीत से पहले सपा को दिया गया संदेश बताया। गांधी परिवार और अखिलेश की मुलाक़ात भी हो सकती है।",
+    "रैली से पहले स्थानीय सांसद इमरान मसूद ने कहा कि राहुल गांधी के बिना यूपी में भाजपा को हराया नहीं जा सकता। उन्होंने आरोप लगाया कि कांग्रेस ने अखिलेश को मुख्यमंत्री का चेहरा मान लिया है, फिर भी सपा बातचीत लटका रही है। सुभासपा प्रमुख ओम प्रकाश राजभर ने दोनों नेताओं को 'उजड़ी हुई सल्तनतों के दो शहज़ादे' कहकर तंज़ कसा।",
+    "भाषण की तारीफ़ हर जगह नहीं हुई। द हंस इंडिया ने लिखा कि राहुल ने ज़्यादातर वक़्त मोदी पर हमले में लगाया और राज्य के वोटरों के लिए विकास की कोई ठोस बात कम रखी।"
+   ]
+  },
+  "st": "uttar-pradesh"
+ },
+ {
+  "id": "yogi-government-tables-rs-80-447-crore-supplementary-budget",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi government tables Rs 80,447 crore supplementary budget, with Rs 60,000 crore set aside for the CM Kamal scheme for women",
+  "d": "Finance Minister Suresh Khanna's second supplementary budget for 2026-27 is far bigger than the Rs 50,000 crore first expected; the House will debate and vote on it on Friday.",
+  "b": [
+   "The Uttar Pradesh government on Thursday placed a second supplementary budget of Rs 80,446.96 crore for 2026-27 before the state Assembly, a much larger sum than the Rs 50,000 crore to Rs 75,000 crore that had been talked about in the days before the sitting. Finance Minister Suresh Khanna presented the demands in the winter session, which began on December 11, according to reports in Prabhat Khabar, Haribhoomi and other Hindi outlets.",
+   "Almost the entire amount is for day-to-day spending. Reports put revenue expenditure at Rs 79,359.24 crore, capital outlay at about Rs 1,079 crore and a small sum of Rs 8.46 crore for public debt. One report gave the capital portion as Rs 1,087.72 crore, so the final split will be clear only from the official documents.",
+   "The biggest single item, according to a breakdown published by News Watch India, is Rs 60,000 crore for the Mukhyamantri Kamal Yojana, the government's new scheme for women. Another Rs 12,500 crore is set aside for the Mukhyamantri Kisan Kalyan Yojana for farmers. The same list shows Rs 1,000 crore for Ayushman Bharat health cover and Rs 547.40 crore for the Jal Jeevan Mission, which brings piped water to rural homes.",
+   "The timing matters. Uttar Pradesh votes for a new Assembly in 2027, and both the women's scheme and the farmers' scheme are expected to be central to the BJP's campaign. Opposition parties have repeatedly accused the government of announcing large schemes close to an election, while the government says the money is for promises already made in the main budget.",
+   "A live report by Haribhoomi said the budget was tabled after noisy scenes in the House, and that proceedings were adjourned for a while after the uproar. With this supplementary budget, the report said, the state's total budget for the year goes past Rs 10.52 lakh crore.",
+   "The House is scheduled to debate and vote on the supplementary demands on Friday, December 18. Reports also say an interim budget for 2027-28 is on the session's agenda, since a full budget may not be possible before the election.",
+   "Thursday's sitting also took place against the backdrop of protests outside the Assembly, where police detained Nishad Party workers demanding reservation for the community. Newswalas will update this story with details of the debate."
+  ],
+  "s": [
+   {
+    "n": "Prabhat Khabar: UP Assembly winter session third day, supplementary budget",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-assembly-winter-session-2026-third-day-yogi-government-supplementary-budget-december-17"
+   },
+   {
+    "n": "Haribhoomi: UP Supplementary Budget 2026 live updates",
+    "u": "https://www.haribhoomi.com/state-local/uttar-pradesh/news/up-supplementary-budget-2026-live-updates-vidhan-sabha-suresh-khanna-women-farmers-focus-126256"
+   },
+   {
+    "n": "News Watch India: UP Supplementary Budget 2026-27 allocations",
+    "u": "https://newswatchindia.com/up-supplementary-budget-2026-27-yogi-government/"
+   },
+   {
+    "n": "Live Times: Rs 80,446.96 crore supplementary budget presented",
+    "u": "https://www.livetimes.news/regional/uttar-pradesh/up-budget-supplementary-budget-presented-legislative-assembly-235784"
+   },
+   {
+    "n": "TNP News: Yogi government presents Rs 80,447 crore supplementary budget",
+    "u": "https://tnpnews.in/state/yogi-government-presents-supplementary-budget-80447-crore-up-34836"
+   }
+  ],
+  "hi": {
+   "h": "योगी सरकार का 80,447 करोड़ का अनुपूरक बजट, महिलाओं की कमल योजना को 60 हज़ार करोड़",
+   "d": "वित्त मंत्री सुरेश खन्ना का यह दूसरा अनुपूरक बजट 50 हज़ार करोड़ के अनुमान से कहीं बड़ा है। शुक्रवार को सदन में इस पर बहस और वोटिंग होगी।",
+   "b": [
+    "उत्तर प्रदेश सरकार ने गुरुवार को विधानसभा में 2026-27 का दूसरा अनुपूरक बजट पेश किया। इसका आकार 80,446.96 करोड़ रुपये है। सत्र से पहले 50 हज़ार से 75 हज़ार करोड़ रुपये तक की बात हो रही थी, लेकिन बजट उससे कहीं बड़ा निकला। प्रभात ख़बर, हरिभूमि और दूसरे हिंदी अख़बारों के मुताबिक़ वित्त मंत्री सुरेश खन्ना ने इसे शीतकालीन सत्र में रखा, जो 11 दिसंबर से चल रहा है।",
+    "इस पैसे का लगभग पूरा हिस्सा रोज़मर्रा के ख़र्च के लिए है। रिपोर्टों के अनुसार राजस्व ख़र्च 79,359.24 करोड़ रुपये, पूंजीगत ख़र्च क़रीब 1,079 करोड़ रुपये और सरकारी क़र्ज़ के लिए 8.46 करोड़ रुपये हैं। एक रिपोर्ट में पूंजीगत हिस्सा 1,087.72 करोड़ रुपये बताया गया है, इसलिए सही आंकड़ा सरकारी दस्तावेज़ों से ही साफ़ होगा।",
+    "न्यूज़ वॉच इंडिया के ब्योरे के मुताबिक़ सबसे बड़ी रक़म, 60,000 करोड़ रुपये, मुख्यमंत्री कमल योजना के लिए है। यह महिलाओं के लिए सरकार की नई योजना है। किसानों की मुख्यमंत्री किसान कल्याण योजना को 12,500 करोड़ रुपये मिले हैं। इसी सूची में आयुष्मान भारत के लिए 1,000 करोड़ और गांवों में नल से पानी पहुंचाने वाले जल जीवन मिशन के लिए 547.40 करोड़ रुपये हैं।",
+    "इस बजट का समय अहम है। 2027 में यूपी में विधानसभा चुनाव हैं। महिलाओं और किसानों की ये दोनों योजनाएं भाजपा के प्रचार का बड़ा हिस्सा मानी जा रही हैं। विपक्ष बार-बार आरोप लगाता रहा है कि सरकार चुनाव से ठीक पहले बड़ी योजनाएं ला रही है। सरकार का कहना है कि यह पैसा उन वादों के लिए है जो मुख्य बजट में पहले ही किए गए थे।",
+    "हरिभूमि की लाइव रिपोर्ट के मुताबिक़ बजट सदन में हंगामे के बाद पेश हुआ और कुछ देर के लिए कार्यवाही रोकनी पड़ी। रिपोर्ट के अनुसार इस अनुपूरक बजट के बाद राज्य का इस साल का कुल बजट 10.52 लाख करोड़ रुपये से ऊपर चला गया है।",
+    "सदन में शुक्रवार, 18 दिसंबर को इस पर बहस और वोटिंग होनी है। रिपोर्टों के मुताबिक़ इस सत्र में 2027-28 का अंतरिम बजट भी रखा जा सकता है, क्योंकि चुनाव से पहले पूरा बजट लाना शायद मुमकिन न हो।",
+    "गुरुवार को विधानसभा के बाहर भी माहौल गर्म रहा। निषाद समाज के लिए आरक्षण की मांग कर रहे निषाद पार्टी के कार्यकर्ताओं को पुलिस ने हिरासत में लिया। बहस का ब्योरा आने पर Newswalas यह ख़बर अपडेट करेगा।"
+   ]
+  },
+  "st": "uttar-pradesh"
+ },
+ {
   "id": "philippine-senate-votes-on-removing-vice-president-sara",
   "cat": "Philippines",
   "t": "17 Dec, 12:04 PM",
@@ -511,8 +1452,7 @@
    "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
    "Yogi_Adityanath_2026.jpg",
    "50% 33%"
-  ],
-  "lead": 1
+  ]
  },
  {
   "id": "maharashtra-starts-building-a-bigger-vidhan-bhavan-in-nagpur",
@@ -11796,968 +12736,6 @@
    "https://commons.wikimedia.org/wiki/File:Anand_Mohan_Singh_%28cropped%29.jpg",
    "Anand_Mohan_Singh_(cropped).jpg",
    "50% 1%"
-  ]
- },
- {
-  "id": "amit-shah-reaches-kanpur-for-a-two-day-up-push-meets-yogi",
-  "cat": "Elections",
-  "t": "14 Dec, 11:58 PM",
-  "ts": "2026-12-14T23:58:12+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Amit Shah reaches Kanpur for a two-day UP push, meets Yogi and BJP leaders to review 2027 readiness in 52 seats",
-  "d": "The Home Minister's first stop on a tour that also covers Varanasi focuses on the Kanpur-Bundelkhand region, where the BJP wants to fix weak booths before the Assembly election.",
-  "b": [
-   "Union Home Minister Amit Shah arrived in Kanpur on Monday evening at the start of a two-day tour of Uttar Pradesh, his second big outing in the state in as many days, as the BJP steps up its preparations for the 2027 Assembly election.",
-   "According to a PTI report from Kanpur, Shah met Chief Minister Yogi Adityanath, state BJP president Pankaj Chaudhary and several senior leaders soon after landing. Party MPs, MLAs and members of the Legislative Council from the region were also present at the meeting.",
-   "The focus of the Kanpur stop is the party's Kanpur-Bundelkhand region. Reports say the regional core group was to review the BJP's position in 52 Assembly constituencies spread across 17 districts, looking at booth committees, local factional disputes and the seats the party lost or won narrowly last time. Some outlets placed the core group meeting on Monday evening at a hotel in the city, while others said it would be held on Tuesday morning.",
-   "On Tuesday, Shah is scheduled to address a 'Vijay Sankalp Sammelan' of party workers in Kanpur before flying to Varanasi, where a similar review of the Kashi region is planned. Local reports differed on the exact venue of the Kanpur meeting, naming a ground in Sakenagar in one account and a site in Maurang Mandi in another.",
-   "The visit comes a day after Shah and Yogi shared the stage in Agra, where they formally opened the BJP's campaign for 2027 and attacked the Samajwadi Party and Congress. On Sunday Yogi had also been in Kanpur, where he opened projects worth Rs 2,940 crore and handed out tablets to students.",
-   "Party insiders quoted in the Hindi press said the leadership wants each regional unit to identify weak booths and set targets well before the election year begins. The BJP is also collecting public suggestions for its manifesto through its 'Mera UP, Mera Sujhav' drive.",
-   "The opposition has dismissed the tour. Samajwadi Party leaders have said the BJP is turning to big rallies because it has no answer on jobs and prices, while the Congress and SP are still negotiating seat-sharing for 2027.",
-   "Newswalas will follow Shah's speech in Kanpur and the Varanasi leg of the tour on Tuesday."
-  ],
-  "s": [
-   {
-    "n": "Deccan Herald: Amit Shah on 2-day UP visit from December 14",
-    "u": "https://www.deccanherald.com/elections/uttar-pradesh/amit-shah-on-2-day-up-visit-from-december-14-to-hold-key-meeting-with-bjp-leaders-workers-4252965"
-   },
-   {
-    "n": "ThePrint: Amit Shah in Kanpur for key BJP meeting",
-    "u": "https://theprint.in/india/up-amit-shah-in-kanpur-for-key-bjp-meeting/3126662/"
-   },
-   {
-    "n": "Hindi Daily Kiran: Amit Shah Kanpur visit, focus on 52 seats",
-    "u": "https://hindi.dailykiran.com/%E0%A4%86%E0%A4%97%E0%A4%BE%E0%A4%AE%E0%A5%80-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%AD%E0%A4%BE-%E0%A4%9A%E0%A5%81%E0%A4%A8%E0%A4%BE%E0%A4%B5-%E0%A4%B8%E0%A5%87-%E0%A4%AA/"
-   },
-   {
-    "n": "India.com: Amit Shah to begin two-day visit to UP",
-    "u": "https://www.india.com/news/india/up-assembly-elections-2027-home-minister-amit-shah-bjp-yogi-adityanath-vijay-sankalp-sammelans-narendra-modi-nitin-nabin-dinesh-sharma-keshav-prasad-maurya-8552906/"
-   }
-  ],
-  "hi": {
-   "h": "अमित शाह कानपुर पहुंचे, योगी के साथ 52 सीटों पर 2027 की तैयारी परखी",
-   "d": "दो दिन के यूपी दौरे पर गृह मंत्री का फोकस कानपुर-बुंदेलखंड क्षेत्र पर है। मंगलवार को वे कार्यकर्ताओं को संबोधित करेंगे और फिर वाराणसी जाएंगे।",
-   "b": [
-    "केंद्रीय गृह मंत्री अमित शाह सोमवार शाम दो दिन के उत्तर प्रदेश दौरे पर कानपुर पहुंचे। भाजपा 2027 के विधानसभा चुनाव की तैयारी तेज़ कर रही है और यह दौरा उसी का हिस्सा है।",
-    "PTI की रिपोर्ट के मुताबिक, कानपुर पहुंचते ही शाह ने मुख्यमंत्री योगी आदित्यनाथ, प्रदेश भाजपा अध्यक्ष पंकज चौधरी और कई बड़े नेताओं के साथ बैठक की। इलाके के सांसद, विधायक और एमएलसी भी इसमें मौजूद रहे।",
-    "इस दौरे का फोकस कानपुर-बुंदेलखंड क्षेत्र है। खबरों के मुताबिक, क्षेत्रीय कोर ग्रुप 17 ज़िलों की 52 विधानसभा सीटों पर पार्टी की हालत की समीक्षा करेगा। इसमें बूथ कमेटियां, स्थानीय गुटबाज़ी और पिछली बार हारी या कम अंतर से जीती सीटों पर बात होगी। कुछ खबरों में यह बैठक सोमवार शाम बताई गई, तो कुछ में मंगलवार सुबह।",
-    "मंगलवार को शाह कानपुर में कार्यकर्ताओं के 'विजय संकल्प सम्मेलन' को संबोधित करेंगे। इसके बाद वे वाराणसी जाएंगे, जहां काशी क्षेत्र की ऐसी ही समीक्षा होनी है। सम्मेलन की जगह को लेकर स्थानीय खबरों में अलग-अलग नाम आए हैं।",
-    "यह दौरा आगरा के एक दिन बाद हो रहा है। वहां शाह और योगी ने एक ही मंच से 2027 के चुनाव प्रचार की शुरुआत की थी और सपा-कांग्रेस पर हमला बोला था। रविवार को योगी भी कानपुर में थे, जहां उन्होंने 2,940 करोड़ रुपये की परियोजनाएं दीं और छात्रों को टैबलेट बांटे।",
-    "हिन्दी अख़बारों में पार्टी सूत्रों के हवाले से कहा गया है कि नेतृत्व चाहता है कि हर क्षेत्र अपने कमज़ोर बूथ अभी से पहचाने और लक्ष्य तय करे। पार्टी 'मेरा यूपी, मेरा सुझाव' अभियान से घोषणापत्र के लिए लोगों के सुझाव भी जुटा रही है।",
-    "विपक्ष ने दौरे को ज़्यादा अहमियत नहीं दी है। सपा नेताओं का कहना है कि नौकरी और महंगाई पर जवाब न होने की वजह से भाजपा बड़ी रैलियों का सहारा ले रही है। उधर सपा और कांग्रेस के बीच 2027 के लिए सीटों पर बातचीत अभी चल रही है।",
-    "Newswalas मंगलवार को शाह के कानपुर भाषण और वाराणसी दौरे पर नज़र रखेगा।"
-   ]
-  },
-  "st": "uttar-pradesh",
-  "ph": [
-   "Union Home Minister Amit Shah. File photo.",
-   "Ministry of Home Affairs",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Shri_Amit_Shah_in_Raigad.jpg",
-   "50% 20%"
-  ]
- },
- {
-  "id": "elevenlabs-opens-first-india-office-in-bengaluru-signs",
-  "cat": "AI",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "ElevenLabs opens first India office in Bengaluru, signs second pact with Karnataka and offers free AI voice credits to 1,000 startups",
-  "d": "IT Minister Priyank Kharge opened the office; the voice AI company says India is its second-largest enterprise market and values its startup support at about $5.5 million.",
-  "b": [
-   "London-based voice AI company ElevenLabs opened its first office in India in Bengaluru on Monday and signed a second memorandum of understanding with the Karnataka government, according to Business Standard and the company's own announcement.",
-   "Karnataka's Minister for IT and Biotechnology, Priyank Kharge, inaugurated the office along with the company's India leadership. ElevenLabs said India is now its second-largest market for business customers.",
-   "Under the new agreement, signed through the Karnataka Innovation and Technology Society, ElevenLabs will support up to 1,000 startups in the state with 33 million platform credits each for 12 months. Analytics India Magazine valued the commitment at about $5.5 million. The credits can be used across the company's tools, from conversational voice agents and text-to-speech to transcription and music generation.",
-   "The two sides will also look at running joint masterclasses and training sessions for founders and developers, the company said.",
-   "This is the second agreement between ElevenLabs and Karnataka in two months. The first, signed in October at the ElevenLabs Summit in Bengaluru, focused on using voice AI for citizen services, on safe and responsible use of AI, and on helping people in the state who have lost their ability to speak to get their voices back through AI voice restoration.",
-   "ElevenLabs is best known for realistic AI voices that can speak many languages, including Hindi, Tamil and other Indian languages. Its tools are used for audiobooks, dubbing videos, customer service bots and accessibility apps. The technology has also raised concerns worldwide about voice cloning and deepfake calls, and the company says it uses safeguards to stop its voices being misused.",
-   "The opening adds to a string of investments by global AI companies in India this year, as the government's IndiaAI Mission pushes for local models and as companies chase one of the world's largest pools of software developers. Earlier this month, Bengaluru startup Soket AI released an open version of its 26-billion-parameter EKA-1 model after raising $27 million.",
-   "Karnataka has been competing with other states, including Telangana, Tamil Nadu and Uttar Pradesh, to attract AI offices and data centres."
-  ],
-  "s": [
-   {
-    "n": "Business Standard: ElevenLabs opens first India office in Bengaluru to deepen AI presence",
-    "u": "https://www.business-standard.com/companies/news/elevenlabs-opens-first-india-office-in-bengaluru-to-deepen-ai-presence-126121400756_1.html"
-   },
-   {
-    "n": "ElevenLabs blog: ElevenLabs opens an office in Bengaluru, Karnataka",
-    "u": "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou"
-   },
-   {
-    "n": "Analytics India Magazine: ElevenLabs opens Bengaluru office, pledges $5.5 Mn in AI credits",
-    "u": "https://analyticsindiamag.com/ai-news/elevenlabs-opens-bengaluru-office-pledges-55-mn-in-ai-credits-for-1000-karnataka-startups"
-   },
-   {
-    "n": "The Tribune: Soket AI raises USD 27 million seed round",
-    "u": "https://www.tribuneindia.com/news/business/india-ai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai"
-   }
-  ],
-  "sec": "tech",
-  "hi": {
-   "h": "इलेवनलैब्स ने बेंगलुरु में खोला भारत का पहला दफ़्तर, 1,000 स्टार्टअप को मुफ़्त क्रेडिट",
-   "d": "कर्नाटक के आईटी मंत्री प्रियांक खड़गे ने दफ़्तर का उद्घाटन किया। वॉयस एआई कंपनी ने राज्य सरकार से दूसरा समझौता किया है।",
-   "b": [
-    "लंदन की वॉयस एआई कंपनी इलेवनलैब्स ने सोमवार को बेंगलुरु में भारत का अपना पहला दफ़्तर खोला। बिज़नेस स्टैंडर्ड और कंपनी के बयान के मुताबिक़ उसने कर्नाटक सरकार के साथ दूसरा समझौता (एमओयू) भी किया।",
-    "कर्नाटक के आईटी और बायोटेक्नोलॉजी मंत्री प्रियांक खड़गे ने कंपनी के भारत के अधिकारियों के साथ दफ़्तर का उद्घाटन किया। इलेवनलैब्स ने कहा कि कारोबारी ग्राहकों के मामले में भारत अब उसका दूसरा सबसे बड़ा बाज़ार है।",
-    "नए समझौते के तहत इलेवनलैब्स राज्य के 1,000 तक स्टार्टअप को 12 महीने के लिए 3.3 करोड़ प्लेटफ़ॉर्म क्रेडिट देगी। एनालिटिक्स इंडिया मैगज़ीन के मुताबिक़ इसकी क़ीमत क़रीब 55 लाख डॉलर है। ये क्रेडिट कंपनी के सभी टूल पर इस्तेमाल हो सकते हैं, जैसे बात करने वाले वॉयस एजेंट, टेक्स्ट से आवाज़ बनाना, ट्रांसक्रिप्शन और म्यूज़िक बनाना।",
-    "कंपनी ने बताया कि दोनों मिलकर स्टार्टअप फ़ाउंडर्स और डेवलपर्स के लिए मास्टरक्लास और ट्रेनिंग भी कराएंगे।",
-    "दो महीने में इलेवनलैब्स और कर्नाटक का यह दूसरा समझौता है। पहला समझौता अक्टूबर में बेंगलुरु में इलेवनलैब्स समिट के दौरान हुआ था। उसमें सरकारी सेवाओं में वॉयस एआई के इस्तेमाल, एआई के सुरक्षित इस्तेमाल और बोलने की ताक़त खो चुके लोगों को एआई से आवाज़ लौटाने पर ज़ोर था।",
-    "इलेवनलैब्स असली जैसी एआई आवाज़ों के लिए जानी जाती है, जो हिंदी, तमिल और दूसरी भारतीय भाषाओं समेत कई भाषाओं में बोल सकती हैं। इसके टूल ऑडियोबुक, वीडियो डबिंग, कस्टमर सर्विस बॉट और दिव्यांगों के ऐप में इस्तेमाल होते हैं। दुनिया भर में इस तकनीक से आवाज़ की नक़ल और डीपफ़ेक कॉल को लेकर चिंता भी जताई गई है। कंपनी का कहना है कि वह ग़लत इस्तेमाल रोकने के इंतज़ाम रखती है।",
-    "इस साल दुनिया की कई एआई कंपनियों ने भारत में निवेश किया है। सरकार का इंडियाएआई मिशन देसी मॉडल बनाने पर ज़ोर दे रहा है, और कंपनियां दुनिया के सबसे बड़े सॉफ़्टवेयर डेवलपर समूहों में से एक तक पहुंचना चाहती हैं। इसी महीने बेंगलुरु के स्टार्टअप सॉकेट एआई ने 2.7 करोड़ डॉलर जुटाने के बाद अपने 26 अरब पैरामीटर वाले मॉडल ईका-1 का ओपन वर्ज़न जारी किया।",
-    "एआई दफ़्तर और डेटा सेंटर अपने यहां लाने के लिए कर्नाटक की होड़ तेलंगाना, तमिलनाडु और उत्तर प्रदेश जैसे राज्यों से है।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Karnataka IT Minister Priyank Kharge, who opened the ElevenLabs office. File photo.",
-   "Ministry of Tourism",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Priyank_Kharge.jpg",
-   "50% 6%"
-  ]
- },
- {
-  "id": "g20-summit-opens-at-trump-s-doral-resort-with-no-south",
-  "cat": "Diplomacy",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "G20 summit opens at Trump's Doral resort with no South Africa and Putin on video; Trump-Xi dinner and Modi bilateral on the cards",
-  "d": "About 35 delegations are in Miami for two days of talks on trade, China, AI and Ukraine; the White House is aiming for one-on-one deals rather than a joint statement.",
-  "b": [
-   "The G20 leaders' summit opened on Monday at the Trump National Doral resort near Miami, with US President Donald Trump hosting about 35 delegations for two days of talks dominated by trade, China, artificial intelligence and the war in Ukraine, according to ANI, CBS Miami and Al Jazeera.",
-   "Trump began the day with a pull-aside meeting with French President Emmanuel Macron, before a welcome ceremony, the family photograph and the first working session, according to the published schedule. The biggest moment is expected on Tuesday, when Trump hosts Chinese President Xi Jinping for a bilateral dinner, their fourth meeting this year, amid tension over US limits on semiconductor exports to China.",
-   "Russian President Vladimir Putin is joining by video. Ukrainian President Volodymyr Zelensky, who was not invited, urged partners not to welcome Russia back onto the international stage, and Ukraine was hit by power cuts as Russian strikes on its energy grid continued.",
-   "This year's summit has been unusual from the start. South Africa, a founding G20 member that held the presidency last year, was not invited, as Trump announced in November 2025, and several international institutions have also been left out, Al Jazeera reported. The White House has said it prefers to sign bilateral agreements rather than aim for a broad joint statement.",
-   "For India, the focus is on Prime Minister Narendra Modi's expected one-on-one meeting with Trump. Trump told reporters at the White House that he would meet Modi and that 'the trade deal is going fine with India'. Negotiators have been working on the deal for nearly 22 months, and Commerce Minister Piyush Goyal said last week that the two sides were close to agreement on almost every issue.",
-   "Modi, who arrived in Miami on Sunday, is also expected to speak up for developing countries on debt, climate finance and access to technology, continuing the theme of India's own G20 presidency in 2023.",
-   "Crowds waving Chinese flags greeted Xi's motorcade as it arrived at the resort on Sunday. In Miami, road closures around Doral have snarled traffic, and some schools moved to online classes for the summit, NBC Miami reported."
-  ],
-  "s": [
-   {
-    "n": "ANI: G20 summit opens in Florida as world leaders arrive in Miami; Trump to host Xi dinner and sign trade deals",
-    "u": "https://www.aninews.in/news/world/us/g20-summit-opens-in-florida-as-world-leaders-arrive-in-miami-trump-to-host-xi-dinner-and-sign-trade-deals20261214173522/"
-   },
-   {
-    "n": "CBS Miami: Trump opens G20 summit in South Florida as world leaders arrive",
-    "u": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/"
-   },
-   {
-    "n": "Al Jazeera: G20 Miami summit, who's attending, who's not and what's on the agenda",
-    "u": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda"
-   },
-   {
-    "n": "ANI: PM Modi at Miami G20 Summit, Trump bilateral talks, India-US trade deal",
-    "u": "https://www.aninews.in/news/world/us/pm-modi-at-miami-g20-summit-trump-bilateral-talks-india-us-trade-deal-and-global-south-push-in-focus20261214095056/"
-   },
-   {
-    "n": "NBC Miami: G20 summit kicks off with traffic impacts, virtual school",
-    "u": "https://www.nbcmiami.com/g20-miami/live-updates-g20-summit-kicks-off-in-south-florida-with-traffic-impacts-virtual-school/3900159/"
-   }
-  ],
-  "sec": "world",
-  "hi": {
-   "h": "ट्रंप के डोरल रिज़ॉर्ट में जी20 शुरू, शी के साथ डिनर और मोदी से मुलाक़ात पर नज़र",
-   "d": "मियामी में क़रीब 35 देशों के प्रतिनिधि दो दिन व्यापार, चीन, एआई और यूक्रेन पर बात कर रहे हैं। दक्षिण अफ़्रीका को न्योता नहीं मिला और पुतिन वीडियो से जुड़े।",
-   "b": [
-    "जी20 देशों का शिखर सम्मेलन सोमवार को मियामी के पास ट्रंप नेशनल डोरल रिज़ॉर्ट में शुरू हो गया। एएनआई, सीबीएस मियामी और अल जज़ीरा के मुताबिक़ अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप क़रीब 35 देशों के प्रतिनिधियों की मेज़बानी कर रहे हैं। दो दिन की बातचीत में व्यापार, चीन, आर्टिफ़िशियल इंटेलिजेंस और यूक्रेन युद्ध छाए हुए हैं।",
-    "तय कार्यक्रम के मुताबिक़ ट्रंप ने दिन की शुरुआत फ़्रांस के राष्ट्रपति इमैनुएल मैक्रों से छोटी मुलाक़ात से की। इसके बाद स्वागत समारोह, ग्रुप फ़ोटो और पहला सत्र हुआ। सबसे बड़ा पल मंगलवार को होगा, जब ट्रंप चीन के राष्ट्रपति शी जिनपिंग को डिनर पर बुलाएंगे। इस साल दोनों की यह चौथी मुलाक़ात होगी। अमेरिका के चीन को सेमीकंडक्टर बेचने पर लगी रोक से दोनों में तनाव बना हुआ है।",
-    "रूस के राष्ट्रपति व्लादिमीर पुतिन वीडियो से जुड़ रहे हैं। यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की को न्योता नहीं मिला। उन्होंने साथी देशों से अपील की कि रूस को फिर से दुनिया के मंच पर जगह न दें। इस बीच रूस के बिजली ढांचे पर हमलों से यूक्रेन में बिजली गुल रही।",
-    "इस बार का सम्मेलन शुरू से अलग रहा है। जी20 के संस्थापक सदस्य दक्षिण अफ़्रीका को, जिसके पास पिछले साल अध्यक्षता थी, न्योता नहीं दिया गया। ट्रंप ने नवंबर 2025 में ही इसका ऐलान कर दिया था। अल जज़ीरा के मुताबिक़ कई अंतरराष्ट्रीय संस्थाओं को भी बाहर रखा गया है। व्हाइट हाउस ने कहा है कि वह साझा बयान के बजाय अलग-अलग देशों से समझौते करना पसंद करेगा।",
-    "भारत के लिए सबसे अहम प्रधानमंत्री नरेंद्र मोदी और ट्रंप की आमने-सामने की मुलाक़ात है। ट्रंप ने व्हाइट हाउस में पत्रकारों से कहा कि वे मोदी से मिलेंगे और 'भारत के साथ ट्रेड डील ठीक चल रही है'। दोनों देश क़रीब 22 महीने से इस डील पर बात कर रहे हैं। वाणिज्य मंत्री पीयूष गोयल ने पिछले हफ़्ते कहा था कि लगभग सभी मुद्दों पर सहमति क़रीब है।",
-    "मोदी रविवार को मियामी पहुंचे थे। उम्मीद है कि वे विकासशील देशों के कर्ज़, जलवायु के लिए पैसे और तकनीक तक पहुंच का मुद्दा उठाएंगे। 2023 में भारत की जी20 अध्यक्षता का भी यही मुख्य विषय था।",
-    "रविवार को शी का काफ़िला रिज़ॉर्ट पहुंचा तो लोगों ने चीनी झंडे लहराकर स्वागत किया। एनबीसी मियामी के मुताबिक़ डोरल के आसपास सड़कें बंद होने से ट्रैफ़िक जाम रहा और कुछ स्कूलों ने सम्मेलन के दौरान ऑनलाइन क्लास कर दीं।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Trump National Doral resort near Miami, the venue of the G20 summit. File photo.",
-   "Albert Boneta",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Trump_National_Doral.jpg",
-   ""
-  ]
- },
- {
-  "id": "upendra-kushwaha-calls-rlm-foundation-rally-in-patna-on",
-  "cat": "Bihar",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Upendra Kushwaha calls RLM foundation rally in Patna on February 21, thanks Modi for delimitation but dodges questions on rebel MLAs and BJP merger talk",
-  "d": "Three of his party's MLAs have laid claim to the RLM's election symbol, and there is speculation in Patna that the small NDA ally could merge with the BJP.",
-  "b": [
-   "Rashtriya Lok Morcha (RLM) national president Upendra Kushwaha on Monday announced that his party will hold a large foundation-day conference at Miller Ground in Patna on February 21, as the small NDA ally tries to show its strength amid a revolt in its ranks, according to The Hawk.",
-   "At a press conference in Patna, Kushwaha also thanked Prime Minister Narendra Modi for the delimitation law, which ties the 33% women's reservation in legislatures to a fresh redrawing of constituencies. He described the exercise as necessary and said it would give fair representation to states like Bihar whose populations have grown.",
-   "He was far less willing to talk about his own party's troubles. Kushwaha avoided detailed answers to questions about the three RLM MLAs who have laid claim to the party's election symbol, the report said. The dispute, if it reaches the Election Commission, could leave Kushwaha fighting for control of the party he founded in 2023.",
-   "He also sidestepped questions on speculation that the RLM might merge with the BJP, and on allegations linked to a ministerial post for his son in the Bihar government. Opponents have accused Kushwaha of putting family ahead of party workers, a charge his supporters reject.",
-   "Kushwaha is one of Bihar's most prominent leaders from the Koeri-Kushwaha community, an important backward-caste group in the state's politics. Over the past two decades he has moved between alliances several times, setting up and merging parties and serving as a Union minister in Modi's first government before leaving the NDA in 2018 and returning later.",
-   "The February rally is seen as his attempt to show both the BJP and the Janata Dal (United) that he still has a base of his own. The JD(U) has just gone through its own change at the top, with Sanjay Jha taking over as national president from Nitish Kumar at the weekend.",
-   "Bihar's next Assembly election is not due until 2030, but the NDA allies are already jockeying for position, and smaller partners like the RLM are under pressure to prove they still matter."
-  ],
-  "s": [
-   {
-    "n": "The Hawk: Upendra Kushwaha announces RLM foundation conference in Patna on Feb 21; thanks PM Modi over delimitation",
-    "u": "https://www.thehawk.in/news/india/upendra-kushwaha-announces-rlm-foundation-conference-in-patna-on-feb-21-thanks-pm-modi-over-delimitation"
-   },
-   {
-    "n": "Lalluram: Bihar Morning News, December 14, 2026",
-    "u": "https://lalluram.com/bihar-patna-morning-news-14-dec-2026/"
-   },
-   {
-    "n": "Wikipedia: Rashtriya Lok Morcha",
-    "u": "https://en.wikipedia.org/wiki/Rashtriya_Lok_Morcha"
-   }
-  ],
-  "hi": {
-   "h": "कुशवाहा का 21 फ़रवरी को पटना में बड़ा सम्मेलन, बाग़ी विधायकों पर चुप्पी",
-   "d": "रालोमो के तीन विधायकों ने पार्टी के चुनाव चिह्न पर दावा किया है। पटना में चर्चा है कि एनडीए की यह छोटी सहयोगी पार्टी बीजेपी में मिल सकती है।",
-   "b": [
-    "राष्ट्रीय लोक मोर्चा (रालोमो) के राष्ट्रीय अध्यक्ष उपेंद्र कुशवाहा ने सोमवार को ऐलान किया कि पार्टी 21 फ़रवरी को पटना के मिलर ग्राउंड में बड़ा स्थापना सम्मेलन करेगी। द हॉक के मुताबिक़ एनडीए की यह छोटी सहयोगी पार्टी अपने अंदर बग़ावत के बीच ताक़त दिखाना चाहती है।",
-    "पटना में प्रेस कॉन्फ़्रेंस में कुशवाहा ने परिसीमन क़ानून के लिए प्रधानमंत्री नरेंद्र मोदी का शुक्रिया अदा किया। यह क़ानून विधानसभाओं और संसद में महिलाओं के 33% आरक्षण को सीटों के नए बंटवारे से जोड़ता है। उन्होंने कहा कि यह ज़रूरी था और इससे बिहार जैसे राज्यों को, जिनकी आबादी बढ़ी है, सही प्रतिनिधित्व मिलेगा।",
-    "अपनी पार्टी की मुश्किलों पर वे ज़्यादा नहीं बोले। रिपोर्ट के मुताबिक़ कुशवाहा ने उन तीन रालोमो विधायकों से जुड़े सवालों को टाल दिया, जिन्होंने पार्टी के चुनाव चिह्न पर दावा किया है। अगर यह झगड़ा चुनाव आयोग तक पहुंचा, तो कुशवाहा को 2023 में बनाई अपनी ही पार्टी पर कंट्रोल के लिए लड़ना पड़ सकता है।",
-    "उन्होंने रालोमो के बीजेपी में विलय की अटकलों और बिहार सरकार में बेटे को मंत्री पद से जुड़े आरोपों पर भी सीधा जवाब नहीं दिया। विरोधी आरोप लगाते हैं कि कुशवाहा ने कार्यकर्ताओं से ऊपर परिवार को रखा, जबकि उनके समर्थक इसे ग़लत बताते हैं।",
-    "कुशवाहा बिहार में कोइरी-कुशवाहा समाज के बड़े नेताओं में गिने जाते हैं, जो राज्य की राजनीति में अहम पिछड़ा वर्ग है। पिछले बीस साल में वे कई बार गठबंधन बदल चुके हैं। उन्होंने पार्टियां बनाईं और उनका विलय भी किया। वे मोदी की पहली सरकार में केंद्रीय मंत्री रहे, 2018 में एनडीए छोड़ा और बाद में लौट आए।",
-    "फ़रवरी की रैली को बीजेपी और जेडीयू दोनों को यह दिखाने की कोशिश माना जा रहा है कि उनका अपना जनाधार अभी भी है। जेडीयू में भी हाल में बदलाव हुआ है। हफ़्ते के आख़िर में संजय झा ने नीतीश कुमार से पार्टी के राष्ट्रीय अध्यक्ष का पद संभाला।",
-    "बिहार में अगला विधानसभा चुनाव 2030 में है, लेकिन एनडीए के साथी दल अभी से अपनी जगह पक्की करने में लगे हैं, और रालोमो जैसी छोटी पार्टियों पर यह साबित करने का दबाव है कि उनकी अहमियत बाक़ी है।"
-   ]
-  },
-  "st": "bihar",
-  "ph": [
-   "Upendra Kushwaha. File photo.",
-   "Ministry of Education",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "The_Minister_of_State_for_Human_Resource_Development,_Shri_Upendra_Kushwaha_addressing_at_the_inauguration_of_the_“Summer_Fiesta”,_in_New_Delhi_on_May_22,_2018.JPG",
-   "50% 0%"
-  ]
- },
- {
-  "id": "mohan-yadav-s-three-year-report-card-claims-rs-34-lakh-crore",
-  "cat": "Madhya Pradesh",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Mohan Yadav's three-year report card claims Rs 34 lakh crore of investment proposals; Nehru remark sets off a row with Congress",
-  "d": "The Chief Minister promised MPPSC exams twice a year to speed up hiring and cited 26% industrial growth; Jitu Patwari called his comments on Nehru distasteful.",
-  "b": [
-   "Madhya Pradesh Chief Minister Mohan Yadav marked three years in office with a report card that claims investment proposals of about Rs 34 lakh crore and around 85,000 jobs, according to Navbharat Live, but the presentation was overshadowed by a political row over his remarks about Jawaharlal Nehru.",
-   "Yadav's government took office on December 13, 2023. In his presentation, the Chief Minister said the state had recorded industrial growth of more than 26% and cited investment proposals worth Rs 10 to 12 lakh crore from industry, according to an English report. The two investment totals appear to count different things, and neither has been independently checked.",
-   "The biggest announcement was on jobs. Yadav said the Madhya Pradesh Public Service Commission would hold its exams twice a year to speed up government recruitment, a response to long-standing complaints from young people about delays and stalled hiring.",
-   "He also listed plans to upgrade 1,226 roads and build IT parks, and said the state procured 104 lakh metric tonnes of wheat this year. The government has named 2026 the Year of Farmers' Welfare. Hindi outlets also highlighted the Ladli Behna scheme, under which Rs 1,831 crore was sent to 1.25 crore women at the weekend.",
-   "The row began with comments Yadav made about Nehru while speaking about the past. State Congress chief Jitu Patwari called the remarks distasteful and pointed out that Nehru and Sardar Patel together brought the princely state of Bhopal into India. The Congress accused the Chief Minister of trying to divert attention from the state's debt, corruption and recruitment problems.",
-   "The Congress had already released a 60-point 'chargesheet' against the government on Saturday, and Leader of Opposition Umang Singhar has said the report card hides the real state of farmers and the unemployed.",
-   "Yadav, who was a surprise choice for Chief Minister after the BJP's win in 2023, is also attending events in Indore this week, including the TiE Global Summit, where he invited investment in IT, semiconductors, drones and pharmaceuticals."
-  ],
-  "s": [
-   {
-    "n": "Navbharat Live: Mohan Yadav government's three years, Rs 34 lakh crore investment, 85,000 jobs",
-    "u": "https://navbharatlive.com/madhya-pradesh/bhopal/madhya-pradesh-mohan-yadav-government-three-years-development-report-card-pjn28"
-   },
-   {
-    "n": "News Minimalist: Madhya Pradesh CM's three-year report card sparks Nehru row with Congress",
-    "u": "https://www.newsminimalist.com/articles/madhya-pradesh-cms-three-year-report-card-sparks-nehru-row-with-congress-b93b9d51"
-   },
-   {
-    "n": "ETV Bharat: Mohan Yadav government review report card",
-    "u": "https://www.etvbharat.com/hi/state/mohan-yadav-govt-completes-3-years-13-december-ministers-review-report-card-mps26120304183"
-   },
-   {
-    "n": "Inkhabar: CM Mohan Yadav inaugurates TiE Global Summit in Indore",
-    "u": "https://www.inkhabar.com/madhya-pradesh/cm-mohan-yadav-inaugurated-tie-global-summit-in-indore-said-mp-will-reach-new-heights-of-development-driven-by-youth-power-innovation-and-investment-312419/"
-   }
-  ],
-  "hi": {
-   "h": "मोहन सरकार के तीन साल: 34 लाख करोड़ निवेश का दावा, नेहरू पर बयान से विवाद",
-   "d": "मुख्यमंत्री ने एमपीपीएससी परीक्षा साल में दो बार कराने का ऐलान किया और 26% औद्योगिक बढ़त गिनाई। जीतू पटवारी ने नेहरू पर उनकी टिप्पणी को ग़लत बताया।",
-   "b": [
-    "मध्य प्रदेश के मुख्यमंत्री मोहन यादव की सरकार के तीन साल पूरे होने पर रिपोर्ट कार्ड जारी हुआ। नवभारत लाइव के मुताबिक़ इसमें क़रीब 34 लाख करोड़ रुपये के निवेश प्रस्ताव और क़रीब 85,000 नौकरियों का दावा किया गया है। लेकिन जवाहरलाल नेहरू पर मुख्यमंत्री के बयान से उठे विवाद ने इस पर पानी फेर दिया।",
-    "यादव की सरकार 13 दिसंबर 2023 को बनी थी। एक अंग्रेज़ी रिपोर्ट के मुताबिक़ अपने प्रज़ेंटेशन में मुख्यमंत्री ने कहा कि राज्य में औद्योगिक बढ़त 26% से ज़्यादा रही और उद्योगों से 10 से 12 लाख करोड़ रुपये के निवेश प्रस्ताव मिले। निवेश के दोनों आंकड़े शायद अलग-अलग चीज़ें गिनते हैं, और किसी की अलग से जांच नहीं हुई है।",
-    "सबसे बड़ा ऐलान नौकरियों पर था। यादव ने कहा कि मध्य प्रदेश लोक सेवा आयोग अब साल में दो बार परीक्षा कराएगा ताकि सरकारी भर्तियां तेज़ हों। युवा लंबे समय से भर्तियों में देरी और रुकावट की शिकायत करते रहे हैं।",
-    "उन्होंने 1,226 सड़कों को बेहतर बनाने और आईटी पार्क बनाने की योजनाएं गिनाईं। उन्होंने बताया कि इस साल 104 लाख मीट्रिक टन गेहूं ख़रीदा गया। सरकार ने 2026 को किसान कल्याण वर्ष घोषित किया है। हिंदी अख़बारों ने लाड़ली बहना योजना का भी ज़िक्र किया, जिसके तहत हफ़्ते के आख़िर में 1.25 करोड़ महिलाओं को 1,831 करोड़ रुपये भेजे गए।",
-    "विवाद तब शुरू हुआ जब यादव ने पुरानी बातों पर बोलते हुए नेहरू पर टिप्पणी की। प्रदेश कांग्रेस अध्यक्ष जीतू पटवारी ने इसे ओछी बात बताया। उन्होंने याद दिलाया कि नेहरू और सरदार पटेल ने मिलकर भोपाल रियासत को भारत में मिलाया था। कांग्रेस ने आरोप लगाया कि मुख्यमंत्री राज्य के कर्ज़, भ्रष्टाचार और भर्तियों की समस्या से ध्यान हटाना चाहते हैं।",
-    "कांग्रेस शनिवार को ही सरकार के ख़िलाफ़ 60 बिंदुओं वाली 'चार्जशीट' जारी कर चुकी है। नेता प्रतिपक्ष उमंग सिंघार कहते हैं कि रिपोर्ट कार्ड किसानों और बेरोज़गारों की असली हालत छिपाता है।",
-    "2023 में बीजेपी की जीत के बाद यादव को मुख्यमंत्री बनाना सबको चौंकाने वाला फ़ैसला था। इस हफ़्ते वे इंदौर में टीआईई ग्लोबल समिट समेत कई कार्यक्रमों में हैं, जहां उन्होंने आईटी, सेमीकंडक्टर, ड्रोन और दवा उद्योग में निवेश का न्योता दिया।"
-   ]
-  },
-  "st": "madhya-pradesh",
-  "ph": [
-   "Prime Minister Narendra Modi at the swearing-in of Mohan Yadav as Madhya Pradesh Chief Minister in Bhopal, 13 December 2023. File photo.",
-   "Prime Minister's Office",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "PM_attends_swearing_in_ceremony_of_Mohan_Yadav_and_his_deputies_at_Bhopal,_in_Madhya_Pradesh_on_Decembe.jpg",
-   "50% 0%"
-  ]
- },
- {
-  "id": "sukhu-promises-himachal-will-stand-on-its-own-feet",
-  "cat": "Himachal Pradesh",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Sukhu promises Himachal will stand on its own feet financially by 2027-28 despite losing revenue deficit grant; Jai Ram says development has stalled",
-  "d": "On the eve of his government's fourth anniversary rally in Sujanpur, the Chief Minister said salaries and pensions are safe; the BJP pointed to 45 institutions closed by the government.",
-  "b": [
-   "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu said on Monday that the state will become financially self-reliant in 2027-28, even after the Centre stopped the Revenue Deficit Grant that the hill state has long depended on, ANI reported.",
-   "Sukhu said his government had stabilised the state's finances in four years despite inheriting heavy liabilities from the previous BJP government. He listed outstanding payments to apple and fruit growers under the Market Intervention Scheme and pending dues to employees among the bills his government had to clear.",
-   "The Chief Minister also tried to reassure government staff, who have been worried about delays in salaries and arrears. He said salaries would not be cut and pensions would not stop, according to reports, though he did not give a timetable for clearing arrears.",
-   "The remarks come a day before Sukhu's rally at Sujanpur in Hamirpur district on Tuesday to mark four years of the Congress government. The Millennium Post reported that he plans to turn the anniversary into a show of strength. Over the weekend he also said the state had won important gains on the Kishau dam project and in its dispute over the Bhakra Beas Management Board.",
-   "The opposition was quick to hit back. Leader of the Opposition and former Chief Minister Jai Ram Thakur accused the government of stalling development across the state and failing to keep its promises. He again raised the closure of 45 institutions, including schools and offices, which he said were shut out of political hostility because they had been opened under the BJP.",
-   "Himachal has one of the highest debt burdens among Indian states relative to its size, and a large share of its budget goes on salaries, pensions and interest payments. The end of the Revenue Deficit Grant, which was recommended by the Finance Commission, has made the gap harder to close.",
-   "The state cabinet recently approved a series of decisions on recruitment, education, health, farming and disaster relief. Sukhu also opened a national conference on e-governance and administrative reforms in Dharamshala this week."
-  ],
-  "s": [
-   {
-    "n": "ANI: Himachal Pradesh to achieve financial self-reliance in 2027-28, CM Sukhu",
-    "u": "https://www.aninews.in/news/national/general-news/himachal-pradesh-to-achieve-financial-self-reliance-in-2027-28-cm-sukhu20261214143327/"
-   },
-   {
-    "n": "Millennium Post: Himachal CM Sukhu to turn 4th anniversary into a show of strength",
-    "u": "https://www.millenniumpost.in/nation/himachal-cm-sukhu-to-turn-4thanniv-into-a-show-of-strength-686828"
-   },
-   {
-    "n": "The North News: Jai Ram targets Sukhu govt over stalled development",
-    "u": "https://www.thenorthnews.in/jai-ram-targets-sukhu-govt-over-stalled-development-in-himachal/"
-   },
-   {
-    "n": "NationPress: Sukhu assures salaries and pensions amid grant dispute",
-    "u": "https://www.nationpress.com/national/sukhu-assures-salaries-and-pensions"
-   }
-  ],
-  "hi": {
-   "h": "सुक्खू का दावा: 2027-28 तक हिमाचल अपने पैरों पर खड़ा होगा",
-   "d": "सुजानपुर में सरकार के चार साल की रैली से पहले मुख्यमंत्री ने कहा कि वेतन और पेंशन नहीं रुकेगी। बीजेपी ने 45 संस्थान बंद करने का मुद्दा उठाया।",
-   "b": [
-    "हिमाचल प्रदेश के मुख्यमंत्री सुखविंदर सिंह सुक्खू ने सोमवार को कहा कि 2027-28 में राज्य आर्थिक रूप से आत्मनिर्भर बन जाएगा। एएनआई के मुताबिक़ उन्होंने यह बात तब कही जब केंद्र ने वह राजस्व घाटा अनुदान बंद कर दिया है, जिस पर पहाड़ी राज्य लंबे समय से निर्भर था।",
-    "सुक्खू ने कहा कि पिछली बीजेपी सरकार भारी देनदारियां छोड़कर गई थी, फिर भी उनकी सरकार ने चार साल में राज्य की माली हालत संभाल ली। उन्होंने बताया कि बाग़वानों के मार्केट इंटरवेंशन स्कीम के बक़ाया और कर्मचारियों के बक़ाया जैसे बिल उनकी सरकार को चुकाने पड़े।",
-    "मुख्यमंत्री ने सरकारी कर्मचारियों को भी भरोसा दिलाया, जो वेतन और बक़ाया में देरी से परेशान हैं। ख़बरों के मुताबिक़ उन्होंने कहा कि न वेतन कटेगा और न पेंशन रुकेगी। हालांकि बक़ाया कब तक मिलेगा, इसकी तारीख़ उन्होंने नहीं बताई।",
-    "यह बयान मंगलवार को हमीरपुर ज़िले के सुजानपुर में होने वाली रैली से एक दिन पहले आया है। यह रैली कांग्रेस सरकार के चार साल पूरे होने पर हो रही है। मिलेनियम पोस्ट के मुताबिक़ सुक्खू इसे ताक़त दिखाने का मौक़ा बनाना चाहते हैं। हफ़्ते के आख़िर में उन्होंने किशाऊ बांध और भाखड़ा ब्यास मैनेजमेंट बोर्ड के मामलों में राज्य को बड़ी कामयाबी मिलने का दावा भी किया था।",
-    "विपक्ष ने तुरंत पलटवार किया। नेता प्रतिपक्ष और पूर्व मुख्यमंत्री जयराम ठाकुर ने आरोप लगाया कि सरकार ने पूरे प्रदेश में विकास रोक दिया है और वादे पूरे नहीं किए। उन्होंने फिर से 45 संस्थानों को बंद करने का मुद्दा उठाया, जिनमें स्कूल और दफ़्तर शामिल हैं। उनका कहना है कि ये संस्थान बीजेपी सरकार में खुले थे, इसलिए राजनीतिक दुश्मनी में बंद किए गए।",
-    "अपने आकार के हिसाब से हिमाचल की गिनती देश के सबसे ज़्यादा कर्ज़ वाले राज्यों में होती है। बजट का बड़ा हिस्सा वेतन, पेंशन और ब्याज चुकाने में चला जाता है। वित्त आयोग की सिफ़ारिश पर मिलने वाला राजस्व घाटा अनुदान बंद होने से यह कमी पूरी करना और मुश्किल हो गया है।",
-    "राज्य कैबिनेट ने हाल में भर्ती, शिक्षा, सेहत, खेती और आपदा राहत से जुड़े कई फ़ैसले किए हैं। सुक्खू ने इस हफ़्ते धर्मशाला में ई-गवर्नेंस और प्रशासनिक सुधार पर एक राष्ट्रीय सम्मेलन का उद्घाटन भी किया।"
-   ]
-  },
-  "st": "himachal-pradesh",
-  "ph": [
-   "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu. File photo.",
-   "Prime Minister's Office (India)",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Sukhvinder_Singh_Sukhu.jpg",
-   "50% 25%"
-  ]
- },
- {
-  "id": "stand-fearlessly-against-injustice-murmu-modi-and-leaders",
-  "cat": "Religion",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "'Stand fearlessly against injustice': Murmu, Modi and leaders pay tribute to Guru Tegh Bahadur as 350th martyrdom year closes at Red Fort",
-  "d": "Lakhs of devotees joined the three-day Gurmat Samagam on a Delhi public holiday; Chief Minister Rekha Gupta called the turnout on the final day deeply moving.",
-  "b": [
-   "President Droupadi Murmu, Prime Minister Narendra Modi and leaders across parties paid tribute to Guru Tegh Bahadur on Monday, the concluding day of the year-long commemoration of the 350th anniversary of the ninth Sikh Guru's martyrdom, according to ANI.",
-   "In their messages, the leaders remembered the Guru's sacrifice and his teachings of equality, compassion and religious harmony. Murmu urged people to follow his example and 'stand fearlessly against injustice', ANI reported. Congress general secretary Priyanka Gandhi also paid tribute.",
-   "Guru Tegh Bahadur was executed in Delhi in 1675 on the orders of the Mughal emperor Aurangzeb, after he refused to convert to Islam and stood up for the right of Kashmiri Pandits to practise their faith. Gurdwara Sis Ganj Sahib in Chandni Chowk stands at the place of his martyrdom, and Gurdwara Rakab Ganj Sahib near Parliament marks the place where his body was cremated.",
-   "Revered as 'Hind di Chadar', the shield of India, Guru Tegh Bahadur also wrote more than 100 hymns that are part of the Guru Granth Sahib. Many of them speak of facing fear and attachment with a calm mind, a message several leaders quoted on Monday.",
-   "The main event in the capital was a three-day 'Gurmat Samagam' at the Red Fort, which ran from Saturday to Monday. It was organised jointly by the Delhi government and the Delhi Sikh Gurdwara Management Committee, and included kirtan, Gurbani recitation and a Nagar Kirtan that brought the Guru Granth Sahib to the Red Fort. Vice President C.P. Radhakrishnan attended the opening.",
-   "The Delhi government had declared Monday a public holiday so people could join the final day. Government offices, autonomous bodies and schools stayed shut, while banks remained open. Uttar Pradesh also closed schools and offices for the day, Prabhat Khabar reported.",
-   "Chief Minister Rekha Gupta said lakhs of devotees had taken part over the three days and that the turnout on the final day was deeply moving. She has described it as Delhi's good fortune to host the commemoration.",
-   "Commemorations of the 350th martyrdom year have been held across India and abroad since November 2025, with events in Punjab, Delhi and Sikh communities overseas."
-  ],
-  "s": [
-   {
-    "n": "ANI: Stand fearlessly against injustice, President Murmu, PM Modi, Priyanka Gandhi pay tributes to Guru Tegh Bahadur",
-    "u": "https://www.aninews.in/news/national/general-news/stand-fearlessly-against-injustice-president-murmu-pm-modi-priyanka-gandhi-pay-tributes-to-guru-tegh-bahadur-on-martyrdom-anniversary20261214112450/"
-   },
-   {
-    "n": "ANI: Delhi declares public holiday on December 14 for concluding day",
-    "u": "https://www.aninews.in/news/national/general-news/delhi-declares-public-holiday-on-december-14-for-concluding-day-of-guru-tegh-bahadur-sahib8217s-350th-martyrdom-anniversary20261213205423/"
-   },
-   {
-    "n": "The Tribune: Three-day Gurmat Samagam begins at Red Fort",
-    "u": "https://www.tribuneindia.com/news/delhi/three-day-gurmat-samagam-begins-at-red-fort-to-honour-guru-teg-bahadur/"
-   },
-   {
-    "n": "Business Standard: Delhi govt declares holiday on December 14, what's open and what's closed",
-    "u": "https://www.business-standard.com/amp/india-news/delhi-govt-declares-holiday-on-december-14-what-s-open-and-what-s-closed-126121400150_1.html"
-   },
-   {
-    "n": "Prabhat Khabar: UP holiday on December 14",
-    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-holiday-14-december-guru-tegh-bahadur-martyrdom-day-school-college-office-closed"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "गुरु तेग बहादुर के 350वें शहीदी वर्ष का समापन, राष्ट्रपति-पीएम ने किया नमन",
-   "d": "लाल क़िले पर तीन दिन के गुरमत समागम में लाखों श्रद्धालु पहुंचे। दिल्ली में छुट्टी रही, और मुख्यमंत्री रेखा गुप्ता ने आख़िरी दिन की भीड़ को भावुक करने वाला बताया।",
-   "b": [
-    "राष्ट्रपति द्रौपदी मुर्मू, प्रधानमंत्री नरेंद्र मोदी और कई दलों के नेताओं ने सोमवार को सिखों के नौवें गुरु, गुरु तेग बहादुर को श्रद्धांजलि दी। एएनआई के मुताबिक़ यह उनके बलिदान के 350 साल पूरे होने पर साल भर चले कार्यक्रमों का आख़िरी दिन था।",
-    "नेताओं ने अपने संदेशों में गुरु के बलिदान और बराबरी, दया और धार्मिक सद्भाव की उनकी सीख को याद किया। एएनआई के मुताबिक़ राष्ट्रपति मुर्मू ने लोगों से उनके रास्ते पर चलने और 'अन्याय के ख़िलाफ़ बेख़ौफ़ खड़े होने' की अपील की। कांग्रेस महासचिव प्रियंका गांधी ने भी श्रद्धांजलि दी।",
-    "गुरु तेग बहादुर को 1675 में मुग़ल बादशाह औरंगज़ेब के आदेश पर दिल्ली में शहीद किया गया था। उन्होंने इस्लाम क़बूल करने से इनकार किया था और कश्मीरी पंडितों के अपने धर्म को मानने के हक़ के लिए खड़े हुए थे। चांदनी चौक का गुरुद्वारा शीशगंज साहिब उनकी शहादत की जगह पर बना है। संसद के पास गुरुद्वारा रकाबगंज साहिब वहां है जहां उनका अंतिम संस्कार हुआ था।",
-    "गुरु तेग बहादुर को 'हिंद दी चादर' यानी हिंद की ढाल कहा जाता है। उनके लिखे 100 से ज़्यादा शबद गुरु ग्रंथ साहिब में शामिल हैं। इनमें से कई डर और मोह को शांत मन से जीतने की बात करते हैं, और सोमवार को कई नेताओं ने इन्हें याद किया।",
-    "राजधानी में मुख्य कार्यक्रम लाल क़िले पर तीन दिन का 'गुरमत समागम' था, जो शनिवार से सोमवार तक चला। इसे दिल्ली सरकार और दिल्ली सिख गुरुद्वारा प्रबंधक कमेटी ने मिलकर कराया। इसमें कीर्तन, गुरबाणी पाठ और नगर कीर्तन हुआ, जिसमें गुरु ग्रंथ साहिब को लाल क़िले लाया गया। उद्घाटन में उपराष्ट्रपति सी.पी. राधाकृष्णन पहुंचे थे।",
-    "दिल्ली सरकार ने सोमवार को छुट्टी घोषित की थी ताकि लोग आख़िरी दिन के कार्यक्रम में जा सकें। सरकारी दफ़्तर, स्वायत्त संस्थाएं और स्कूल बंद रहे, लेकिन बैंक खुले रहे। प्रभात ख़बर के मुताबिक़ उत्तर प्रदेश में भी स्कूल और दफ़्तर बंद रहे।",
-    "मुख्यमंत्री रेखा गुप्ता ने कहा कि तीन दिनों में लाखों श्रद्धालु आए और आख़िरी दिन की भीड़ ने भावुक कर दिया। वे पहले भी कह चुकी हैं कि यह आयोजन करना दिल्ली का सौभाग्य है।",
-    "350वें शहीदी वर्ष के कार्यक्रम नवंबर 2025 से देश और विदेश में चल रहे थे। पंजाब, दिल्ली और विदेश में बसे सिख समुदायों में कई आयोजन हुए।"
-   ]
-  },
-  "st": "delhi",
-  "ph": [
-   "Gurdwara Sis Ganj Sahib in Chandni Chowk, built where Guru Tegh Bahadur was martyred. File photo.",
-   "Satpal Dandiwal",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Gurudwara_Sis_Ganj_Sahib.jpg",
-   ""
-  ]
- },
- {
-  "id": "azure-outage-hit-51-000-indigo-passengers-says-naidu-35-000",
-  "cat": "Aviation",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Azure outage hit 51,000 IndiGo passengers, says Naidu; 35,000 rebooked and full refunds promised as airline returns to normal",
-  "d": "The Civil Aviation Minister said about 5,000 passengers chose refunds and more than 10,000 cases were still being sorted out, after a six-hour Microsoft cloud failure grounded IndiGo's systems.",
-  "b": [
-   "About 51,000 passengers were affected by IndiGo flight cancellations caused by the global Microsoft Azure outage, Civil Aviation Minister K. Rammohan Naidu said on Monday, as the airline worked to bring its schedule back to normal, according to Deccan Herald and Deccan Chronicle.",
-   "Of those passengers, about 35,000 have been rebooked on other flights and about 5,000 have opted for refunds, the minister said. IndiGo is still working to resolve the cases of more than 10,000 others. The ministry said it would make sure the airline processes full refunds for every cancelled flight as quickly as possible for passengers who ask for their money back.",
-   "IndiGo, India's largest airline, cancelled more than 250 flights on Monday after the outage knocked out systems it relies on for check-in, crew planning and operations. Microsoft said the problem began with a crashing software agent in Azure Storage, which took down services for businesses on several continents for nearly six hours. The cloud service has since been restored.",
-   "The ministry said operations were expected to normalise by late Monday evening.",
-   "The episode has again raised questions about how much Indian airlines depend on a single technology provider. In July 2024, a faulty CrowdStrike update that crashed Microsoft Windows computers around the world also forced IndiGo and other carriers to issue boarding passes by hand. Aviation experts say airlines need backup systems that can keep basic operations running when a cloud service fails.",
-   "IndiGo has been under close watch by the ministry for the past year. In December 2025 a crisis over pilot rostering led to thousands of cancellations, after which the government ordered the airline to cut its schedule and clear all pending refunds by a fixed deadline.",
-   "Under the aviation regulator DGCA's passenger rules, travellers whose flights are cancelled are entitled to a refund or an alternative flight. Cash compensation on top of that is usually not payable when a cancellation is caused by events outside the airline's control, which is likely to be IndiGo's position on a third-party cloud failure.",
-   "IndiGo's shares slipped about 1% on Monday. Passengers whose flights were cancelled can choose to be rebooked or to get a full refund, the ministry said."
-  ],
-  "s": [
-   {
-    "n": "Deccan Herald: 51,000 passengers hit by IndiGo cancellations, operations may normalise by late evening, says ministry",
-    "u": "https://www.deccanherald.com/india/51000-passengers-hit-by-indigo-cancellations-operations-may-normalise-by-late-evening-says-ministry-4253473"
-   },
-   {
-    "n": "Deccan Chronicle: IndiGo flight cancellations due to Microsoft Azure outage impacted 51,000 passengers, Naidu",
-    "u": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/indigo-flight-cancellations-due-to-microsoft-azure-outage-impacted-51000-passengers-naidu-2013734"
-   },
-   {
-    "n": "TNI Morning News Headlines, December 14, 2026",
-    "u": "https://enewsinsight.com/tni-morning-news-headlines-december-14-2026/"
-   }
-  ],
-  "sec": "business",
-  "hi": {
-   "h": "एज़्योर आउटेज से इंडिगो के 51,000 यात्री परेशान, पूरा रिफ़ंड मिलेगा",
-   "d": "नागरिक उड्डयन मंत्री राममोहन नायडू ने बताया कि 35,000 यात्रियों को दूसरी फ़्लाइट में भेजा गया। क़रीब 5,000 ने रिफ़ंड चुना और 10,000 से ज़्यादा मामले अभी सुलझाए जा रहे हैं।",
-   "b": [
-    "माइक्रोसॉफ़्ट एज़्योर के दुनिया भर में ठप होने से इंडिगो की उड़ानें रद्द हुईं, और इससे क़रीब 51,000 यात्री प्रभावित हुए। डेक्कन हेराल्ड और डेक्कन क्रॉनिकल के मुताबिक़ नागरिक उड्डयन मंत्री के. राममोहन नायडू ने सोमवार को यह जानकारी दी। एयरलाइन अपना शेड्यूल पटरी पर लाने में जुटी रही।",
-    "मंत्री ने बताया कि इनमें से क़रीब 35,000 यात्रियों को दूसरी फ़्लाइट में सीट दी गई है और क़रीब 5,000 ने रिफ़ंड लेना चुना है। 10,000 से ज़्यादा यात्रियों के मामले अभी सुलझाए जा रहे हैं। मंत्रालय ने कहा कि वह पक्का करेगा कि रिफ़ंड मांगने वाले हर यात्री को रद्द फ़्लाइट का पूरा पैसा जल्द से जल्द वापस मिले।",
-    "देश की सबसे बड़ी एयरलाइन इंडिगो ने सोमवार को 250 से ज़्यादा उड़ानें रद्द कीं। आउटेज से चेक-इन, क्रू प्लानिंग और ऑपरेशन के सिस्टम बंद हो गए थे। माइक्रोसॉफ़्ट ने बताया कि गड़बड़ी एज़्योर स्टोरेज के एक सॉफ़्टवेयर के क्रैश होने से शुरू हुई। इससे कई महाद्वीपों में कंपनियों की सेवाएं क़रीब छह घंटे ठप रहीं। अब क्लाउड सेवा बहाल हो चुकी है।",
-    "मंत्रालय ने कहा कि सोमवार देर शाम तक उड़ानें सामान्य होने की उम्मीद है।",
-    "इस घटना ने फिर सवाल उठाया है कि भारतीय एयरलाइंस एक ही टेक कंपनी पर कितनी निर्भर हैं। जुलाई 2024 में क्राउडस्ट्राइक के एक ख़राब अपडेट से दुनिया भर के विंडोज़ कंप्यूटर बंद हो गए थे। तब भी इंडिगो और दूसरी एयरलाइंस को हाथ से बोर्डिंग पास देने पड़े थे। जानकारों का कहना है कि एयरलाइंस को ऐसा बैकअप सिस्टम रखना चाहिए जो क्लाउड बंद होने पर भी ज़रूरी काम चलाता रहे।",
-    "पिछले एक साल से मंत्रालय इंडिगो पर कड़ी नज़र रखे हुए है। दिसंबर 2025 में पायलटों की ड्यूटी के संकट से हज़ारों उड़ानें रद्द हुई थीं। तब सरकार ने एयरलाइन को उड़ानें घटाने और तय समय में सारे रिफ़ंड चुकाने का आदेश दिया था।",
-    "विमानन नियामक डीजीसीए के नियमों के मुताबिक़ फ़्लाइट रद्द होने पर यात्री को रिफ़ंड या दूसरी फ़्लाइट मिलनी चाहिए। लेकिन अगर उड़ान एयरलाइन के बस से बाहर की वजह से रद्द हुई हो, तो आम तौर पर अलग से नक़द मुआवज़ा नहीं मिलता। किसी दूसरी कंपनी के क्लाउड के ठप होने पर इंडिगो भी शायद यही कहेगी।",
-    "सोमवार को इंडिगो के शेयर क़रीब 1% गिरे। मंत्रालय ने कहा कि जिन यात्रियों की फ़्लाइट रद्द हुई, वे दूसरी फ़्लाइट ले सकते हैं या पूरा रिफ़ंड ले सकते हैं।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Civil Aviation Minister K. Rammohan Naidu. File photo.",
-   "President's Secretariat",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Kinjarapu_Ram_Mohan_Naidu_(cropped).jpg",
-   "50% 41%"
-  ]
- },
- {
-  "id": "sooryavanshi-15-hits-102-off-42-balls-with-13-sixes-on",
-  "cat": "Cricket",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Sooryavanshi, 15, hits 102 off 42 balls with 13 sixes on captaincy debut as Bihar chase 423 against Tamil Nadu in Vijay Hazare Trophy",
-  "d": "The Samastipur teenager, already the youngest captain in men's T20 cricket, became the youngest to lead a side in men's List A cricket and marked it with one of the fastest hundreds in the tournament's history.",
-  "b": [
-   "Vaibhav Sooryavanshi, the 15-year-old from Bihar's Samastipur, marked his first match as captain in the Vijay Hazare Trophy with a blazing century against Tamil Nadu in Rajkot on Monday, according to IANS and India TV.",
-   "Chasing a huge target of 423 at the Sanosara Cricket Ground, Sooryavanshi made 102 from 42 balls, hitting 13 sixes and three fours, IANS reported. Some outlets counted the hundred as coming from 41 balls. Either way, it was one of the quickest centuries ever seen in India's domestic one-day competition.",
-   "The match itself made history before a ball was bowled. By leading Bihar, Sooryavanshi became the youngest captain in men's List A cricket, the format for 50-over matches. About a month ago he became the youngest captain in men's T20 cricket when he led Bihar in the Syed Mushtaq Ali Trophy.",
-   "The Bihar Cricket Association named him captain for the first two matches of the 2026-27 season, with Suraj Kashyap as his deputy. Tamil Nadu, one of the strongest one-day sides in the country, had piled up 422 batting first.",
-   "Sooryavanshi's rise has been one of the biggest stories in Indian cricket over the past two years. Last season, at 14 years and 272 days, he became the youngest player to score a List A century, smashing 190 from 84 balls against Arunachal Pradesh as Bihar made 574 for six, the highest total in List A history.",
-   "His performances have led to calls for an early India call-up. Congress MP Shashi Tharoor has compared him with a young Sachin Tendulkar, and former players have said the selectors should keep a close eye on him, though others have warned against putting too much pressure on a teenager.",
-   "Bihar's result in the chase was not final when this report was written. The team's next match in the tournament is later this week."
-  ],
-  "s": [
-   {
-    "n": "IANS: Sooryavanshi smashes century on VHT captaincy debut for Bihar",
-    "u": "https://ianslive.in/sooryavanshi-smashes-century-on-vht-captaincy-debut-for-bihar--20261214160026"
-   },
-   {
-    "n": "India TV: Vaibhav Sooryavanshi smashes 41-ball century against Tamil Nadu in Vijay Hazare Trophy opener",
-    "u": "https://www.indiatvnews.com/sports/cricket/vaibhav-sooryavanshi-smashes-41-ball-century-against-tamil-nadu-in-vijay-hazare-trophy-opener-2026-12-14-1061837"
-   },
-   {
-    "n": "Telangana Today: Vaibhav Sooryavanshi smashes 41-ball century on Vijay Hazare Trophy captaincy debut",
-    "u": "https://telanganatoday.com/vaibhav-sooryavanshi-smashes-41-ball-century-on-vijay-hazare-trophy-captaincy-debut"
-   },
-   {
-    "n": "Free Press Journal: Sooryavanshi becomes youngest-ever captain in Vijay Hazare Trophy",
-    "u": "https://www.freepressjournal.in/sports/vaibhav-sooryavanshi-creates-history-at-15-becomes-youngest-ever-captain-in-vijay-hazare-trophy-as-bihar-announce-2026-27-squad"
-   }
-  ],
-  "sec": "sports",
-  "hi": {
-   "h": "कप्तानी के पहले मैच में वैभव सूर्यवंशी का धमाका, 42 गेंदों पर 102 रन",
-   "d": "15 साल के वैभव ने विजय हज़ारे ट्रॉफ़ी में तमिलनाडु के ख़िलाफ़ 13 छक्के जड़े। वे पुरुषों के लिस्ट ए क्रिकेट में सबसे कम उम्र के कप्तान भी बन गए।",
-   "b": [
-    "बिहार के समस्तीपुर के 15 साल के वैभव सूर्यवंशी ने विजय हज़ारे ट्रॉफ़ी में कप्तान के तौर पर अपने पहले ही मैच में धुआंधार शतक जड़ दिया। आईएएनएस और इंडिया टीवी के मुताबिक़ सोमवार को राजकोट में तमिलनाडु के ख़िलाफ़ उन्होंने यह कमाल किया।",
-    "सनोसरा क्रिकेट ग्राउंड पर 423 रन के बड़े लक्ष्य का पीछा करते हुए वैभव ने 42 गेंदों पर 102 रन बनाए। आईएएनएस के मुताबिक़ उन्होंने 13 छक्के और तीन चौके लगाए। कुछ जगहों पर शतक 41 गेंदों में बताया गया है। जो भी हो, यह देश के घरेलू वनडे टूर्नामेंट के सबसे तेज़ शतकों में से एक है।",
-    "मैच शुरू होने से पहले ही इतिहास बन गया था। बिहार की कप्तानी संभालते ही वैभव पुरुषों के लिस्ट ए क्रिकेट, यानी 50 ओवर के मैचों में, सबसे कम उम्र के कप्तान बन गए। क़रीब एक महीने पहले वे सैयद मुश्ताक़ अली ट्रॉफ़ी में बिहार की कप्तानी कर पुरुषों के टी20 क्रिकेट के सबसे युवा कप्तान बने थे।",
-    "बिहार क्रिकेट एसोसिएशन ने उन्हें 2026-27 सीज़न के पहले दो मैचों के लिए कप्तान बनाया है। सूरज कश्यप उप-कप्तान हैं। देश की सबसे मज़बूत वनडे टीमों में गिनी जाने वाली तमिलनाडु ने पहले बल्लेबाज़ी करते हुए 422 रन बनाए थे।",
-    "पिछले दो साल में वैभव भारतीय क्रिकेट की सबसे बड़ी कहानियों में से एक बन गए हैं। पिछले सीज़न में 14 साल 272 दिन की उम्र में वे लिस्ट ए शतक बनाने वाले सबसे युवा खिलाड़ी बने थे। तब उन्होंने अरुणाचल प्रदेश के ख़िलाफ़ 84 गेंदों पर 190 रन ठोके थे, और बिहार ने 6 विकेट पर 574 रन बनाए थे, जो लिस्ट ए का सबसे बड़ा स्कोर है।",
-    "उनके खेल को देखकर उन्हें जल्द टीम इंडिया में लाने की मांग उठ रही है। कांग्रेस सांसद शशि थरूर उनकी तुलना युवा सचिन तेंदुलकर से कर चुके हैं। कई पूर्व खिलाड़ी कहते हैं कि सेलेक्टर्स को उन पर नज़र रखनी चाहिए, जबकि कुछ का कहना है कि इतनी कम उम्र के खिलाड़ी पर ज़्यादा दबाव नहीं डालना चाहिए।",
-    "यह ख़बर लिखे जाने तक बिहार के रन चेज़ का नतीजा नहीं आया था। टूर्नामेंट में टीम का अगला मैच इसी हफ़्ते है।"
-   ]
-  },
-  "st": "bihar",
-  "ph": [
-   "Vaibhav Sooryavanshi. File photo.",
-   "Prime Minister's Office",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Vaibhav_Suryavanshi_meets_PM_Modi.jpg",
-   "50% 49%"
-  ]
- },
- {
-  "id": "dhami-at-nanakmatta-hindu-samagam-organisers-say-8-000",
-  "cat": "Uttarakhand",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Dhami at Nanakmatta Hindu Samagam: organisers say 8,000 people 'returned to Hinduism', CM credits Uttarakhand's strict conversion law",
-  "d": "The figure comes from the organisers and has not been independently checked; critics of the law, one of the toughest in the country, say it is being used to target minorities.",
-  "b": [
-   "Uttarakhand Chief Minister Pushkar Singh Dhami on Monday attended a 'Virat Hindu Samagam' in Nanakmatta, in Udham Singh Nagar district, where organisers said about 8,000 people had returned to Hinduism, according to reports and posts from the Chief Minister's office.",
-   "A programme marking the 'ghar wapsi' was held as part of the gathering, The Hans India and Newstrack reported. Dhami linked the figure to the state's anti-conversion law, saying his government had made strict rules to stop unlawful conversions. He also shared a live link to the event on social media.",
-   "The 8,000 figure has not been independently verified. It comes from the organisers, and neither the state government nor the organisers have said how it was counted, over what period, or from which areas the people came.",
-   "Uttarakhand's Freedom of Religion law regulates religious conversions and sets penalties for conversions carried out by force, threat, inducement or promise of marriage. Amendments since 2022 have widened the definition of unlawful conversion and raised penalties. In the most serious cases the law allows punishment from 20 years to life in prison and a fine of at least Rs 10 lakh, according to Christian Daily, which has described it as one of the harshest such laws in India.",
-   "Supporters of the law say it protects poor and tribal families from organised conversion. Critics, including church groups and civil liberties activists, say it is used to harass minority communities and to make even voluntary conversions difficult.",
-   "Nanakmatta, in the Terai region near the Nepal border, is best known for the historic Gurdwara Nanakmatta Sahib, and the district has a mix of Hindu, Sikh, Muslim and tribal communities.",
-   "The event was part of a busy weekend for Dhami. On Sunday he met saints in Haridwar to review preparations for the Kumbh Mela in 2027, and his office said he flagged off vehicles carrying 450 solar street lights for villages in Almora and Champawat. The state goes to the polls in early 2027, and the BJP is expected to make the conversion law and the Uniform Civil Code central to its campaign."
-  ],
-  "s": [
-   {
-    "n": "The Hans India: Strict anti-conversion law showing impact in Uttarakhand; 8,000 people return to Hinduism",
-    "u": "https://www.thehansindia.com/news/national/strict-anti-conversion-law-showing-impact-in-uttarakhand-8000-people-return-to-hinduism-1151506"
-   },
-   {
-    "n": "Newstrack: Uttarakhand 8,000 Hindu ghar wapsi at Nanakmatta",
-    "u": "https://newstrack.com/uttarakhand/uttarakhand-8000-hindu-ghar-wapsi-nanakmatta-dhami-655001"
-   },
-   {
-    "n": "NationPress: Uttarakhand CMO, Dhami attends Hindu gathering in Nanakmatta",
-    "u": "https://www.nationpress.com/national/dhami-attends-nanakmatta-hindu-samagam"
-   },
-   {
-    "n": "Christian Daily: India's harshest anti-conversion law approved in Uttarakhand",
-    "u": "https://www.christiandaily.com/news/indias-harshest-anti-conversion-law-approved-in-uttarakhand"
-   },
-   {
-    "n": "ThePrint: Dhami, saints discuss Haridwar Kumbh 2027 preparations",
-    "u": "https://theprint.in/india/uttarakhand-dhami-saints-discuss-haridwar-kumbh-2027-preparations/3125654/"
-   }
-  ],
-  "hi": {
-   "h": "नानकमत्ता हिंदू समागम में धामी, आयोजकों का दावा- 8,000 लोगों की घर वापसी",
-   "d": "यह आंकड़ा आयोजकों का है और इसकी अलग से पुष्टि नहीं हुई है। मुख्यमंत्री ने इसका श्रेय उत्तराखंड के धर्मांतरण क़ानून को दिया, जिसे आलोचक देश के सबसे सख़्त क़ानूनों में गिनते हैं।",
-   "b": [
-    "उत्तराखंड के मुख्यमंत्री पुष्कर सिंह धामी सोमवार को ऊधम सिंह नगर ज़िले के नानकमत्ता में 'विराट हिंदू समागम' में पहुंचे। ख़बरों और मुख्यमंत्री कार्यालय की पोस्ट के मुताबिक़ आयोजकों ने कहा कि यहां क़रीब 8,000 लोगों ने हिंदू धर्म में वापसी की।",
-    "द हंस इंडिया और न्यूज़ट्रैक के मुताबिक़ समागम में 'घर वापसी' का कार्यक्रम रखा गया था। धामी ने इस आंकड़े को राज्य के धर्मांतरण विरोधी क़ानून से जोड़ा। उन्होंने कहा कि सरकार ने ग़ैरक़ानूनी धर्मांतरण रोकने के लिए सख़्त नियम बनाए हैं। उन्होंने सोशल मीडिया पर कार्यक्रम का लाइव लिंक भी शेयर किया।",
-    "8,000 के आंकड़े की अलग से पुष्टि नहीं हुई है। यह आयोजकों की ओर से आया है। न सरकार ने और न आयोजकों ने बताया है कि यह गिनती कैसे हुई, कितने समय में हुई और लोग किन इलाक़ों से आए।",
-    "उत्तराखंड का धर्म स्वतंत्रता क़ानून धर्म बदलने के नियम तय करता है। ज़ोर-ज़बरदस्ती, धमकी, लालच या शादी के वादे से धर्म बदलवाने पर सज़ा का नियम है। 2022 के बाद हुए बदलावों में ग़ैरक़ानूनी धर्मांतरण की परिभाषा बढ़ाई गई और सज़ा सख़्त की गई। क्रिश्चियन डेली के मुताबिक़ सबसे गंभीर मामलों में 20 साल से उम्रक़ैद तक की सज़ा और कम से कम 10 लाख रुपये जुर्माना हो सकता है। अख़बार ने इसे देश के सबसे सख़्त क़ानूनों में गिना है।",
-    "क़ानून के समर्थक कहते हैं कि यह ग़रीब और आदिवासी परिवारों को संगठित धर्मांतरण से बचाता है। वहीं चर्च से जुड़े संगठन और नागरिक अधिकार कार्यकर्ता कहते हैं कि इसके ज़रिए अल्पसंख्यकों को परेशान किया जाता है और अपनी मर्ज़ी से धर्म बदलना भी मुश्किल हो गया है।",
-    "नेपाल सीमा के पास तराई इलाक़े में बसा नानकमत्ता ऐतिहासिक गुरुद्वारा नानकमत्ता साहिब के लिए जाना जाता है। ज़िले में हिंदू, सिख, मुस्लिम और आदिवासी समुदाय साथ रहते हैं।",
-    "धामी का पूरा वीकेंड व्यस्त रहा। रविवार को उन्होंने हरिद्वार में संतों से मिलकर 2027 के कुंभ मेले की तैयारी देखी। उनके दफ़्तर के मुताबिक़ उन्होंने अल्मोड़ा और चंपावत के गांवों के लिए 450 सोलर स्ट्रीट लाइटें ले जाने वाली गाड़ियों को हरी झंडी भी दिखाई। राज्य में 2027 की शुरुआत में चुनाव हैं, और माना जा रहा है कि बीजेपी धर्मांतरण क़ानून और समान नागरिक संहिता को प्रचार का बड़ा मुद्दा बनाएगी।"
-   ]
-  },
-  "st": "uttarakhand",
-  "ph": [
-   "Nanakmatta in Udham Singh Nagar district. File photo.",
-   "Harshoo19741",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Entrance_to_Gurudwara_Nanakmatta.jpg",
-   ""
-  ]
- },
- {
-  "id": "gujarat-gurdwara-demolition-row-sukhbir-badal-says-i-am-not",
-  "cat": "Punjab",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Gujarat gurdwara demolition row: Sukhbir Badal says 'I am not answerable to Mann', AAP MLAs visit Visnagar before Punjab's special session",
-  "d": "The Akal Takht has asked the SGPC to send a team to Gujarat after a gurdwara in Mehsana district was knocked down; Gujarat has suspended an officer, filed an FIR and made four arrests.",
-  "b": [
-   "The demolition of a gurdwara in Visnagar, in Gujarat's Mehsana district, has turned into a political fight in Punjab, with Chief Minister Bhagwant Mann's Aam Aadmi Party and Shiromani Akali Dal chief Sukhbir Singh Badal accusing each other of using the incident for politics.",
-   "Badal on Sunday accused Mann of politicising the demolition. 'I am not answerable to him,' Badal said, according to ANI, after Mann had questioned the Akali Dal's response. The Punjab government has called a special session of the Assembly on December 16 to discuss the incident.",
-   "A delegation of Punjab AAP MLAs visited Visnagar on Sunday and saw the site of the demolished gurdwara and of a Kalika Mata temple that was also razed. The MLAs demanded strict action against those responsible and the resignation of Gujarat minister Rishikesh Patel, ANI reported. Mann has also asked Punjab Governor Gulab Chand Kataria to take up the issue with the Centre, The Tribune reported.",
-   "The Sikh religious bodies have reacted strongly. Akal Takht Jathedar Giani Kuldeep Singh Gargaj called it a highly objectionable act by local officials and directed the SGPC to send a high-level delegation to the Gujarat government and submit a detailed report. SGPC president Harjinder Singh Dhami wrote to Gujarat Chief Minister Bhupendra Patel in protest.",
-   "A central question is whether the Guru Granth Sahib was inside the building when it was pulled down. According to the Jathedar, early information from the SGPC's mission in Gujarat suggests it was. Videos shared after the demolition showed what AAP leaders said was the scripture being taken out of the debris. Officials in Gujarat have not confirmed this.",
-   "The Gujarat government has suspended the officer involved, registered an FIR and ordered an inquiry, and four people have been arrested, according to reports. The local municipality had reportedly issued four notices before the demolition.",
-   "The row comes as Punjab heads towards its 2027 Assembly election, and all three main parties in the state, the AAP, the Akali Dal and the Congress, are trying to show themselves as the strongest voice for Sikh concerns. The BJP, which rules Gujarat, has accused the AAP of turning a local municipal action into a political campaign."
-  ],
-  "s": [
-   {
-    "n": "ANI: I am not answerable to him, Sukhbir Singh Badal accuses Bhagwant Mann of politicising Visnagar Gurdwara demolition",
-    "u": "https://www.aninews.in/news/national/politics/i-am-not-answerable-to-him-sukhbir-singh-badal-accuses-bhagwant-mann-of-politicising-visnagar-gurdwara-demolition20261213163955/"
-   },
-   {
-    "n": "ANI: Punjab AAP delegation visits demolished gurdwara, temple in Gujarat's Visnagar",
-    "u": "https://www.aninews.in/news/national/general-news/punjab-aap-delegation-visits-demolished-gurdwara-temple-in-gujarats-visnagar-demands-strict-action-against-those-responsible20261213195520/"
-   },
-   {
-    "n": "PTC News: Visnagar gurdwara demolition, Akal Takht seeks action",
-    "u": "https://www.ptcnews.tv/nation/visnagar-gujarat-gurdwara-demolition-akal-takht-sgpc-demand-action-4432746"
-   },
-   {
-    "n": "The Tribune: Raise Gujarat gurdwara demolition with Centre, Mann urges Governor",
-    "u": "https://tribuneindia.com/news/punjab/raise-gujarat-gurdwara-demolition-with-centre-punjab-cm-mann-urges-governor"
-   },
-   {
-    "n": "Gujarat Samachar: Visnagar gurdwara demolition sparks BJP-AAP showdown",
-    "u": "https://english.gujaratsamachar.com/news/mehsana/visnagar-gurdwara-demolition-sparks-bjp-aap-showdown-political-row-spreads-from-gujarat-to-punjab-89115172815"
-   }
-  ],
-  "hi": {
-   "h": "गुजरात में गुरुद्वारा गिराने पर पंजाब में सियासत गरम, बादल बोले- मैं मान को जवाब नहीं दूंगा",
-   "d": "मेहसाणा ज़िले में गुरुद्वारा गिराए जाने के बाद अकाल तख़्त ने एसजीपीसी से टीम भेजने को कहा है। गुजरात सरकार ने एक अफ़सर को सस्पेंड किया, एफ़आईआर दर्ज की और चार लोग गिरफ़्तार हुए।",
-   "b": [
-    "गुजरात के मेहसाणा ज़िले के विसनगर में एक गुरुद्वारा गिराए जाने का मामला पंजाब में बड़ा सियासी झगड़ा बन गया है। मुख्यमंत्री भगवंत मान की आम आदमी पार्टी और शिरोमणि अकाली दल के प्रमुख सुखबीर सिंह बादल एक-दूसरे पर इस मुद्दे पर राजनीति करने का आरोप लगा रहे हैं।",
-    "रविवार को बादल ने मान पर मामले का सियासी फ़ायदा उठाने का आरोप लगाया। एएनआई के मुताबिक़ बादल ने कहा, 'मैं उन्हें जवाब देने के लिए नहीं बैठा हूं।' इससे पहले मान ने अकाली दल के रवैये पर सवाल उठाए थे। पंजाब सरकार ने इस घटना पर चर्चा के लिए 16 दिसंबर को विधानसभा का विशेष सत्र बुलाया है।",
-    "आप विधायकों का एक दल रविवार को विसनगर पहुंचा। उन्होंने गिराए गए गुरुद्वारे और कालिका माता मंदिर की जगह देखी, जिसे भी तोड़ा गया था। एएनआई के मुताबिक़ विधायकों ने ज़िम्मेदार लोगों पर सख़्त कार्रवाई और गुजरात के मंत्री ऋषिकेश पटेल के इस्तीफ़े की मांग की। द ट्रिब्यून के मुताबिक़ मान ने राज्यपाल गुलाब चंद कटारिया से भी यह मुद्दा केंद्र के सामने उठाने को कहा है।",
-    "सिख धार्मिक संस्थाओं ने कड़ी नाराज़गी जताई है। अकाल तख़्त के जत्थेदार ज्ञानी कुलदीप सिंह गड़गज ने इसे स्थानीय अफ़सरों की बेहद आपत्तिजनक हरकत बताया। उन्होंने एसजीपीसी से कहा कि वह एक बड़ा दल गुजरात सरकार के पास भेजे और पूरी रिपोर्ट दे। एसजीपीसी अध्यक्ष हरजिंदर सिंह धामी ने गुजरात के मुख्यमंत्री भूपेंद्र पटेल को चिट्ठी लिखकर विरोध जताया।",
-    "सबसे बड़ा सवाल यह है कि गुरुद्वारा गिराते वक़्त गुरु ग्रंथ साहिब अंदर थे या नहीं। जत्थेदार के मुताबिक़ एसजीपीसी के गुजरात मिशन से मिली शुरुआती जानकारी कहती है कि स्वरूप अंदर था। घटना के बाद वायरल वीडियो में आप नेताओं के मुताबिक़ मलबे से स्वरूप निकाला जा रहा था। गुजरात के अफ़सरों ने इसकी पुष्टि नहीं की है।",
-    "ख़बरों के मुताबिक़ गुजरात सरकार ने संबंधित अफ़सर को सस्पेंड कर दिया है, एफ़आईआर दर्ज की है और जांच के आदेश दिए हैं। चार लोग गिरफ़्तार किए गए हैं। बताया जाता है कि नगरपालिका ने गिराने से पहले चार नोटिस भेजे थे।",
-    "यह विवाद ऐसे समय आया है जब पंजाब 2027 के विधानसभा चुनाव की ओर बढ़ रहा है। राज्य की तीनों बड़ी पार्टियां, आप, अकाली दल और कांग्रेस, ख़ुद को सिखों की सबसे मज़बूत आवाज़ दिखाने में लगी हैं। गुजरात में सत्ता में बैठी बीजेपी का आरोप है कि आप एक स्थानीय नगरपालिका कार्रवाई को सियासी मुहिम बना रही है।"
-   ]
-  },
-  "st": "punjab",
-  "ph": [
-   "The Akal Takht in Amritsar, which has asked the SGPC to send a team to Gujarat. File photo.",
-   "Cameron kennedy",
-   "CC BY 3.0",
-   "https://creativecommons.org/licenses/by/3.0",
-   "Akal_Takht_Sahib.jpg",
-   ""
-  ]
- },
- {
-  "id": "nitin-nabin-names-bjp-s-95-member-national-executive-with",
-  "cat": "Parties",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Nitin Nabin names BJP's 95-member National Executive with Advani, Joshi and ex-AAP MP Raghav Chadha; Saina Nehwal among 35 special invitees",
-  "d": "The new team, led by Prime Minister Modi, will meet in New Delhi on December 19 and 20, ahead of a year with elections in Uttar Pradesh, Punjab and other states.",
-  "b": [
-   "BJP national president Nitin Nabin has named a new 95-member National Executive for the party, along with 35 special invitees, ahead of the executive's meeting in New Delhi on December 19 and 20. The list, announced on Sunday, takes effect immediately, according to ANI and All India Radio.",
-   "Prime Minister Narendra Modi heads the list. Veteran leaders L.K. Advani and Murli Manohar Joshi are members, as are Union Ministers Rajnath Singh, Amit Shah, Nitin Gadkari, S. Jaishankar, Nirmala Sitharaman and Shivraj Singh Chouhan, and former party president J.P. Nadda.",
-   "One name drew particular attention: Rajya Sabha MP Raghav Chadha, who left the Aam Aadmi Party and joined the BJP earlier this year, has been made a member. Kalinga TV and The Statesman noted his inclusion as a sign of the role the party sees for him, especially with the Punjab Assembly election due in early 2027.",
-   "The 35 special invitees include film stars and sports personalities. Actor Mithun Chakraborty, actor and MP Hema Malini, badminton player Saina Nehwal and wrestler Babita Phogat are among them, reports said.",
-   "Several states got a larger say. Four leaders from Odisha were included, according to state media, and Madhya Pradesh has six names in the executive, Hindi outlets reported.",
-   "The National Executive is the BJP's main body for setting political direction between national conventions. Its December meeting is expected to discuss the party's plans for the 2027 state elections, including Uttar Pradesh, Punjab, Uttarakhand and Gujarat, and the follow-up to the delimitation and women's reservation amendment that state Assemblies have been ratifying.",
-   "The new committee follows the reshuffle of national office-bearers that Nabin carried out in August after taking charge as party president. He was earlier a minister in Bihar and has been seen as part of a younger generation of leaders the party is bringing forward.",
-   "The opposition did not comment on the list. Congress leaders have often described BJP's organisational bodies as tightly controlled by the leadership, a charge the BJP rejects."
-  ],
-  "s": [
-   {
-    "n": "ANI: BJP chief Nitin Nabin constitutes 95-member National Executive Committee, appoints 35 special invitees",
-    "u": "https://www.aninews.in/news/national/general-news/bjp-chief-nitin-nabin-constitutes-95-member-national-executive-committee-appoints-35-special-invitees20261213142321/"
-   },
-   {
-    "n": "The Statesman: BJP National Executive, Nitin Nabin names 95 members, 35 special invitees",
-    "u": "https://www.thestatesman.com/india/bjp-national-executive-nitin-nabin-names-95-members-35-special-invitees-1503673991.html"
-   },
-   {
-    "n": "All India Radio: BJP announces 95-member National Executive Committee",
-    "u": "https://newsonair.gov.in/bjp-announces-95-member-national-executive-committee/"
-   },
-   {
-    "n": "Kalinga TV: BJP's new 95-member National Executive",
-    "u": "https://kalingatv.com/nation/bjp-national-executive-committee-2026-nitin-nabin-95-members/"
-   }
-  ],
-  "hi": {
-   "h": "बीजेपी की नई राष्ट्रीय कार्यकारिणी: 95 सदस्य, राघव चड्ढा भी शामिल",
-   "d": "प्रधानमंत्री मोदी की अगुवाई वाली टीम में आडवाणी और जोशी भी हैं। साइना नेहवाल समेत 35 विशेष आमंत्रित सदस्य बनाए गए हैं। बैठक 19-20 दिसंबर को दिल्ली में होगी।",
-   "b": [
-    "बीजेपी के राष्ट्रीय अध्यक्ष नितिन नबीन ने पार्टी की नई 95 सदस्यों वाली राष्ट्रीय कार्यकारिणी बना दी है। साथ में 35 विशेष आमंत्रित सदस्य भी बनाए गए हैं। एएनआई और ऑल इंडिया रेडियो के मुताबिक़ रविवार को जारी यह लिस्ट तुरंत लागू हो गई है। कार्यकारिणी की बैठक 19 और 20 दिसंबर को नई दिल्ली में होगी।",
-    "लिस्ट में सबसे ऊपर प्रधानमंत्री नरेंद्र मोदी हैं। वरिष्ठ नेता लालकृष्ण आडवाणी और मुरली मनोहर जोशी भी सदस्य हैं। केंद्रीय मंत्री राजनाथ सिंह, अमित शाह, नितिन गडकरी, एस. जयशंकर, निर्मला सीतारमण, शिवराज सिंह चौहान और पूर्व अध्यक्ष जेपी नड्डा भी इसमें हैं।",
-    "एक नाम पर सबकी नज़र गई। राज्यसभा सांसद राघव चड्ढा, जो इसी साल आम आदमी पार्टी छोड़कर बीजेपी में आए थे, सदस्य बनाए गए हैं। कलिंगा टीवी और द स्टेट्समैन ने लिखा कि इससे पता चलता है कि पार्टी उन्हें अहम भूमिका देना चाहती है, ख़ासकर तब जब 2027 की शुरुआत में पंजाब में चुनाव हैं।",
-    "35 विशेष आमंत्रित सदस्यों में फ़िल्मी सितारे और खिलाड़ी हैं। ख़बरों के मुताबिक़ अभिनेता मिथुन चक्रवर्ती, अभिनेत्री और सांसद हेमा मालिनी, बैडमिंटन खिलाड़ी साइना नेहवाल और पहलवान बबीता फोगाट इनमें शामिल हैं।",
-    "कुछ राज्यों को ज़्यादा जगह मिली है। ओडिशा के चार नेता शामिल किए गए हैं, और हिंदी अख़बारों के मुताबिक़ मध्य प्रदेश के छह नेता कार्यकारिणी में हैं।",
-    "राष्ट्रीय कार्यकारिणी बीजेपी की वह अहम संस्था है जो बड़े अधिवेशनों के बीच पार्टी की राजनीतिक दिशा तय करती है। दिसंबर की बैठक में 2027 के राज्य चुनावों की तैयारी पर बात होने की उम्मीद है, जिनमें यूपी, पंजाब, उत्तराखंड और गुजरात शामिल हैं। परिसीमन और महिला आरक्षण वाले संशोधन पर अगले क़दम भी चर्चा में रहेंगे।",
-    "यह नई कमेटी अगस्त में हुए फेरबदल के बाद आई है, जब नबीन ने अध्यक्ष बनने के बाद राष्ट्रीय पदाधिकारियों की नई टीम बनाई थी। नबीन पहले बिहार में मंत्री रह चुके हैं और उन्हें पार्टी के नई पीढ़ी के नेताओं में गिना जाता है।",
-    "विपक्ष ने इस लिस्ट पर कुछ नहीं कहा है। कांग्रेस नेता अक्सर कहते रहे हैं कि बीजेपी की संस्थाओं पर शीर्ष नेतृत्व का पूरा कंट्रोल है, जबकि बीजेपी इस आरोप को ग़लत बताती है।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "BJP president Nitin Nabin. File photo.",
-   "President Secretariat (Rashtrapati Bhavan)",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Nitin_Nabin,_National_President_of_Bharatiya_Janata_Party_meeting_with_the_President_of_India,_Droupadi_Murmu_at_Rashtrapati_Bhavan_(2025)_(cropped).jpg",
-   "50% 14%"
-  ]
- },
- {
-  "id": "rajasthan-becomes-fifth-state-to-pass-a-uniform-civil-code",
-  "cat": "Rajasthan",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Rajasthan becomes fifth state to pass a Uniform Civil Code as Congress walks out; law now needs President's assent",
-  "d": "The Bill, passed by voice vote, makes registration of marriages, divorces and live-in relationships compulsory and bans polygamy; Scheduled Tribes are kept out.",
-  "b": [
-   "The Rajasthan Assembly on Monday passed the Uniform Civil Code Bill, 2026 by voice vote, making the state the fifth in India to adopt a common civil law after Uttarakhand, Gujarat, Assam and Madhya Pradesh, according to ANI and India TV.",
-   "The Bill sets out one set of rules for marriage, divorce, live-in relationships, inheritance and maintenance for all communities in the state. It makes registration of marriages, divorce decrees and live-in relationships compulsory and bans polygamy. Marriages in which at least one partner is a Rajasthan resident, and which take place after the Code comes into force, will have to be registered within 60 days.",
-   "Scheduled Tribes and groups whose customary rights are protected under the Constitution have been kept out of the law's scope, reports said. Tribal communities make up a large share of the population in southern Rajasthan, and leaders there had raised concerns about the Bill.",
-   "The Congress did not take part in the debate. Its MLAs stayed away after Speaker Vasudev Devnani turned down their demand for a separate discussion on law and order in the state, and they later walked out of the House, NewsBytes reported. The party has said the Bill was being pushed through without enough consultation.",
-   "The law will not take effect at once. Because some of its provisions differ from central laws on marriage and succession, it needs the President's assent before it can come into force, reports said.",
-   "The Bill was first introduced on August 21, but it could not be debated then because that sitting of the House lasted only two days. Chief Minister Bhajan Lal Sharma's government brought it back during the current session, which has also seen the Assembly ratify the constitutional amendment on delimitation and women's reservation.",
-   "Uttarakhand was the first state to pass such a law, in February 2024, and has since put it into force. The BJP has made a common civil code one of its long-standing promises, while opposition parties and several community groups argue that it interferes with personal and religious practices.",
-   "With Rajasthan's vote, the debate is likely to move to other BJP-ruled states that have said they are studying similar laws."
-  ],
-  "s": [
-   {
-    "n": "ANI: Rajasthan Assembly passes Uniform Civil Code Bill; becomes fifth state to adopt legislation",
-    "u": "https://www.aninews.in/news/national/general-news/rajasthan-assembly-passes-uniform-civil-code-bill-becomes-fifth-state-to-adopt-legislation20261214145451/"
-   },
-   {
-    "n": "India TV: Rajasthan Assembly passes Uniform Civil Code Bill, becomes fifth state to do so",
-    "u": "https://www.indiatvnews.com/rajasthan/rajasthan-assembly-passes-uniform-civil-code-bill-becomes-fifth-state-to-do-so-2026-12-14-1061822"
-   },
-   {
-    "n": "NewsBytes: Rajasthan Assembly passes Uniform Civil Code Bill amid Congress boycott",
-    "u": "https://www.newsbytesapp.com/news/india/rajasthan-uniform-civil-code-bill-passed-by-state-assembly/story"
-   },
-   {
-    "n": "NewsDrum: Rajasthan passes UCC Bill amid Congress walkout; what changes?",
-    "u": "https://www.newsdrum.in/national/rajasthan-uniform-civil-code-bill-passed-congress-walkout-marriage-live-in-rules-12907241"
-   }
-  ],
-  "hi": {
-   "h": "राजस्थान विधानसभा में यूसीसी बिल पास, कांग्रेस ने किया वॉकआउट",
-   "d": "ध्वनि मत से पास बिल में शादी, तलाक़ और लिव-इन रिश्तों का रजिस्ट्रेशन ज़रूरी किया गया है और बहुविवाह पर रोक लगी है। अनुसूचित जनजातियों को इससे बाहर रखा गया है।",
-   "b": [
-    "राजस्थान विधानसभा ने सोमवार को समान नागरिक संहिता बिल, 2026 ध्वनि मत से पास कर दिया। एएनआई और इंडिया टीवी के मुताबिक़ इसके साथ राजस्थान ऐसा क़ानून पास करने वाला देश का पांचवां राज्य बन गया। इससे पहले उत्तराखंड, गुजरात, असम और मध्य प्रदेश यह क़दम उठा चुके हैं।",
-    "बिल में शादी, तलाक़, लिव-इन रिश्ते, विरासत और गुज़ारा भत्ते के लिए सभी समुदायों पर एक जैसे नियम हैं। शादी, तलाक़ और लिव-इन रिश्तों का रजिस्ट्रेशन ज़रूरी होगा और बहुविवाह पर रोक लगेगी। क़ानून लागू होने के बाद जिस शादी में कम से कम एक साथी राजस्थान का निवासी है, उसे 60 दिन के अंदर रजिस्टर कराना होगा।",
-    "ख़बरों के मुताबिक़ अनुसूचित जनजातियों और उन समूहों को इस क़ानून से बाहर रखा गया है जिनके पारंपरिक अधिकार संविधान से सुरक्षित हैं। दक्षिणी राजस्थान में आदिवासियों की बड़ी आबादी है, और वहां के नेताओं ने बिल पर चिंता जताई थी।",
-    "कांग्रेस ने बहस में हिस्सा नहीं लिया। स्पीकर वासुदेव देवनानी ने राज्य की क़ानून-व्यवस्था पर अलग चर्चा की कांग्रेस की मांग ठुकरा दी। इसके बाद कांग्रेस विधायक बहस से दूर रहे और फिर सदन से वॉकआउट कर गए। पार्टी का कहना है कि बिल बिना पूरी सलाह-मशविरे के पास कराया जा रहा है।",
-    "क़ानून तुरंत लागू नहीं होगा। इसके कुछ नियम शादी और उत्तराधिकार से जुड़े केंद्रीय क़ानूनों से अलग हैं। इसलिए लागू होने से पहले इसे राष्ट्रपति की मंज़ूरी चाहिए।",
-    "यह बिल पहली बार 21 अगस्त को पेश हुआ था, लेकिन तब सदन सिर्फ़ दो दिन चला और बहस नहीं हो पाई। मुख्यमंत्री भजनलाल शर्मा की सरकार इसे मौजूदा सत्र में फिर लाई। इसी सत्र में विधानसभा परिसीमन और महिला आरक्षण वाले संविधान संशोधन को भी मंज़ूरी दे चुकी है।",
-    "उत्तराखंड फ़रवरी 2024 में ऐसा क़ानून पास करने वाला पहला राज्य था और वहां यह लागू भी हो चुका है। समान नागरिक संहिता बीजेपी का पुराना वादा है। वहीं विपक्षी दल और कई समुदायों के संगठन कहते हैं कि यह निजी और धार्मिक रीति-रिवाजों में दख़ल है।",
-    "राजस्थान के बाद अब नज़र बीजेपी शासित उन राज्यों पर रहेगी जो ऐसे क़ानून पर विचार करने की बात कह चुके हैं।"
-   ]
-  },
-  "st": "rajasthan",
-  "ph": [
-   "Hawa Mahal, Jaipur. File photo.",
-   "Chainwit.",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
-   ""
-  ]
- },
- {
-  "id": "retail-inflation-rises-to-6-17-in-november-above-rbi-s-limit",
-  "cat": "Economy",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Retail inflation rises to 6.17% in November, above RBI's limit for a second month, as onion prices more than double",
-  "d": "Food inflation climbed to 9.04% and rural prices rose faster than urban ones; wholesale inflation eased to 11.92%, and the Sensex and Nifty ended Monday almost flat before the data came out.",
-  "b": [
-   "India's retail inflation rose to 6.17% in November from 6.09% in October, data released by the Ministry of Statistics and Programme Implementation on Monday showed. It is the second month in a row that consumer price inflation has stayed above the 6% upper limit of the Reserve Bank of India's tolerance band.",
-   "Food prices did most of the damage. Food inflation rose to 9.04% from 8.94% the month before, Forbes India reported. Onion prices were up about 118% from a year earlier, according to NewsBytes, a jump that families have been feeling in their kitchens for weeks.",
-   "Prices are rising faster in villages than in cities. Under the revised consumer price index, which now uses 2024 as its base year, rural inflation stood at 6.74% and urban inflation at 5.46%, according to Revoi. The November figures are provisional.",
-   "There was some relief on the wholesale side. Wholesale price inflation eased to 11.92% in November from 12.29% in October, mainly because crude oil prices were lower during the month, the data showed. Wholesale prices often feed into retail prices with a lag, so a fall there can ease pressure on shops in the coming months.",
-   "The numbers put the RBI in a difficult spot. With retail inflation above its comfort zone for two months, economists say the central bank has little room to cut interest rates, and some expect it to keep a cautious stance at its next policy meeting. The government's food price measures, from stock limits to export curbs, will also be watched closely.",
-   "The stock market was calm through the day. Investors booked profits after the recent rally and waited for the inflation data, which came after trading hours. The Nifty 50 rose 9.7 points, or 0.04%, to close at 25,931.50, while the BSE Sensex ended flat at about 84,602, ANI reported. The Week said rising crude oil prices and the expected rise in inflation kept investors careful.",
-   "The next retail inflation figure, for December, is due on January 12, 2027."
-  ],
-  "s": [
-   {
-    "n": "ANI: India's retail inflation at 6.17%, breaches RBI's upper limit for second straight month",
-    "u": "https://www.aninews.in/news/business/indias-retail-inflation-at-617-breaches-rbi8217s-upper-limit-for-second-straight-month-in-november20261214163145/"
-   },
-   {
-    "n": "Forbes India: Retail inflation stays above RBI's 6 percent limit for second straight month",
-    "u": "https://www.forbesindia.com/business/economy/retail-inflation-stays-above-rbis-6-percent-limit-for-second-straight-month-article/3001613"
-   },
-   {
-    "n": "Revoi: India's retail inflation rises to 6.17% in November, food inflation at 9.04%",
-    "u": "https://english.revoi.in/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/"
-   },
-   {
-    "n": "NewsBytes: India's retail inflation hits 6.17% as onion prices surge 118%",
-    "u": "https://www.newsbytesapp.com/news/business/india-s-retail-inflation-hits-6-17-as-onion-prices-surge-118/story"
-   },
-   {
-    "n": "ANI: Sensex, Nifty close nearly flat as investors book profits",
-    "u": "https://www.aninews.in/news/business/sensex-nifty-close-nearly-flat-as-investors-book-profits-after-recent-rally20261214155906/"
-   }
-  ],
-  "sec": "business",
-  "hi": {
-   "h": "नवंबर में खुदरा महंगाई 6.17% पर, प्याज़ के दाम दोगुने से ज़्यादा",
-   "d": "खाने-पीने की चीज़ों की महंगाई 9.04% पहुंची और गांवों में दाम शहरों से तेज़ बढ़े। थोक महंगाई घटकर 11.92% रही, और सेंसेक्स-निफ़्टी लगभग सपाट बंद हुए।",
-   "b": [
-    "नवंबर में देश की खुदरा महंगाई बढ़कर 6.17% हो गई। अक्टूबर में यह 6.09% थी। सांख्यिकी मंत्रालय ने सोमवार को ये आंकड़े जारी किए। लगातार दूसरे महीने महंगाई रिज़र्व बैंक की 6% की ऊपरी सीमा से ऊपर रही है।",
-    "सबसे ज़्यादा मार खाने-पीने की चीज़ों से पड़ी। फ़ोर्ब्स इंडिया के मुताबिक़ खाद्य महंगाई 8.94% से बढ़कर 9.04% हो गई। न्यूज़बाइट्स के मुताबिक़ प्याज़ एक साल पहले के मुक़ाबले क़रीब 118% महंगा है। रसोई पर इसका असर कई हफ़्तों से दिख रहा है।",
-    "गांवों में दाम शहरों से तेज़ बढ़ रहे हैं। नई सीरीज़ में, जिसका आधार वर्ष अब 2024 है, ग्रामीण महंगाई 6.74% और शहरी महंगाई 5.46% रही। नवंबर के ये आंकड़े अभी शुरुआती हैं।",
-    "थोक बाज़ार से कुछ राहत मिली। नवंबर में थोक महंगाई अक्टूबर के 12.29% से घटकर 11.92% पर आ गई। इसकी बड़ी वजह कच्चे तेल के कम दाम रहे। थोक दामों का असर कुछ समय बाद खुदरा दामों पर दिखता है, इसलिए आने वाले महीनों में दुकानों पर दबाव थोड़ा कम हो सकता है।",
-    "इन आंकड़ों से रिज़र्व बैंक की मुश्किल बढ़ी है। दो महीने से महंगाई तय दायरे से ऊपर है, इसलिए जानकारों का कहना है कि ब्याज दर घटाने की गुंजाइश कम है। कुछ अर्थशास्त्री मानते हैं कि अगली बैठक में आरबीआई सावधानी बरतेगा। सरकार खाने की चीज़ों के दाम थामने के लिए क्या क़दम उठाती है, इस पर भी नज़र रहेगी।",
-    "शेयर बाज़ार दिन भर शांत रहा। हाल की तेज़ी के बाद निवेशकों ने मुनाफ़ा वसूला और महंगाई के आंकड़ों का इंतज़ार किया, जो बाज़ार बंद होने के बाद आए। एएनआई के मुताबिक़ निफ़्टी 9.7 अंक यानी 0.04% चढ़कर 25,931.50 पर बंद हुआ। सेंसेक्स क़रीब 84,602 पर सपाट रहा। द वीक के मुताबिक़ कच्चे तेल के बढ़ते दाम और महंगाई की आशंका से निवेशक सतर्क रहे।",
-    "दिसंबर की खुदरा महंगाई के आंकड़े 12 जनवरी 2027 को आएंगे।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "The Bombay Stock Exchange building in Mumbai. File photo.",
-   "Niyantha Shekhar",
-   "CC BY 2.0",
-   "https://creativecommons.org/licenses/by/2.0",
-   "BSE_-_Bombay_Stock_Exchange_Building.jpg",
-   ""
-  ]
- },
- {
-  "id": "if-up-votes-wrong-jinnah-will-be-glorified-here-shah-and",
-  "cat": "Elections",
-  "t": "14 Dec, 5:58 PM",
-  "ts": "2026-12-14T17:58:02+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "'If UP votes wrong, Jinnah will be glorified here': Shah and Yogi open BJP's 2027 campaign in Agra, call SP and Congress 'election-time Hindus'",
-  "d": "At the first of three Vijay Sankalp Sammelans, the Home Minister and the Chief Minister made Jinnah, Krishna Janmabhoomi and delimitation the themes; the next meetings are in Kanpur and Varanasi.",
-  "b": [
-   "Union Home Minister Amit Shah and Uttar Pradesh Chief Minister Yogi Adityanath used a BJP workers' meeting in Agra on Monday to set out the tone of the party's campaign for the 2027 Assembly election, targeting the Samajwadi Party and the Congress over what they called appeasement politics and praise for Pakistan's founder Muhammad Ali Jinnah.",
-   "The Agra event was the first of three 'Vijay Sankalp Sammelans' that Shah is addressing during a two-day organisational visit to the state. The others are planned in Kanpur and Varanasi, according to reports.",
-   "Shah told party workers that if 'something goes wrong' in the Uttar Pradesh election, Jinnah would be glorified in the state, ThePrint reported. He said UP would instead keep chanting Lord Ram's name, and that the people would never forgive the SP and the Congress for praising Jinnah.",
-   "Adityanath went further. He described opposition leaders who visit Ayodhya, Mathura and Vrindavan as 'chunavi Hindus', or election-time Hindus, according to ANI. He said that even when they go to Mathura and Vrindavan, they do not speak about the Shri Krishna Janmabhoomi but bring up Jinnah instead. 'The Congress is a party that divides the country, and the SP divides society,' he was quoted as saying.",
-   "The Jinnah row began last week with a remark by a Congress leader from Uttar Pradesh, which the BJP has seized on. It has already spilled beyond the state: BJP and Congress workers clashed in Thane, near Mumbai, on Saturday during a protest over the remark, and several policemen were injured.",
-   "Both leaders also brought up delimitation and women's reservation, which the BJP sees as a vote-winning theme after the UP Assembly ratified the constitutional amendment last week. The Week reported that Shah and Adityanath accused the opposition of standing against women's representation.",
-   "The speeches come as the SP and Congress try to settle seat-sharing for 2027. Akhilesh Yadav said over the weekend that there are 'no deadlines in politics', brushing aside a Congress ultimatum of December 17. The SP is reported to have offered the Congress 26 seats.",
-   "The opposition has not yet given a detailed reply to Monday's speeches. SP leaders have in the past accused the BJP of raising religious issues to divert attention from jobs and prices."
-  ],
-  "s": [
-   {
-    "n": "ThePrint: If something goes 'wrong' in UP polls, Jinnah will be glorified here, Amit Shah at BJP's Agra event",
-    "u": "https://theprint.in/india/if-something-goes-wrong-in-up-polls-jinnah-will-be-glorified-here-amit-shah-at-bjps-agra-event/3126155/"
-   },
-   {
-    "n": "ANI: They are election-time Hindus, Yogi Adityanath targets Congress, SP in Agra",
-    "u": "https://www.aninews.in/news/national/politics/they-are-election-time-hindus-yogi-adityanath-targets-congress-sp-in-agra20261214154628/"
-   },
-   {
-    "n": "The Week: Shah, Yogi set the tone for UP assembly polls",
-    "u": "https://www.theweek.in/news/india/2026/12/14/shah-yogi-set-the-tone-for-up-assembly-polls-target-congress-sp-over-appeasement-politics-delimitation.html"
-   },
-   {
-    "n": "Free Press Journal: Thane BJP-Congress clash over Jinnah remark",
-    "u": "https://www.freepressjournal.in/mumbai/thane-bjp-congress-clash-over-jinnah-remark-normalcy-returns-to-talao-pali-detained-bjp-workers-released-after-notices"
-   }
-  ],
-  "hi": {
-   "h": "आगरा में शाह-योगी का हमला: 'यूपी में गड़बड़ हुई तो जिन्ना का गुणगान होगा'",
-   "d": "विजय संकल्प सम्मेलन में गृह मंत्री और मुख्यमंत्री ने सपा और कांग्रेस को 'चुनावी हिंदू' बताया। अगले सम्मेलन कानपुर और वाराणसी में होंगे।",
-   "b": [
-    "केंद्रीय गृह मंत्री अमित शाह और यूपी के मुख्यमंत्री योगी आदित्यनाथ ने सोमवार को आगरा में बीजेपी कार्यकर्ताओं के सम्मेलन से 2027 के विधानसभा चुनाव का सुर तय कर दिया। दोनों ने समाजवादी पार्टी और कांग्रेस पर तुष्टिकरण की राजनीति और पाकिस्तान के संस्थापक मोहम्मद अली जिन्ना की तारीफ़ करने का आरोप लगाया।",
-    "आगरा का यह कार्यक्रम तीन 'विजय संकल्प सम्मेलनों' में पहला था। शाह दो दिन के संगठन दौरे पर यूपी आए हैं। ख़बरों के मुताबिक़ बाक़ी दो सम्मेलन कानपुर और वाराणसी में होंगे।",
-    "द प्रिंट के मुताबिक़ शाह ने कार्यकर्ताओं से कहा कि अगर यूपी चुनाव में 'कुछ गड़बड़' हुई तो यहां जिन्ना का गुणगान होगा। उन्होंने कहा कि यूपी तो भगवान राम का नाम जपेगा, और जिन्ना की तारीफ़ करने वाली सपा और कांग्रेस को जनता कभी माफ़ नहीं करेगी।",
-    "योगी इससे भी आगे गए। एएनआई के मुताबिक़ उन्होंने अयोध्या, मथुरा और वृंदावन जाने वाले विपक्षी नेताओं को 'चुनावी हिंदू' कहा। उन्होंने कहा कि ये लोग मथुरा-वृंदावन जाकर भी श्रीकृष्ण जन्मभूमि की बात नहीं करते, बल्कि जिन्ना का नाम लेते हैं। योगी ने कहा, 'कांग्रेस देश को बांटने वाली पार्टी है और सपा समाज को बांटती है।'",
-    "जिन्ना पर विवाद पिछले हफ़्ते यूपी के एक कांग्रेस नेता के बयान से शुरू हुआ, जिसे बीजेपी ने बड़ा मुद्दा बना लिया है। यह झगड़ा यूपी से बाहर भी पहुंच गया है। शनिवार को मुंबई के पास ठाणे में इस बयान के विरोध के दौरान बीजेपी और कांग्रेस कार्यकर्ता भिड़ गए, जिसमें कई पुलिसकर्मी घायल हुए।",
-    "दोनों नेताओं ने परिसीमन और महिला आरक्षण का मुद्दा भी उठाया। पिछले हफ़्ते यूपी विधानसभा ने इससे जुड़े संविधान संशोधन को मंज़ूरी दी थी, और बीजेपी इसे चुनाव में बड़ा मुद्दा मान रही है। द वीक के मुताबिक़ शाह और योगी ने विपक्ष पर महिलाओं की भागीदारी के ख़िलाफ़ खड़े होने का आरोप लगाया।",
-    "ये भाषण ऐसे समय आए हैं जब सपा और कांग्रेस 2027 के लिए सीटों का बंटवारा तय करने में लगी हैं। अखिलेश यादव ने हफ़्ते के आख़िर में कहा कि 'राजनीति में कोई डेडलाइन नहीं होती'। इस तरह उन्होंने कांग्रेस की 17 दिसंबर की डेडलाइन को हल्के में लिया। ख़बरों के मुताबिक़ सपा ने कांग्रेस को 26 सीटें ऑफ़र की हैं।",
-    "विपक्ष ने सोमवार के भाषणों पर अभी तक विस्तार से जवाब नहीं दिया है। सपा नेता पहले भी कहते रहे हैं कि बीजेपी नौकरी और महंगाई से ध्यान हटाने के लिए धार्मिक मुद्दे उठाती है।"
-   ]
-  },
-  "st": "uttar-pradesh",
-  "ph": [
-   "Union Home Minister Amit Shah. File photo.",
-   "Ministry of Home Affairs",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Shri_Amit_Shah_in_Raigad.jpg",
-   "50% 20%"
   ]
  }
 ]
