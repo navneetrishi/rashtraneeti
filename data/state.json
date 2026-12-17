@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:49:47+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "remove-dhami-save-uttarakhand-s-land-congress-marches-on"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:51:04+00:00",
    "mode": "manual",
@@ -2198,6 +2188,13 @@
   },
   {
    "at": "2026-12-17T06:40:08+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T06:44:49+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
