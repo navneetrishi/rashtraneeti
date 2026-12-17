@@ -1,29 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T17:43:36+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "lucknow-super-giants-end-ipl-2026-at-the-bottom-as-shreyas"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T17:44:45+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-launches-gaudham-yojana-for-1-460-cattle"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T17:45:55+00:00",
    "mode": "manual",
@@ -2189,6 +2169,39 @@
   },
   {
    "at": "2026-12-17T05:39:13+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T06:34:17+00:00",
+   "mode": "manual",
+   "written": [
+    "nishad-party-workers-detained-on-march-to-up-assembly-over",
+    "jharkhand-assembly-s-winter-session-opens-supplementary",
+    "first-arrest-in-chhattisgarh-assembly-vandalism-chitrakot",
+    "kamal-kishore-sharma-murder-police-detain-shooters-aide",
+    "supreme-court-gives-delhi-voters-till-december-31-to-file",
+    "return-in-three-days-or-face-suspension-bihar-government-s",
+    "dhami-opens-and-lays-stones-for-30-power-transmission",
+    "bhopal-s-first-people-s-international-film-festival-opens",
+    "maharashtra-starts-building-a-bigger-vidhan-bhavan-in-nagpur",
+    "yogi-government-brings-its-second-supplementary-budget-for",
+    "rahul-and-priyanka-share-a-stage-in-saharanpur-today-a",
+    "dense-fog-and-cold-day-warnings-across-north-india-fresh",
+    "special-educators-with-rci-qualifications-do-not-need-to",
+    "sensex-sheds-over-500-points-in-early-trade-for-a-second-day",
+    "avengers-doomsday-opens-in-india-to-mixed-reviews-but-a-huge",
+    "three-former-sequoia-india-partners-close-a-335-million",
+    "philippine-senate-votes-on-removing-vice-president-sara"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T06:35:20+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
