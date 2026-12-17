@@ -1,30 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:02:43+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "wolf-drags-3-year-old-from-his-mother-s-side-and-kills-him"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T18:04:20+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "bear-mauls-young-woman-gathering-fodder-in-chamoli-she-is",
-    "tiger-kills-woman-near-bandhavgarh-villagers-hold-forest"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:06:12+00:00",
    "mode": "manual",
@@ -2180,6 +2159,37 @@
   },
   {
    "at": "2026-12-17T18:19:47+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T18:31:20+00:00",
+   "mode": "manual",
+   "written": [
+    "up-assembly-passes-rs-80-447-crore-supplementary-budget-on",
+    "sanjay-nishad-calls-off-assembly-gherao-after-yogi",
+    "supreme-court-refuses-to-stay-azam-khan-s-conviction-in-dual",
+    "kamal-kishore-sharma-murder-bishnoi-gang-operatives-claim",
+    "congress-burns-bjp-effigies-across-chhattisgarh-over",
+    "bihar-daroga-recruitment-bpssc-chairman-says-viral-notice",
+    "over-8-lakh-tonnes-of-paddy-bought-in-madhya-pradesh-so-far",
+    "rajasthan-tourism-conclave-in-jaipur-bhajan-lal-sharma",
+    "modi-heads-home-after-eight-day-four-nation-tour-india-and",
+    "construction-bans-cannot-be-a-permanent-fix-for-delhi-s",
+    "asansol-mine-blast-33-bodies-recovered-as-rescue-enters-most",
+    "srinagar-and-the-kashmir-plains-get-the-season-s-first",
+    "two-indian-seafarers-missing-after-tanker-mt-lilac-sinks-off",
+    "avengers-doomsday-takes-about-rs-118-crore-net-on-day-one-in",
+    "nia-raids-11-places-in-bihar-and-up-in-case-of-19-250-live"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-17T18:32:10+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
