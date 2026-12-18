@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:54:10+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-unveils-birsa-munda-statue-in-shahdol-announces",
-    "on-gida-s-37th-foundation-day-yogi-opens-rs-502-crore-of",
-    "yogi-spends-diwali-with-van-tangia-families-in-gorakhpur"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:56:12+00:00",
    "mode": "manual",
@@ -2165,6 +2153,13 @@
   },
   {
    "at": "2026-12-18T18:33:55+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T18:37:57+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
