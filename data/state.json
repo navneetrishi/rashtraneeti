@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:14:30+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "sai-transfers-about-rs-500-crore-to-nearly-5-lakh-landless",
-    "chhattisgarh-launches-adarsh-shahar-samriddhi-yojana-with-rs"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:16:10+00:00",
    "mode": "manual",
@@ -2187,6 +2176,13 @@
   },
   {
    "at": "2026-12-18T00:31:33+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T00:36:25+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
