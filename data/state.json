@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:18:29+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "four-of-a-family-including-two-girls-and-a-toddler-die-as"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:20:05+00:00",
    "mode": "manual",
@@ -2176,6 +2166,13 @@
   },
   {
    "at": "2026-12-18T00:42:28+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T00:45:24+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
