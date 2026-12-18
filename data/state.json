@@ -1,32 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:11:14+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-opens-khelo-mp-youth-games-on-bhopal-s-upper",
-    "indore-airport-s-renovated-terminal-opens-lifting-capacity",
-    "president-murmu-attends-muria-darbar-at-bastar-dussehra-2"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T18:12:57+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "barsana-plays-lathmar-holi-under-drones-and-4-000-security",
-    "stricter-rules-for-char-dham-helicopters-as-2026-yatra-nears"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:14:30+00:00",
    "mode": "manual",
@@ -2178,6 +2155,38 @@
   },
   {
    "at": "2026-12-17T22:44:41+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T00:30:45+00:00",
+   "mode": "manual",
+   "written": [
+    "no-dharnas-posters-or-pujas-in-parliament-complex-lok-sabha",
+    "punjab-cabinet-clears-prosecution-of-akali-leader-bikram",
+    "prashant-kishor-calls-delimitation-bill-the-biggest-betrayal",
+    "a-true-nishad-stands-with-pda-akhilesh-yadav-welcomes-sanjay",
+    "keys-to-1-60-lakh-houses-handed-over-saini-tells-haryana",
+    "himachal-to-raise-turmeric-support-price-to-rs-170-a-kg-from",
+    "punjab-nearly-doubles-mid-day-meal-cooks-pay-to-rs-5-500-a",
+    "bihar-food-safety-raids-in-eight-districts-68-480-kg-of",
+    "seven-newborns-die-in-17-days-in-hamirpur-as-cold-and",
+    "delhi-s-air-slips-back-to-very-poor-at-aqi-322-as-fog-traps",
+    "iran-s-guards-declare-a-new-phase-of-control-over-hormuz-as",
+    "oyo-parent-prism-lists-on-bse-and-nse-today-after-a-rs-3-350",
+    "avengers-doomsday-s-india-opening-revised-to-about-rs-131-5",
+    "isro-s-year-in-review-first-geosynchronous-imaging-satellite",
+    "no-paper-was-compromised-nta-warns-ugc-net-candidates",
+    "big-cricket-saturday-india-and-sri-lanka-meet-in-ahmedabad"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T00:31:33+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
