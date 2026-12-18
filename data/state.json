@@ -1,22 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:41:08+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "chhattisgarh-cm-launches-city-gas-project-for-raipur",
-    "dhami-opens-and-lays-stones-for-26-projects-worth-rs-138",
-    "up-rolls-out-dairy-master-plan-built-on-four-schemes",
-    "mp-cabinet-clears-over-rs-2-300-crore-extends-scooty-scheme"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:43:09+00:00",
    "mode": "manual",
@@ -2175,6 +2162,13 @@
   },
   {
    "at": "2026-12-18T12:38:46+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T12:41:33+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
