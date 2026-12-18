@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:56:12+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-opens-rs-2-388-crore-narmada-micro-lift",
-    "yogi-opens-50th-india-carpet-expo-in-bhadohi-launches-112"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:57:28+00:00",
    "mode": "manual",
@@ -2160,6 +2149,13 @@
   },
   {
    "at": "2026-12-18T18:37:57+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T18:40:47+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
