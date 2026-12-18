@@ -1,29 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:23:03+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-rolls-out-hpv-vaccination-against-cervical-cancer-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T18:23:58+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "foundation-laid-for-hcl-foxconn-s-rs-3-700-crore-chip-unit"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:25:01+00:00",
    "mode": "manual",
@@ -2163,6 +2143,40 @@
   },
   {
    "at": "2026-12-18T02:07:10+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T06:34:34+00:00",
+   "mode": "manual",
+   "written": [
+    "congress-plans-vote-bachao-desh-bachao-public-meetings-in",
+    "congress-sweeps-last-four-districts-in-rajasthan-panchayat",
+    "delhi-assembly-s-winter-session-opens-rekha-gupta-brings",
+    "hemant-soren-government-tables-second-supplementary-budget",
+    "yogi-in-gorakhpur-rs-145-crore-projects-including",
+    "five-killed-as-bus-and-auto-collide-head-on-in-dense-fog-in",
+    "mp-rise-2026-in-jabalpur-mohan-yadav-opens-regional-jobs-and",
+    "blast-rips-through-closed-century-old-shop-on-amritsar-s",
+    "third-vande-bharat-between-jammu-and-srinagar-starts-regular",
+    "tehri-lake-festival-returns-for-a-second-season-from-today",
+    "asansol-mine-blast-toll-rises-to-at-least-36-after-18-more",
+    "iran-hits-at-least-eight-oil-tankers-in-a-day-the-most-since",
+    "atomberg-lists-at-a-31-premium-and-climbs-further-oyo-parent",
+    "shah-rukh-khan-s-king-sells-nearly-70-000-tickets-in-under",
+    "film-shoots-in-mumbai-fall-by-nearly-80-after-firing-outside",
+    "kerala-s-pg-doctors-set-to-begin-indefinite-strike-today",
+    "cat-2026-final-answer-key-due-today-on-iimcat-ac-in-iim",
+    "india-s-deeptech-start-ups-raise-a-record-3-1-billion-in"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T06:35:51+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
