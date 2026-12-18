@@ -1,32 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:50:42+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-opens-and-lays-stones-for-63-schemes-worth-rs-155",
-    "dhami-cabinet-meets-in-haridwar-for-the-first-time-clears-10",
-    "dhami-says-first-baini-bhuli-instalment-for-over-five-lakh"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T18:52:24+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "sai-opens-mainpat-mahotsav-gives-surguja-109-works-worth-rs",
-    "sai-opens-and-starts-362-works-worth-rs-402-crore-in-bhilai"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:54:10+00:00",
    "mode": "manual",
@@ -2154,6 +2131,40 @@
   },
   {
    "at": "2026-12-18T16:10:41+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T18:32:47+00:00",
+   "mode": "manual",
+   "written": [
+    "stop-misleading-farmers-piyush-goyal-says-the-india-us-trade",
+    "akal-takht-inquiry-says-viral-video-of-bhagwant-mann-is",
+    "delhi-assembly-thanks-modi-for-trade-deals-by-voice-vote-aap",
+    "six-hours-after-the-panchayat-results-bhajan-lal-sharma",
+    "vishnu-deo-sai-blames-congress-for-chhattisgarh-assembly",
+    "haryana-assembly-session-ends-amid-a-bomb-threat-email",
+    "mauritius-president-dharam-gokhool-prays-at-ram-lalla-and",
+    "kanpur-metro-to-get-a-rs-2-268-crore-loop-line-up-cabinet",
+    "upsssc-declares-final-lekhpal-result-7-890-candidates",
+    "dhami-government-moves-to-give-tehri-dam-oustees-in-haridwar",
+    "wild-elephant-kills-four-plantation-workers-within-90",
+    "asansol-mine-blast-toll-reaches-42-as-six-more-bodies-are",
+    "adani-signs-25-year-power-deal-with-bengal-s-discom-for-1",
+    "whatsapp-starts-sim-checks-in-india-ahead-of-the-january-1",
+    "air-india-flies-delhi-to-london-on-india-made-sustainable",
+    "navy-commissions-anti-submarine-craft-ins-amini-and-diving",
+    "ukraine-hits-the-crimean-bridge-again-a-week-before-the-us",
+    "after-harmanpreet-s-century-in-paarl-india-women-eye-an"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T18:33:55+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
