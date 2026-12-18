@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:45:05+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mp-cabinet-clears-rs-2-480-crore-including-rs-18-74-crore-to",
-    "uttarakhand-cabinet-approves-state-cooperative-policy-with",
-    "chhattisgarh-raises-upper-age-limit-for-serving-staff"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:48:07+00:00",
    "mode": "manual",
@@ -2164,6 +2152,13 @@
   },
   {
    "at": "2026-12-18T12:45:40+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T12:48:05+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
