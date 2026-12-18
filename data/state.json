@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:27:24+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "on-women-s-day-yogi-opens-pink-rozgar-mahakumbh-and-says"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:33:15+00:00",
    "mode": "manual",
@@ -2171,6 +2161,13 @@
   },
   {
    "at": "2026-12-18T06:44:46+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T09:25:14+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
