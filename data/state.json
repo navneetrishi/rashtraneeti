@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:25:55+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "radio-collared-tiger-poisoned-and-buried-near-satpura"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:27:24+00:00",
    "mode": "manual",
@@ -2174,6 +2164,13 @@
   },
   {
    "at": "2026-12-18T06:41:20+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T06:44:46+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
