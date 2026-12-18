@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:33:15+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-approves-land-consolidation-incentive-policy-for"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T18:35:08+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-sends-rs-810-crore-to-3-77-lakh-soybean-farmers",
-    "up-launches-tech-yuva-samarth-yuva-to-train-25-lakh-young",
-    "sai-launches-electricity-bill-samadhan-scheme-surcharge"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:37:31+00:00",
    "mode": "manual",
@@ -2168,6 +2146,38 @@
   },
   {
    "at": "2026-12-18T09:25:14+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T12:32:36+00:00",
+   "mode": "manual",
+   "written": [
+    "yogi-opens-bjp-s-up-election-office-in-lucknow-tells-workers",
+    "yogi-says-sp-congress-ecosystem-tried-to-hack-the-cm-kamal",
+    "hemant-soren-asks-jharkhand-speaker-to-send-an-all-party",
+    "mohan-yadav-opens-national-mayors-conference-in-indore-stay",
+    "does-captain-amarinder-drink-sharbat-bhagwant-mann-hits-back",
+    "haryana-police-arrested-7-184-cyber-fraud-accused-in-11",
+    "delhi-tables-private-universities-bill-25-seats-in-every",
+    "dhami-lays-stones-for-107-projects-worth-rs-985-crore-73",
+    "samrat-choudhary-in-banka-plan-to-turn-hanumana-dam-into-a",
+    "sensex-ends-68-points-higher-at-83-654-after-a-choppy-friday",
+    "canada-commits-250-billion-of-investment-in-india-over-15",
+    "two-big-chip-material-makers-commit-to-manufacturing-in",
+    "european-central-bank-raises-rates-for-the-third-time-this",
+    "japan-to-prepare-its-military-factories-and-society-for-a",
+    "avengers-doomsday-crosses-rs-170-crore-net-in-india-in-two",
+    "no-new-nipah-case-in-telangana-as-confirmed-count-stays-at"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T12:33:30+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
