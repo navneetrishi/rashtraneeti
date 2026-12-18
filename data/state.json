@@ -1,19 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:22:10+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "rajim-kumbh-kalp-2026-set-for-february-1-15-at-triveni"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:23:03+00:00",
    "mode": "manual",
@@ -2166,6 +2156,13 @@
   },
   {
    "at": "2026-12-18T00:51:28+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T02:07:10+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
