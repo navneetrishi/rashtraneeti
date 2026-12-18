@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:57:28+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-opens-nine-devbhoomi-rajat-jayanti-parks-and-launches",
-    "dhami-opens-jhankaiya-ganga-snan-fair-in-khatima-and"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:58:45+00:00",
    "mode": "manual",
@@ -2156,6 +2145,13 @@
   },
   {
    "at": "2026-12-18T18:40:47+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T21:04:03+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
