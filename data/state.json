@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T18:20:05+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-high-court-orders-high-powered-panel-on",
-    "up-scraps-prepaid-mode-for-smart-electricity-meters-after"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T18:21:28+00:00",
    "mode": "manual",
@@ -2173,6 +2162,13 @@
   },
   {
    "at": "2026-12-18T00:45:24+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-18T00:47:51+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
