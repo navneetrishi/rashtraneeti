@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:26:15+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "at-sashakt-behna-utsav-in-champawat-dhami-launches-50",
-    "sai-releases-32nd-mahtari-vandan-instalment-of-rs-632-40"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:27:45+00:00",
    "mode": "manual",
@@ -2149,6 +2138,13 @@
   },
   {
    "at": "2026-12-19T12:38:25+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T16:55:45+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
