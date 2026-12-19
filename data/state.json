@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:30:11+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "from-kesli-in-sagar-mohan-yadav-pays-37th-ladli-behna",
-    "yogi-adityanath-launches-153-projects-worth-over-rs-748"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:31:33+00:00",
    "mode": "manual",
@@ -2154,6 +2143,13 @@
   },
   {
    "at": "2026-12-19T18:32:19+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T18:36:06+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
