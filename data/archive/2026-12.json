@@ -20684,5 +20684,1155 @@
    "Lucknow_Husinabad_Street.jpg",
    ""
   ]
+ },
+ {
+  "id": "meta-launches-its-ai-agent-muse-in-india-days-after-pushing",
+  "cat": "AI",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Meta launches its AI agent Muse in India days after pushing rival agents off WhatsApp; it can order food, book tickets and shop across 20 Indian apps",
+  "d": "Muse is live first on iPhones, with Android to follow; reported prices of Rs 1,799 and Rs 8,999 a month put it at the premium end of India's AI market.",
+  "b": [
+   "Meta has launched Muse, its AI agent that can carry out tasks for users, in India, its biggest market for WhatsApp with more than 500 million users. The launch this week came just days after WhatsApp removed rival AI agents such as Instinct and Twin from its platform, TechCrunch reported, a move that critics say gives Meta's own product a head start.",
+   "Muse is available first on Apple's iOS, with an Android version expected later, according to NewsBytes and FourWeekMBA. At launch it connects to more than 20 Indian brands and services, including Zomato, Swiggy, Blinkit, BigBasket, BookMyShow, MakeMyTrip, ixigo, Paytm Travel and Urban Company. That means a user can ask it to order dinner, book a movie, plan a trip or call a plumber without opening each app.",
+   "Pricing reported by Crypto Briefing puts paid plans at Rs 1,799 and Rs 8,999 a month, steep for the Indian market where most people use free AI chatbots. Meta has not confirmed all the details in an official statement seen by Newswalas, so prices and features may differ. Meta's chief AI officer Alexandr Wang marked the launch by sharing an AI-made clip based on the Hindi film Kabhi Khushi Kabhie Gham, OfficeChai reported.",
+   "The timing is striking. WhatsApp changed its business rules this year to bar general-purpose AI chatbots from operating on its platform, and the removal of Instinct and Twin shortly before Muse's arrival has drawn questions about competition. India's Competition Commission has already penalised Meta over WhatsApp's 2021 privacy policy, and any complaint from shut-out rivals would land before the same regulator.",
+   "India is now a key battleground for AI companies. OpenAI, Google and Anthropic have all expanded here, and the government's IndiaAI Mission is backing home-grown models such as Soket AI's EKA-1 and Chariot-1. Agents that act on a user's behalf, rather than just chat, are the next race, and access to everyday apps like food delivery and travel is the prize.",
+   "For users, the usual caution applies: an agent that books and pays for things needs access to accounts and payment details. It is worth checking what permissions such tools ask for, and keeping an eye on charges."
+  ],
+  "s": [
+   {
+    "n": "TechCrunch: Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "u": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+   },
+   {
+    "n": "NewsBytes: Meta brings its AI agent Muse to India",
+    "u": "https://www.newsbytesapp.com/news/science/meta-brings-its-ai-agent-muse-to-india/story"
+   },
+   {
+    "n": "Crypto Briefing: Meta launches AI agent Muse in India",
+    "u": "https://cryptobriefing.com/meta-launches-muse-ai-agent-india/"
+   },
+   {
+    "n": "OfficeChai: Meta launches Muse in India, Alexandr Wang shares AI clip",
+    "u": "https://officechai.com/stories/meta-launches-muse-in-india-alexandr-wang-shares-ai-clip-from-kabhi-khushi-kabhi-gham"
+   },
+   {
+    "n": "FourWeekMBA: Meta brings Muse to India",
+    "u": "https://fourweekmba.com/ai-meta-brings-muse-to-india-its-500m-user-whatsapp-market/"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "Meta ने भारत में उतारा AI एजेंट Muse, खाना मंगाने से टिकट बुकिंग तक करेगा",
+   "d": "WhatsApp से दूसरी कंपनियों के AI एजेंट हटाने के कुछ दिन बाद लॉन्च; पहले iPhone पर, बताई गई क़ीमत 1,799 और 8,999 रुपये महीना।",
+   "b": [
+    "Meta ने भारत में अपना AI एजेंट Muse लॉन्च कर दिया है, जो यूज़र के लिए काम निपटा सकता है। भारत WhatsApp का सबसे बड़ा बाज़ार है, जहां इसके 50 करोड़ से ज़्यादा यूज़र हैं। टेकक्रंच के मुताबिक़ यह लॉन्च WhatsApp से Instinct और Twin जैसे दूसरी कंपनियों के AI एजेंट हटाए जाने के कुछ ही दिन बाद हुआ है। आलोचकों का कहना है कि इससे Meta के अपने प्रोडक्ट को बढ़त मिलती है।",
+    "न्यूज़बाइट्स और फ़ोरवीकएमबीए के मुताबिक़ Muse पहले Apple के iOS पर मिलेगा और Android वर्ज़न बाद में आएगा। शुरुआत में यह 20 से ज़्यादा भारतीय ब्रांड और सेवाओं से जुड़ा है, जैसे Zomato, Swiggy, Blinkit, BigBasket, BookMyShow, MakeMyTrip, ixigo, Paytm Travel और Urban Company। यानी यूज़र हर ऐप खोले बिना इससे खाना मंगवा सकता है, फ़िल्म का टिकट बुक कर सकता है, सफ़र की प्लानिंग कर सकता है या प्लंबर बुला सकता है।",
+    "क्रिप्टो ब्रीफ़िंग के मुताबिक़ पेड प्लान 1,799 और 8,999 रुपये महीने के हैं। भारत में ज़्यादातर लोग मुफ़्त AI चैटबॉट इस्तेमाल करते हैं, इसलिए यह क़ीमत काफ़ी ऊंची है। Newswalas को Meta का ऐसा कोई आधिकारिक बयान नहीं मिला जिसमें ये सब बातें पक्की हों, इसलिए क़ीमत और फ़ीचर बदल सकते हैं। ऑफ़िसचाय के मुताबिक़ Meta के चीफ़ AI ऑफ़िसर एलेक्ज़ेंडर वांग ने लॉन्च पर फ़िल्म 'कभी ख़ुशी कभी ग़म' पर बना एक AI क्लिप शेयर किया।",
+    "लॉन्च का समय ध्यान खींचता है। WhatsApp ने इस साल अपने बिज़नेस नियम बदलकर आम AI चैटबॉट को प्लेटफ़ॉर्म पर चलने से रोक दिया था। Muse के आने से ठीक पहले Instinct और Twin को हटाए जाने पर मुक़ाबले को लेकर सवाल उठे हैं। भारत का प्रतिस्पर्धा आयोग (CCI) WhatsApp की 2021 की प्राइवेसी पॉलिसी पर Meta पर पहले ही जुर्माना लगा चुका है। अगर बाहर हुई कंपनियां शिकायत करती हैं, तो मामला फिर इसी आयोग के पास जाएगा।",
+    "भारत अब AI कंपनियों का बड़ा मैदान है। OpenAI, Google और Anthropic सब यहां काम बढ़ा चुके हैं। सरकार का IndiaAI मिशन सॉकेट AI के EKA-1 और Chariot-1 जैसे देसी मॉडल को मदद दे रहा है। अगली होड़ ऐसे एजेंट की है जो सिर्फ़ बात न करें, बल्कि यूज़र के लिए काम भी करें। खाना डिलीवरी और ट्रैवल जैसे रोज़ के ऐप तक पहुंच इसमें सबसे अहम है।",
+    "यूज़र्स के लिए सावधानी वही है: जो एजेंट आपके लिए बुकिंग और पेमेंट करता है, उसे आपके अकाउंट और पेमेंट की जानकारी चाहिए। ऐसे टूल जो इजाज़त मांगते हैं, उन्हें ध्यान से देखें और अपने ख़र्च पर नज़र रखें।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Meta chief AI officer Alexandr Wang. File photo.",
+   "Meta Platforms, Inc.",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Alexandr_Wang,_Chief_A.I._Officer,_Meta.jpg",
+   "50% 17%"
+  ]
+ },
+ {
+  "id": "bought-a-car-or-bike-policy-this-week-irdai-s-new-four-part",
+  "cat": "Insurance",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bought a car or bike policy this week? IRDAI's new four-part motor insurance rules are now in force: what changes and what stays the same",
+  "d": "Third-party cover and owner-driver accident cover remain compulsory; passenger cover and own-damage become clearly separate add-ons, and existing policyholders need not rush.",
+  "b": [
+   "New rules for motor insurance on private cars and two-wheelers came into force on December 15, and every policy issued from that date follows a new four-part structure set by the Insurance Regulatory and Development Authority of India (IRDAI). The regulator announced the change in a circular dated November 2, according to several personal-finance explainers.",
+   "Under the new format, a policy is split into four sections: third-party liability, legal liability for passengers or pillion riders, personal accident cover, and own-damage cover for your own vehicle. Third-party liability remains mandatory under the Motor Vehicles Act, and owner-driver personal accident cover will also remain compulsory for all new policies, Upstox and Goodreturns reported. Cover for passengers or pillion riders and own-damage cover become optional parts that buyers choose.",
+   "The main change is clarity. Insurers have to show the price of each part separately, so buyers can see exactly what they are paying for, and they must give a form for choosing covers, Policybazaar's explainer said. Revised policies also have to be available on Bima Sugam, the industry's online insurance marketplace backed by the regulator.",
+   "What does it mean for people who already have a policy? Nothing has to be done right away. Experts quoted in the explainers say an active policy stays valid until it ends, and there is no need to buy a new one. Those who want passenger or pillion cover can add it during the policy period without cancelling their existing third-party policy.",
+   "Will premiums go up? IRDAI has not announced any general increase in motor insurance rates. But because each part is priced separately, some buyers may end up paying more if they choose extra cover they earlier got as a bundle, while others who skip add-ons could pay less.",
+   "India has one of the world's highest road death tolls, and a large share of vehicles, especially two-wheelers, run without valid insurance. The regulator hopes that simpler, clearer policies will make it easier for people to understand and buy the cover they need. Buyers should read the cover-selection form carefully at renewal time and check that the compulsory parts are included."
+  ],
+  "s": [
+   {
+    "n": "Upstox: New motor insurance rules from December 15, do existing car and bike owners need to do anything?",
+    "u": "https://upstox.com/news/personal-finance/insurance/new-motor-insurance-rules-from-december-15-do-existing-car-and-bike-owners-need-to-do-anything/article-204851/"
+   },
+   {
+    "n": "Goodreturns: IRDAI new motor insurance rules from December 15",
+    "u": "https://www.goodreturns.in/news/irdai-new-motor-insurance-rules-from-december-15-what-car-bike-owners-need-to-know-1547569.html"
+   },
+   {
+    "n": "Policybazaar: IRDAI's new 4-layer motor insurance rules from Dec 15",
+    "u": "https://www.policybazaar.com/motor-insurance/car-insurance/articles/irdai-introduces-four-layer-motor-insurance-structure/"
+   },
+   {
+    "n": "Zerodha Varsity: New motor insurance rules, what changes from 15 Dec?",
+    "u": "https://zerodha.com/varsity/new-motor-insurance-rules-what-changes-from-15-december/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "कार-बाइक बीमा के नए नियम लागू: चार हिस्सों में बंटी पॉलिसी, जानिए क्या बदला",
+   "d": "थर्ड पार्टी और मालिक-ड्राइवर दुर्घटना कवर अब भी ज़रूरी; सवारी कवर और अपनी गाड़ी का नुक़सान अलग से चुनना होगा, पुरानी पॉलिसी वालों को जल्दी नहीं।",
+   "b": [
+    "प्राइवेट कार और दोपहिया गाड़ियों के बीमा के नए नियम 15 दिसंबर से लागू हो गए हैं। इस तारीख़ से बनने वाली हर पॉलिसी बीमा नियामक IRDAI के तय किए नए चार हिस्सों वाले ढांचे में होगी। कई पर्सनल फ़ाइनेंस रिपोर्टों के मुताबिक़ नियामक ने 2 नवंबर के सर्कुलर में यह बदलाव किया था।",
+    "नए फ़ॉर्मेट में पॉलिसी चार हिस्सों में बंटी है: थर्ड पार्टी देनदारी, सवारी या पीछे बैठे व्यक्ति के लिए क़ानूनी देनदारी, पर्सनल एक्सीडेंट कवर, और अपनी गाड़ी के नुक़सान का कवर (ओन डैमेज)। मोटर व्हीकल एक्ट के तहत थर्ड पार्टी कवर ज़रूरी है। अपस्टॉक्स और गुडरिटर्न्स के मुताबिक़ मालिक-ड्राइवर का पर्सनल एक्सीडेंट कवर भी हर नई पॉलिसी में ज़रूरी रहेगा। सवारी कवर और अपनी गाड़ी का कवर अब ख़रीदार अपनी मर्ज़ी से चुनेंगे।",
+    "सबसे बड़ा बदलाव साफ़गोई का है। पॉलिसीबाज़ार के मुताबिक़ बीमा कंपनियों को हर हिस्से की क़ीमत अलग दिखानी होगी, ताकि ग्राहक देख सके कि वह किस चीज़ के पैसे दे रहा है। कंपनियों को कवर चुनने का एक फ़ॉर्म भी देना होगा। नई पॉलिसियां नियामक के समर्थन वाले ऑनलाइन बीमा बाज़ार 'बीमा सुगम' पर भी मिलनी चाहिए।",
+    "जिनके पास पहले से पॉलिसी है, उन्हें क्या करना है? फ़िलहाल कुछ नहीं। जानकारों के मुताबिक़ चालू पॉलिसी ख़त्म होने तक मान्य रहेगी और नई ख़रीदने की ज़रूरत नहीं है। जो लोग सवारी या पीछे बैठे व्यक्ति का कवर चाहते हैं, वे मौजूदा थर्ड पार्टी पॉलिसी रद्द किए बिना बीच में ही इसे जुड़वा सकते हैं।",
+    "क्या प्रीमियम बढ़ेगा? IRDAI ने मोटर बीमा की दरों में कोई आम बढ़ोतरी का ऐलान नहीं किया है। लेकिन हर हिस्से की क़ीमत अलग होने से कुछ लोग ज़्यादा दे सकते हैं, अगर वे वह अतिरिक्त कवर चुनें जो पहले पैकेज में मिल जाता था। वहीं जो ऐड-ऑन नहीं लेंगे, उन्हें कम देना पड़ सकता है।",
+    "भारत में सड़क हादसों में मौतें दुनिया में सबसे ज़्यादा में से हैं, और बड़ी संख्या में गाड़ियां, ख़ासकर दोपहिया, बिना वैध बीमा के चलती हैं। नियामक को उम्मीद है कि आसान और साफ़ पॉलिसियों से लोग ज़रूरी कवर समझकर ख़रीद पाएंगे। रिन्यू कराते समय कवर चुनने वाला फ़ॉर्म ध्यान से पढ़ें और देख लें कि ज़रूरी हिस्से उसमें शामिल हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Cars and two-wheelers on a Mumbai road. File photo.",
+   "No machine-readable author provided. Bodenseemann assumed (based on copyright claims).",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Traffic_in_Mumbai.jpg",
+   "Traffic_in_Mumbai.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "sensex-slides-nearly-490-points-in-morning-trade-as-global",
+  "cat": "Markets",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Sensex slides nearly 490 points in morning trade as global sell-off hits; PSU banks and IT shares fall about 2% each",
+  "d": "Nifty slips towards 25,800 on the day India and the EU sign their trade deal; traders point to weak global equities and caution before the Fed's next moves.",
+  "b": [
+   "Indian shares fell sharply in early trade on Wednesday as a slide in global markets weighed on investors, pulling the benchmark indices lower for a second straight session. The BSE Sensex opened 0.39 per cent lower at 84,459.9 and was down 489.59 points, or 0.58 per cent, at 83,970.32 by 11 am, according to Business Standard's live market coverage. The NSE Nifty50 was down about 0.44 per cent, trading near 25,800.",
+   "Selling was broad. The Nifty PSU Bank and Nifty IT indices were each down about 2 per cent, the worst performers among sectors. Public-sector banks had rallied in recent weeks on hopes of strong loan growth, and some of those gains were being taken off the table. IT shares, which earn most of their revenue in the US, tend to move with sentiment on Wall Street and on the outlook for American interest rates.",
+   "The fall came even as India prepared to sign its free trade agreement with the European Union in Brussels later in the day. Markets had cheered the India-US interim trade deal on Monday, when the Nifty briefly crossed 26,000 at the open, but the gains faded within hours. On Tuesday the Sensex ended 143 points lower at 84,460.",
+   "Inflation is another worry. Retail inflation rose to 6.17 per cent in November, above the Reserve Bank's upper limit of 6 per cent for a second month, driven by a sharp jump in onion prices. Wholesale inflation eased to 11.92 per cent but stays high. That has narrowed hopes of an early interest rate cut by the RBI.",
+   "Oil remains a wild card. Shipping through the Strait of Hormuz is still badly disrupted by the conflict between Iran and the United States, and any new attack on tankers can push crude prices up quickly. India imports most of its oil, so higher prices hit the rupee, inflation and company profits.",
+   "Primary markets stayed busy. OYO parent PRISM's Rs 3,350 crore IPO scraped through on its last day, with allotment due today and listing on Friday, while Atomberg's issue was heavily subscribed. Analysts will watch whether foreign investors, who have been cautious this month, return after the EU deal is signed."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: Stock Market LIVE, Sensex falls, Nifty around 25,800; PSU Bank, IT down 2% each",
+    "u": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+   },
+   {
+    "n": "All India Radio: Sensex, Nifty end with modest losses",
+    "u": "https://newsonair.gov.in/sensex-nifty-end-with-modest-losses"
+   },
+   {
+    "n": "Business Standard: India-EU deal set for signing in Brussels today",
+    "u": "https://business-standard.com/amp/economy/news/india-eu-deal-set-for-signing-in-brussels-today-what-you-need-to-know-126121600168_1.html"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "दुनिया भर के बाज़ारों में गिरावट का असर, सुबह सेंसेक्स क़रीब 490 अंक लुढ़का",
+   "d": "निफ़्टी 25,800 के पास; PSU बैंक और IT शेयर क़रीब 2-2 प्रतिशत गिरे, जबकि आज ही भारत-EU ट्रेड डील पर दस्तख़त होने हैं।",
+   "b": [
+    "बुधवार सुबह भारतीय शेयर बाज़ार में तेज़ गिरावट रही। दुनिया भर के बाज़ारों में बिकवाली का असर यहां भी दिखा और लगातार दूसरे दिन बाज़ार नीचे गया। बिज़नेस स्टैंडर्ड की लाइव कवरेज के मुताबिक़ BSE सेंसेक्स 0.39 प्रतिशत गिरकर 84,459.9 पर खुला। सुबह 11 बजे तक यह 489.59 अंक यानी 0.58 प्रतिशत गिरकर 83,970.32 पर था। NSE निफ़्टी50 क़रीब 0.44 प्रतिशत नीचे, 25,800 के आसपास था।",
+    "बिकवाली हर तरफ़ थी। निफ़्टी PSU बैंक और निफ़्टी IT इंडेक्स क़रीब 2-2 प्रतिशत गिरे, जो सबसे कमज़ोर सेक्टर रहे। सरकारी बैंकों के शेयर पिछले कुछ हफ़्तों में क़र्ज़ बढ़ने की उम्मीद में चढ़े थे, और अब उनमें मुनाफ़ावसूली दिख रही है। IT कंपनियां ज़्यादातर कमाई अमेरिका से करती हैं, इसलिए उनके शेयर अमेरिकी बाज़ार और वहां की ब्याज दरों के अंदाज़े के साथ चलते हैं।",
+    "यह गिरावट ऐसे दिन आई जब भारत आज ब्रसेल्स में यूरोपीय संघ के साथ फ़्री ट्रेड एग्रीमेंट पर दस्तख़त करने वाला है। सोमवार को भारत-अमेरिका अंतरिम ट्रेड डील पर बाज़ार ख़ुश हुआ था और निफ़्टी खुलते ही 26,000 के पार गया था, लेकिन कुछ घंटों में बढ़त ख़त्म हो गई। मंगलवार को सेंसेक्स 143 अंक गिरकर 84,460 पर बंद हुआ था।",
+    "महंगाई भी चिंता है। नवंबर में खुदरा महंगाई बढ़कर 6.17 प्रतिशत हो गई, जो लगातार दूसरे महीने रिज़र्व बैंक की 6 प्रतिशत की ऊपरी सीमा से ज़्यादा है। इसकी बड़ी वजह प्याज़ के दाम में उछाल है। थोक महंगाई घटकर 11.92 प्रतिशत हुई, पर अब भी ऊंची है। इससे RBI के जल्दी ब्याज दर घटाने की उम्मीद कम हुई है।",
+    "तेल अब भी बड़ा जोखिम है। ईरान और अमेरिका के टकराव की वजह से होर्मुज़ जलडमरूमध्य से जहाज़ों की आवाजाही बुरी तरह प्रभावित है। टैंकरों पर कोई नया हमला कच्चे तेल के दाम तेज़ी से बढ़ा सकता है। भारत अपना ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए महंगे तेल का असर रुपये, महंगाई और कंपनियों के मुनाफ़े पर पड़ता है।",
+    "IPO बाज़ार में हलचल बनी रही। OYO की पैरेंट कंपनी PRISM का 3,350 करोड़ रुपये का IPO आख़िरी दिन किसी तरह भर गया; अलॉटमेंट आज और लिस्टिंग शुक्रवार को है। Atomberg के IPO को भारी सब्सक्रिप्शन मिला। अब देखना है कि इस महीने सावधान रहे विदेशी निवेशक EU डील के बाद लौटते हैं या नहीं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Bombay Stock Exchange building in Mumbai. File photo.",
+   "Niyantha Shekhar",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "BSE_-_Bombay_Stock_Exchange_Building.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "modi-in-brussels-to-sign-india-eu-trade-deal-zero-duty-on",
+  "cat": "Trade",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 5,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Modi in Brussels to sign India-EU trade deal: zero duty on most goods, a boost for textiles and leather, but the investment pact misses the deadline",
+  "d": "The free trade agreement, first negotiated in 2007, will be signed with Ursula von der Leyen and António Costa; it still needs the European Parliament's consent.",
+  "b": [
+   "Prime Minister Narendra Modi is in Brussels on Wednesday for the signing of the India-European Union free trade agreement, the last stop of a four-nation tour that has already produced trade deals with Canada and the United States. Modi is to sign the agreement with European Commission President Ursula von der Leyen and European Council President António Costa, and then meet business leaders, according to Business Standard.",
+   "The deal has been nearly two decades in the making. Talks began in 2007, stalled in 2013 and restarted in 2022. The two sides announced that negotiations had concluded at the 16th India-EU summit in New Delhi on January 27 this year. EU member states gave their final approval on December 9, authorising both the signature and the provisional application of the agreement.",
+   "Under the agreement, more than 99 per cent of India's exports by value would get preferential access to the EU market, reports say. On India's side, duties will go to zero on about 93 per cent of the value of current imports from the EU, with another 3.6 per cent partly opened up, according to one breakdown. Indian officials expect the biggest gains in labour-intensive sectors such as textiles and clothing, leather and footwear, marine products, and gems and jewellery, which have struggled against duty-free rivals like Bangladesh and Vietnam in Europe.",
+   "Not everything is ready. A separate investment protection agreement, which Brussels wanted to announce at the same ceremony, has missed the deadline, Gujarat Samachar reported. A pact on geographical indications, which protects names like Darjeeling tea or Champagne, is also unfinished.",
+   "Signing is also not the final step. The deal can be applied provisionally, but it still needs the consent of the European Parliament before it fully enters into force, and some members have raised concerns about labour and environmental standards.",
+   "For India, the agreement caps a busy year of trade diplomacy: the interim deal with the United States signed at Doral on Monday, and the Canada agreement earlier on this trip. Commerce Secretary Rajesh Agrawal said this week that the US deal is meant to protect India's advantage if American tariffs change. Exporters will now watch how quickly the EU tariff cuts kick in, and whether the investment pact follows in the coming months."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: India-EU deal set for signing in Brussels today, what you need to know",
+    "u": "https://business-standard.com/amp/economy/news/india-eu-deal-set-for-signing-in-brussels-today-what-you-need-to-know-126121600168_1.html"
+   },
+   {
+    "n": "Business Standard: EU Council clears India-EU FTA signing ahead of Modi's visit",
+    "u": "https://www.business-standard.com/economy/news/india-eu-free-trade-agreement-council-approval-december-16-signing-modi-brussels-visit-126121000583_1.html"
+   },
+   {
+    "n": "Gujarat Samachar: Modi to sign India-EU trade deal, but investment pact has missed the deadline",
+    "u": "https://english.gujaratsamachar.com/news/national/modi-to-sign-india-eu-trade-deal-in-brussels-today-but-the-investment-pact-europe-wanted-has-missed-the-deadline-41673548056"
+   },
+   {
+    "n": "Yahoo Finance: Modi in Brussels, what's on the agenda",
+    "u": "https://finance.yahoo.com/economy/policy/articles/modi-brussels-agenda-eu-india-050941975.html"
+   },
+   {
+    "n": "The Tribune: PM Modi leaves Miami for Brussels",
+    "u": "https://tribuneindia.com/news/usa-news/pm-modi-leaves-miami-for-brussels-eu-free-trade-agreement-signing-on-cards"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "ब्रसेल्स में भारत-EU ट्रेड डील पर दस्तख़त: ज़्यादातर सामान पर ज़ीरो ड्यूटी, निवेश समझौता अटका",
+   "d": "2007 से चल रही बातचीत का नतीजा; मोदी उर्सुला फ़ॉन डेर लायेन और एंतोनियो कोस्टा के साथ दस्तख़त करेंगे, पर यूरोपीय संसद की मंज़ूरी अभी बाक़ी।",
+   "b": [
+    "प्रधानमंत्री नरेंद्र मोदी बुधवार को भारत-यूरोपीय संघ (EU) फ़्री ट्रेड एग्रीमेंट पर दस्तख़त के लिए ब्रसेल्स में हैं। यह उनके चार देशों के दौरे का आख़िरी पड़ाव है। इस दौरे में कनाडा और अमेरिका के साथ ट्रेड डील पहले ही हो चुकी हैं। बिज़नेस स्टैंडर्ड के मुताबिक़ मोदी यूरोपीय आयोग की अध्यक्ष उर्सुला फ़ॉन डेर लायेन और यूरोपीय परिषद के अध्यक्ष एंतोनियो कोस्टा के साथ दस्तख़त करेंगे और फिर कारोबारियों से मिलेंगे।",
+    "यह डील क़रीब 20 साल में बनी है। बातचीत 2007 में शुरू हुई, 2013 में रुक गई और 2022 में फिर शुरू हुई। इस साल 27 जनवरी को नई दिल्ली में 16वें भारत-EU शिखर सम्मेलन में बातचीत पूरी होने का ऐलान हुआ था। EU के सदस्य देशों ने 9 दिसंबर को आख़िरी मंज़ूरी दी, जिसमें दस्तख़त और डील को अस्थायी तौर पर लागू करना दोनों शामिल हैं।",
+    "ख़बरों के मुताबिक़ इस डील से भारत के 99 प्रतिशत से ज़्यादा निर्यात (क़ीमत के हिसाब से) को EU बाज़ार में रियायती पहुंच मिलेगी। एक आकलन के मुताबिक़ भारत EU से आने वाले मौजूदा आयात के क़रीब 93 प्रतिशत हिस्से पर ड्यूटी ख़त्म करेगा और 3.6 प्रतिशत पर कुछ कम करेगा। भारतीय अधिकारियों को सबसे ज़्यादा फ़ायदा ज़्यादा मज़दूरों वाले सेक्टरों में दिख रहा है, जैसे कपड़ा, चमड़ा और जूते, समुद्री उत्पाद और रत्न-आभूषण। यूरोप में इन्हें बांग्लादेश और वियतनाम जैसे देशों से मुक़ाबला करना पड़ता है, जिन्हें ड्यूटी नहीं देनी पड़ती।",
+    "सब कुछ तैयार नहीं है। गुजरात समाचार के मुताबिक़ निवेश सुरक्षा समझौता, जिसका ऐलान EU इसी समारोह में करना चाहता था, समय पर पूरा नहीं हो पाया। भौगोलिक संकेत (GI) पर समझौता भी अधूरा है, जो दार्जिलिंग चाय या शैंपेन जैसे नामों की रक्षा करता है।",
+    "दस्तख़त आख़िरी क़दम भी नहीं है। डील को अस्थायी तौर पर लागू किया जा सकता है, लेकिन पूरी तरह लागू होने से पहले यूरोपीय संसद की मंज़ूरी ज़रूरी है। कुछ सांसदों ने मज़दूरों और पर्यावरण से जुड़े नियमों पर सवाल उठाए हैं।",
+    "भारत के लिए यह व्यापार कूटनीति के व्यस्त साल का बड़ा पड़ाव है। सोमवार को डोरल में अमेरिका के साथ अंतरिम डील हुई और इसी दौरे में कनाडा के साथ समझौता हुआ। वाणिज्य सचिव राजेश अग्रवाल ने इस हफ़्ते कहा कि अमेरिका वाली डील का मक़सद यह है कि अमेरिकी टैरिफ़ बदलें तो भी भारत की बढ़त बनी रहे। अब निर्यातकों की नज़र इस पर है कि EU में ड्यूटी कटौती कितनी जल्दी लागू होती है और निवेश समझौता अगले कुछ महीनों में आता है या नहीं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "An India-EU summit. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "16th_India–EU_summit_in_New_Delhi.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "asansol-mine-toll-jumps-to-18-as-rescuers-find-10-more",
+  "cat": "Disaster",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 5,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Asansol mine toll jumps to 18 as rescuers find 10 more bodies; about 40 miners still trapped more than 60 hours after the Chinakuri blast",
+  "d": "Eight bodies have been brought to the surface and sent to Burdwan Medical College; police say they are decomposed, and the Army is now part of the rescue.",
+  "b": [
+   "The death toll in the explosion at the Chinakuri No. 3 colliery near Asansol in West Bengal rose to 18 on Wednesday, after rescuers located 10 more bodies underground, Business Standard and The Logical Indian reported. About 40 miners are still trapped, more than 60 hours after the blast on Sunday evening, officials said.",
+   "Until Tuesday night, the toll stood at five, after NDRF teams found four bodies beyond level 28 of the 32-level mine. Eight bodies have now been brought to the surface and sent to Burdwan Medical College and Hospital for post-mortem examination. The others are being recovered from deeper sections, where debris, damaged ventilation and toxic gases have slowed every step.",
+   "The Asansol-Durgapur police commissioner said the bodies were decomposed and not in a condition to be identified, according to the reports. The district magistrate said specialised technology would be needed to identify the victims, a painful wait for families who have kept a vigil outside the pithead since Sunday.",
+   "Estimates of how many workers went into the mine have changed several times. Chief Minister Suvendu Adhikari earlier said 54 people might be trapped, and one report put the figure at 57. Officials have not yet given a final list, which has angered families. Five of the trapped workers are from Chhattisgarh, whose Chief Minister Vishnu Deo Sai sent a rescue team from SECL.",
+   "The Army joined the rescue on Tuesday, working with the NDRF, Coal India's mine rescue teams and an expert from Australia. The Indian Air Force flew in a rescue team on Sunday. Rescuers say gas levels in the lower galleries must be brought down before teams can stay underground for long.",
+   "The disaster has raised hard questions about safety in old underground coal mines in the Raniganj coalfield. Jharkhand Chief Minister Hemant Soren has asked the Centre to act on methane risks. The Directorate General of Mines Safety is likely to look into the blast once the rescue ends. For the families waiting at Chinakuri, the only question now is whether anyone is still alive below."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: Bengal coal mine blast, death toll rises to 18, Army joins rescue operation",
+    "u": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html"
+   },
+   {
+    "n": "The Logical Indian: 7 bodies recovered from Asansol coal mine; 10 located underground",
+    "u": "https://thelogicalindian.com/7-bodies-recovered-asansol-137307/"
+   },
+   {
+    "n": "Free Press Journal: Asansol mine blast, death toll rises to 18, around 40 feared trapped",
+    "u": "https://www.freepressjournal.in/india/chinakuri-mine-blast-death-toll-rises-to-8-around-50-feared-trapped-as-rescue-operations-continue"
+   },
+   {
+    "n": "Gulf News: Four bodies found inside Indian coal mine as rescue operations continue",
+    "u": "https://gulfnews.com/world/asia/india/four-bodies-found-inside-indian-coal-mine-as-rescue-operations-continue-1.500784259"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "आसनसोल खदान हादसे में मौतें बढ़कर 18, क़रीब 40 मज़दूर अब भी फंसे",
+   "d": "आठ शव बाहर लाकर बर्धमान मेडिकल कॉलेज भेजे गए; पुलिस के मुताबिक़ शव पहचानने लायक़ हालत में नहीं, सेना भी बचाव में जुटी।",
+   "b": [
+    "पश्चिम बंगाल में आसनसोल के पास चिनाकुरी नंबर 3 कोयला खदान में हुए धमाके में मरने वालों की संख्या बुधवार को बढ़कर 18 हो गई। बिज़नेस स्टैंडर्ड और द लॉजिकल इंडियन के मुताबिक़ बचाव दल को ज़मीन के नीचे 10 और शव मिले हैं। अधिकारियों के मुताबिक़ रविवार शाम हुए धमाके के 60 घंटे से ज़्यादा बीतने के बाद भी क़रीब 40 मज़दूर फंसे हुए हैं।",
+    "मंगलवार रात तक मरने वालों की संख्या पांच थी। तब NDRF की टीमों को 32 लेवल वाली खदान में लेवल 28 के आगे चार शव मिले थे। अब तक आठ शव ऊपर लाए जा चुके हैं और पोस्टमॉर्टम के लिए बर्धमान मेडिकल कॉलेज एंड हॉस्पिटल भेजे गए हैं। बाक़ी शव और गहरे हिस्सों से निकाले जा रहे हैं, जहां मलबा, ख़राब वेंटिलेशन और ज़हरीली गैस हर क़दम धीमा कर रही है।",
+    "आसनसोल-दुर्गापुर के पुलिस कमिश्नर ने कहा कि शव सड़ चुके हैं और पहचानने लायक़ नहीं हैं। ज़िलाधिकारी ने बताया कि पहचान के लिए ख़ास तकनीक की ज़रूरत होगी। रविवार से खदान के बाहर बैठे परिवारों के लिए यह इंतज़ार और भी दर्द भरा है।",
+    "खदान में कितने मज़दूर गए थे, इसका आंकड़ा कई बार बदला है। मुख्यमंत्री शुभेंदु अधिकारी ने पहले कहा था कि 54 लोग फंसे हो सकते हैं, और एक रिपोर्ट में यह संख्या 57 बताई गई। अधिकारियों ने अब तक पूरी लिस्ट नहीं दी है, जिससे परिवार नाराज़ हैं। फंसे मज़दूरों में पांच छत्तीसगढ़ के हैं। वहां के मुख्यमंत्री विष्णुदेव साय ने SECL की बचाव टीम भेजी थी।",
+    "सेना मंगलवार को बचाव में शामिल हुई। वह NDRF, कोल इंडिया की माइन रेस्क्यू टीमों और ऑस्ट्रेलिया से आए एक विशेषज्ञ के साथ काम कर रही है। वायुसेना ने रविवार को एक बचाव टीम पहुंचाई थी। बचाव दल का कहना है कि नीचे की सुरंगों में गैस कम होने के बाद ही टीमें देर तक नीचे रुक पाएंगी।",
+    "इस हादसे ने रानीगंज कोयला क्षेत्र की पुरानी भूमिगत खदानों की सुरक्षा पर गंभीर सवाल उठाए हैं। झारखंड के मुख्यमंत्री हेमंत सोरेन ने केंद्र से मीथेन के ख़तरे पर क़दम उठाने को कहा है। बचाव ख़त्म होने के बाद खान सुरक्षा महानिदेशालय (DGMS) जांच शुरू कर सकता है। चिनाकुरी के बाहर बैठे परिवारों के लिए अब एक ही सवाल है कि क्या नीचे कोई ज़िंदा है।"
+   ]
+  },
+  "st": "west-bengal",
+  "tr": {
+   "h": "আসানসোল খনি দুর্ঘটনায় মৃতের সংখ্যা বেড়ে ১৮, এখনও আটকে প্রায় ৪০ জন শ্রমিক",
+   "d": "আটটি দেহ উপরে তুলে বর্ধমান মেডিক্যাল কলেজে পাঠানো হয়েছে; পুলিশ জানিয়েছে দেহগুলি চেনার মতো অবস্থায় নেই, উদ্ধারে নেমেছে সেনাও।",
+   "b": [
+    "পশ্চিমবঙ্গের আসানসোলের কাছে চিনাকুড়ি ৩ নম্বর কয়লাখনিতে বিস্ফোরণে মৃতের সংখ্যা বুধবার বেড়ে ১৮ হয়েছে। বিজনেস স্ট্যান্ডার্ড ও দ্য লজিক্যাল ইন্ডিয়ান জানিয়েছে, উদ্ধারকারীরা মাটির নীচে আরও ১০টি দেহের খোঁজ পেয়েছেন। আধিকারিকদের মতে, রবিবার সন্ধ্যার বিস্ফোরণের ৬০ ঘণ্টারও বেশি পরে এখনও প্রায় ৪০ জন শ্রমিক আটকে আছেন।",
+    "মঙ্গলবার রাত পর্যন্ত মৃতের সংখ্যা ছিল পাঁচ। তখন এনডিআরএফ দল ৩২ স্তরের খনির ২৮ নম্বর স্তরের পরে চারটি দেহ পায়। এখন পর্যন্ত আটটি দেহ উপরে তুলে ময়নাতদন্তের জন্য বর্ধমান মেডিক্যাল কলেজ ও হাসপাতালে পাঠানো হয়েছে। বাকি দেহগুলি আরও গভীর অংশ থেকে তোলা হচ্ছে, যেখানে ধ্বংসস্তূপ, ভাঙা ভেন্টিলেশন আর বিষাক্ত গ্যাস কাজ ধীর করে দিচ্ছে।",
+    "আসানসোল-দুর্গাপুরের পুলিশ কমিশনার বলেছেন, দেহগুলি পচে গিয়েছে এবং চেনার মতো অবস্থায় নেই। জেলাশাসক জানিয়েছেন, শনাক্ত করতে বিশেষ প্রযুক্তি লাগবে। রবিবার থেকে খনির বাইরে অপেক্ষায় থাকা পরিবারগুলির কাছে এই অপেক্ষা আরও যন্ত্রণার।",
+    "খনিতে কতজন শ্রমিক নেমেছিলেন, সেই হিসেব কয়েকবার বদলেছে। মুখ্যমন্ত্রী শুভেন্দু অধিকারী আগে বলেছিলেন ৫৪ জন আটকে থাকতে পারেন, একটি রিপোর্টে সংখ্যাটা ৫৭। আধিকারিকরা এখনও পূর্ণ তালিকা দেননি, তাতে পরিবারগুলি ক্ষুব্ধ। আটকে থাকাদের মধ্যে পাঁচজন ছত্তিশগড়ের, সেখানকার মুখ্যমন্ত্রী বিষ্ণুদেও সাই এসইসিএল-এর উদ্ধারকারী দল পাঠিয়েছিলেন।",
+    "মঙ্গলবার উদ্ধারকাজে যোগ দিয়েছে সেনা। তারা এনডিআরএফ, কোল ইন্ডিয়ার খনি উদ্ধারকারী দল এবং অস্ট্রেলিয়া থেকে আসা এক বিশেষজ্ঞের সঙ্গে কাজ করছে। রবিবার বায়ুসেনা একটি উদ্ধারকারী দল পৌঁছে দিয়েছিল। উদ্ধারকারীরা বলছেন, নীচের সুড়ঙ্গে গ্যাস কমলে তবেই দলগুলি দীর্ঘক্ষণ নীচে থাকতে পারবে।",
+    "এই দুর্ঘটনা রানিগঞ্জ কয়লাক্ষেত্রের পুরনো ভূগর্ভস্থ খনির নিরাপত্তা নিয়ে কঠিন প্রশ্ন তুলেছে। ঝাড়খণ্ডের মুখ্যমন্ত্রী হেমন্ত সোরেন মিথেনের বিপদ নিয়ে কেন্দ্রকে পদক্ষেপ করতে বলেছেন। উদ্ধার শেষ হলে খনি নিরাপত্তা মহানির্দেশালয় তদন্ত শুরু করতে পারে। চিনাকুড়ির বাইরে অপেক্ষারত পরিবারগুলির কাছে এখন একটাই প্রশ্ন, নীচে কেউ কি এখনও বেঁচে আছেন।"
+   ]
+  },
+  "ph": [
+   "A coal mine in West Bengal. File photo.",
+   "Choti hussain",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Coal_mine_in_West_bengal.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "no-reply-in-30-days-means-approval-on-day-31-samrat",
+  "cat": "Investment",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "No reply in 30 days means approval on day 31: Samrat Choudhary promises investors 'deemed approval' as he lays Rs 407 crore of projects in Munger",
+  "d": "The Chief Minister told a CREDAI meet in Patna that files stuck in offices will no longer hold up projects; in Munger he set a March 2027 deadline for Sitakund.",
+  "b": [
+   "Bihar Chief Minister Samrat Choudhary has promised investors that if a government department does not clear their application within 30 days, the project will be treated as approved on the 31st day, Newstrack reported. He made the announcement at an event of CREDAI, the real-estate developers' body, in Patna, as his government tries to change Bihar's image as a hard place to do business.",
+   "'Deemed approval' rules already exist on paper in several states, but they often fail because departments find ways to stop the clock. Choudhary did not give details of which permissions the rule will cover or when it will be notified, and industry bodies will be watching for the fine print. Builders have long complained about delays in map approvals, land conversion and environmental clearances in Bihar.",
+   "On Tuesday, the Chief Minister was in Munger, where he inaugurated and laid the foundation of projects worth about Rs 407 crore, according to Lalluram. Most of the money is for drinking-water supply schemes in the district, and some is for work at the Bihar Forestry College and Research Institute. At the same event he announced that Bihar's first forestry university would be set up in Munger.",
+   "Choudhary also ordered that the beautification of Sitakund, a hot-spring site near Munger linked to the Ramayana, be finished by March 2027, and opened a multipurpose building with space for 190 people, Newstrack reported. Munger is his home region, and he has spent several days there this month, including at the Munger Mahotsav.",
+   "The same day a Munger court acquitted Choudhary, former Speaker Uday Narayan Choudhary and three others in a 2014 case, removing a legal cloud that the opposition had raised.",
+   "Bihar has been chasing private investment with new industrial and logistics policies since 2024, and the state says it has signed large investment proposals at business summits. Turning those into factories has been slow. Faster approvals help, but land, power and skilled workers usually decide where companies go. The deemed-approval promise will be tested when the first big projects use it."
+  ],
+  "s": [
+   {
+    "n": "Newstrack: Bihar investment, deemed approval on 31st day, says Samrat Chaudhary",
+    "u": "https://newstrack.com/bihar/bihar-investment-deemed-approval-31st-day-samrat-chaudhary-655366"
+   },
+   {
+    "n": "Lalluram: Rs 407 crore for Munger, CM Samrat Chaudhary lays foundation of water supply schemes",
+    "u": "https://lalluram.com/cm-samrat-chaudhary-munger-407-crore-development-projects/"
+   },
+   {
+    "n": "Newstrack: Munger tourism hub, Sitakund development",
+    "u": "https://newstrack.com/bihar/bihar-munger-tourism-hub-sitakund-development-samrat-chaudhary-655381"
+   },
+   {
+    "n": "Prabhat Khabar: Bihar's first forestry university to come up in Munger",
+    "u": "https://www.prabhatkhabar.com/state/bihar/munger/munger-bihar-first-forestry-university-cm-samrat-chaudhary-announcement-munger-ang-mahotsav-2026"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "30 दिन में जवाब नहीं तो 31वें दिन मंज़ूरी: सम्राट चौधरी का निवेशकों से वादा",
+   "d": "पटना में CREDAI के कार्यक्रम में मुख्यमंत्री बोले- फ़ाइलें अटकने से प्रोजेक्ट नहीं रुकेंगे; मुंगेर में 407 करोड़ के काम, सीताकुंड मार्च 2027 तक तैयार होगा।",
+   "b": [
+    "बिहार के मुख्यमंत्री सम्राट चौधरी ने निवेशकों से वादा किया है कि अगर कोई सरकारी विभाग 30 दिन में उनकी अर्ज़ी पर फ़ैसला नहीं करता, तो 31वें दिन प्रोजेक्ट को मंज़ूर माना जाएगा। न्यूज़ट्रैक के मुताबिक़ उन्होंने यह ऐलान पटना में रियल एस्टेट बिल्डरों की संस्था CREDAI के कार्यक्रम में किया। उनकी सरकार बिहार की यह छवि बदलना चाहती है कि यहां कारोबार करना मुश्किल है।",
+    "'डीम्ड अप्रूवल' यानी अपने आप मंज़ूरी के नियम कई राज्यों में काग़ज़ पर पहले से हैं, लेकिन अक्सर काम नहीं करते, क्योंकि विभाग घड़ी रोकने के तरीक़े निकाल लेते हैं। चौधरी ने यह नहीं बताया कि यह नियम किन मंज़ूरियों पर लागू होगा और कब से। उद्योग जगत इसकी बारीकियों का इंतज़ार करेगा। बिल्डर लंबे समय से नक्शा पास होने, ज़मीन का इस्तेमाल बदलने और पर्यावरण मंज़ूरी में देरी की शिकायत करते रहे हैं।",
+    "मंगलवार को मुख्यमंत्री मुंगेर में थे। लल्लूराम के मुताबिक़ वहां उन्होंने क़रीब 407 करोड़ रुपये के प्रोजेक्ट का उद्घाटन और शिलान्यास किया। ज़्यादातर पैसा ज़िले की पेयजल योजनाओं के लिए है, और कुछ बिहार वानिकी कॉलेज और शोध संस्थान के काम के लिए। इसी कार्यक्रम में उन्होंने ऐलान किया कि बिहार की पहली वानिकी यूनिवर्सिटी मुंगेर में बनेगी।",
+    "न्यूज़ट्रैक के मुताबिक़ चौधरी ने मुंगेर के पास रामायण से जुड़े गर्म पानी के कुंड सीताकुंड का सौंदर्यीकरण मार्च 2027 तक पूरा करने का आदेश दिया। उन्होंने 190 लोगों की क्षमता वाली एक बहुउद्देशीय इमारत का उद्घाटन भी किया। मुंगेर उनका अपना इलाक़ा है और इस महीने वे मुंगेर महोत्सव समेत कई दिन वहां रहे हैं।",
+    "उसी दिन मुंगेर की एक अदालत ने 2014 के एक मामले में चौधरी, पूर्व स्पीकर उदय नारायण चौधरी और तीन अन्य को बरी कर दिया। विपक्ष इस मामले को उठाता रहा था।",
+    "बिहार 2024 से नई औद्योगिक और लॉजिस्टिक्स नीतियों के ज़रिए निजी निवेश लाने की कोशिश कर रहा है। राज्य का कहना है कि बिज़नेस समिट में बड़े निवेश प्रस्तावों पर दस्तख़त हुए हैं, लेकिन उन्हें फ़ैक्ट्रियों में बदलने की रफ़्तार धीमी रही है। जल्दी मंज़ूरी से मदद मिलती है, पर कंपनियां कहां जाएंगी, यह आम तौर पर ज़मीन, बिजली और कुशल कामगार तय करते हैं। यह वादा तब परखा जाएगा जब पहले बड़े प्रोजेक्ट इसका इस्तेमाल करेंगे।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Bihar Chief Minister Samrat Choudhary. File photo.",
+   "Samratudhd",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Samrat_Choudhary.jpg",
+   "50% 41%"
+  ]
+ },
+ {
+  "id": "41-424-new-home-guards-get-appointment-letters-in-lucknow-as",
+  "cat": "Jobs",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "41,424 new home guards get appointment letters in Lucknow as Rajnath Singh and Yogi Adityanath hand over jobs at Rashtra Prerna Sthal",
+  "d": "The recruitment, cleared in November 2025, was run by the UP Police Recruitment and Promotion Board; it is one of the state's biggest single-day hiring events.",
+  "b": [
+   "Uttar Pradesh handed appointment letters to 41,424 newly selected home guard volunteers on Wednesday at a ceremony at Rashtra Prerna Sthal in Lucknow, with Defence Minister Rajnath Singh as chief guest and Chief Minister Yogi Adityanath presiding, according to Prabhat Khabar and Amrit Vichar. The event was scheduled for 10.30 to 11.30 in the morning.",
+   "The Chief Minister's office said the candidates were picked through a fair and transparent process. The state approved the recruitment in November 2025 and gave the job of enrolment to the Uttar Pradesh Police Recruitment and Promotion Board, which also runs police constable exams. Vacancies were filled in every district of the state.",
+   "Home guards are a volunteer force that works alongside the police. In UP they help with traffic control, crowd management at fairs and festivals, election duty and guarding offices and banks. They are paid a daily duty allowance rather than a regular salary. With the Magh Mela at Prayagraj and the 2027 Assembly election approaching, the state will need large numbers of them on the ground in the coming months.",
+   "With 75 districts in the state, the intake works out to more than 500 new volunteers per district on average, a large addition to a force that is often stretched thin during big religious gatherings, VIP visits and the winter fog season, when traffic duty on highways becomes harder.",
+   "Rajnath Singh, who represents Lucknow in the Lok Sabha, was in his constituency for the event. Amar Ujala listed it as the main stop of his visit to the city on Wednesday.",
+   "The government is presenting the hiring as part of its record on jobs. Yogi has handed out appointment letters at several large events this year, including for police constables and teachers, and the BJP has made the number of government jobs given since 2017 a key part of its message ahead of 2027.",
+   "After the Lucknow ceremony, the Chief Minister was to leave for Lakhimpur Kheri and Bareilly, where he was to open development projects, address farmers and give tablets to students. New home guards are expected to join duty after training in their home districts."
+  ],
+  "s": [
+   {
+    "n": "Prabhat Khabar: UP Home Guard Recruitment, 41,424 candidates to get appointment letters today",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-home-guard-recruitment-41424-candidates-appointment-letter-distribution-yogi-rajnath-singh-news"
+   },
+   {
+    "n": "Amrit Vichar: 41,424 home guards of UP will get appointment letters",
+    "u": "https://www.amritvichar.com/uttar-pradesh/lucknow/41424-home-guard-soldiers-of-up-will-get-appointment-letters/article-602415"
+   },
+   {
+    "n": "Amar Ujala: Rajnath Singh in the city today",
+    "u": "https://www.amarujala.com/lucknow/rajnath-singh-in-the-city-today-lucknow-news-c-13-lko1070-2052887-2026-12-16"
+   },
+   {
+    "n": "Careers360: UP Home Guard vacancy approved, enrolment guidelines released",
+    "u": "https://hindinews.careers360.com/up-home-guard-vacancy-enrollment-guidelines-released-eligibility-criteria-salary-pet-pmt-details-application-fees-exam-pattern/amp"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "यूपी में 41,424 नए होमगार्ड को मिले नियुक्ति पत्र, राजनाथ और योगी ने सौंपे",
+   "d": "नवंबर 2025 में मंज़ूर हुई यह भर्ती यूपी पुलिस भर्ती बोर्ड ने कराई; एक दिन में नौकरी देने के राज्य के सबसे बड़े कार्यक्रमों में से एक।",
+   "b": [
+    "उत्तर प्रदेश में बुधवार को 41,424 नए चुने गए होमगार्ड स्वयंसेवकों को नियुक्ति पत्र दिए गए। प्रभात ख़बर और अमृत विचार के मुताबिक़ लखनऊ के राष्ट्र प्रेरणा स्थल पर हुए कार्यक्रम में रक्षा मंत्री राजनाथ सिंह मुख्य अतिथि थे और मुख्यमंत्री योगी आदित्यनाथ ने अध्यक्षता की। कार्यक्रम सुबह 10:30 से 11:30 बजे तक तय था।",
+    "मुख्यमंत्री कार्यालय ने कहा कि उम्मीदवार निष्पक्ष और पारदर्शी तरीक़े से चुने गए हैं। राज्य ने नवंबर 2025 में यह भर्ती मंज़ूर की थी। इसका ज़िम्मा उत्तर प्रदेश पुलिस भर्ती एवं प्रोन्नति बोर्ड को दिया गया था, जो पुलिस सिपाही की परीक्षा भी कराता है। प्रदेश के हर ज़िले में ख़ाली पद भरे गए हैं।",
+    "होमगार्ड एक स्वयंसेवी बल है जो पुलिस के साथ काम करता है। यूपी में ये ट्रैफ़िक संभालते हैं, मेलों और त्योहारों में भीड़ संभालते हैं, चुनाव ड्यूटी करते हैं और दफ़्तरों व बैंकों की सुरक्षा में लगते हैं। इन्हें नियमित वेतन की जगह रोज़ाना ड्यूटी भत्ता मिलता है। प्रयागराज का माघ मेला और 2027 का विधानसभा चुनाव क़रीब है, इसलिए आने वाले महीनों में इनकी बड़ी संख्या में ज़रूरत होगी।",
+    "प्रदेश में 75 ज़िले हैं, यानी औसतन हर ज़िले को 500 से ज़्यादा नए होमगार्ड मिलेंगे। बड़े धार्मिक आयोजनों, VIP दौरों और सर्दियों के कोहरे में, जब हाईवे पर ट्रैफ़िक संभालना मुश्किल हो जाता है, यह बल अक्सर कम पड़ जाता है। ऐसे में यह बड़ी बढ़ोतरी है।",
+    "राजनाथ सिंह लखनऊ से लोकसभा सांसद हैं, यानी वे अपने ही क्षेत्र में थे। अमर उजाला ने इसे बुधवार को उनके शहर दौरे का सबसे अहम कार्यक्रम बताया।",
+    "सरकार इस भर्ती को नौकरियों के अपने रिकॉर्ड के तौर पर पेश कर रही है। योगी इस साल कई बड़े कार्यक्रमों में पुलिस सिपाहियों और शिक्षकों समेत नियुक्ति पत्र बांट चुके हैं। भाजपा 2027 से पहले 2017 के बाद दी गई सरकारी नौकरियों की गिनती को अपने प्रचार का बड़ा हिस्सा बना रही है।",
+    "लखनऊ के कार्यक्रम के बाद मुख्यमंत्री को लखीमपुर खीरी और बरेली जाना था, जहां वे प्रोजेक्ट का उद्घाटन, किसानों को संबोधित और छात्रों को टैबलेट देने वाले थे। नए होमगार्ड अपने ज़िलों में ट्रेनिंग के बाद ड्यूटी पर आएंगे।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "PM at the inauguration of the Rashtra Prerna Sthal at Lucknow, in Uttar Pradesh on December 25, 2025. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Statue_of_Pandit_Deendayal_Upadhyay_at_Rashtra_Prerna_Sthal_in_Lucknow.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "yogi-s-three-district-day-rs-1-050-crore-of-projects-and-a",
+  "cat": "Uttar Pradesh",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi's three-district day: Rs 1,050 crore of projects and a farmers' rally in Lakhimpur Kheri, Rs 754 crore of BDA works and tablets in Bareilly",
+  "d": "Farmers in the sugarcane belt wait to hear whether the Chief Minister announces extra state cash on top of PM-KISAN; Bareilly gets a 51-foot Ram statue and 1,500 homes.",
+  "b": [
+   "Chief Minister Yogi Adityanath was on a three-district tour on Wednesday, covering Lucknow, Lakhimpur Kheri and Bareilly, with jobs, farmers and young people as the themes of the day, according to Aaj Tak. The trip is part of a busy run of public events across Uttar Pradesh months before the 2027 Assembly election.",
+   "In Lakhimpur Kheri, Yogi was to address a farmers' 'maha rally' and open or lay the foundation of about 300 projects, which ETV Bharat put at Rs 1,050 crore. They include the Gola corridor around the Gola Gokarnath temple. Sugarcane farmers were also to be honoured at the event. Several Hindi outlets reported that the Chief Minister could announce state cash support for farmers on top of the Centre's PM-KISAN payments, possibly Rs 5,000 to Rs 6,000 a year. There was no official word on this before the rally, so the figure remains speculation.",
+   "In Bareilly, the Bareilly Development Authority has lined up 88 projects worth Rs 754 crore, Amrit Vichar reported: 34 works worth Rs 281 crore to be opened and 54 worth Rs 473 crore to be started. The list includes a Ramayana Vatika with a 51-foot statue of Lord Ram, a Nath corridor linking the city's old Shiva temples, and 1,500 homes for poor families under the PM Awas scheme. Another report put the full Bareilly package, across departments, at Rs 5,157 crore.",
+   "Yogi was also to hand out tablets and smartphones to about 54,000 students from the four districts of the Bareilly division. The state has been giving out devices under the Swami Vivekananda Youth Empowerment scheme for several years, and the Chief Minister gave tablets to 50,000 students in Kanpur last weekend.",
+   "Earlier in the day, he was to attend the appointment ceremony for 41,424 home guards in Lucknow with Defence Minister Rajnath Singh.",
+   "The tour comes after the BJP's 2027 push by Amit Shah in Agra, Kanpur and Varanasi, and as the opposition Samajwadi Party sharpens its attacks on farm prices and jobs. Lakhimpur Kheri, scene of the 2021 Tikunia violence in which farmers were killed, is politically sensitive, and the size of any farmer package will be read closely in western and Terai UP."
+  ],
+  "s": [
+   {
+    "n": "Aaj Tak: CM Yogi to visit 3 districts today with focus on jobs, farmers and youth",
+    "u": "https://www.aajtak.in/short-videos/video/cm-yogi-adityanath-to-visit-3-districts-today-with-focus-on-jobs-farmers-and-youth-ytvd-2722977-2026-12-16"
+   },
+   {
+    "n": "ETV Bharat: CM Yogi to gift projects worth Rs 1,050 crore to Lakhimpur Kheri",
+    "u": "https://www.etvbharat.com/hi/state/cm-yogi-to-gift-development-projects-worth-1050-crore-to-lakhimpur-kheri-ups26121505507"
+   },
+   {
+    "n": "Amrit Vichar: CM Yogi to give Bareilly 88 projects worth Rs 754 crore",
+    "u": "https://www.amritvichar.com/uttar-pradesh/bareilly/cm-yogi-bareilly-visit-754-crore-bda-projects-ramayana-vatika-nath-corridor-pm-awas/article-602419"
+   },
+   {
+    "n": "Amrit Vichar: Rs 5,157 crore for Bareilly, tablets for 54,000 students",
+    "u": "https://www.amritvichar.com/uttar-pradesh/bareilly/cm-will-gift-rs-5157-crore-to-bareilly-will-distribute/article-602411"
+   },
+   {
+    "n": "Amar Ujala: CM Yogi to gift projects worth crores to Bareilly and Lakhimpur",
+    "u": "https://www.amarujala.com/uttar-pradesh/bareilly/cm-yogi-to-gift-projects-worth-crores-to-bareilly-and-lakhimpur-2026-12-16"
+   }
+  ],
+  "hi": {
+   "h": "लखीमपुर में किसान रैली, बरेली में 754 करोड़ के प्रोजेक्ट: योगी का तीन ज़िलों का दौरा",
+   "d": "गन्ना किसानों को इंतज़ार कि क्या PM-किसान के ऊपर राज्य से भी पैसा मिलेगा; बरेली को 51 फ़ुट की राम प्रतिमा और 1,500 घर।",
+   "b": [
+    "मुख्यमंत्री योगी आदित्यनाथ बुधवार को तीन ज़िलों, लखनऊ, लखीमपुर खीरी और बरेली के दौरे पर रहे। आज तक के मुताबिक़ दिन भर रोज़गार, किसान और युवाओं पर ज़ोर रहा। 2027 के विधानसभा चुनाव से पहले योगी लगातार पूरे प्रदेश में कार्यक्रम कर रहे हैं, और यह दौरा उसी का हिस्सा है।",
+    "लखीमपुर खीरी में योगी को किसान महारैली को संबोधित करना था। ETV भारत के मुताबिक़ यहां क़रीब 300 प्रोजेक्ट का लोकार्पण और शिलान्यास होना था, जिनकी कुल लागत 1,050 करोड़ रुपये है। इनमें गोला गोकर्णनाथ मंदिर के आसपास गोला कॉरिडोर भी है। गन्ना किसानों को सम्मानित भी किया जाना था। कई हिंदी अख़बारों ने लिखा कि मुख्यमंत्री केंद्र की PM-किसान राशि के ऊपर राज्य की ओर से भी मदद का ऐलान कर सकते हैं, शायद 5,000 से 6,000 रुपये सालाना। रैली से पहले इस पर कोई सरकारी पुष्टि नहीं थी, इसलिए यह आंकड़ा अभी अटकल ही है।",
+    "अमृत विचार के मुताबिक़ बरेली में बरेली विकास प्राधिकरण (BDA) के 754 करोड़ रुपये के 88 प्रोजेक्ट हैं। इनमें 281 करोड़ के 34 कामों का लोकार्पण और 473 करोड़ के 54 कामों का शिलान्यास होना था। लिस्ट में 51 फ़ुट ऊंची श्रीराम प्रतिमा वाली रामायण वाटिका, शहर के पुराने शिव मंदिरों को जोड़ने वाला नाथ कॉरिडोर और PM आवास योजना में ग़रीबों के 1,500 घर शामिल हैं। एक दूसरी रिपोर्ट के मुताबिक़ सभी विभागों को मिलाकर बरेली का पूरा पैकेज 5,157 करोड़ रुपये का है।",
+    "योगी को बरेली मंडल के चार ज़िलों के क़रीब 54,000 छात्रों को टैबलेट और स्मार्टफ़ोन भी बांटने थे। प्रदेश सरकार कई साल से स्वामी विवेकानंद युवा सशक्तिकरण योजना में ये डिवाइस दे रही है। पिछले हफ़्ते के आख़िर में मुख्यमंत्री ने कानपुर में 50,000 छात्रों को टैबलेट दिए थे।",
+    "दिन की शुरुआत में योगी को लखनऊ में रक्षा मंत्री राजनाथ सिंह के साथ 41,424 होमगार्ड के नियुक्ति पत्र कार्यक्रम में शामिल होना था।",
+    "यह दौरा आगरा, कानपुर और वाराणसी में अमित शाह की सभाओं के बाद हो रहा है, जबकि समाजवादी पार्टी फ़सल के दाम और नौकरियों पर हमला तेज़ कर रही है। लखीमपुर खीरी 2021 की तिकुनिया हिंसा की वजह से राजनीतिक रूप से संवेदनशील है, जिसमें किसानों की जान गई थी। इसलिए किसानों के लिए किसी भी पैकेज का आकार पश्चिमी और तराई यूपी में ध्यान से देखा जाएगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Yogi_Adityanath_2026.jpg",
+   "50% 33%"
+  ]
+ },
+ {
+  "id": "chhattisgarh-assembly-vandalism-sarva-adivasi-samaj-leaders",
+  "cat": "Chhattisgarh",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Chhattisgarh Assembly vandalism: Sarva Adivasi Samaj leaders distance themselves, say 'anti-social elements' got in; 15-member panel to hear tribal demands",
+  "d": "Twelve police personnel, including an ADG, were hurt in Tuesday's clashes; Minister Ramvichar Netam will head the committee set up to end the protest.",
+  "b": [
+   "A day after thousands of tribal protesters broke into the Chhattisgarh Assembly complex in Nava Raipur and ransacked parts of the building, leaders of the Sarva Adivasi Samaj, the umbrella body that called the march, have distanced themselves from the violence. Samaj leader Prakash Thakur told Aaj Tak that it seemed 'anti-social elements' had entered the crowd and caused the damage.",
+   "The protesters had marched on the Assembly on Tuesday with a list of 15 demands, led by opposition to any cut in tribal reservation. Others included stronger powers for Gram Sabhas, forest rights and a say over mining on tribal land. Reports say they pushed past police lines, climbed onto the Speaker's podium, damaged the Chief Minister's chamber, threw furniture and raised a flag on the terrace. Twelve police personnel, including ADG Amit Kumar, were injured in clashes, according to Prabhat Khabar.",
+   "Chief Minister Vishnu Deo Sai, Speaker Raman Singh, ministers and MLAs had been taken out of the building by security staff before the crowd entered. The House was adjourned without a date, ending the winter session early. The protesters left at about 6 pm after the government announced a 15-member committee, headed by Tribal Development Minister Ramvichar Netam, to hear their demands.",
+   "Sai said that in a democracy there is room for dialogue but not for violence. He cancelled a planned trip to Delhi to review the security failure in Raipur. On Tuesday night the government removed ADG (Intelligence) Amit Kumar, Raipur Collector Gaurav Kumar Singh and Raipur Rural SP Shweta Sinha from their posts.",
+   "The Samaj's step back may help the government open talks through the Netam committee, but it also raises questions about how the march was organised and who led the crowd inside. No arrests linked to the break-in had been reported by Wednesday morning, and the government has not yet said whether a separate inquiry will look into the security lapse.",
+   "The episode has echoed beyond the state. Jharkhand Chief Minister Hemant Soren said it showed how serious the situation of tribal people had become across India. With the session cut short, the supplementary budget and other pending business will now have to wait, and the Netam committee's first meeting with the Samaj will be watched closely in Bastar and Surguja, where tribal voters dominate."
+  ],
+  "s": [
+   {
+    "n": "Aaj Tak: Sarva Adivasi Samaj says anti-social elements entered after Assembly vandalism",
+    "u": "https://aajtak.in/india/chhattisgarh/story/chhattisgarh-raipur-assembly-vandalism-sarva-adivasi-samaj-clarification-tribal-demands-ntc-aktw-dskc-2722858-2026-12-16"
+   },
+   {
+    "n": "Prabhat Khabar: When protesters entered Chhattisgarh Assembly, CM and ministers were in the House",
+    "u": "https://www.prabhatkhabar.com/national/tribal-protest-chhattisgarh-legislative-assembly-cm-vishnu-deo-ministers-mla-evacuated-safely"
+   },
+   {
+    "n": "Deccan Herald: Thousands of tribal protesters ransack Chhattisgarh Assembly building",
+    "u": "https://www.deccanherald.com/india/chhattisgarh/thousands-of-tribal-protesters-ransack-chhattisgarh-assembly-building-cm-vishnu-deo-sai-ministers-mlas-evacuated-4255133"
+   },
+   {
+    "n": "India TV: Chhattisgarh govt removes intelligence chief, Raipur collector, rural SP",
+    "u": "https://www.indiatvnews.com/news/india/chhattisgarh-govt-removes-intelligence-chief-raipur-collector-rural-sp-after-vandalism-in-assembly-2026-12-15-1061968"
+   },
+   {
+    "n": "Patrika: How the CM and Speaker were rescued",
+    "u": "https://www.patrika.com/national-news/chhattisgarh-assembly-tribal-protesters-cm-speaker-rescue-21220100"
+   }
+  ],
+  "hi": {
+   "h": "विधानसभा में तोड़फोड़ से पलटा सर्व आदिवासी समाज, कहा- असामाजिक तत्व घुस आए थे",
+   "d": "मंगलवार की झड़प में एक ADG समेत 12 पुलिसकर्मी घायल हुए; मंत्री रामविचार नेताम की अगुवाई में 15 सदस्यों की कमेटी मांगें सुनेगी।",
+   "b": [
+    "नवा रायपुर में छत्तीसगढ़ विधानसभा परिसर में हज़ारों आदिवासी प्रदर्शनकारियों ने मंगलवार को घुसकर तोड़फोड़ की थी। एक दिन बाद, प्रदर्शन बुलाने वाले सर्व आदिवासी समाज के नेताओं ने इस हिंसा से ख़ुद को अलग कर लिया है। समाज के नेता प्रकाश ठाकुर ने आज तक से कहा कि लगता है भीड़ में 'असामाजिक तत्व' घुस गए थे और उन्होंने ही नुक़सान किया।",
+    "प्रदर्शनकारी 15 मांगों के साथ विधानसभा की ओर बढ़े थे। सबसे बड़ी मांग थी कि आदिवासी आरक्षण में कोई कटौती न हो। बाक़ी मांगों में ग्राम सभा को ज़्यादा ताक़त, वन अधिकार और आदिवासी ज़मीन पर खनन में उनकी राय शामिल थी। ख़बरों के मुताबिक़ भीड़ पुलिस घेरा तोड़कर अंदर पहुंची, स्पीकर के आसन पर चढ़ गई, मुख्यमंत्री के कमरे में तोड़फोड़ की, फ़र्नीचर फेंका और छत पर झंडा फहरा दिया। प्रभात ख़बर के मुताबिक़ झड़प में ADG अमित कुमार समेत 12 पुलिसकर्मी घायल हुए।",
+    "भीड़ के अंदर आने से पहले ही सुरक्षाकर्मियों ने मुख्यमंत्री विष्णुदेव साय, स्पीकर रमन सिंह, मंत्रियों और विधायकों को बाहर निकाल लिया था। सदन अनिश्चित काल के लिए स्थगित हो गया और शीतकालीन सत्र समय से पहले ख़त्म हो गया। सरकार ने आदिम जाति विकास मंत्री रामविचार नेताम की अगुवाई में 15 सदस्यों की कमेटी बनाने का ऐलान किया, जिसके बाद शाम क़रीब 6 बजे प्रदर्शनकारी लौट गए।",
+    "साय ने कहा कि लोकतंत्र में बातचीत की जगह है, हिंसा की नहीं। सुरक्षा में चूक की समीक्षा के लिए उन्होंने अपना दिल्ली दौरा रद्द कर दिया। मंगलवार रात सरकार ने ADG (इंटेलिजेंस) अमित कुमार, रायपुर कलेक्टर गौरव कुमार सिंह और रायपुर ग्रामीण SP श्वेता सिन्हा को पद से हटा दिया।",
+    "समाज के पीछे हटने से सरकार को नेताम कमेटी के ज़रिए बातचीत शुरू करने में मदद मिल सकती है। लेकिन इससे यह सवाल भी उठता है कि प्रदर्शन किसने संभाला और अंदर भीड़ की अगुवाई कौन कर रहा था। बुधवार सुबह तक इस घटना में किसी गिरफ़्तारी की ख़बर नहीं थी। सरकार ने अभी यह नहीं बताया है कि सुरक्षा चूक की अलग से जांच होगी या नहीं।",
+    "इस घटना की गूंज राज्य के बाहर भी सुनाई दी है। झारखंड के मुख्यमंत्री हेमंत सोरेन ने कहा कि यह दिखाता है कि देश भर में आदिवासियों की हालत कितनी गंभीर हो गई है। सत्र जल्दी ख़त्म होने से अनुपूरक बजट और बाक़ी काम अब अटक गए हैं। बस्तर और सरगुजा में, जहां आदिवासी वोटर सबसे अहम हैं, नेताम कमेटी और समाज की पहली बैठक पर सबकी नज़र रहेगी।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "Tribal Development Minister Ramvichar Netam. File photo.",
+   "Ramvichar netam",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "Ramvichar_Netam_(cropped).jpg",
+   "50% 39%"
+  ]
+ },
+ {
+  "id": "hemant-soren-calls-india-bloc-legislators-to-plan",
+  "cat": "Parliament",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Hemant Soren calls INDIA bloc legislators to plan delimitation strategy a day before Jharkhand's winter session opens",
+  "d": "Finance Minister Radhakrishna Kishore has written to the Chief Minister asking for a full House debate on delimitation; the session starts on December 17.",
+  "b": [
+   "Chief Minister Hemant Soren was to chair a meeting of the ruling INDIA bloc's legislators in Ranchi on Wednesday, a day before the winter session of the Jharkhand Assembly begins on December 17, according to Prabhat Khabar. The main question on the table is whether, and how, to raise the delimitation of Assembly and Lok Sabha seats in the House.",
+   "The meeting, at the Administrative Training Institute (ATI), comes after Parliamentary Affairs and Finance Minister Radhakrishna Kishore wrote to Soren suggesting a full debate on delimitation in the Assembly, the newspaper reported. Legislators of the JMM, Congress and RJD are expected to discuss the floor strategy for the short session, including which Bills and supplementary budget demands the government will bring.",
+   "Delimitation has become a fault line in several states this month. Bills passed in Parliament have set off a fresh redrawing of seats, and Assemblies from Haryana to Karnataka have held heated debates. In Bihar, the RJD is weighing action against MPs who cross-voted on the delimitation Bills. Jharkhand's ruling parties are worried about how tribal-reserved seats will be affected, a concern Soren has raised before.",
+   "Soren has also stepped up his attack on the Centre over money. Last week he told village heads in Giridih that the Centre owes Jharkhand Rs 1.36 lakh crore in coal royalty and other dues, a claim the BJP disputes. On Tuesday his cabinet cleared 32 proposals, including revised pay for teachers of 180 madrasas and 11 Sanskrit schools.",
+   "He has also spoken out on the Asansol coal mine disaster in neighbouring West Bengal, where the toll has risen sharply. Soren raised the danger of methane and other toxic gases in coal mines and asked the Centre to act on safety, Prabhat Khabar reported. Jharkhand, with its large coal belt, has a direct stake in the issue, and opposition MLAs are likely to raise mine safety too.",
+   "The BJP-led opposition, under Leader of Opposition Babulal Marandi, is expected to press the government on law and order, recruitment exams and the Assembly storming in neighbouring Chhattisgarh, which Soren described as a sign of how 'dire' tribal people's situation is across India."
+  ],
+  "s": [
+   {
+    "n": "Prabhat Khabar: Ruling alliance legislators' meeting on December 16, CM Hemant Soren to preside",
+    "u": "https://www.prabhatkhabar.com/state/jharkhand/jharkhand-ruling-alliance-to-strategize-on-delimitation-ahead-of-assembly-session"
+   },
+   {
+    "n": "Prabhat Khabar: Mine accident, CM Soren raises concern over toxic gas",
+    "u": "https://www.prabhatkhabar.com/state/jharkhand/ranchi/jharkhand-cm-soren-concerned-over-mine-accident-questions-gas-extraction-plans"
+   },
+   {
+    "n": "IBC24: Jharkhand cabinet approves revised pay scale for madrasa and Sanskrit school teachers",
+    "u": "https://www.ibc24.in/country/harkhand-teachers-revised-pay-scale-cabinet-approval-180-madrasas-11-sanskrit-schools-3862581.html"
+   },
+   {
+    "n": "Prabhat Khabar: Jharkhand news live, 16 December 2026",
+    "u": "https://prabhatkhabar.com/state/jharkhand/jharkhand-breaking-news-today-live-16-dec-2026-jharkhand-news-latest-ranchi-news-hindi"
+   }
+  ],
+  "hi": {
+   "h": "विधानसभा सत्र से पहले हेमंत सोरेन ने बुलाई INDIA गठबंधन विधायकों की बैठक, परिसीमन पर बनेगी रणनीति",
+   "d": "वित्त मंत्री राधाकृष्ण किशोर ने चिट्ठी लिखकर सदन में परिसीमन पर पूरी बहस की मांग की है; शीतकालीन सत्र 17 दिसंबर से।",
+   "b": [
+    "झारखंड विधानसभा का शीतकालीन सत्र 17 दिसंबर से शुरू हो रहा है। उससे एक दिन पहले, बुधवार को मुख्यमंत्री हेमंत सोरेन ने रांची में सत्ताधारी INDIA गठबंधन के विधायकों की बैठक बुलाई। प्रभात ख़बर के मुताबिक़ बैठक का सबसे बड़ा सवाल यह है कि परिसीमन का मुद्दा सदन में उठाया जाए या नहीं, और उठाया जाए तो कैसे।",
+    "बैठक प्रशासनिक प्रशिक्षण संस्थान (ATI) में होनी थी। इससे पहले संसदीय कार्य और वित्त मंत्री राधाकृष्ण किशोर ने सोरेन को चिट्ठी लिखकर सुझाव दिया था कि विधानसभा में परिसीमन पर पूरी बहस हो। JMM, कांग्रेस और RJD के विधायक छोटे सत्र की रणनीति पर बात करेंगे। इसमें यह भी तय होगा कि सरकार कौन से बिल और अनुपूरक बजट लाएगी।",
+    "इस महीने कई राज्यों में परिसीमन बड़ा मुद्दा बन गया है। संसद से पास हुए बिलों के बाद सीटों को नए सिरे से तय करने का काम शुरू होना है। हरियाणा से कर्नाटक तक विधानसभाओं में इस पर गरम बहस हुई है। बिहार में RJD उन सांसदों पर कार्रवाई की सोच रही है जिन्होंने परिसीमन बिल पर पार्टी लाइन से हटकर वोट दिया। झारखंड के सत्ताधारी दलों को चिंता है कि आदिवासियों के लिए आरक्षित सीटों पर क्या असर होगा। सोरेन यह बात पहले भी उठा चुके हैं।",
+    "सोरेन ने पैसों को लेकर भी केंद्र पर हमला तेज़ किया है। पिछले हफ़्ते गिरिडीह में मुखियाओं से उन्होंने कहा था कि केंद्र पर झारखंड का 1.36 लाख करोड़ रुपये का बकाया है, जिसमें कोयले की रॉयल्टी भी शामिल है। भाजपा इस दावे को नहीं मानती। मंगलवार को उनकी कैबिनेट ने 32 प्रस्ताव पास किए, जिनमें 180 मदरसों और 11 संस्कृत स्कूलों के शिक्षकों का नया वेतनमान भी है।",
+    "पड़ोसी पश्चिम बंगाल के आसनसोल खदान हादसे पर भी सोरेन ने चिंता जताई है, जहां मरने वालों की संख्या तेज़ी से बढ़ी है। प्रभात ख़बर के मुताबिक़ उन्होंने कोयला खदानों में मीथेन जैसी ज़हरीली गैसों के ख़तरे की बात उठाई और केंद्र से सुरक्षा पर ठोस क़दम उठाने को कहा। झारखंड में कोयले की बड़ी पट्टी है, इसलिए यह मुद्दा यहां सीधे जुड़ा है। विपक्षी विधायक भी खदान सुरक्षा का सवाल उठा सकते हैं।",
+    "नेता प्रतिपक्ष बाबूलाल मरांडी की अगुवाई में भाजपा सरकार को क़ानून-व्यवस्था, भर्ती परीक्षाओं और पड़ोसी छत्तीसगढ़ विधानसभा में घुसपैठ के मुद्दे पर घेर सकती है। सोरेन ने छत्तीसगढ़ की घटना को देश भर में आदिवासियों की 'बुरी हालत' का संकेत बताया था।"
+   ]
+  },
+  "st": "jharkhand",
+  "ph": [
+   "The Jharkhand Legislative Assembly building in Ranchi. File photo.",
+   "Jayantamitra980",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Jharkhand_Legislative_Assembly.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "sanjay-nishad-meets-yogi-for-15-minutes-and-says-we-are-with",
+  "cat": "Uttar Pradesh",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Sanjay Nishad meets Yogi for 15 minutes and says 'we are with the NDA', but his December 17 Assembly siege over reservation still stands",
+  "d": "The Nishad Party chief, a minister in Yogi's own cabinet, wants a promise on reservation for his community kept; BJP watches whether Thursday's protest goes ahead.",
+  "b": [
+   "Uttar Pradesh Fisheries Minister and Nishad Party president Sanjay Nishad met Chief Minister Yogi Adityanath in Lucknow on Wednesday, a day before his party's planned siege of the state Assembly over reservation for the Nishad community. The meeting lasted about 15 minutes, according to Deshbandhu.",
+   "After coming out, Nishad tried to calm talk of a break with the BJP. 'We are with the NDA right now, and the NDA will win the 2027 Assembly election with a majority again,' he said, as quoted by Aaj Tak. He said the two leaders discussed the rights of his community. Aaj Tak described the remarks as an attempt to ease the discomfort that has built up between the BJP and its ally over the past week.",
+   "But Nishad did not call off the protest. Reports by India TV and Dainik Jagran say the December 17 gherao of the Vidhan Sabha remains on his party's calendar. On Tuesday he had said his community now wants 'rights, not assurances', according to Royal Bulletin. Newstrack noted that all eyes are on whether he announces any change before Thursday morning.",
+   "The dispute is about a long-standing demand to list the Nishad community and its sub-castes, such as Mallah, Kewat and Bind, as Scheduled Castes. Nishad says the BJP promised to push this before the 2022 election and has not delivered. Last week he broke down while speaking to supporters and warned of 'no reservation, no votes', a line that worried the BJP because Nishad voters matter in many seats along the Ganga and in eastern UP.",
+   "The Samajwadi Party has offered support to the protest, Royal Bulletin reported, hoping to widen the rift inside the ruling alliance. A minister leading a protest against his own government is unusual, and BJP leaders have so far avoided attacking him in public.",
+   "The meeting comes as the BJP steps up its 2027 campaign in Uttar Pradesh, with Amit Shah's rallies in Agra, Kanpur and Varanasi over the last week. Whether Nishad marches to the Assembly on Thursday, or settles for a fresh assurance, will show how much bargaining power the small allies hold as the election approaches."
+  ],
+  "s": [
+   {
+    "n": "Aaj Tak: Sanjay Nishad meets CM Yogi, says he is with the NDA",
+    "u": "https://www.aajtak.in/elections/assembly-chunav/story/sanjay-nishad-meets-cm-yogi-adityanath-confirms-nda-alliance-up-election-2027-ntcpkb-rpti-2722926-2026-12-16"
+   },
+   {
+    "n": "Deshbandhu: Sanjay Nishad meets CM Yogi, says standing firmly with NDA",
+    "u": "https://www.deshbandhu.co.in/uttarpardesh/sanjay-nishad-meets-cm-yogi-adityanath-says-firmly-standing-with-nda-discusses-community-rights-336415"
+   },
+   {
+    "n": "India TV Hindi: Sanjay Nishad adamant on reservation demand, announces Assembly gherao",
+    "u": "https://www.indiatv.in/uttar-pradesh/sanjay-nishad-adamant-demand-for-nishad-reservation-said-while-crying-gehrao-assembly-2026-12-14-1259670"
+   },
+   {
+    "n": "Newstrack: Sanjay Nishad reaches CM Yogi's residence over reservation",
+    "u": "https://newstrack.com/uttar-pradesh/sanjay-nishad-cm-yogi-meeting-nishad-reservation-655422"
+   },
+   {
+    "n": "Royal Bulletin: Sanjay Nishad says rights, not assurances",
+    "u": "https://royalbulletin.in/uttar-pradesh/lucknow/on-nishad-reservation-sanjay-nishad-again-increased-bjps-problems-and/article-269187"
+   }
+  ],
+  "hi": {
+   "h": "योगी से 15 मिनट मिले संजय निषाद, बोले- NDA के साथ हैं, पर 17 दिसंबर का घेराव बरक़रार",
+   "d": "योगी सरकार में मंत्री और निषाद पार्टी के अध्यक्ष चाहते हैं कि आरक्षण का वादा पूरा हो; भाजपा की नज़र इस पर कि गुरुवार का प्रदर्शन होगा या नहीं।",
+   "b": [
+    "उत्तर प्रदेश के मत्स्य मंत्री और निषाद पार्टी के अध्यक्ष संजय निषाद बुधवार को लखनऊ में मुख्यमंत्री योगी आदित्यनाथ से मिले। यह मुलाक़ात उनकी पार्टी के विधानसभा घेराव से एक दिन पहले हुई है। घेराव निषाद समाज के आरक्षण की मांग को लेकर है। देशबंधु के मुताबिक़ मुलाक़ात क़रीब 15 मिनट चली।",
+    "बाहर आकर निषाद ने भाजपा से नाता टूटने की अटकलों को ठंडा करने की कोशिश की। आज तक के मुताबिक़ उन्होंने कहा, 'हम अभी NDA के साथ हैं और 2027 के विधानसभा चुनाव में NDA फिर बहुमत से जीतेगा।' उन्होंने बताया कि बातचीत समाज के अधिकारों पर हुई। आज तक ने इसे पिछले हफ़्ते से चल रही खटास कम करने की कोशिश बताया।",
+    "लेकिन निषाद ने प्रदर्शन वापस नहीं लिया। इंडिया टीवी और दैनिक जागरण के मुताबिक़ 17 दिसंबर का विधानसभा घेराव अब भी तय है। मंगलवार को उन्होंने कहा था कि अब 'आश्वासन नहीं, अधिकार चाहिए'। न्यूज़ट्रैक ने लिखा कि सबकी नज़र इस पर है कि गुरुवार सुबह से पहले वे कोई नया फ़ैसला लेते हैं या नहीं।",
+    "झगड़ा पुरानी मांग का है। निषाद समाज और उसकी उपजातियों, जैसे मल्लाह, केवट और बिंद को अनुसूचित जाति में शामिल करने की मांग लंबे समय से हो रही है। निषाद का कहना है कि भाजपा ने 2022 के चुनाव से पहले इसका वादा किया था, जो पूरा नहीं हुआ। पिछले हफ़्ते समर्थकों के बीच बोलते हुए वे रो पड़े थे और कहा था, 'आरक्षण नहीं तो वोट नहीं'। इससे भाजपा की चिंता बढ़ी, क्योंकि गंगा किनारे और पूर्वी यूपी की कई सीटों पर निषाद वोट अहम हैं।",
+    "रॉयल बुलेटिन के मुताबिक़ समाजवादी पार्टी ने इस प्रदर्शन को समर्थन देने की पेशकश की है, ताकि सत्ताधारी गठबंधन की दरार और चौड़ी हो। अपनी ही सरकार के ख़िलाफ़ किसी मंत्री का प्रदर्शन करना आम बात नहीं है। भाजपा नेता अब तक खुलकर उन पर हमला करने से बचे हैं।",
+    "यह मुलाक़ात ऐसे समय हुई है जब भाजपा यूपी में 2027 का प्रचार तेज़ कर रही है। पिछले एक हफ़्ते में अमित शाह आगरा, कानपुर और वाराणसी में सभाएं कर चुके हैं। गुरुवार को निषाद विधानसभा की ओर कूच करते हैं या नए आश्वासन पर मान जाते हैं, इससे पता चलेगा कि चुनाव से पहले छोटे साथी दलों की कितनी चलती है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Vidhan Bhawan in Lucknow, where the Nishad Party plans its December 17 protest. File photo.",
+   "ArmouredCyborg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Lucknow_Vidhan_Bhawan.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "punjab-assembly-s-special-session-on-gujarat-gurdwara",
+  "cat": "Punjab",
+  "t": "16 Dec, 12:01 PM",
+  "ts": "2026-12-16T12:01:10+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Punjab Assembly's special session on Gujarat gurdwara demolition opens amid uproar: Congress moves privilege motion against Mann, Khaira kept out",
+  "d": "The one-day sitting began with obituary references; Pargat Singh accuses the Chief Minister of misleading the House, while debarred MLA Sukhpal Khaira was stopped at the gate.",
+  "b": [
+   "The Punjab Vidhan Sabha met in Chandigarh on Wednesday for a one-day special session called by the Bhagwant Mann government over the demolition of a gurdwara in Visnagar, in Gujarat's Mehsana district, and the alleged sacrilege of Guru Granth Sahib during the demolition. The sitting, the 13th (special) session of the 16th Punjab Vidhan Sabha, opened with obituary references, according to The Tribune's live coverage, but the mood soon turned combative.",
+   "Congress leader Pargat Singh submitted a privilege motion against Chief Minister Mann, accusing him of misleading the Assembly during an earlier debate on the state's sacrilege law, the newspaper reported. Separately, Congress MLA Sukhpal Singh Khaira was stopped from entering the Vidhan Sabha building because he has been debarred from attending the session. The Speaker's office had not given a detailed public explanation by the time of writing.",
+   "The gurdwara in Visnagar was razed on December 8 by the local municipality during an anti-encroachment drive. Sikh organisations allege that the sacred saroop of Guru Granth Sahib was still inside when the building was brought down. The BJP has denied that any sacrilege took place. The Gujarat government has since suspended the Visnagar municipality's chief officer, Parthkumar K Trivedi, and an FIR has been registered against five people, according to reports.",
+   "Mann had taken the matter to the Governor before calling the session, and AAP MLAs visited Visnagar last week. Rebuilding of the gurdwara has started in Gujarat, but the AAP government wants criminal action against those responsible and has accused the BJP and the Shiromani Akali Dal of staying quiet on the issue.",
+   "Opposition parties say the session is politics ahead of the 2027 Assembly election. A Punjab Assembly resolution has no legal force in Gujarat, a point several commentators have made. Analysts quoted by The Tribune say the AAP is trying to put both the BJP and the Akali Dal on the defensive on an emotive Panthic issue, months before voters go to the polls.",
+   "Reports also suggested the House could take up the delimitation and women's reservation issue during the sitting. The main resolution on the Visnagar demolition was expected later in the day. Newswalas will update the story once the House votes."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: Punjab Assembly begins special session; Cong moves privilege motion against CM; Khaira stopped from entering",
+    "u": "https://www.tribuneindia.com/liveblog/punjab/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings/"
+   },
+   {
+    "n": "The Tribune: AAP govt calls special Punjab Assembly session on December 16",
+    "u": "https://www.tribuneindia.com/news/punjab/gujarat-gurdwara-demolition-aap-govt-calls-special-punjab-assembly-session-on-december-16/"
+   },
+   {
+    "n": "PTC News: Special Punjab Assembly session over Gujarat gurdwara demolition row",
+    "u": "https://www.ptcnews.tv/punjab/special-punjab-assembly-session-december-16-gujarat-gurdwara-demolition-row-4432765"
+   },
+   {
+    "n": "The Reader: Gujarat gurdwara demolition reopens Punjab's sacrilege faultline",
+    "u": "https://thereader.ai/news/politics/gujarat-gurdwara-demolition-reopens-punjabs-sacrilege-faultline-puts-sad-bjp-in-the-dock-6b1e033903f851664fd0120c"
+   }
+  ],
+  "hi": {
+   "h": "गुजरात गुरुद्वारा मामले पर पंजाब विधानसभा का विशेष सत्र शुरू, मान के ख़िलाफ़ विशेषाधिकार प्रस्ताव",
+   "d": "पहले दिन श्रद्धांजलि दी गई; कांग्रेस के परगट सिंह ने मुख्यमंत्री पर सदन को गुमराह करने का आरोप लगाया, सुखपाल खैरा को अंदर नहीं जाने दिया गया।",
+   "b": [
+    "गुजरात के मेहसाणा ज़िले के विसनगर में गुरुद्वारा गिराए जाने के मामले पर पंजाब विधानसभा का एक दिन का विशेष सत्र बुधवार को चंडीगढ़ में शुरू हुआ। भगवंत मान सरकार ने यह सत्र बुलाया है। आरोप है कि गुरुद्वारा गिराते समय गुरु ग्रंथ साहिब की बेअदबी हुई। द ट्रिब्यून की लाइव कवरेज के मुताबिक़ सत्र की शुरुआत श्रद्धांजलि से हुई, लेकिन जल्द ही माहौल गरम हो गया।",
+    "कांग्रेस नेता परगट सिंह ने मुख्यमंत्री मान के ख़िलाफ़ विशेषाधिकार हनन का प्रस्ताव दिया। उनका आरोप है कि बेअदबी क़ानून पर पिछली बहस के दौरान मान ने सदन को गुमराह किया था। उधर कांग्रेस विधायक सुखपाल सिंह खैरा को विधानसभा में घुसने नहीं दिया गया, क्योंकि उन्हें इस सत्र में आने से रोका गया है। ख़बर लिखे जाने तक स्पीकर के दफ़्तर ने इस पर कोई विस्तार से बयान नहीं दिया था।",
+    "विसनगर का गुरुद्वारा 8 दिसंबर को नगरपालिका ने अतिक्रमण हटाओ अभियान में गिरा दिया था। सिख संगठनों का आरोप है कि उस समय गुरु ग्रंथ साहिब का पावन स्वरूप अंदर ही था। भाजपा का कहना है कि कोई बेअदबी नहीं हुई। गुजरात सरकार ने विसनगर नगरपालिका के चीफ़ ऑफ़िसर पार्थकुमार के. त्रिवेदी को सस्पेंड कर दिया है और पांच लोगों पर FIR दर्ज हुई है।",
+    "सत्र बुलाने से पहले मान यह मामला राज्यपाल के पास ले गए थे, और पिछले हफ़्ते AAP विधायक विसनगर भी गए थे। गुजरात में गुरुद्वारे को दोबारा बनाने का काम शुरू हो गया है। फिर भी AAP सरकार ज़िम्मेदार लोगों पर आपराधिक कार्रवाई चाहती है। वह भाजपा और अकाली दल पर इस मुद्दे पर चुप रहने का आरोप लगा रही है।",
+    "विपक्ष का कहना है कि यह सत्र 2027 के विधानसभा चुनाव से पहले की राजनीति है। कई जानकारों ने याद दिलाया है कि पंजाब विधानसभा के प्रस्ताव का गुजरात में कोई क़ानूनी असर नहीं होगा। द ट्रिब्यून से बात करने वाले विश्लेषकों के मुताबिक़ AAP इस भावनात्मक पंथक मुद्दे पर भाजपा और अकाली दल दोनों को बैकफ़ुट पर लाना चाहती है।",
+    "ख़बरों के मुताबिक़ सत्र में परिसीमन और महिला आरक्षण का मुद्दा भी उठ सकता है। विसनगर मामले पर मुख्य प्रस्ताव दिन में बाद में आना था। सदन में वोटिंग के बाद Newswalas यह ख़बर अपडेट करेगा।"
+   ]
+  },
+  "st": "punjab",
+  "tr": {
+   "h": "ਗੁਜਰਾਤ ਗੁਰਦੁਆਰਾ ਢਾਹੁਣ ਦੇ ਮਾਮਲੇ 'ਤੇ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦਾ ਵਿਸ਼ੇਸ਼ ਸੈਸ਼ਨ ਸ਼ੁਰੂ, ਮਾਨ ਖ਼ਿਲਾਫ਼ ਵਿਸ਼ੇਸ਼ ਅਧਿਕਾਰ ਮਤਾ",
+   "d": "ਪਹਿਲਾਂ ਸ਼ਰਧਾਂਜਲੀਆਂ ਦਿੱਤੀਆਂ ਗਈਆਂ; ਕਾਂਗਰਸ ਦੇ ਪਰਗਟ ਸਿੰਘ ਨੇ ਮੁੱਖ ਮੰਤਰੀ 'ਤੇ ਸਦਨ ਨੂੰ ਗੁਮਰਾਹ ਕਰਨ ਦਾ ਦੋਸ਼ ਲਾਇਆ, ਸੁਖਪਾਲ ਖਹਿਰਾ ਨੂੰ ਅੰਦਰ ਨਹੀਂ ਜਾਣ ਦਿੱਤਾ ਗਿਆ।",
+   "b": [
+    "ਗੁਜਰਾਤ ਦੇ ਮਹਿਸਾਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਵਿਸਨਗਰ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਢਾਹੁਣ ਅਤੇ ਉਸ ਦੌਰਾਨ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਕਥਿਤ ਬੇਅਦਬੀ ਦੇ ਮਾਮਲੇ 'ਤੇ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦਾ ਇੱਕ ਦਿਨ ਦਾ ਵਿਸ਼ੇਸ਼ ਸੈਸ਼ਨ ਬੁੱਧਵਾਰ ਨੂੰ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ। ਇਹ ਸੈਸ਼ਨ ਭਗਵੰਤ ਮਾਨ ਸਰਕਾਰ ਨੇ ਬੁਲਾਇਆ ਹੈ। ਦ ਟ੍ਰਿਬਿਊਨ ਦੀ ਲਾਈਵ ਕਵਰੇਜ ਮੁਤਾਬਕ ਸੈਸ਼ਨ ਸ਼ਰਧਾਂਜਲੀਆਂ ਨਾਲ ਸ਼ੁਰੂ ਹੋਇਆ, ਪਰ ਛੇਤੀ ਹੀ ਮਾਹੌਲ ਗਰਮ ਹੋ ਗਿਆ।",
+    "ਕਾਂਗਰਸ ਆਗੂ ਪਰਗਟ ਸਿੰਘ ਨੇ ਮੁੱਖ ਮੰਤਰੀ ਮਾਨ ਖ਼ਿਲਾਫ਼ ਵਿਸ਼ੇਸ਼ ਅਧਿਕਾਰ ਮਤਾ ਦਿੱਤਾ। ਉਨ੍ਹਾਂ ਦਾ ਦੋਸ਼ ਹੈ ਕਿ ਬੇਅਦਬੀ ਕਾਨੂੰਨ 'ਤੇ ਪਿਛਲੀ ਬਹਿਸ ਦੌਰਾਨ ਮਾਨ ਨੇ ਸਦਨ ਨੂੰ ਗੁਮਰਾਹ ਕੀਤਾ ਸੀ। ਉਧਰ ਕਾਂਗਰਸ ਵਿਧਾਇਕ ਸੁਖਪਾਲ ਸਿੰਘ ਖਹਿਰਾ ਨੂੰ ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਦਾਖ਼ਲ ਨਹੀਂ ਹੋਣ ਦਿੱਤਾ ਗਿਆ, ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ 'ਤੇ ਇਸ ਸੈਸ਼ਨ ਵਿੱਚ ਆਉਣ ਦੀ ਰੋਕ ਹੈ।",
+    "ਵਿਸਨਗਰ ਦਾ ਗੁਰਦੁਆਰਾ 8 ਦਸੰਬਰ ਨੂੰ ਨਗਰਪਾਲਿਕਾ ਨੇ ਨਾਜਾਇਜ਼ ਕਬਜ਼ੇ ਹਟਾਉਣ ਦੀ ਮੁਹਿੰਮ ਦੌਰਾਨ ਢਾਹ ਦਿੱਤਾ ਸੀ। ਸਿੱਖ ਜਥੇਬੰਦੀਆਂ ਦਾ ਦੋਸ਼ ਹੈ ਕਿ ਉਸ ਵੇਲੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਾ ਪਾਵਨ ਸਰੂਪ ਅੰਦਰ ਹੀ ਸੀ। ਭਾਜਪਾ ਕਹਿੰਦੀ ਹੈ ਕਿ ਕੋਈ ਬੇਅਦਬੀ ਨਹੀਂ ਹੋਈ। ਗੁਜਰਾਤ ਸਰਕਾਰ ਨੇ ਵਿਸਨਗਰ ਨਗਰਪਾਲਿਕਾ ਦੇ ਚੀਫ਼ ਅਫ਼ਸਰ ਪਾਰਥਕੁਮਾਰ ਕੇ. ਤ੍ਰਿਵੇਦੀ ਨੂੰ ਮੁਅੱਤਲ ਕਰ ਦਿੱਤਾ ਹੈ ਅਤੇ ਪੰਜ ਲੋਕਾਂ 'ਤੇ ਐਫਆਈਆਰ ਦਰਜ ਹੋਈ ਹੈ।",
+    "ਸੈਸ਼ਨ ਬੁਲਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਮਾਨ ਇਹ ਮਾਮਲਾ ਰਾਜਪਾਲ ਕੋਲ ਲੈ ਕੇ ਗਏ ਸਨ, ਅਤੇ ਪਿਛਲੇ ਹਫ਼ਤੇ 'ਆਪ' ਵਿਧਾਇਕ ਵਿਸਨਗਰ ਵੀ ਗਏ ਸਨ। ਗੁਜਰਾਤ ਵਿੱਚ ਗੁਰਦੁਆਰੇ ਦੀ ਮੁੜ ਉਸਾਰੀ ਸ਼ੁਰੂ ਹੋ ਗਈ ਹੈ, ਪਰ 'ਆਪ' ਸਰਕਾਰ ਜ਼ਿੰਮੇਵਾਰ ਲੋਕਾਂ 'ਤੇ ਫ਼ੌਜਦਾਰੀ ਕਾਰਵਾਈ ਚਾਹੁੰਦੀ ਹੈ ਅਤੇ ਭਾਜਪਾ ਤੇ ਅਕਾਲੀ ਦਲ 'ਤੇ ਚੁੱਪ ਰਹਿਣ ਦਾ ਦੋਸ਼ ਲਾ ਰਹੀ ਹੈ।",
+    "ਵਿਰੋਧੀ ਧਿਰ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ ਇਹ ਸੈਸ਼ਨ 2027 ਦੀਆਂ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਤੋਂ ਪਹਿਲਾਂ ਦੀ ਸਿਆਸਤ ਹੈ। ਕਈ ਮਾਹਿਰਾਂ ਨੇ ਯਾਦ ਕਰਾਇਆ ਹੈ ਕਿ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਮਤੇ ਦਾ ਗੁਜਰਾਤ ਵਿੱਚ ਕੋਈ ਕਾਨੂੰਨੀ ਅਸਰ ਨਹੀਂ ਹੋਵੇਗਾ। ਵਿਸ਼ਲੇਸ਼ਕਾਂ ਮੁਤਾਬਕ 'ਆਪ' ਇਸ ਜਜ਼ਬਾਤੀ ਪੰਥਕ ਮੁੱਦੇ 'ਤੇ ਭਾਜਪਾ ਅਤੇ ਅਕਾਲੀ ਦਲ ਦੋਵਾਂ ਨੂੰ ਬਚਾਅ ਦੀ ਸਥਿਤੀ ਵਿੱਚ ਲਿਆਉਣਾ ਚਾਹੁੰਦੀ ਹੈ।",
+    "ਖ਼ਬਰਾਂ ਮੁਤਾਬਕ ਸੈਸ਼ਨ ਵਿੱਚ ਹੱਦਬੰਦੀ ਅਤੇ ਮਹਿਲਾ ਰਾਖਵੇਂਕਰਨ ਦਾ ਮੁੱਦਾ ਵੀ ਉੱਠ ਸਕਦਾ ਹੈ। ਵਿਸਨਗਰ ਮਾਮਲੇ 'ਤੇ ਮੁੱਖ ਮਤਾ ਦਿਨ ਵਿੱਚ ਬਾਅਦ ਵਿੱਚ ਆਉਣਾ ਸੀ। ਸਦਨ ਵਿੱਚ ਵੋਟਿੰਗ ਤੋਂ ਬਾਅਦ Newswalas ਇਹ ਖ਼ਬਰ ਅੱਪਡੇਟ ਕਰੇਗਾ।"
+   ]
+  },
+  "ph": [
+   "The Palace of Assembly in Chandigarh, home of the Punjab Vidhan Sabha. File photo.",
+   "UnpetitproleX",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Palace_of_Assembly_Chandigarh.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "avengers-doomsday-opens-in-india-on-thursday-a-day-before",
+  "cat": "Hollywood",
+  "t": "16 Dec, 6:02 AM",
+  "ts": "2026-12-16T06:02:27+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Avengers: Doomsday opens in India on Thursday, a day before the US, with advance sales reported above Rs 200 crore across five show dates",
+  "d": "Trade reports put opening-day ticket sales at more than 7.35 lakh at the big chains, as the Marvel film chases Avengers: Endgame's record.",
+  "b": [
+   "Marvel's Avengers: Doomsday arrives in Indian cinemas on Thursday, December 17, a day ahead of its December 18 release in the United States, and advance bookings suggest it could post one of the biggest openings ever for a Hollywood film in India, according to reports by BusinessToday, Goodreturns and DPIFF.",
+   "BusinessToday reported that the film had collected about Rs 225.42 crore in advance bookings across five show dates in India, including blocked seats, with the opening day alone accounting for about Rs 97.09 crore gross. Goodreturns put the advance total above Rs 180 crore. The figures come from trade trackers and include seats held by theatres, so the final numbers may differ.",
+   "DPIFF reported that more than 7.35 lakh tickets had been sold for the opening day across the PVR INOX and Cinepolis chains. For comparison, Avengers: Endgame sold about 9.75 lakh tickets at these chains for its opening day in 2019, a record that trade watchers say Doomsday could challenge as last-minute bookings pour in.",
+   "The film brings back Robert Downey Jr. to the Marvel universe, this time as the villain Doctor Doom, along with a large cast of Avengers and X-Men characters, which has driven huge interest among fans. It is directed by Anthony and Joe Russo, the brothers who also made Avengers: Infinity War and Avengers: Endgame, Marvel's two biggest hits in India so far.",
+   "The timing makes for a crowded fortnight at the box office. Dune: Part Three also opens in the US on December 18, while Shah Rukh Khan's King, whose trailer came out on Monday, releases worldwide on December 24. Ranbir Kapoor's Ramayana Part 1, which has crossed Rs 819 crore, moves to streaming on JioHotstar on December 17, and the Telugu hit Eetha is close to Rs 100 crore.",
+   "Theatre owners are hoping the run of big films will make December one of the strongest months of the year. Hollywood's big December releases have often done well in India over the holiday period, and this year the Hindi film King follows only a week later. Trade analysts will be watching whether Doomsday can hold up beyond its first weekend once King arrives."
+  ],
+  "s": [
+   {
+    "n": "BusinessToday: Avengers: Doomsday advance booking crosses Rs 200 crore in India",
+    "u": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-marvels-upcoming-film-crosses-rs200-crore-in-india-eyes-endgames-opening-day-biz-573275-2026-12-15"
+   },
+   {
+    "n": "Goodreturns: Avengers: Doomsday advance booking crosses Rs 180 crore in India",
+    "u": "https://www.goodreturns.in/news/avengers-doomsday-advance-booking-crosses-rs180-crore-in-india-release-date-ticket-prices-bookmyshow-1554077.html"
+   },
+   {
+    "n": "DPIFF: Avengers: Doomsday India advance booking: 7.35 lakh tickets for Day 1",
+    "u": "https://dpiff.in/news/avengers-doomsday-india-advance-booking-7-35-lakh-tickets/"
+   },
+   {
+    "n": "Variety: Shah Rukh Khan unveils action-packed trailer for 'King'",
+    "u": "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "'एवेंजर्स: डूम्सडे' भारत में गुरुवार को रिलीज़, एडवांस बुकिंग 200 करोड़ के पार",
+   "d": "ट्रेड रिपोर्ट्स के मुताबिक बड़ी चेन में पहले दिन के 7.35 लाख से ज़्यादा टिकट बिके; मार्वल की फ़िल्म 'एंडगेम' का रिकॉर्ड तोड़ने की दौड़ में।",
+   "b": [
+    "मार्वल की 'एवेंजर्स: डूम्सडे' गुरुवार, 17 दिसंबर को भारत के सिनेमाघरों में आ रही है, यानी अमेरिका में 18 दिसंबर की रिलीज़ से एक दिन पहले। बिज़नेस टुडे, गुडरिटर्न्स और DPIFF की रिपोर्ट्स के मुताबिक एडवांस बुकिंग से लग रहा है कि यह भारत में किसी हॉलीवुड फ़िल्म की सबसे बड़ी ओपनिंग में से एक हो सकती है।",
+    "बिज़नेस टुडे के मुताबिक फ़िल्म ने भारत में पांच दिनों के शो के लिए ब्लॉक सीटों समेत करीब 225.42 करोड़ रुपये की एडवांस बुकिंग कर ली है। इसमें अकेले पहले दिन की कमाई करीब 97.09 करोड़ रुपये (ग्रॉस) है। गुडरिटर्न्स ने एडवांस बुकिंग 180 करोड़ रुपये से ज़्यादा बताई है। ये आंकड़े ट्रेड ट्रैकर के हैं और इनमें थिएटरों की रोकी गई सीटें भी शामिल हैं, इसलिए आख़िरी आंकड़े अलग हो सकते हैं।",
+    "DPIFF के मुताबिक PVR INOX और सिनेपोलिस में पहले दिन के 7.35 लाख से ज़्यादा टिकट बिक चुके हैं। तुलना करें तो 2019 में 'एवेंजर्स: एंडगेम' के पहले दिन इन चेन में करीब 9.75 लाख टिकट बिके थे। ट्रेड पर नज़र रखने वालों का कहना है कि आख़िरी वक़्त की बुकिंग से 'डूम्सडे' इस रिकॉर्ड को चुनौती दे सकती है।",
+    "इस फ़िल्म में रॉबर्ट डाउनी जूनियर मार्वल की दुनिया में लौट रहे हैं, इस बार विलेन डॉक्टर डूम बनकर। साथ में एवेंजर्स और एक्स-मेन के कई किरदार हैं, जिससे फ़ैन्स में ज़बरदस्त उत्सुकता है। फ़िल्म के डायरेक्टर एंथनी और जो रूसो हैं, जिन्होंने 'इन्फ़िनिटी वॉर' और 'एंडगेम' भी बनाई थीं, जो भारत में मार्वल की अब तक की दो सबसे बड़ी हिट हैं।",
+    "बॉक्स ऑफ़िस पर अगले दो हफ़्ते भीड़ भरे रहेंगे। 'ड्यून: पार्ट थ्री' भी 18 दिसंबर को अमेरिका में रिलीज़ हो रही है। शाहरुख़ ख़ान की 'किंग', जिसका ट्रेलर सोमवार को आया, 24 दिसंबर को दुनियाभर में रिलीज़ होगी। रणबीर कपूर की 'रामायण पार्ट 1', जो 819 करोड़ रुपये पार कर चुकी है, 17 दिसंबर को जियोहॉटस्टार पर आ रही है। तेलुगु हिट 'ईथा' 100 करोड़ के क़रीब है।",
+    "थिएटर मालिकों को उम्मीद है कि बड़ी फ़िल्मों की इस कतार से दिसंबर साल के सबसे अच्छे महीनों में होगा। छुट्टियों के मौसम में दिसंबर की बड़ी हॉलीवुड फ़िल्में भारत में अक्सर अच्छा करती हैं, और इस बार सिर्फ़ एक हफ़्ते बाद हिन्दी फ़िल्म 'किंग' आ रही है। ट्रेड जानकार देखेंगे कि 'किंग' आने के बाद 'डूम्सडे' पहले वीकेंड के बाद कितना टिक पाती है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Robert Downey Jr. File photo.",
+   "Gage Skidmore",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "Robert_Downey_Jr_2014_Comic_Con_(cropped).jpg",
+   "50% 44%"
+  ]
+ },
+ {
+  "id": "oyo-parent-prism-s-rs-3-350-crore-ipo-scrapes-through-on-the",
+  "cat": "IPO",
+  "t": "16 Dec, 6:02 AM",
+  "ts": "2026-12-16T06:02:27+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "OYO parent PRISM's Rs 3,350 crore IPO scrapes through on the last day; allotment today and listing on Friday, with Anjali Labtech next in line",
+  "d": "Reports put final subscription between 1.07 and 1.74 times for the Rs 12-13 issue; Atomberg investors also learn their allotment this week.",
+  "b": [
+   "PRISM, the parent company of hotel booking platform OYO, got its Rs 3,350 crore initial public offering over the line on the third and final day of bidding on Tuesday, December 15, according to Inc42 and other reports. Inc42 put the final subscription at 1.74 times the shares on offer, while another report said the issue was subscribed about 1.07 times. Official exchange figures will settle the number.",
+   "The issue, made up entirely of fresh shares, was priced in a band of Rs 12 to Rs 13 a share and was open from December 11 to December 15, according to IPO tracking sites. Share allotment is expected on Wednesday, December 16, and the stock is scheduled to list on the exchanges on Friday, December 18.",
+   "Demand built up slowly. On the first day the issue was only about 15 to 40 per cent subscribed, depending on the report, and it crossed full subscription only on the final day. That is a muted response compared with some recent issues: home appliances maker Atomberg's IPO, which closed on Tuesday, was subscribed about 132 times, as big investors rushed in on the last day.",
+   "For OYO, founded by Ritesh Agarwal in 2013, the listing is the end of a long road. The company first filed for an IPO in 2021 but put its plans on hold as losses mounted and market conditions turned. OYO has said in recent years that it cut costs, refinanced its debt and turned profitable, and investors will now judge that turnaround in the market.",
+   "The primary market will stay busy. Anjali Labtech's Rs 1,100 crore IPO opens on December 18 and closes on December 22, with a price band of Rs 512 to Rs 539 a share, BusinessToday reported. Its anchor book for large institutional investors opens on December 17.",
+   "Retail investors are usually advised to look closely at valuations and company finances rather than grey market premiums, which are unofficial and can swing sharply before listing day. The broader market has been cautious this week, with the Sensex and Nifty giving up early gains after the India-US trade deal as inflation worries returned and investors waited for clarity on tariffs."
+  ],
+  "s": [
+   {
+    "n": "Inc42: OYO parent PRISM's IPO closes with 1.74X subscription",
+    "u": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day"
+   },
+   {
+    "n": "Lapaas Voice: OYO IPO fully subscribed on final day",
+    "u": "https://lapaasvoice.com/prism-ipo-gets-1-07x-subscription-as-oyo-prepares-for-stock-market-listing/"
+   },
+   {
+    "n": "MillionsHQ: Prism OYO IPO: Date, price, lot size and key details",
+    "u": "https://millionshq.com/blog/ipo/prism-oyo-ipo-check-ipo-date-price-range-lot-size/"
+   },
+   {
+    "n": "BusinessToday: Anjali Labtech IPO opens on December 18",
+    "u": "https://businesstoday.in/markets/ipo-corner/story/anjali-labtech-ipo-opens-on-december-18-check-price-band-issue-size-key-details-573345-2026-12-15"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "OYO की पेरेंट PRISM का 3,350 करोड़ का IPO आख़िरी दिन पूरा भरा, शुक्रवार को लिस्टिंग",
+   "d": "12-13 रुपये वाले इश्यू का आख़िरी सब्सक्रिप्शन रिपोर्ट्स में 1.07 से 1.74 गुना; इसके बाद अंजलि लैबटेक का IPO आएगा।",
+   "b": [
+    "होटल बुकिंग प्लेटफ़ॉर्म OYO की पेरेंट कंपनी PRISM का 3,350 करोड़ रुपये का IPO मंगलवार, 15 दिसंबर को बोली के तीसरे और आख़िरी दिन पूरा भर गया। Inc42 के मुताबिक आख़िर में यह 1.74 गुना सब्सक्राइब हुआ, जबकि एक दूसरी रिपोर्ट ने इसे करीब 1.07 गुना बताया। सही आंकड़ा स्टॉक एक्सचेंज के आधिकारिक डेटा से तय होगा।",
+    "IPO ट्रैक करने वाली साइटों के मुताबिक इस इश्यू में सारे शेयर नए थे। इसका प्राइस बैंड 12 से 13 रुपये प्रति शेयर था और यह 11 से 15 दिसंबर तक खुला रहा। शेयरों का अलॉटमेंट बुधवार, 16 दिसंबर को होने की उम्मीद है और शुक्रवार, 18 दिसंबर को शेयर बाज़ार में लिस्ट होंगे।",
+    "मांग धीरे-धीरे बनी। रिपोर्ट के हिसाब से पहले दिन इश्यू सिर्फ़ 15 से 40 फ़ीसदी भरा था और आख़िरी दिन जाकर पूरा भरा। हाल के कुछ इश्यू के मुक़ाबले यह फीका रहा। मंगलवार को बंद हुआ होम अप्लायंस कंपनी एटमबर्ग का IPO करीब 132 गुना भरा था, क्योंकि आख़िरी दिन बड़े निवेशकों ने जमकर बोली लगाई।",
+    "2013 में रितेश अग्रवाल की शुरू की गई OYO के लिए यह लिस्टिंग लंबे सफ़र का पड़ाव है। कंपनी ने पहली बार 2021 में IPO के लिए अर्ज़ी दी थी, लेकिन बढ़ते घाटे और बाज़ार के बिगड़े हालात की वजह से योजना टाल दी। पिछले कुछ सालों में OYO कहती रही है कि उसने ख़र्च घटाए, कर्ज़ नए सिरे से लिया और मुनाफ़े में आ गई। अब बाज़ार इस बदलाव को परखेगा।",
+    "IPO बाज़ार में हलचल जारी रहेगी। बिज़नेस टुडे के मुताबिक अंजलि लैबटेक का 1,100 करोड़ रुपये का IPO 18 दिसंबर को खुलेगा और 22 दिसंबर को बंद होगा। इसका प्राइस बैंड 512 से 539 रुपये प्रति शेयर है। बड़े संस्थागत निवेशकों के लिए इसकी एंकर बुक 17 दिसंबर को खुलेगी।",
+    "छोटे निवेशकों को आम तौर पर सलाह दी जाती है कि ग्रे मार्केट प्रीमियम के बजाय कंपनी की कीमत और कमाई को ध्यान से देखें, क्योंकि ग्रे मार्केट अनौपचारिक है और लिस्टिंग से पहले तेज़ी से बदल सकता है। इस हफ़्ते बाज़ार भी सतर्क रहा है। भारत-अमेरिका ट्रेड डील के बाद सेंसेक्स और निफ़्टी की शुरुआती बढ़त महंगाई की चिंता लौटने से ख़त्म हो गई, और निवेशक टैरिफ़ पर साफ़ तस्वीर का इंतज़ार कर रहे हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "An OYO-branded hotel. File photo.",
+   "The Bushranger",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "OYO_Hotel,_Tallahassee,_Florida.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "eu-countries-vote-to-approve-tesla-s-supervised-assisted",
+  "cat": "Cars",
+  "t": "16 Dec, 6:02 AM",
+  "ts": "2026-12-16T06:02:27+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "EU countries vote to approve Tesla's supervised 'Assisted Driving', the first system cleared for hands-free driving on any European road",
+  "d": "The rollout across 27 countries waits for a European Commission decision expected in January; Tesla agreed to a new name and a speed cap, reports say.",
+  "b": [
+   "European Union member states voted on Tuesday, December 15, to approve Tesla's driver-assistance software for use across the bloc, according to reports by CNBC, Electrek, EVXL and Tesla Mag. The system, sold in the United States as Full Self-Driving (Supervised), will be called Tesla Assisted Driving in Europe.",
+   "Tesla becomes the first carmaker to win EU-wide approval for a driver-assistance system that allows hands-free driving on any road, Reuters reported, as cited in the coverage. Current EU rules allow hands-free systems only on motorways. The approval needed the support of at least 15 of the 27 member states, together representing at least 65 per cent of the EU's population, reports said.",
+   "The system will not be switched on straight away. A European Commission spokesperson said the Commission would adopt a formal decision in January, after which the software can be deployed across the EU, according to the reports. Tesla has said its rollout will begin after publication. Some owners in countries that had not approved the system on their own may therefore have to wait until January or later, EVXL noted. A few countries had already cleared it individually, following an earlier approval by the Dutch regulator RDW, which will now need to amend its approval.",
+   "To win the vote, Tesla agreed to concessions including the rename and a speed cap of 10 per cent, according to reports. The system still requires the driver to watch the road at all times and take over when needed. It is not a self-driving car in the legal sense, and the driver remains responsible.",
+   "The approval is a major win for Tesla chief Elon Musk, who has long argued that European regulators were holding back the technology. Critics and safety groups in Europe have raised concerns about over-reliance on such systems, pointing to crashes involving Tesla's Autopilot and FSD in the United States, which have been investigated by American regulators.",
+   "For Indian buyers, the news is a reminder of how far away such features remain at home. Tesla began selling cars in India in 2025, but its advanced driver-assistance software is not offered here, and Indian rules and road conditions pose very different challenges. Indian carmakers have introduced simpler driver-assistance features such as adaptive cruise control and lane-keeping on many models."
+  ],
+  "s": [
+   {
+    "n": "CNBC: Tesla gets EU approval for assisted driving system",
+    "u": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+   },
+   {
+    "n": "Electrek: Tesla wins EU-wide approval vote for Assisted Driving, formerly 'FSD'",
+    "u": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/"
+   },
+   {
+    "n": "EVXL: Tesla FSD wins EU vote, but owners in 15 countries wait for January",
+    "u": "https://evxl.co/2026/12/15/eu-approves-tesla-assisted-driving-fsd-27-countries-january/"
+   },
+   {
+    "n": "Tesla Mag: EU countries approve Tesla Assisted Driving, FSD now only awaits the Commission",
+    "u": "https://www.tesla-mag.com/en/eu-vote-approves-tesla-assisted-driving-fsd-december-15/"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "यूरोप में टेस्ला को हरी झंडी: किसी भी सड़क पर बिना हाथ लगाए ड्राइविंग वाला पहला सिस्टम",
+   "d": "27 देशों में इसे चालू करने के लिए जनवरी में यूरोपीय कमीशन के फ़ैसले का इंतज़ार; रिपोर्ट्स के मुताबिक टेस्ला नया नाम और स्पीड की सीमा मानने को राज़ी हुई।",
+   "b": [
+    "यूरोपीय संघ (EU) के सदस्य देशों ने मंगलवार, 15 दिसंबर को वोट देकर टेस्ला के ड्राइवर-असिस्टेंस सॉफ़्टवेयर को पूरे EU में चलाने की मंज़ूरी दे दी। CNBC, इलेक्ट्रेक, EVXL और टेस्ला मैग की रिपोर्ट्स के मुताबिक अमेरिका में यह सिस्टम फ़ुल सेल्फ़-ड्राइविंग (सुपरवाइज़्ड) के नाम से बिकता है। यूरोप में इसका नाम टेस्ला असिस्टेड ड्राइविंग होगा।",
+    "रिपोर्ट्स में छपी रॉयटर्स की ख़बर के मुताबिक टेस्ला ऐसी पहली कार कंपनी है जिसके सिस्टम को EU में किसी भी सड़क पर बिना स्टीयरिंग पकड़े चलाने की मंज़ूरी मिली है। अभी EU के नियम हाथ हटाकर चलाने वाले सिस्टम को सिर्फ़ हाईवे पर इजाज़त देते हैं। रिपोर्ट्स के मुताबिक मंज़ूरी के लिए 27 में से कम से कम 15 देशों का साथ चाहिए था, जिनकी आबादी EU की कम से कम 65 फ़ीसदी हो।",
+    "यह सिस्टम तुरंत चालू नहीं होगा। रिपोर्ट्स के मुताबिक यूरोपीय कमीशन के एक प्रवक्ता ने कहा कि कमीशन जनवरी में औपचारिक फ़ैसला करेगा, उसके बाद ही सॉफ़्टवेयर पूरे EU में दिया जा सकेगा। टेस्ला ने कहा है कि यह फ़ैसला छपने के बाद रोलआउट शुरू होगा। EVXL के मुताबिक जिन देशों ने अपने स्तर पर इसे मंज़ूरी नहीं दी थी, वहां के मालिकों को जनवरी या उसके बाद तक इंतज़ार करना होगा। कुछ देशों ने नीदरलैंड्स के रेगुलेटर RDW की पहले की मंज़ूरी के बाद इसे अलग से इजाज़त दे दी थी। अब RDW को अपनी मंज़ूरी में बदलाव करना होगा।",
+    "रिपोर्ट्स के मुताबिक वोट जीतने के लिए टेस्ला ने कुछ शर्तें मानीं, जिनमें नाम बदलना और 10 फ़ीसदी की स्पीड सीमा शामिल है। इस सिस्टम में भी ड्राइवर को हर वक़्त सड़क पर नज़र रखनी होगी और ज़रूरत पड़ने पर कंट्रोल संभालना होगा। क़ानूनी तौर पर यह ख़ुद चलने वाली कार नहीं है और ज़िम्मेदारी ड्राइवर की ही रहेगी।",
+    "यह मंज़ूरी टेस्ला के मुखिया एलन मस्क के लिए बड़ी जीत है, जो लंबे समय से कहते रहे हैं कि यूरोप के रेगुलेटर इस तकनीक को रोक रहे हैं। यूरोप में आलोचक और सड़क सुरक्षा से जुड़े संगठन ऐसे सिस्टम पर ज़्यादा भरोसे को लेकर चिंता जताते रहे हैं। वे अमेरिका में टेस्ला के ऑटोपायलट और FSD से जुड़े हादसों का हवाला देते हैं, जिनकी वहां के रेगुलेटर जांच कर चुके हैं।",
+    "भारत के ख़रीदारों के लिए ऐसे फ़ीचर अभी दूर हैं। टेस्ला ने 2025 में भारत में कारें बेचनी शुरू कीं, लेकिन उसका एडवांस्ड ड्राइवर-असिस्टेंस सॉफ़्टवेयर यहां नहीं मिलता। भारत के नियम और सड़कों के हालात बिल्कुल अलग चुनौती हैं। भारतीय कार कंपनियों ने कई मॉडलों में अडैप्टिव क्रूज़ कंट्रोल और लेन-कीपिंग जैसे आसान फ़ीचर दिए हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "A Tesla Model 3. File photo.",
+   "Alexander-93",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Tesla_Model_3_(2023)_Autofrühling_Ulm_IMG_9282.jpg",
+   "center 25%"
+  ]
+ },
+ {
+  "id": "telangana-nipah-no-new-case-or-death-for-another-day-as-all",
+  "cat": "Nipah",
+  "t": "16 Dec, 6:02 AM",
+  "ts": "2026-12-16T06:02:27+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Telangana Nipah: no new case or death for another day as all 41 samples test negative; two patients from Jagtial moved to critical care",
+  "d": "The state's tally stays at seven confirmed cases out of 479 people tested; 274 people are in home quarantine and 280 in hospital isolation.",
+  "b": [
+   "Telangana reported no new Nipah virus case and no new death on Tuesday, December 15, with all 41 samples tested during the day returning negative, according to the state's latest bulletin as reported by Deccan Chronicle and Telangana Today. The cumulative count of confirmed cases stays at seven.",
+   "So far 479 people have been tested, of whom 472 were negative and seven positive, Deccan Chronicle reported. A total of 274 people are under home quarantine and 280 in hospital isolation, the bulletin said. Telangana Today's figures for the previous day were slightly different, putting the number tested at 438, which reflects how the tally is being updated as contacts are traced.",
+   "Health officials are keeping a close watch on two people from Athmakur village in Metpally mandal of Jagtial district, including a woman, who were moved to the critical care block of the Jagtial Government Hospital after developing symptoms, the report said. The bulletin did not say whether their samples were among the 41 that tested negative on Tuesday.",
+   "This is Telangana's first recorded Nipah outbreak. It emerged in early December and has been linked by epidemiologists to the suspected drinking of raw palm sap, or toddy, that may have been contaminated by fruit bats, which carry the virus. The state has told people to avoid raw toddy and fruit that may have been bitten by bats. Neighbouring Karnataka has put its border districts on watch and issued a mask advisory, and Maharashtra has stepped up checks.",
+   "Nipah spreads from animals to people and can also pass from person to person through close contact with body fluids. It causes fever, headache and breathing trouble, and can lead to brain swelling. There is no approved vaccine or specific treatment, and the death rate in past outbreaks in India and Bangladesh has been between 40 and 75 per cent, according to the World Health Organization.",
+   "Several days without a new case is encouraging, but health experts say the incubation period can be as long as 14 days and in rare cases longer, so the state will need to keep up contact tracing and testing for some time before declaring the outbreak over. Kerala, which has faced several Nipah outbreaks since 2018, contained them through strict contact tracing and isolation, the approach Telangana is now following."
+  ],
+  "s": [
+   {
+    "n": "Deccan Chronicle: No fresh Nipah cases in TG; 41 samples test negative",
+    "u": "https://www.deccanchronicle.com/southern-states/telangana/no-fresh-nipah-cases-in-tg-41-samples-test-negative-2014307"
+   },
+   {
+    "n": "Telangana Today: No new Nipah cases or deaths reported in Telangana on Tuesday",
+    "u": "https://telanganatoday.com/no-new-nipah-cases-reported-in-telangana"
+   },
+   {
+    "n": "Telangana Today: Telangana reports no new Nipah cases as 56 samples test negative",
+    "u": "https://telanganatoday.com/page-1-3-no-fresh-nipah-cases-in-telangana"
+   },
+   {
+    "n": "ANI: Telangana reports no new Nipah cases or deaths; 67 samples test negative",
+    "u": "https://www.aninews.in/news/national/general-news/telangana-reports-no-new-nipah-cases-or-deaths-67-samples-test-negative20261211084120/"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "तेलंगाना में निपाह: एक और दिन कोई नया केस नहीं, जगतियाल के दो मरीज़ ICU में",
+   "d": "राज्य में अब तक 479 लोगों की जांच में 7 केस पक्के; 274 लोग घर पर क्वारंटीन और 280 अस्पताल में आइसोलेशन में।",
+   "b": [
+    "तेलंगाना में मंगलवार, 15 दिसंबर को निपाह का कोई नया केस नहीं आया और कोई नई मौत नहीं हुई। डेक्कन क्रॉनिकल और तेलंगाना टुडे में छपे राज्य के ताज़ा बुलेटिन के मुताबिक दिन में जांचे गए सभी 41 सैंपल नेगेटिव आए। पक्के केस अब भी 7 हैं।",
+    "डेक्कन क्रॉनिकल के मुताबिक अब तक 479 लोगों की जांच हुई है, जिनमें 472 नेगेटिव और 7 पॉज़िटिव हैं। बुलेटिन के मुताबिक 274 लोग घर पर क्वारंटीन और 280 अस्पताल में आइसोलेशन में हैं। तेलंगाना टुडे ने एक दिन पहले जांच की संख्या 438 बताई थी। संपर्क में आए लोगों की तलाश के साथ आंकड़े बदल रहे हैं।",
+    "रिपोर्ट के मुताबिक जगतियाल ज़िले के मेटपल्ली मंडल के आत्माकुर गांव के दो लोगों पर ख़ास नज़र है, जिनमें एक महिला है। लक्षण दिखने पर उन्हें जगतियाल सरकारी अस्पताल के क्रिटिकल केयर ब्लॉक में भेजा गया है। बुलेटिन में यह नहीं बताया गया कि उनके सैंपल मंगलवार के 41 नेगेटिव सैंपलों में थे या नहीं।",
+    "यह तेलंगाना में निपाह का पहला दर्ज प्रकोप है। यह दिसंबर की शुरुआत में सामने आया। जानकार इसे कच्ची ताड़ी पीने से जोड़ रहे हैं, जिसे शायद चमगादड़ों ने दूषित किया हो। फल खाने वाले चमगादड़ इस वायरस को फैलाते हैं। राज्य ने लोगों से कच्ची ताड़ी और चमगादड़ के कुतरे फल न खाने को कहा है। पड़ोसी कर्नाटक ने सीमा से लगे ज़िलों में निगरानी बढ़ाई है और मास्क की सलाह दी है, जबकि महाराष्ट्र ने भी जांच तेज़ की है।",
+    "निपाह जानवरों से इंसानों में फैलता है और शरीर के तरल पदार्थों के क़रीबी संपर्क से एक इंसान से दूसरे में भी जा सकता है। इसमें बुख़ार, सिरदर्द और सांस की दिक्कत होती है और दिमाग़ में सूजन भी हो सकती है। इसकी कोई मंज़ूर वैक्सीन या ख़ास इलाज नहीं है। विश्व स्वास्थ्य संगठन के मुताबिक भारत और बांग्लादेश में पहले के प्रकोपों में 40 से 75 फ़ीसदी मरीज़ों की मौत हुई थी।",
+    "कई दिन तक नया केस न आना अच्छी ख़बर है, लेकिन जानकारों के मुताबिक वायरस के लक्षण दिखने में 14 दिन तक और कभी-कभी इससे ज़्यादा लग सकते हैं। इसलिए प्रकोप ख़त्म घोषित करने से पहले राज्य को कुछ समय तक संपर्कों की तलाश और जांच जारी रखनी होगी। 2018 से कई बार निपाह झेल चुके केरल ने सख़्ती से संपर्कों की तलाश और आइसोलेशन से इसे काबू किया था, और तेलंगाना भी यही तरीका अपना रहा है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Clock Tower built by Juvvadi Dharmajalapati Rao on the occasion of Nizam Mir Usman Ali Khans completion of 25 years of Reigning Telangana State (2011). File photo.",
+   "Kamalbadri",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "Clock_tower_in_jagtial.jpg",
+   "50% 52%"
+  ]
+ },
+ {
+  "id": "after-ujjain-bhopal-bans-chinese-manjha-ahead-of-the",
+  "cat": "Safety",
+  "t": "16 Dec, 6:02 AM",
+  "ts": "2026-12-16T06:02:27+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "After Ujjain, Bhopal bans Chinese manjha ahead of the Sankranti kite season; sale, storage and use barred across the city",
+  "d": "Police Commissioner Sanjay Kumar's order under Section 163 of the BNSS covers the whole Bhopal metropolitan area; violators face action under Section 223 of the BNS.",
+  "b": [
+   "Bhopal has banned the sale, storage, purchase and use of so-called Chinese manjha, the sharp synthetic kite string blamed for injuring and killing people and birds every winter, according to reports by ANI, Asianet Newsable, National Herald and INH News. The order applies across the Bhopal metropolitan area.",
+   "Police Commissioner Sanjay Kumar issued the order on Monday, December 14, using his powers under Section 163 of the Bharatiya Nagarik Suraksha Sanhita, the provision that allows authorities to issue prohibitory orders to prevent danger to human life and safety, reports said. Anyone who breaks the order can face action under Section 223 of the Bharatiya Nyaya Sanhita, which deals with disobeying an order lawfully issued by a public servant.",
+   "Reports differ on how long the ban will last. ANI and Asianet Newsable said it would remain in force for one month, while National Herald and Ommcom News reported a two-month period. Either way, it covers the run-up to Makar Sankranti on January 14, when kite flying is at its peak across Madhya Pradesh.",
+   "Bhopal is following Ujjain, where a similar ban was imposed earlier this season, INH News reported.",
+   "The term Chinese manjha is used loosely for nylon or synthetic kite string coated with glass powder or metal. Unlike traditional cotton thread, it does not break easily, and when it is stretched across a road it can slash the throats of motorcyclists and cyclists. Every year there are reports from Madhya Pradesh, Gujarat, Rajasthan and Uttar Pradesh of riders seriously injured or killed by such strings, and of thousands of birds, including pigeons, kites and owls, getting caught and dying in trees and wires, Asianet Newsable noted in its report on the order's wildlife concerns.",
+   "The National Green Tribunal ordered a nationwide ban on nylon and synthetic manjha in 2017, but enforcement has been patchy and the string is still sold openly in many markets, often under other names. The Bhopal order is a reminder to families to choose cotton thread for children, and to two-wheeler riders to take care on flyovers and open roads during the kite season."
+  ],
+  "s": [
+   {
+    "n": "ANI: Bhopal Police cracks down on 'Chinese manja', issues strict ban ahead of festival season",
+    "u": "https://www.aninews.in/news/national/general-news/mp-bhopal-police-cracks-down-on-chinese-manja-issues-strict-ban-ahead-of-festival-season20261215083211/"
+   },
+   {
+    "n": "Asianet Newsable: Bhopal Police Commissioner bans Chinese manja to protect wildlife",
+    "u": "https://newsable.asianetnews.com/india/bhopal-police-commissioner-bans-chinese-manja-to-protect-wildlife-articleshow-kzezckk"
+   },
+   {
+    "n": "National Herald: Bhopal Police ban Chinese manjha; sale and storage prohibited for two months",
+    "u": "https://www.nationalheraldindia.com/national/bhopal-police-ban-chinese-manjha-sale-and-storage-prohibited-for-two-months"
+   },
+   {
+    "n": "INH News: After Ujjain, Bhopal also bans Chinese kite string",
+    "u": "https://www.inhnews.in/news/a-ban-on-chinese-kite-string-has-now-been-imposed-in-bhopal"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "उज्जैन के बाद भोपाल में भी चाइनीज़ मांझे पर बैन, बेचना-रखना और इस्तेमाल सब बंद",
+   "d": "पुलिस कमिश्नर संजय कुमार ने BNSS की धारा 163 के तहत आदेश जारी किया; उल्लंघन पर BNS की धारा 223 में कार्रवाई होगी।",
+   "b": [
+    "भोपाल में चाइनीज़ मांझे को बेचने, रखने, ख़रीदने और इस्तेमाल करने पर रोक लगा दी गई है। ANI, एशियानेट, नेशनल हेराल्ड और INH न्यूज़ की रिपोर्ट्स के मुताबिक यह आदेश पूरे भोपाल महानगर इलाके में लागू है। धारदार सिंथेटिक पतंग के धागे से हर सर्दी लोग और पक्षी घायल होते हैं और कई की जान भी जाती है।",
+    "रिपोर्ट्स के मुताबिक पुलिस कमिश्नर संजय कुमार ने सोमवार, 14 दिसंबर को भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 163 के तहत यह आदेश जारी किया। यह धारा लोगों की जान और सुरक्षा को ख़तरे से बचाने के लिए रोक के आदेश देने का अधिकार देती है। आदेश तोड़ने वालों पर भारतीय न्याय संहिता (BNS) की धारा 223 में कार्रवाई हो सकती है, जो सरकारी अफ़सर के क़ानूनी आदेश को न मानने से जुड़ी है।",
+    "बैन कितने दिन रहेगा, इस पर रिपोर्ट्स में फ़र्क है। ANI और एशियानेट के मुताबिक यह एक महीने के लिए है, जबकि नेशनल हेराल्ड और ओमकॉम न्यूज़ ने दो महीने बताए हैं। दोनों हालात में यह 14 जनवरी की मकर संक्रांति तक लागू रहेगा, जब पूरे मध्य प्रदेश में सबसे ज़्यादा पतंगबाज़ी होती है।",
+    "INH न्यूज़ के मुताबिक भोपाल से पहले उज्जैन में इसी सीज़न ऐसा बैन लगाया जा चुका है।",
+    "चाइनीज़ मांझा नाम आम तौर पर नायलॉन या सिंथेटिक धागे के लिए इस्तेमाल होता है, जिस पर कांच का चूरा या धातु चढ़ी होती है। सूती धागे के उलट यह आसानी से नहीं टूटता। सड़क पर तना हो तो बाइक और साइकिल सवारों का गला काट सकता है। हर साल मध्य प्रदेश, गुजरात, राजस्थान और उत्तर प्रदेश से ऐसे धागे से सवारों के बुरी तरह घायल होने या मौत की ख़बरें आती हैं। एशियानेट ने आदेश की रिपोर्ट में पक्षियों की हिफ़ाज़त का भी ज़िक्र किया है, क्योंकि कबूतर, चील और उल्लू जैसे हज़ारों पक्षी पेड़ों और तारों में उलझकर मर जाते हैं।",
+    "नेशनल ग्रीन ट्रिब्यूनल ने 2017 में पूरे देश में नायलॉन और सिंथेटिक मांझे पर बैन का आदेश दिया था, लेकिन इस पर ढंग से अमल नहीं हुआ। कई बाज़ारों में यह धागा अब भी दूसरे नामों से खुलेआम बिकता है। भोपाल का आदेश परिवारों के लिए याद दिलाने वाला है कि बच्चों के लिए सूती धागा ही लें, और दोपहिया चलाने वाले पतंग के मौसम में फ़्लाईओवर और खुली सड़कों पर ध्यान रखें।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "The Upper Lake, Bhopal. File photo.",
+   "Arjsha99",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "Upper_Lake_Bhopal.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "punjab-assembly-meets-today-in-special-session-over-gujarat",
+  "cat": "Punjab",
+  "t": "16 Dec, 6:02 AM",
+  "ts": "2026-12-16T06:02:27+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Punjab Assembly meets today in special session over Gujarat gurdwara demolition, even as rebuilding starts in Visnagar with a January 15 target",
+  "d": "AAP wants accountability for the alleged sacrilege; the BJP says Mann has 'no moral right' to call the session, and the Congress plans to raise the state's own pending sacrilege cases.",
+  "b": [
+   "The Punjab Vidhan Sabha meets in a special session on Wednesday, December 16, to discuss the demolition of a 50-year-old gurdwara in Visnagar in Gujarat's Mehsana district, an incident the Aam Aadmi Party government has called sacrilege, according to The Tribune and ANI. The Guru Granth Sahib was recovered from the rubble after the structure was pulled down on December 8, reports said.",
+   "Chief Minister Bhagwant Mann has sought the intervention of the Union Home Ministry and the Gujarat government and met Governor Gulab Chand Kataria to demand exemplary punishment. His party has asked why the gurdwara was demolished without first moving the saroop safely and with respect. Mann has said Punjab MLAs will travel to Visnagar after the session to meet the local Sikh community.",
+   "Much has moved in Gujarat since the session was called. On December 14, the Gujarat government agreed with Sikh representatives and the Shiromani Gurdwara Parbandhak Committee to rebuild both the gurdwara and a Kalka Mata temple at the spot from which they were removed, and a Special Investigation Team was set up, IANS reported. Nation Press reported that construction of the new gurdwara has begun, with completion targeted for January 15, ahead of Guru Gobind Singh's birth anniversary. Gujarat authorities have arrested the contractor and suspended the chief officer of the Visnagar municipality, according to reports.",
+   "The BJP has accused Mann of playing politics. Senior leader Iqbal Singh Lalpura said the Chief Minister had no moral right to call a special session on Sikh affairs and pointed to the arrests and suspension in Gujarat as proof of prompt action, The Tribune reported.",
+   "The Congress plans to use the session to corner the AAP government on Punjab's own record, raising the 2015 sacrilege cases in which justice is still awaited and the state's anti-sacrilege Bills that have been pending presidential assent since 2018, The Tribune and The Statesman reported. In Gujarat, a Congress delegation visited Visnagar and demanded the resignation of Deputy Chief Minister Harsh Sanghavi.",
+   "With the Punjab Assembly election due in early 2027, all parties are trying to set the agenda on panthic issues. A resolution condemning the demolition is likely to be moved, though the government has not confirmed its wording."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: AAP govt calls special House session on Dec 16 over Gujarat 'sacrilege'",
+    "u": "https://www.tribuneindia.com/news/punjab/aap-govt-calls-special-house-session-on-dec-16-over-gujarat-sacrilege/"
+   },
+   {
+    "n": "The Tribune: CM Bhagwant Mann has no moral right to call special session on Sikh affairs: Lalpura",
+    "u": "https://www.tribuneindia.com/news/punjab/cm-bhagwant-mann-has-no-moral-right-to-call-special-session-on-sikh-affairs-lalpura"
+   },
+   {
+    "n": "The Hawk (IANS): Visnagar demolition row: Gujarat govt to rebuild Gurdwara, temple at original site; SIT formed",
+    "u": "https://www.thehawk.in/news/states-and-uts/gujarat/visnagar-demolition-row-gujarat-govt-to-rebuild-gurdwara-temple-at-original-site-sit-formed"
+   },
+   {
+    "n": "Nation Press: Visnagar gurdwara rebuild begins, set for 15 January completion",
+    "u": "https://www.nationpress.com/national/visnagar-gurdwara-rebuild-to-finish-by-15-january"
+   },
+   {
+    "n": "The Statesman: Gujarat gurdwara row puts Punjab's 11-year-old sacrilege cases back in focus",
+    "u": "https://www.thestatesman.com/cities/chandigarh/gujarat-gurdwara-row-puts-punjabs-11-year-old-sacrilege-cases-back-in-focus-1503674394.html"
+   }
+  ],
+  "hi": {
+   "h": "गुजरात गुरुद्वारा विवाद पर पंजाब विधानसभा का आज ख़ास सत्र, विसनगर में दोबारा निर्माण शुरू",
+   "d": "AAP इसे बेअदबी बताकर जवाबदेही मांग रही है; BJP बोली, मान को सत्र बुलाने का नैतिक हक़ नहीं; कांग्रेस पंजाब के अपने बेअदबी केस उठाएगी।",
+   "b": [
+    "पंजाब विधानसभा बुधवार, 16 दिसंबर को ख़ास सत्र में गुजरात के मेहसाणा ज़िले के विसनगर में 50 साल पुराने गुरुद्वारे को गिराए जाने पर चर्चा करेगी। द ट्रिब्यून और ANI के मुताबिक आम आदमी पार्टी की सरकार इसे बेअदबी बता रही है। रिपोर्ट्स के मुताबिक 8 दिसंबर को ढांचा गिराए जाने के बाद मलबे से गुरु ग्रंथ साहिब निकाले गए थे।",
+    "मुख्यमंत्री भगवंत मान ने केंद्रीय गृह मंत्रालय और गुजरात सरकार से दख़ल की मांग की है। उन्होंने राज्यपाल गुलाब चंद कटारिया से मिलकर सख़्त सज़ा की मांग भी की। उनकी पार्टी पूछ रही है कि स्वरूप को पहले सम्मान के साथ सुरक्षित हटाए बिना गुरुद्वारा क्यों गिराया गया। मान ने कहा है कि सत्र के बाद पंजाब के विधायक विसनगर जाकर वहां के सिख समुदाय से मिलेंगे।",
+    "सत्र बुलाए जाने के बाद गुजरात में काफ़ी कुछ बदला है। IANS के मुताबिक 14 दिसंबर को गुजरात सरकार सिख प्रतिनिधियों और शिरोमणि गुरुद्वारा प्रबंधक कमेटी के साथ इस पर राज़ी हुई कि गुरुद्वारा और कालका माता मंदिर दोनों उसी जगह दोबारा बनेंगे, जहां से हटाए गए थे। एक SIT भी बनाई गई। नेशन प्रेस के मुताबिक नए गुरुद्वारे का निर्माण शुरू हो गया है और इसे गुरु गोबिंद सिंह जयंती से पहले 15 जनवरी तक पूरा करने का लक्ष्य है। रिपोर्ट्स के मुताबिक गुजरात में ठेकेदार गिरफ़्तार हुआ है और विसनगर नगरपालिका के चीफ़ ऑफ़िसर को सस्पेंड किया गया है।",
+    "BJP ने मान पर राजनीति करने का आरोप लगाया है। द ट्रिब्यून के मुताबिक वरिष्ठ नेता इक़बाल सिंह लालपुरा ने कहा कि मुख्यमंत्री को सिख मामलों पर ख़ास सत्र बुलाने का कोई नैतिक हक़ नहीं है। उन्होंने गुजरात में गिरफ़्तारी और सस्पेंशन को तेज़ कार्रवाई का सबूत बताया।",
+    "द ट्रिब्यून और द स्टेट्समैन के मुताबिक कांग्रेस सत्र में AAP सरकार को पंजाब के अपने रिकॉर्ड पर घेरेगी। वह 2015 के बेअदबी मामले उठाएगी, जिनमें अब तक इंसाफ़ नहीं मिला, और वे बेअदबी विरोधी बिल भी, जो 2018 से राष्ट्रपति की मंज़ूरी के इंतज़ार में हैं। गुजरात में कांग्रेस के एक दल ने विसनगर जाकर उपमुख्यमंत्री हर्ष संघवी के इस्तीफ़े की मांग की।",
+    "पंजाब में विधानसभा चुनाव 2027 की शुरुआत में होने हैं, इसलिए सभी पार्टियां पंथक मुद्दों पर एजेंडा तय करने में लगी हैं। सत्र में गुरुद्वारा गिराए जाने की निंदा का प्रस्ताव आ सकता है, हालांकि सरकार ने अभी इसके शब्दों की पुष्टि नहीं की है।"
+   ]
+  },
+  "st": "punjab",
+  "tr": {
+   "h": "ਗੁਜਰਾਤ ਗੁਰਦੁਆਰਾ ਮਾਮਲੇ 'ਤੇ ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦਾ ਅੱਜ ਵਿਸ਼ੇਸ਼ ਸੈਸ਼ਨ, ਵਿਸਨਗਰ ਵਿੱਚ ਮੁੜ ਉਸਾਰੀ ਸ਼ੁਰੂ",
+   "d": "'ਆਪ' ਇਸ ਨੂੰ ਬੇਅਦਬੀ ਦੱਸ ਕੇ ਜਵਾਬਦੇਹੀ ਮੰਗ ਰਹੀ ਹੈ; ਭਾਜਪਾ ਨੇ ਕਿਹਾ ਮਾਨ ਨੂੰ ਸੈਸ਼ਨ ਸੱਦਣ ਦਾ ਨੈਤਿਕ ਹੱਕ ਨਹੀਂ; ਕਾਂਗਰਸ ਪੰਜਾਬ ਦੇ ਆਪਣੇ ਬੇਅਦਬੀ ਕੇਸ ਚੁੱਕੇਗੀ।",
+   "b": [
+    "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਬੁੱਧਵਾਰ, 16 ਦਸੰਬਰ ਨੂੰ ਵਿਸ਼ੇਸ਼ ਸੈਸ਼ਨ ਵਿੱਚ ਗੁਜਰਾਤ ਦੇ ਮਹਿਸਾਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਵਿਸਨਗਰ ਵਿੱਚ 50 ਸਾਲ ਪੁਰਾਣੇ ਗੁਰਦੁਆਰੇ ਨੂੰ ਢਾਹੇ ਜਾਣ 'ਤੇ ਚਰਚਾ ਕਰੇਗੀ। ਦ ਟ੍ਰਿਬਿਊਨ ਅਤੇ ANI ਮੁਤਾਬਕ ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਦੀ ਸਰਕਾਰ ਇਸ ਨੂੰ ਬੇਅਦਬੀ ਦੱਸ ਰਹੀ ਹੈ। ਰਿਪੋਰਟਾਂ ਮੁਤਾਬਕ 8 ਦਸੰਬਰ ਨੂੰ ਢਾਂਚਾ ਢਾਹੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਮਲਬੇ ਵਿੱਚੋਂ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਕੱਢੇ ਗਏ ਸਨ।",
+    "ਮੁੱਖ ਮੰਤਰੀ ਭਗਵੰਤ ਮਾਨ ਨੇ ਕੇਂਦਰੀ ਗ੍ਰਹਿ ਮੰਤਰਾਲੇ ਅਤੇ ਗੁਜਰਾਤ ਸਰਕਾਰ ਤੋਂ ਦਖ਼ਲ ਦੀ ਮੰਗ ਕੀਤੀ ਹੈ। ਉਨ੍ਹਾਂ ਨੇ ਰਾਜਪਾਲ ਗੁਲਾਬ ਚੰਦ ਕਟਾਰੀਆ ਨੂੰ ਮਿਲ ਕੇ ਮਿਸਾਲੀ ਸਜ਼ਾ ਦੀ ਮੰਗ ਵੀ ਕੀਤੀ। ਉਨ੍ਹਾਂ ਦੀ ਪਾਰਟੀ ਪੁੱਛ ਰਹੀ ਹੈ ਕਿ ਸਰੂਪ ਨੂੰ ਪਹਿਲਾਂ ਸਤਿਕਾਰ ਨਾਲ ਸੁਰੱਖਿਅਤ ਥਾਂ ਲਿਜਾਏ ਬਿਨਾਂ ਗੁਰਦੁਆਰਾ ਕਿਉਂ ਢਾਹਿਆ ਗਿਆ। ਮਾਨ ਨੇ ਕਿਹਾ ਹੈ ਕਿ ਸੈਸ਼ਨ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਦੇ ਵਿਧਾਇਕ ਵਿਸਨਗਰ ਜਾ ਕੇ ਉੱਥੋਂ ਦੀ ਸਿੱਖ ਸੰਗਤ ਨੂੰ ਮਿਲਣਗੇ।",
+    "ਸੈਸ਼ਨ ਸੱਦੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਗੁਜਰਾਤ ਵਿੱਚ ਕਾਫ਼ੀ ਕੁਝ ਬਦਲਿਆ ਹੈ। IANS ਮੁਤਾਬਕ 14 ਦਸੰਬਰ ਨੂੰ ਗੁਜਰਾਤ ਸਰਕਾਰ ਸਿੱਖ ਨੁਮਾਇੰਦਿਆਂ ਅਤੇ ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਨਾਲ ਇਸ ਗੱਲ 'ਤੇ ਸਹਿਮਤ ਹੋਈ ਕਿ ਗੁਰਦੁਆਰਾ ਅਤੇ ਕਾਲਕਾ ਮਾਤਾ ਮੰਦਰ ਦੋਵੇਂ ਉਸੇ ਥਾਂ ਮੁੜ ਬਣਾਏ ਜਾਣਗੇ। ਇੱਕ SIT ਵੀ ਬਣਾਈ ਗਈ। ਨੇਸ਼ਨ ਪ੍ਰੈੱਸ ਮੁਤਾਬਕ ਨਵੇਂ ਗੁਰਦੁਆਰੇ ਦੀ ਉਸਾਰੀ ਸ਼ੁਰੂ ਹੋ ਗਈ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਤੋਂ ਪਹਿਲਾਂ 15 ਜਨਵਰੀ ਤੱਕ ਪੂਰਾ ਕਰਨ ਦਾ ਟੀਚਾ ਹੈ। ਰਿਪੋਰਟਾਂ ਮੁਤਾਬਕ ਗੁਜਰਾਤ ਵਿੱਚ ਠੇਕੇਦਾਰ ਗ੍ਰਿਫ਼ਤਾਰ ਹੋਇਆ ਹੈ ਅਤੇ ਵਿਸਨਗਰ ਨਗਰਪਾਲਿਕਾ ਦੇ ਚੀਫ਼ ਅਫ਼ਸਰ ਨੂੰ ਮੁਅੱਤਲ ਕੀਤਾ ਗਿਆ ਹੈ।",
+    "ਭਾਜਪਾ ਨੇ ਮਾਨ 'ਤੇ ਸਿਆਸਤ ਕਰਨ ਦਾ ਦੋਸ਼ ਲਾਇਆ ਹੈ। ਦ ਟ੍ਰਿਬਿਊਨ ਮੁਤਾਬਕ ਸੀਨੀਅਰ ਆਗੂ ਇਕਬਾਲ ਸਿੰਘ ਲਾਲਪੁਰਾ ਨੇ ਕਿਹਾ ਕਿ ਮੁੱਖ ਮੰਤਰੀ ਨੂੰ ਸਿੱਖ ਮਾਮਲਿਆਂ 'ਤੇ ਵਿਸ਼ੇਸ਼ ਸੈਸ਼ਨ ਸੱਦਣ ਦਾ ਕੋਈ ਨੈਤਿਕ ਹੱਕ ਨਹੀਂ। ਉਨ੍ਹਾਂ ਨੇ ਗੁਜਰਾਤ ਵਿੱਚ ਹੋਈਆਂ ਗ੍ਰਿਫ਼ਤਾਰੀਆਂ ਅਤੇ ਮੁਅੱਤਲੀ ਨੂੰ ਫ਼ੌਰੀ ਕਾਰਵਾਈ ਦਾ ਸਬੂਤ ਦੱਸਿਆ।",
+    "ਦ ਟ੍ਰਿਬਿਊਨ ਅਤੇ ਦ ਸਟੇਟਸਮੈਨ ਮੁਤਾਬਕ ਕਾਂਗਰਸ ਸੈਸ਼ਨ ਵਿੱਚ 'ਆਪ' ਸਰਕਾਰ ਨੂੰ ਪੰਜਾਬ ਦੇ ਆਪਣੇ ਰਿਕਾਰਡ 'ਤੇ ਘੇਰੇਗੀ। ਉਹ 2015 ਦੇ ਬੇਅਦਬੀ ਮਾਮਲੇ ਚੁੱਕੇਗੀ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਹਾਲੇ ਤੱਕ ਇਨਸਾਫ਼ ਨਹੀਂ ਮਿਲਿਆ, ਅਤੇ ਬੇਅਦਬੀ ਵਿਰੋਧੀ ਬਿੱਲ ਵੀ, ਜੋ 2018 ਤੋਂ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਮਨਜ਼ੂਰੀ ਦੀ ਉਡੀਕ ਵਿੱਚ ਹਨ। ਗੁਜਰਾਤ ਵਿੱਚ ਕਾਂਗਰਸ ਦੇ ਇੱਕ ਵਫ਼ਦ ਨੇ ਵਿਸਨਗਰ ਜਾ ਕੇ ਉਪ ਮੁੱਖ ਮੰਤਰੀ ਹਰਸ਼ ਸੰਘਵੀ ਦੇ ਅਸਤੀਫ਼ੇ ਦੀ ਮੰਗ ਕੀਤੀ।",
+    "ਪੰਜਾਬ ਵਿੱਚ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ 2027 ਦੀ ਸ਼ੁਰੂਆਤ ਵਿੱਚ ਹੋਣੀਆਂ ਹਨ, ਇਸ ਲਈ ਸਾਰੀਆਂ ਪਾਰਟੀਆਂ ਪੰਥਕ ਮੁੱਦਿਆਂ 'ਤੇ ਏਜੰਡਾ ਤੈਅ ਕਰਨ ਵਿੱਚ ਲੱਗੀਆਂ ਹਨ। ਸੈਸ਼ਨ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਢਾਹੇ ਜਾਣ ਦੀ ਨਿੰਦਾ ਦਾ ਮਤਾ ਆ ਸਕਦਾ ਹੈ, ਹਾਲਾਂਕਿ ਸਰਕਾਰ ਨੇ ਹਾਲੇ ਇਸ ਦੇ ਸ਼ਬਦਾਂ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ।"
+   ]
+  },
+  "ph": [
+   "The Golden Temple, Amritsar. File photo.",
+   "Paulrudd",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Sikh_pilgrim_at_the_Golden_Temple_(Harmandir_Sahib)_in_Amritsar,_India.jpg",
+   ""
+  ]
  }
 ]

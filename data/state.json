@@ -1,32 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:07:50+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-opens-first-phase-of-shri-hanuman-lok-at-jam",
-    "mp-high-court-tells-state-to-publicise-free-hearse-service",
-    "yogi-launches-69-projects-worth-rs-520-crore-in-gonda-s"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:09:40+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "vishnu-deo-sai-unveils-statue-of-former-union-minister",
-    "dhami-opens-new-degree-college-at-barnigad-launches-38"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:11:11+00:00",
    "mode": "manual",
@@ -2148,6 +2125,40 @@
   },
   {
    "at": "2026-12-19T06:05:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T06:32:51+00:00",
+   "mode": "manual",
+   "written": [
+    "nitin-nabin-holds-first-office-bearers-meeting-with-all",
+    "yogi-government-readies-rs-4-000-a-year-extra-for-farmers-on",
+    "hardoi-freezes-at-2-6-degrees-its-coldest-december-night",
+    "three-shot-dead-at-a-contractor-s-house-in-vaishali-s",
+    "bihar-s-government-schools-hold-a-state-wide-mega-parent",
+    "kharge-s-parivartan-udghosh-rally-in-roorkee-opens-congress",
+    "mohan-yadav-opens-madhya-pradesh-pavilion-at-india-biennale",
+    "kishau-dam-will-bring-himachal-about-rs-1-500-crore-a-year",
+    "threat-email-naming-bhagwant-mann-puts-punjab-assembly-and",
+    "jharkhand-assembly-sets-december-22-for-a-special-debate-and",
+    "delhi-puts-the-new-traffic-challan-system-on-hold-after",
+    "asansol-mine-blast-11-more-bodies-brought-out-overnight",
+    "clat-2027-results-spark-a-row-candidates-report-rank-drops",
+    "centre-to-bring-a-bill-raising-the-foreign-investment-cap-in",
+    "accenture-beats-estimates-but-softens-its-outlook-brokerages",
+    "india-s-men-win-their-first-ever-medal-at-the-world-squash",
+    "magnitude-7-1-earthquake-strikes-off-hokkaido-tsunami-threat",
+    "avengers-doomsday-crosses-rs-200-crore-net-in-india-on-day"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T06:33:57+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
