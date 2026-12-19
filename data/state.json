@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:15:37+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-launches-17-projects-worth-rs-123-79-crore-in",
-    "vishnu-deo-sai-launches-275-works-worth-rs-459-45-crore-at"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:17:04+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-opens-rs-188-crore-samakota-barrage-on-the",
-    "in-fatehpur-yogi-adityanath-launches-125-projects-worth-over"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:18:32+00:00",
    "mode": "manual",
@@ -2147,6 +2125,38 @@
   },
   {
    "at": "2026-12-19T11:55:55+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T12:32:07+00:00",
+   "mode": "manual",
+   "written": [
+    "we-give-tablets-they-gave-country-made-pistols-yogi-hands",
+    "one-district-one-mafia-has-become-one-district-one-medical",
+    "rename-bakhtiyarpur-as-nitishpuram-kushwaha-mahasabha-writes",
+    "saint-s-outburst-at-jaipur-cow-rally-puts-bhajan-lal-sharma",
+    "mohan-yadav-opens-mp-dairy-tech-2026-in-bhopal-sanchi-milk",
+    "nayab-saini-campaigns-for-bjp-sad-candidate-in-chandigarh",
+    "we-ask-for-votes-on-our-work-bhagwant-mann-hands-property",
+    "hemant-soren-and-governor-gangwar-pay-last-respects-to",
+    "rs-20-000-each-for-5-23-lakh-women-tablets-for-2-25-lakh",
+    "sukhu-is-playing-the-hero-by-selling-himachal-s-water-jairam",
+    "ed-searches-former-sports-minister-v-abdurahiman-s-home-and",
+    "us-sanctions-two-indian-firms-and-three-executives-over",
+    "india-and-us-sign-10-year-submarine-rescue-pact-each-navy",
+    "modi-holds-first-call-with-israel-s-new-pm-gadi-eisenkot",
+    "shah-rukh-khan-s-king-crosses-rs-6-48-crore-in-day-one",
+    "forex-reserves-climb-3-45-billion-to-702-billion-ending-a"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T12:33:09+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
