@@ -32,6 +32,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - name: Decide what to do
         id: mode
@@ -85,6 +86,29 @@ jobs:
       - id: deploy
         if: steps.mode.outputs.go == 'true'
         uses: actions/deploy-pages@v4
+
+      # Second copy of the site on Cloudflare Pages (newswalas.pages.dev). Runs only once the
+      # CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets exist; a failure here never stops GitHub Pages.
+      - name: Publish to Cloudflare Pages
+        if: steps.mode.outputs.go == 'true' && env.CF_TOKEN != ''
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: newswalas
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          if ! curl -sf -H "$auth" "$api/$PROJECT" > /dev/null; then
+            echo "Creating Cloudflare Pages project $PROJECT"
+            curl -sS -H "$auth" -H "Content-Type: application/json" -X POST "$api" \
+              -d "{\"name\":\"$PROJECT\",\"production_branch\":\"main\"}"
+            echo
+          fi
+          npx --yes wrangler@4 pages deploy site --project-name="$PROJECT" --branch=main --commit-dirty=true
+          sub=$(curl -sS -H "$auth" "$api/$PROJECT" | python -c 'import json,sys; print(json.load(sys.stdin)["result"]["subdomain"])')
+          echo "Cloudflare address: https://$sub/"
+          echo "Cloudflare Pages: https://$sub/" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Flag failed stories (GitHub emails you when a run fails)
         if: steps.mode.outputs.go == 'true'
