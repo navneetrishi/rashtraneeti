@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Newswalas: भारत की हर ख़बर, हर राज्य से</title>
 <meta name="description" content="Newswalas: राजनीति, देश-दुनिया, कारोबार, खेल, मनोरंजन, टेक, सेहत और शिक्षा की ख़बरें, हर राज्य से, हिन्दी, अंग्रेज़ी और राज्य की अपनी भाषा में।">
-<meta property="og:site_name" content="Newswalas"><meta property="og:type" content="website"><meta property="og:title" content="Newswalas · भारत की हर ख़बर, हर राज्य से"><meta property="og:image" content="https://navneetrishi.github.io/rashtraneeti/brand/og-default.jpg">
+<meta property="og:site_name" content="Newswalas"><meta property="og:type" content="website"><meta property="og:title" content="Newswalas · भारत की हर ख़बर, हर राज्य से"><meta property="og:image" content="https://www.newswalas.com/brand/og-default.jpg">
 <link rel="icon" type="image/png" href="brand/favicon-64.png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"><meta name="theme-color" content="#091b44">
 <meta name="google-adsense-account" content="">
 <meta name="claude:search" content="Newswalas is an Indian daily news portal, in Hindi by default, with sections for politics, India, world, business, sports, entertainment, tech and science, health, and education and jobs, plus a page for every state and union territory. Every story switches between Hindi and English, and state stories also to the state language. Styled like a modern newspaper front page.">
@@ -143,8 +143,8 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
   <div class="fbase"><span data-t="rights"></span><span data-t="photoRights"></span></div>
 </div></footer>
 
-<script src="config.js?v=202612191836"></script>
-<script src="news.js?v=202612191836" id="newsjs"></script>
+<script src="config.js?v=202612191853"></script>
+<script src="news.js?v=202612191853" id="newsjs"></script>
 <script>
 {
 const STATES=[
@@ -207,7 +207,7 @@ const NEWS=window.NEWS||[], BRIEFS=window.BRIEFS||[], PHOTOS=window.PHOTOS||{};
 let ARC=null, arcWait=null;
 function loadArc(){
   if(ARC) return Promise.resolve(false);
-  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612191836"+encodeURIComponent(window.UPDATED||"");
+  if(!arcWait) arcWait=new Promise(ok=>{const sc=document.createElement("script");sc.src="archive.js?v=202612191853"+encodeURIComponent(window.UPDATED||"");
     sc.onload=()=>{ARC=window.ARCHIVE||[];Object.assign(PHOTOS,window.ARCHIVE_PHOTOS||{});ok(true)};sc.onerror=()=>{ARC=[];ok(true)};document.head.appendChild(sc)});
   return arcWait;
 }

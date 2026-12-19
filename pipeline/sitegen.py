@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 
 DEFAULTS = {
-    "base_url": "https://navneetrishi.github.io/rashtraneeti/",
+    "base_url": "https://www.newswalas.com/",
     "publisher_name": "Newswalas",
     "contact_email": "",
     "grievance_officer": {"name": "", "email": ""},
