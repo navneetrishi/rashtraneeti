@@ -497,9 +497,7 @@ def prune(stories):
         arc = load(f"archive/{month}.json", [])
         arc.append(s)
         save(f"archive/{month}.json", arc)
-        img = os.path.join(SITE, "img", s["id"] + ".jpg")
-        if os.path.exists(img):
-            os.remove(img)
+        # Keep the photo: the story's own page (site/news/<id>.html) stays online and shows it.
     return keep
 
 
