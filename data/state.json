@@ -1,21 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:05:21+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "nhrc-takes-notice-of-285-deaths-in-chhattisgarh-jails-in",
-    "grounded-by-weather-mohan-yadav-drives-three-hours-to-2",
-    "sai-gives-mungeli-77-works-worth-rs-465-crore-including-a-rs"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:07:50+00:00",
    "mode": "manual",
@@ -2153,6 +2141,13 @@
   },
   {
    "at": "2026-12-19T00:45:44+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T06:05:16+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
