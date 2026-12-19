@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:12:31+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "vishnu-deo-sai-gives-surajpur-over-rs-232-crore-of-works",
-    "dhami-opens-ninth-jaunpur-mahotsav-at-thatyur-launches-26"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:14:15+00:00",
    "mode": "manual",
@@ -2155,6 +2144,13 @@
   },
   {
    "at": "2026-12-19T06:38:17+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T06:48:53+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
