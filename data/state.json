@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:00:33+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-and-pralhad-joshi-open-950-mw-of-solar-parks-at",
-    "yogi-launches-76-projects-worth-rs-1-003-crore-in-bijnor",
-    "mohan-yadav-opens-rs-362-crore-sewerage-network-in-jabalpur"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:02:35+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-opens-and-starts-13-works-worth-rs-96-71-crore-in",
-    "dhami-opens-and-starts-67-works-worth-rs-284-crore-in",
-    "dhami-opens-jauljibi-fair-on-the-nepal-border-calls-it-a"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:04:11+00:00",
    "mode": "manual",
@@ -2148,6 +2124,39 @@
   },
   {
    "at": "2026-12-19T00:23:53+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T00:32:14+00:00",
+   "mode": "manual",
+   "written": [
+    "bjp-s-first-national-executive-under-nitin-nabin-opens-in",
+    "na-mera-hoga-na-tera-akhilesh-says-sp-and-congress",
+    "kamal-kishore-sharma-murder-chandigarh-police-arrest-a",
+    "after-the-assembly-vandalism-vishnu-deo-sai-warns-collectors",
+    "jpsc-jssc-protest-jharkhand-releases-detained-student",
+    "jabalpur-rise-conclave-ends-with-investment-proposals-worth",
+    "delhi-s-district-court-lawyers-march-today-against-new",
+    "dhami-meets-visually-impaired-women-cricketers-announces-a",
+    "maharashtra-is-now-free-of-naxalism-fadnavis-tells-assembly",
+    "stalin-asks-chief-minister-vijay-to-call-a-special-assembly",
+    "tripura-kaushal-mahotsav-draws-about-20-000-job-seekers-in",
+    "russia-and-ukraine-swap-502-prisoners-each-on-day-two-of-the",
+    "oil-near-90-and-set-for-its-biggest-weekly-gain-in-months-as",
+    "two-western-disturbances-to-bring-rain-to-punjab-haryana",
+    "india-and-nepal-review-army-training-equipment-supply-and",
+    "ai-start-ups-keep-raising-money-as-2026-ends-humanizetech-ai",
+    "golmaal-5-trailer-is-out-akshay-kumar-joins-ajay-devgn-s"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T00:33:05+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
