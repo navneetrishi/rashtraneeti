@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:27:45+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "at-sushasan-tihar-camp-in-durg-sai-launches-251-works-worth",
-    "yogi-adityanath-launches-82-projects-worth-rs-542-crore-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:28:50+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-closes-jal-ganga-samvardhan-abhiyan-at",
-    "on-udham-singh-s-martyrdom-day-dhami-unveils-his-statue-and"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:30:11+00:00",
    "mode": "manual",
@@ -2145,6 +2123,37 @@
   },
   {
    "at": "2026-12-19T16:55:45+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T18:31:27+00:00",
+   "mode": "manual",
+   "written": [
+    "delhi-court-orders-fir-against-sonia-gandhi-over-1980-voter",
+    "be-like-the-lotus-leaf-nitin-nabin-quotes-the-gita-at-bjp",
+    "supreme-court-collegium-recommends-asg-km-nataraj-as-judge",
+    "india-accepted-the-17-us-tariff-because-of-prevailing",
+    "congress-demands-yogi-s-resignation-over-mahakumbh-stampede",
+    "mohan-yadav-slams-rahul-gandhi-over-calfskin-shoes-jibe-at",
+    "bihar-government-will-buy-40-of-what-new-factories-in-the",
+    "vishnu-deo-sai-calls-modi-s-12-years-a-golden-era-for-tribal",
+    "umar-khalid-gets-four-days-interim-bail-to-be-with-his",
+    "delhi-high-court-lets-centre-start-steps-to-remove-race",
+    "harmanpreet-misses-a-second-straight-hundred-by-two-runs-as",
+    "iran-hits-a-record-eight-ships-in-a-day-in-the-strait-of",
+    "dhami-lays-foundation-for-107-projects-worth-rs-985-crore-73",
+    "aiims-delhi-confers-558-degrees-at-its-52nd-convocation",
+    "chip-design-push-under-semicon-2-0-meity-issues-rules-for"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-19T18:32:19+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
