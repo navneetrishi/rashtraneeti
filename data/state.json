@@ -1,30 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:55:40+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "supreme-court-asks-banke-bihari-temple-panel-to-weigh"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:57:13+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "supreme-court-tells-uttarakhand-high-court-to-decide-within",
-    "modi-opens-rs-12-000-crore-delhi-dehradun-expressway-cutting"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:59:01+00:00",
    "mode": "manual",
@@ -2130,6 +2109,39 @@
   },
   {
    "at": "2026-12-20T10:44:04+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T12:32:50+00:00",
+   "mode": "manual",
+   "written": [
+    "opposition-lists-over-50-issues-at-all-party-meet-as-a-seven",
+    "sanjay-jha-s-call-to-review-bihar-s-liquor-ban-sparks-a-row",
+    "maulana-shahabuddin-razvi-calls-azam-khan-the-biggest-hurdle",
+    "sukhu-versus-the-high-court-bus-recall-order-over-sujanpur",
+    "minister-deepak-birua-cremated-with-state-honours-in-his",
+    "india-and-pakistan-summon-each-other-s-diplomats-over-a",
+    "ukraine-hits-crimea-s-kerch-bridge-for-the-second-time-in",
+    "sebi-board-meets-on-tuesday-relief-for-foreign-investors",
+    "surat-born-ai-app-builder-rocket-to-shut-down-on-december-31",
+    "india-retain-the-under-19-women-s-t20-asia-cup-thrashing-sri",
+    "king-s-advance-bookings-cross-rs-15-crore-four-days-before",
+    "delhi-cabinet-sets-up-a-delhi-tourism-board-under-rekha",
+    "chhattisgarh-holds-its-postponed-teacher-recruitment-exam",
+    "asansol-mine-blast-toll-reaches-50-with-eight-still-missing",
+    "father-and-son-shot-dead-by-relatives-in-morena-over-a-feud",
+    "three-young-women-from-one-family-killed-as-their-suv-rams-a",
+    "jharkhand-issued-12-52-lakh-traffic-e-challans-this-year-but"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T12:34:07+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

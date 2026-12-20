@@ -25875,5 +25875,1111 @@
    "Viking_Raider_Doomsday_Stone_front.jpg",
    ""
   ]
+ },
+ {
+  "id": "bengaluru-start-up-vyomic-raises-usd-11-5-million-in",
+  "cat": "Space",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bengaluru start-up VyomIC raises USD 11.5 million in Rainmatter-led round to build an Indian satellite navigation network in low orbit",
+  "d": "The company wants a home-grown alternative to GPS-style positioning from low Earth orbit, with a ground demonstration planned and its first satellite targeted for 2027.",
+  "b": [
+   "VyomIC, a Bengaluru space technology start-up, has raised about USD 11.5 million, roughly Rs 106.5 crore, in a funding round led by Rainmatter, the investment arm of stockbroking firm Zerodha, according to Deccan Herald, Inc42 and Analytics India Magazine. The deal was reported on Wednesday.",
+   "Existing investors Speciale Invest, BYT Capital and DeVC also took part, and Inc42 reported that the Gujarat Venture Finance Limited fund joined as well. With this round, VyomIC's total funding comes to about USD 14.5 million, including a round of about USD 1.6 million led by Speciale Invest in September 2025 and around USD 1.4 million from the Technology Adoption Fund of IN-SPACe, the government's space promotion body.",
+   "The company is working on what is called LEO-PNT: positioning, navigation and timing services delivered from satellites in low Earth orbit. Today most phones, vehicles, banks and power grids rely on signals from satellite systems such as the American GPS, which fly much higher. India has its own regional system, NavIC, but VyomIC says satellites in lower orbits can give stronger signals that are harder to jam and work better in cities and indoors.",
+   "VyomIC plans to demonstrate an integrated ground-based navigation payload by the end of 2026. Reports say its first satellite is planned for launch in 2027, and one outlet said the long-term goal is a constellation of 250 satellites by 2033.",
+   "Explaining the investment, Rainmatter's Dinesh Pai pointed to India's dependence on imported technology in this field, according to reports. Navigation and timing signals are considered strategic, because they are used by the armed forces, telecom networks and financial systems, and an outage or deliberate jamming can disrupt all of them.",
+   "The funding comes as private space companies in India attract more money after the government opened the sector to private players in 2020. The same week, another Bengaluru start-up, SpaceRelays, raised Rs 8.58 crore in pre-seed funding led by Campus Fund, according to a tice.news roundup.",
+   "Building and launching a large constellation will need far more money than VyomIC has raised so far, and the company will have to win government and commercial customers to get there."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Bengaluru-based VyomIC raises $11.5 million in Rainmatter-led round",
+    "u": "https://www.deccanherald.com/business/companies/bengaluru-based-vyomic-raises-115-million-in-rainmatter-led-round-4256704"
+   },
+   {
+    "n": "Analytics India Magazine: VyomIC raises $11.5 Mn to build India's own satellite navigation network",
+    "u": "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network"
+   },
+   {
+    "n": "Inc42: VyomIC bags $11.5 Mn to manufacture satellites",
+    "u": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites"
+   },
+   {
+    "n": "The Terminal: VyomIC raises $11.5M led by Rainmatter for LEO navigation",
+    "u": "https://theterminal.space/startups/vyomic-11-5-million-rainmatter-leo-pnt-250-satellites-2033"
+   },
+   {
+    "n": "tice.news: India's deep-tech start-ups attract big bets",
+    "u": "https://www.tice.news/tice-trending/india-deep-tech-startups-vyomic-spacerelays-funding-december-2026-12916799"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "बेंगलुरु के स्टार्टअप VyomIC को 11.5 मिलियन डॉलर, बनाएगा देसी सैटेलाइट नेविगेशन नेटवर्क",
+   "d": "कंपनी कम ऊंचाई वाली कक्षा से GPS जैसी सेवा का देसी विकल्प बनाना चाहती है। पहला सैटेलाइट 2027 में भेजने का लक्ष्य है।",
+   "b": [
+    "बेंगलुरु की स्पेस टेक कंपनी VyomIC ने क़रीब 11.5 मिलियन डॉलर, यानी लगभग 106.5 करोड़ रुपये जुटाए हैं। डेक्कन हेराल्ड, इंक42 और एनालिटिक्स इंडिया मैगज़ीन के मुताबिक़ इस फ़ंडिंग की अगुवाई स्टॉकब्रोकिंग कंपनी ज़ेरोधा की निवेश शाखा रेनमैटर ने की। यह सौदा बुधवार को सामने आया।",
+    "पहले से निवेश कर रहे स्पेशियल इन्वेस्ट, बीवाईटी कैपिटल और डीवीसी ने भी इसमें हिस्सा लिया। इंक42 के मुताबिक़ गुजरात वेंचर फ़ाइनेंस लिमिटेड का फ़ंड भी जुड़ा है। इस राउंड के बाद VyomIC की कुल फ़ंडिंग क़रीब 14.5 मिलियन डॉलर हो गई है। इसमें सितंबर 2025 में स्पेशियल इन्वेस्ट की अगुवाई में मिले क़रीब 1.6 मिलियन डॉलर और सरकार की अंतरिक्ष संस्था इन-स्पेस के टेक्नोलॉजी अडॉप्शन फ़ंड से मिले लगभग 1.4 मिलियन डॉलर शामिल हैं।",
+    "कंपनी LEO-PNT पर काम कर रही है, यानी पृथ्वी की निचली कक्षा में घूमने वाले सैटेलाइट से जगह, रास्ता और सही समय बताने की सेवा। आज ज़्यादातर फ़ोन, गाड़ियां, बैंक और बिजली ग्रिड अमेरिकी GPS जैसे सिस्टम के सिग्नल पर चलते हैं, जिनके सैटेलाइट काफ़ी ऊंचाई पर हैं। भारत का अपना क्षेत्रीय सिस्टम NavIC है। लेकिन VyomIC का कहना है कि कम ऊंचाई वाले सैटेलाइट के सिग्नल ज़्यादा मज़बूत होते हैं, उन्हें जाम करना मुश्किल होता है और वे शहरों व इमारतों के अंदर भी बेहतर काम करते हैं।",
+    "VyomIC 2026 के आख़िर तक ज़मीन पर अपने नेविगेशन पेलोड का प्रदर्शन करना चाहती है। रिपोर्टों के मुताबिक़ पहला सैटेलाइट 2027 में लॉन्च करने की योजना है। एक रिपोर्ट के अनुसार कंपनी का लंबा लक्ष्य 2033 तक 250 सैटेलाइट का नेटवर्क बनाना है।",
+    "रिपोर्टों के मुताबिक़ रेनमैटर के दिनेश पई ने कहा कि इस क्षेत्र में भारत अभी विदेशी तकनीक पर निर्भर है, इसलिए यह निवेश किया गया। नेविगेशन और टाइमिंग सिग्नल रणनीतिक रूप से अहम माने जाते हैं, क्योंकि सेना, टेलीकॉम नेटवर्क और बैंकिंग सिस्टम सब इन पर टिके हैं। इनके बंद होने या जानबूझकर जाम किए जाने से सब कुछ ठप हो सकता है।",
+    "2020 में सरकार ने अंतरिक्ष क्षेत्र निजी कंपनियों के लिए खोला था। तब से भारत की निजी स्पेस कंपनियों में निवेश बढ़ रहा है। tice.news के मुताबिक़ इसी हफ़्ते बेंगलुरु के एक और स्टार्टअप SpaceRelays ने कैंपस फ़ंड की अगुवाई में 8.58 करोड़ रुपये की शुरुआती फ़ंडिंग जुटाई।",
+    "बड़ा सैटेलाइट नेटवर्क बनाने और लॉन्च करने में अब तक जुटाई रक़म से कहीं ज़्यादा पैसा लगेगा। इसके लिए VyomIC को सरकारी और कारोबारी ग्राहक भी जुटाने होंगे।"
+   ]
+  },
+  "st": "karnataka",
+  "tr": {
+   "h": "ಬೆಂಗಳೂರಿನ ಸ್ಟಾರ್ಟ್‌ಅಪ್ VyomIC ಗೆ 11.5 ಮಿಲಿಯನ್ ಡಾಲರ್ ಹೂಡಿಕೆ: ಕೆಳ ಕಕ್ಷೆಯಲ್ಲಿ ಭಾರತೀಯ ಉಪಗ್ರಹ ನ್ಯಾವಿಗೇಶನ್ ಜಾಲ ನಿರ್ಮಾಣ",
+   "d": "ಕೆಳ ಭೂಕಕ್ಷೆಯಿಂದ GPS ಮಾದರಿಯ ಸ್ಥಳ ಸೇವೆಗೆ ದೇಶೀಯ ಪರ್ಯಾಯ ನಿರ್ಮಿಸುವುದು ಕಂಪನಿಯ ಗುರಿ; ಮೊದಲ ಉಪಗ್ರಹವನ್ನು 2027ರಲ್ಲಿ ಉಡಾಯಿಸುವ ಯೋಜನೆ ಇದೆ.",
+   "b": [
+    "ಬೆಂಗಳೂರಿನ ಬಾಹ್ಯಾಕಾಶ ತಂತ್ರಜ್ಞಾನ ಸ್ಟಾರ್ಟ್‌ಅಪ್ VyomIC ಸುಮಾರು 11.5 ಮಿಲಿಯನ್ ಡಾಲರ್, ಅಂದರೆ ಸುಮಾರು 106.5 ಕೋಟಿ ರೂಪಾಯಿ ಹೂಡಿಕೆ ಸಂಗ್ರಹಿಸಿದೆ. ಡೆಕ್ಕನ್ ಹೆರಾಲ್ಡ್, ಇಂಕ್42 ಮತ್ತು ಅನಾಲಿಟಿಕ್ಸ್ ಇಂಡಿಯಾ ಮ್ಯಾಗಜಿನ್ ವರದಿಗಳ ಪ್ರಕಾರ, ಈ ಸುತ್ತಿನ ನೇತೃತ್ವವನ್ನು ಝೆರೋಧಾದ ಹೂಡಿಕೆ ವಿಭಾಗ ರೇನ್‌ಮ್ಯಾಟರ್ ವಹಿಸಿದೆ. ಈ ಒಪ್ಪಂದ ಬುಧವಾರ ವರದಿಯಾಯಿತು.",
+    "ಈಗಾಗಲೇ ಹೂಡಿಕೆ ಮಾಡಿರುವ ಸ್ಪೆಷಿಯಲ್ ಇನ್ವೆಸ್ಟ್, ಬಿವೈಟಿ ಕ್ಯಾಪಿಟಲ್ ಮತ್ತು ಡಿವಿಸಿ ಕೂಡ ಭಾಗವಹಿಸಿವೆ. ಗುಜರಾತ್ ವೆಂಚರ್ ಫೈನಾನ್ಸ್ ಲಿಮಿಟೆಡ್ ನಿಧಿಯೂ ಸೇರಿದೆ ಎಂದು ಇಂಕ್42 ವರದಿ ಮಾಡಿದೆ. ಈ ಸುತ್ತಿನೊಂದಿಗೆ ಕಂಪನಿಯ ಒಟ್ಟು ಹೂಡಿಕೆ ಸುಮಾರು 14.5 ಮಿಲಿಯನ್ ಡಾಲರ್ ಆಗಿದೆ. ಇದರಲ್ಲಿ 2025ರ ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಸಿಕ್ಕ ಸುಮಾರು 1.6 ಮಿಲಿಯನ್ ಡಾಲರ್ ಮತ್ತು ಸರ್ಕಾರದ ಇನ್-ಸ್ಪೇಸ್ ಸಂಸ್ಥೆಯ ತಂತ್ರಜ್ಞಾನ ಅಳವಡಿಕೆ ನಿಧಿಯಿಂದ ಬಂದ ಸುಮಾರು 1.4 ಮಿಲಿಯನ್ ಡಾಲರ್ ಸೇರಿವೆ.",
+    "ಕಂಪನಿ LEO-PNT ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ. ಅಂದರೆ ಕೆಳ ಭೂಕಕ್ಷೆಯಲ್ಲಿರುವ ಉಪಗ್ರಹಗಳಿಂದ ಸ್ಥಳ, ದಾರಿ ಮತ್ತು ನಿಖರ ಸಮಯದ ಸೇವೆ. ಇಂದು ಹೆಚ್ಚಿನ ಫೋನ್‌ಗಳು, ವಾಹನಗಳು, ಬ್ಯಾಂಕುಗಳು ಮತ್ತು ವಿದ್ಯುತ್ ಜಾಲಗಳು ಅಮೆರಿಕದ GPS ನಂತಹ ವ್ಯವಸ್ಥೆಗಳ ಸಂಕೇತಗಳನ್ನು ಅವಲಂಬಿಸಿವೆ. ಭಾರತಕ್ಕೆ ತನ್ನದೇ ಆದ ಪ್ರಾದೇಶಿಕ ವ್ಯವಸ್ಥೆ NavIC ಇದೆ. ಆದರೆ ಕೆಳ ಕಕ್ಷೆಯ ಉಪಗ್ರಹಗಳ ಸಂಕೇತ ಹೆಚ್ಚು ಬಲವಾಗಿದ್ದು, ಜಾಮ್ ಮಾಡುವುದು ಕಷ್ಟ ಮತ್ತು ನಗರಗಳಲ್ಲಿ ಹಾಗೂ ಕಟ್ಟಡಗಳ ಒಳಗೂ ಉತ್ತಮವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು VyomIC ಹೇಳುತ್ತದೆ.",
+    "2026ರ ಅಂತ್ಯದೊಳಗೆ ನೆಲದ ಮೇಲೆ ತನ್ನ ನ್ಯಾವಿಗೇಶನ್ ಪೇಲೋಡ್ ಪ್ರದರ್ಶಿಸಲು ಕಂಪನಿ ಯೋಜಿಸಿದೆ. ಮೊದಲ ಉಪಗ್ರಹವನ್ನು 2027ರಲ್ಲಿ ಉಡಾಯಿಸುವ ಯೋಜನೆ ಇದೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. 2033ರೊಳಗೆ 250 ಉಪಗ್ರಹಗಳ ಜಾಲ ನಿರ್ಮಿಸುವುದು ದೀರ್ಘಾವಧಿ ಗುರಿ ಎಂದು ಒಂದು ವರದಿ ತಿಳಿಸಿದೆ.",
+    "ಈ ಕ್ಷೇತ್ರದಲ್ಲಿ ಭಾರತ ಆಮದು ತಂತ್ರಜ್ಞಾನದ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿರುವುದನ್ನು ರೇನ್‌ಮ್ಯಾಟರ್‌ನ ದಿನೇಶ್ ಪೈ ಹೂಡಿಕೆಯ ಕಾರಣವಾಗಿ ಉಲ್ಲೇಖಿಸಿದ್ದಾರೆ ಎಂದು ವರದಿಗಳು ಹೇಳುತ್ತವೆ. ನ್ಯಾವಿಗೇಶನ್ ಮತ್ತು ಸಮಯದ ಸಂಕೇತಗಳು ಸೇನೆ, ದೂರಸಂಪರ್ಕ ಜಾಲಗಳು ಮತ್ತು ಹಣಕಾಸು ವ್ಯವಸ್ಥೆಗಳಿಗೆ ಅತ್ಯಗತ್ಯ. ಅವು ನಿಂತರೆ ಅಥವಾ ಜಾಮ್ ಆದರೆ ಎಲ್ಲವೂ ಅಸ್ತವ್ಯಸ್ತವಾಗಬಹುದು.",
+    "2020ರಲ್ಲಿ ಸರ್ಕಾರ ಬಾಹ್ಯಾಕಾಶ ಕ್ಷೇತ್ರವನ್ನು ಖಾಸಗಿ ಕಂಪನಿಗಳಿಗೆ ತೆರೆದ ಬಳಿಕ ಭಾರತದ ಖಾಸಗಿ ಬಾಹ್ಯಾಕಾಶ ಕಂಪನಿಗಳಿಗೆ ಹೆಚ್ಚು ಹೂಡಿಕೆ ಬರುತ್ತಿದೆ. ಇದೇ ವಾರ ಬೆಂಗಳೂರಿನ ಮತ್ತೊಂದು ಸ್ಟಾರ್ಟ್‌ಅಪ್ SpaceRelays ಕ್ಯಾಂಪಸ್ ಫಂಡ್ ನೇತೃತ್ವದಲ್ಲಿ 8.58 ಕೋಟಿ ರೂಪಾಯಿ ಆರಂಭಿಕ ಹೂಡಿಕೆ ಪಡೆದಿದೆ.",
+    "ದೊಡ್ಡ ಉಪಗ್ರಹ ಜಾಲ ನಿರ್ಮಿಸಿ ಉಡಾಯಿಸಲು ಈವರೆಗೆ ಸಂಗ್ರಹಿಸಿದ್ದಕ್ಕಿಂತ ಹೆಚ್ಚು ಹಣ ಬೇಕಾಗುತ್ತದೆ. ಅದಕ್ಕಾಗಿ VyomIC ಸರ್ಕಾರಿ ಮತ್ತು ವಾಣಿಜ್ಯ ಗ್ರಾಹಕರನ್ನು ಗಳಿಸಬೇಕಾಗುತ್ತದೆ."
+   ]
+  },
+  "ph": [
+   "A rendering of an IRNSS (NavIC) navigation satellite, India's current regional system. File photo.",
+   "Indian Space Research Organisation",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "IRNSS_Series_1.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "eu-fines-tiktok-a-record-eur-1-91-billion-over-addictive",
+  "cat": "Social media",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "EU fines TikTok a record EUR 1.91 billion over 'addictive design', orders it to switch off infinite scroll and autoplay",
+  "d": "The penalty is the largest yet under Europe's Digital Services Act; TikTok says it strongly disagrees and will appeal. The app has been banned in India since 2020.",
+  "b": [
+   "The European Commission on Thursday fined TikTok EUR 1.91 billion, a little over USD 2 billion, for what it called harmful addictive design, the largest penalty so far under the European Union's Digital Services Act, according to Euronews, Reuters reports carried by Yahoo Finance, and other outlets.",
+   "The Commission said TikTok had failed to 'diligently assess risks of addictive design' on its platform and to reduce those risks. It split the fine into EUR 317 million for breaking Article 34 of the law, which requires large platforms to assess systemic risks, and EUR 1.59 billion for breaking Article 35, which requires them to act on those risks.",
+   "Along with the fine, regulators ordered TikTok to change how the app works in Europe. According to Euronews, the company must disable features such as infinite scroll, introduce effective screen-time breaks, including at night, stop minors from using the app late at night, and turn off autoplay by default.",
+   "TikTok has until the end of May 2027 to submit an action plan. If it fails to comply, the Commission can impose further fines of up to 5 per cent of the company's average daily worldwide turnover for every day of delay. The Commission says TikTok has 189 million users in the EU, many of them minors.",
+   "TikTok said it 'strongly disagrees' with the decision and would challenge it in the EU courts. A spokesperson described the ruling as politically motivated, according to several reports.",
+   "The case is being closely watched by other social media companies, whose apps use similar features to keep people scrolling. Child-safety groups in Europe have long argued that endless feeds and autoplay videos are designed to keep young users hooked, and the decision gives regulators a model they may now apply to other platforms.",
+   "TikTok has been banned in India since June 2020, when the government blocked it along with dozens of other Chinese apps on security grounds, so Indian users are not directly affected. But the debate over screen time and children's mental health is a live one in India too, where short-video apps such as Instagram Reels and YouTube Shorts now dominate. Indian rules on online platforms do not yet include design-based duties of the kind Europe is now enforcing."
+  ],
+  "s": [
+   {
+    "n": "Euronews: EU fines TikTok EUR 1.91 billion and orders overhaul of addictive features",
+    "u": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+   },
+   {
+    "n": "Yahoo Finance: EU fines TikTok EUR 1.91 billion over 'addictive design'",
+    "u": "https://finance.yahoo.com/media-advertising/articles/eu-fines-tiktok-1-91-111830904.html"
+   },
+   {
+    "n": "New Straits Times: TikTok hit with record EUR 1.91 billion EU fine",
+    "u": "https://www.nst.com.my/world/world/2026/12/1601354/tiktok-hit-record-%E2%82%AC191-billion-eu-fine-over-addictive-design"
+   },
+   {
+    "n": "Free Malaysia Today: EU fines TikTok for 'harmful impact' on users",
+    "u": "https://www.freemalaysiatoday.com/category/business/2026/12/17/eu-fines-tiktok-1-9bil-for-harmful-impact-on-users"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "यूरोपीय संघ ने TikTok पर लगाया 1.91 अरब यूरो का रिकॉर्ड जुर्माना, लत लगाने वाले डिज़ाइन पर कार्रवाई",
+   "d": "यूरोप के डिजिटल सर्विसेज़ एक्ट में अब तक का यह सबसे बड़ा जुर्माना है। TikTok ने कहा कि वह फ़ैसले को चुनौती देगा। भारत में यह ऐप 2020 से बैन है।",
+   "b": [
+    "यूरोपीय आयोग ने गुरुवार को TikTok पर 1.91 अरब यूरो, यानी 2 अरब डॉलर से कुछ ज़्यादा का जुर्माना लगाया। यूरोन्यूज़ और याहू फ़ाइनेंस पर छपी रॉयटर्स की रिपोर्ट समेत कई ख़बरों के मुताबिक़ यह कार्रवाई ऐप के 'लत लगाने वाले' डिज़ाइन पर हुई है। यूरोपीय संघ के डिजिटल सर्विसेज़ एक्ट में अब तक का यह सबसे बड़ा जुर्माना है।",
+    "आयोग ने कहा कि TikTok ने अपने ऐप के लत लगाने वाले डिज़ाइन के ख़तरों को ठीक से नहीं परखा और उन्हें कम करने के क़दम नहीं उठाए। जुर्माने के दो हिस्से हैं। 31.7 करोड़ यूरो क़ानून के आर्टिकल 34 को तोड़ने के लिए, जिसमें बड़े प्लेटफ़ॉर्म को ख़तरों का आकलन करना होता है। 1.59 अरब यूरो आर्टिकल 35 के लिए, जिसमें उन ख़तरों पर कार्रवाई करनी होती है।",
+    "जुर्माने के साथ आयोग ने यूरोप में ऐप के काम करने का तरीक़ा बदलने का आदेश भी दिया है। यूरोन्यूज़ के मुताबिक़ कंपनी को इनफ़िनिट स्क्रॉल जैसे फ़ीचर बंद करने होंगे, रात समेत स्क्रीन टाइम ब्रेक देने होंगे, नाबालिगों को देर रात ऐप चलाने से रोकना होगा और ऑटोप्ले अपने-आप बंद रखना होगा।",
+    "TikTok को मई 2027 के आख़िर तक एक एक्शन प्लान देना है। ऐसा न करने पर आयोग देरी के हर दिन के लिए कंपनी के रोज़ाना के औसत वैश्विक कारोबार के 5 फ़ीसदी तक का और जुर्माना लगा सकता है। आयोग के मुताबिक़ यूरोपीय संघ में TikTok के 18.9 करोड़ यूज़र हैं, जिनमें बड़ी संख्या में नाबालिग हैं।",
+    "TikTok ने कहा कि वह इस फ़ैसले से 'पूरी तरह असहमत' है और यूरोपीय संघ की अदालतों में इसे चुनौती देगा। कई रिपोर्टों के मुताबिक़ कंपनी के एक प्रवक्ता ने फ़ैसले को सियासत से प्रेरित बताया।",
+    "दूसरी सोशल मीडिया कंपनियां भी इस मामले पर नज़र रखे हुए हैं, क्योंकि उनके ऐप भी लोगों को स्क्रॉल करते रहने के लिए ऐसे ही फ़ीचर इस्तेमाल करते हैं। यूरोप में बच्चों की सुरक्षा के लिए काम करने वाले संगठन लंबे समय से कहते रहे हैं कि कभी न ख़त्म होने वाली फ़ीड और अपने-आप चलने वाले वीडियो बच्चों को आदी बनाने के लिए बनाए गए हैं। अब नियामक यही तरीक़ा दूसरे प्लेटफ़ॉर्म पर भी अपना सकते हैं।",
+    "भारत में TikTok जून 2020 से बैन है, जब सरकार ने सुरक्षा कारणों से इसे दर्जनों दूसरे चीनी ऐप के साथ ब्लॉक कर दिया था। इसलिए भारतीय यूज़र पर इसका सीधा असर नहीं है। लेकिन स्क्रीन टाइम और बच्चों की मानसिक सेहत पर बहस भारत में भी चल रही है, जहां अब इंस्टाग्राम रील्स और यूट्यूब शॉर्ट्स जैसे शॉर्ट वीडियो ऐप छाए हुए हैं। भारत के ऑनलाइन प्लेटफ़ॉर्म नियमों में अभी ऐप के डिज़ाइन से जुड़ी ऐसी ज़िम्मेदारियां नहीं हैं, जैसी यूरोप अब लागू कर रहा है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The TikTok app. File photo.",
+   "App Store",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:TikTok_and_other_ByteDance_apps.jpg",
+   "TikTok_and_other_ByteDance_apps.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "four-nepalese-un-peacekeepers-killed-as-israeli-shell-hits",
+  "cat": "West Asia",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Four Nepalese UN peacekeepers killed as Israeli shell hits UN post in southern Syria; Nepal PM calls it 'unacceptable'",
+  "d": "Israel says the shell strayed from its target and has expressed regret; Nepal wants a prompt investigation, and Indian soldiers in the area are reported safe.",
+  "b": [
+   "Four Nepalese soldiers serving with the United Nations were killed when an Israeli artillery shell struck a UN facility in southern Syria on Wednesday, according to Al Jazeera, The Times of Israel and other outlets. Reports put the number of injured at between six and 15.",
+   "The Israeli military said the shell had deviated from its intended path and hit the UN post by mistake. Israel's foreign ministry said the government deeply regretted the 'tragic incident' and offered condolences to Nepal, The Times of Israel reported.",
+   "Nepal reacted sharply. Prime Minister Balendra Shah called the strike unacceptable in a post on social media, saying the peacekeepers had stood on the front line to protect world peace, Irish broadcaster RTE reported. Nepal's foreign ministry called the attack a grave violation of international law and the UN Charter, and asked both the United Nations and Israel for a prompt and thorough investigation, according to Arab News and Free Malaysia Today.",
+   "UN Secretary-General Antonio Guterres said he was deeply saddened. His first statement mentioned two deaths, but most later reports gave the toll as four. Syria's foreign ministry condemned the strike as a violation of its sovereignty and urged the international community to act.",
+   "Nepal is one of the largest contributors of troops to UN peacekeeping missions, and its soldiers have served for decades in Lebanon and on the Golan Heights. India also has troops in UN missions in the region. Business Standard reported that Indian soldiers serving there were safe.",
+   "Southern Syria has seen repeated Israeli military activity since the fall of the Assad government in late 2024, and the UN has complained several times that its positions have been hit or put at risk. Peacekeepers are supposed to be protected under international law, and attacks on them can be treated as serious violations.",
+   "The incident also comes at a tense time across the wider region, with the standoff between Iran and the United States over the Strait of Hormuz still unresolved and ships being attacked in the Gulf and the Red Sea. The bodies of the four soldiers are expected to be flown home to Kathmandu after formalities are completed."
+  ],
+  "s": [
+   {
+    "n": "RTE: Strike on UN peacekeepers 'unacceptable', Nepali PM",
+    "u": "https://www.rte.ie/news/world/2026/1217/1603214-nepal-un-israel-syria/"
+   },
+   {
+    "n": "Al Jazeera: Israeli fire kills at least four UN peacekeepers in southern Syria",
+    "u": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+   },
+   {
+    "n": "The Times of Israel: Errant Israeli shell hits UN site in Syria, killing 4 Nepalese peacekeepers",
+    "u": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"
+   },
+   {
+    "n": "Free Malaysia Today: Nepal calls for investigation of deadly Israeli strike on UN peacekeepers",
+    "u": "https://www.freemalaysiatoday.com/category/world/2026/12/17/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria"
+   },
+   {
+    "n": "Business Standard: Israeli shelling kills 4 UN peacekeepers in Syria; Indian soldiers safe",
+    "u": "https://www.business-standard.com/amp/world-news/israeli-shelling-kills-4-un-peacekeepers-in-syria-indian-soldiers-safe-126121601716_1.html"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "सीरिया में UN चौकी पर इसराइली गोला गिरा, नेपाल के चार शांति सैनिक मारे गए",
+   "d": "इसराइल ने कहा कि गोला निशाने से भटक गया और अफ़सोस जताया। नेपाल ने जल्द जांच की मांग की। इलाक़े में तैनात भारतीय सैनिक सुरक्षित बताए गए हैं।",
+   "b": [
+    "दक्षिणी सीरिया में बुधवार को संयुक्त राष्ट्र की एक चौकी पर इसराइली तोप का गोला गिरा, जिसमें UN के साथ तैनात नेपाल के चार सैनिक मारे गए। अल जज़ीरा, द टाइम्स ऑफ़ इसराइल और दूसरी रिपोर्टों में घायलों की संख्या 6 से 15 के बीच बताई गई है।",
+    "इसराइली सेना ने कहा कि गोला अपने रास्ते से भटक गया और ग़लती से UN चौकी पर जा गिरा। द टाइम्स ऑफ़ इसराइल के मुताबिक़ इसराइल के विदेश मंत्रालय ने इस 'दुखद घटना' पर गहरा अफ़सोस जताया और नेपाल के प्रति संवेदना जताई।",
+    "नेपाल ने कड़ी प्रतिक्रिया दी। आयरलैंड के प्रसारक आरटीई के मुताबिक़ प्रधानमंत्री बालेंद्र शाह ने सोशल मीडिया पर इस हमले को अस्वीकार्य बताया। उन्होंने कहा कि ये सैनिक दुनिया में शांति बचाने के लिए सबसे आगे खड़े थे। अरब न्यूज़ और फ़्री मलेशिया टुडे के अनुसार नेपाल के विदेश मंत्रालय ने इसे अंतरराष्ट्रीय क़ानून और UN चार्टर का गंभीर उल्लंघन बताया और संयुक्त राष्ट्र व इसराइल दोनों से फ़ौरन और पूरी जांच की मांग की।",
+    "UN महासचिव एंटोनियो गुटेरेस ने गहरा दुख जताया। उनके पहले बयान में दो मौतों का ज़िक्र था, लेकिन बाद की ज़्यादातर रिपोर्टों में चार मौतें बताई गईं। सीरिया के विदेश मंत्रालय ने हमले को अपनी संप्रभुता का उल्लंघन बताया और दुनिया से कार्रवाई की अपील की।",
+    "नेपाल UN शांति मिशनों में सबसे ज़्यादा सैनिक भेजने वाले देशों में है। उसके सैनिक दशकों से लेबनान और गोलान हाइट्स में तैनात रहे हैं। भारत के सैनिक भी इस इलाक़े के UN मिशनों में हैं। बिज़नेस स्टैंडर्ड के मुताबिक़ वहां तैनात भारतीय सैनिक सुरक्षित हैं।",
+    "2024 के आख़िर में असद सरकार गिरने के बाद से दक्षिणी सीरिया में इसराइली सेना की गतिविधियां बार-बार हुई हैं। UN कई बार शिकायत कर चुका है कि उसकी चौकियों पर हमले हुए या वे ख़तरे में आईं। अंतरराष्ट्रीय क़ानून के तहत शांति सैनिकों को सुरक्षा मिलती है और उन पर हमला गंभीर उल्लंघन माना जाता है।",
+    "यह घटना ऐसे समय हुई है जब पूरे इलाक़े में तनाव है। होर्मुज़ जलडमरूमध्य पर ईरान और अमेरिका का टकराव अब तक नहीं सुलझा है और खाड़ी व लाल सागर में जहाज़ों पर हमले हो रहे हैं। औपचारिकताएं पूरी होने के बाद चारों सैनिकों के शव काठमांडू भेजे जाने की उम्मीद है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "A UN observation post on the Golan Heights. File photo.",
+   "Masterpjz9 at en.wikipedia",
+   "CC BY-SA 2.5",
+   "https://creativecommons.org/licenses/by-sa/2.5",
+   "Golan_heights_border.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "philippine-senate-convicts-vice-president-sara-duterte-on",
+  "cat": "Philippines",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Philippine Senate convicts Vice President Sara Duterte on unexplained wealth charge; she is removed and barred from public office",
+  "d": "Fifteen of 20 senator-judges voted guilty, just enough for the two-thirds needed; Duterte becomes the first Philippine vice president convicted through impeachment.",
+  "b": [
+   "The Philippine Senate, sitting as an impeachment court, on Thursday convicted Vice President Sara Duterte on the charge that she had amassed wealth she could not explain, removing her from office and barring her from holding any public office in the future, according to The Philippine Star, the Philippine Daily Inquirer and GMA News.",
+   "Fifteen of the 20 senator-judges eligible to vote found her guilty under Article II of the impeachment complaint, which dealt with unexplained wealth and irregularities in her statements of assets, liabilities and net worth. That was exactly the two-thirds majority required. Most reports say four senators voted to acquit and one abstained, though one Manila Bulletin item reversed those two numbers.",
+   "Reports named Senators Bong Go, Imee Marcos, Robin Padilla and Camille Villar as the votes for acquittal. The surprise of the day was Senator Pia Cayetano, who broke with her minority bloc to vote for conviction. GMA News reported the moment the count reached the 14 votes earlier described as needed, before a 15th guilty vote sealed the outcome.",
+   "Duterte, the daughter of former President Rodrigo Duterte, is the first vice president in the Philippines to be convicted through impeachment. During the trial, prosecutors argued that she could not account for about 817 million pesos in wealth, while her defence said the case had not been proved and that the charges were politically driven.",
+   "The verdict ends, at least for now, the political career of a leader who was widely seen as a future presidential contender and whose family has long been a dominant force in Mindanao. It is also a major moment in the bitter feud between the Duterte family and President Ferdinand Marcos Jr, whose alliance with Sara Duterte, formed for the 2022 election, collapsed in 2024.",
+   "Duterte's camp is expected to challenge the verdict, possibly before the Supreme Court. Her supporters had argued throughout that the impeachment was an attempt to keep her out of the 2028 presidential race.",
+   "For India, which has been building closer defence and trade ties with Manila, the verdict is unlikely to change relations directly, but it adds to political uncertainty in an important partner in the South China Sea."
+  ],
+  "s": [
+   {
+    "n": "The Philippine Star: Sara Duterte convicted, barred from office in historic impeachment vote",
+    "u": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+   },
+   {
+    "n": "Inquirer: Live updates, Sara Duterte impeachment verdict",
+    "u": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+   },
+   {
+    "n": "Manila Bulletin: Guilty! Sara Duterte's political future collapses",
+    "u": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict"
+   },
+   {
+    "n": "GMA News: Senate reaches 14 votes to convict Sara Duterte",
+    "u": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+   },
+   {
+    "n": "Cebu Daily News: Sara Duterte convicted, 15 senator-judges vote guilty",
+    "u": "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "फ़िलीपींस की उपराष्ट्रपति सारा दुतेर्ते दोषी करार, पद गया और चुनाव लड़ने पर भी रोक",
+   "d": "20 में से 15 सीनेटरों ने दोषी माना, जो ज़रूरी दो-तिहाई बहुमत के बराबर था। महाभियोग से हटाई जाने वाली वे फ़िलीपींस की पहली उपराष्ट्रपति हैं।",
+   "b": [
+    "फ़िलीपींस की सीनेट ने महाभियोग अदालत के तौर पर गुरुवार को उपराष्ट्रपति सारा दुतेर्ते को आमदनी से ज़्यादा संपत्ति के आरोप में दोषी ठहराया। द फ़िलीपीन स्टार, फ़िलीपीन डेली इन्क्वायरर और जीएमए न्यूज़ के मुताबिक़ इस फ़ैसले से वे पद से हट गई हैं और आगे कोई भी सरकारी पद नहीं संभाल सकेंगी।",
+    "वोट देने के हक़दार 20 सीनेटरों में से 15 ने उन्हें महाभियोग शिकायत के आर्टिकल II में दोषी माना। यह आरोप बेहिसाब संपत्ति और संपत्ति-देनदारी के ब्योरे में गड़बड़ी से जुड़ा था। 15 वोट ठीक उतने थे जितना दो-तिहाई बहुमत चाहिए था। ज़्यादातर रिपोर्टों के मुताबिक़ चार सीनेटरों ने उन्हें बरी करने के पक्ष में वोट दिया और एक ने वोट नहीं दिया। मनीला बुलेटिन की एक रिपोर्ट में ये दोनों आंकड़े उलटे बताए गए।",
+    "रिपोर्टों के मुताबिक़ बॉन्ग गो, इमी मार्कोस, रॉबिन पदिल्ला और कैमिल विलार ने बरी करने के पक्ष में वोट दिया। सबसे चौंकाने वाला वोट सीनेटर पिया कायेतानो का रहा, जिन्होंने अपने अल्पमत गुट से अलग होकर दोषी के पक्ष में वोट दिया। जीएमए न्यूज़ ने बताया कि गिनती पहले 14 वोट तक पहुंची, फिर 15वें वोट से फ़ैसला पक्का हुआ।",
+    "सारा दुतेर्ते पूर्व राष्ट्रपति रोड्रिगो दुतेर्ते की बेटी हैं। वे महाभियोग में दोषी ठहराई जाने वाली फ़िलीपींस की पहली उपराष्ट्रपति हैं। सुनवाई के दौरान अभियोजन पक्ष ने कहा था कि वे क़रीब 81.7 करोड़ पेसो की संपत्ति का हिसाब नहीं दे पाईं। उनके वकीलों का कहना था कि आरोप साबित नहीं हुए और मामला सियासी बदले की कार्रवाई है।",
+    "इस फ़ैसले से फ़िलहाल उस नेता का राजनीतिक सफ़र रुक गया है जिन्हें भविष्य की राष्ट्रपति उम्मीदवार माना जा रहा था। उनका परिवार लंबे समय से मिंडानाओ की राजनीति पर हावी रहा है। यह दुतेर्ते परिवार और राष्ट्रपति फ़र्डिनेंड मार्कोस जूनियर के बीच कड़वी लड़ाई का भी बड़ा मोड़ है। 2022 का चुनाव दोनों ने साथ लड़ा था, लेकिन 2024 में यह गठबंधन टूट गया।",
+    "माना जा रहा है कि दुतेर्ते का खेमा इस फ़ैसले को चुनौती देगा, शायद सुप्रीम कोर्ट में। उनके समर्थक शुरू से कहते रहे हैं कि महाभियोग उन्हें 2028 के राष्ट्रपति चुनाव से बाहर रखने की कोशिश है।",
+    "भारत हाल के सालों में फ़िलीपींस के साथ रक्षा और व्यापार के रिश्ते मज़बूत कर रहा है। इस फ़ैसले से रिश्तों पर सीधा असर पड़ने की उम्मीद नहीं है, लेकिन दक्षिण चीन सागर में एक अहम साझेदार देश में सियासी अनिश्चितता ज़रूर बढ़ी है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Philippine Vice President Sara Duterte (seated, far right) was the lone resource person not to take an oath to tell the truth during the House Committee on Good… (2024). File photo.",
+   "House Press and Public Affairs Bureau, House of Representatives of the Philippines",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Duterte_refuses_to_take_an_oath_at_a_congressional_budget_hearing.jpg",
+   "Vice_President_Sara_Duterte_refuses_to_take_an_oath_at_a_congressional_budget_hearing.jpg",
+   "50% 22%"
+  ]
+ },
+ {
+  "id": "sensex-ends-49-points-higher-at-83-586-after-a-weak-start-it",
+  "cat": "Markets",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Sensex ends 49 points higher at 83,586 after a weak start; IT shares fall about 2% as Nifty slips to 25,660",
+  "d": "Midcaps and smallcaps gained while Infosys led the IT sell-off; traders weighed high interest rates and rising oil prices after Wednesday's 923-point fall.",
+  "b": [
+   "Indian shares ended almost unchanged on Thursday after a nervous session, with gains in smaller companies offsetting a sharp fall in technology stocks. The BSE Sensex closed up 49.23 points, or 0.06 per cent, at 83,586.55, while the NSE Nifty 50 slipped 6.45 points, or 0.03 per cent, to 25,660.25, according to IANS figures carried by The Hawk and NationPress.",
+   "The day began on a weak note. The Sensex opened 129.75 points lower at 83,407.57 and the Nifty started at 25,596.20, down 70.50 points, as investors stayed cautious after Wednesday's heavy losses, when the Sensex fell 923 points in a global sell-off. India TV reported that the Sensex was down about 129 points in early trade, with Infosys losing around 2 per cent.",
+   "Information technology was the weakest sector of the day, with the Nifty IT index down about 2 per cent, HDFC Sky's market report said. IT companies earn most of their revenue in the United States and Europe, and worries about slower spending by overseas clients in a high-interest-rate world have weighed on the sector for weeks.",
+   "The broader market told a different story. The Nifty Midcap index rose 0.4 per cent and the Nifty Smallcap index gained 0.9 per cent, suggesting that some investors used the recent fall to buy shares of smaller companies at lower prices.",
+   "Two global worries hung over the market. The first is interest rates, which remain high after the US Federal Reserve's recent hike and make bonds more attractive than shares for many investors. The second is crude oil. Prices have been rising because of the standoff between Iran and the United States over the Strait of Hormuz, and India imports most of the oil it uses, so higher prices raise costs for companies and can push up inflation.",
+   "The rupee has also come under pressure this week as oil climbed, and is trading weaker than 92 to the dollar.",
+   "Market watchers say the coming days will depend on news from West Asia and on foreign investors, who have been selling Indian shares on bad days. For small investors, analysts generally advise against reacting to a single day's move."
+  ],
+  "s": [
+   {
+    "n": "HDFC Sky: Market close report, December 17, 2026",
+    "u": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed"
+   },
+   {
+    "n": "India TV: 17 December 2026 stock market updates",
+    "u": "https://www.indiatvnews.com/business/markets/17-december-2026-stock-market-updates-sensex-falls-129-points-nifty-below-25-600-infosys-drops-2-pc-2026-12-17-1062094"
+   },
+   {
+    "n": "The Hawk: Sensex and Nifty on 17 December 2026",
+    "u": "https://www.thehawk.in/share-market-today/2026-12-17"
+   },
+   {
+    "n": "NationPress: Sensex gains 49 points, Nifty ends below 25,700",
+    "u": "https://www.nationpress.com/business/sensex-gains-49-nifty-ends-below-25700"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "कमज़ोर शुरुआत के बाद सेंसेक्स 49 अंक चढ़कर बंद, IT शेयर 2% टूटे",
+   "d": "मिडकैप और स्मॉलकैप शेयर चढ़े, इंफ़ोसिस की अगुवाई में IT शेयर गिरे। बुधवार की 923 अंकों की गिरावट के बाद निवेशक ब्याज दरों और तेल पर नज़र रखे रहे।",
+   "b": [
+    "गुरुवार को घबराहट भरे कारोबार के बाद शेयर बाज़ार लगभग वहीं बंद हुआ जहां से चला था। छोटी कंपनियों के शेयरों में तेज़ी ने टेक शेयरों की गिरावट की भरपाई कर दी। द हॉक और नेशनप्रेस में छपे आईएएनएस के आंकड़ों के मुताबिक़ बीएसई सेंसेक्स 49.23 अंक यानी 0.06 फ़ीसदी चढ़कर 83,586.55 पर बंद हुआ। एनएसई का निफ़्टी 50 6.45 अंक यानी 0.03 फ़ीसदी गिरकर 25,660.25 पर रहा।",
+    "दिन की शुरुआत कमज़ोर रही। सेंसेक्स 129.75 अंक नीचे 83,407.57 पर खुला और निफ़्टी 70.50 अंक गिरकर 25,596.20 पर खुला। बुधवार को दुनिया भर के बाज़ारों में बिकवाली के बीच सेंसेक्स 923 अंक टूटा था, इसलिए निवेशक सतर्क थे। इंडिया टीवी के मुताबिक़ शुरुआती कारोबार में सेंसेक्स क़रीब 129 अंक नीचे था और इंफ़ोसिस क़रीब 2 फ़ीसदी गिरा।",
+    "एचडीएफ़सी स्काई की रिपोर्ट के मुताबिक़ दिन में सबसे कमज़ोर IT सेक्टर रहा। निफ़्टी IT इंडेक्स क़रीब 2 फ़ीसदी गिरा। IT कंपनियां अपनी ज़्यादातर कमाई अमेरिका और यूरोप से करती हैं। ऊंची ब्याज दरों के दौर में विदेशी ग्राहक ख़र्च घटा सकते हैं, इसी डर से कई हफ़्तों से इस सेक्टर पर दबाव है।",
+    "बाक़ी बाज़ार की तस्वीर अलग रही। निफ़्टी मिडकैप इंडेक्स 0.4 फ़ीसदी और निफ़्टी स्मॉलकैप इंडेक्स 0.9 फ़ीसदी चढ़ा। इससे लगता है कि कुछ निवेशकों ने हाल की गिरावट में छोटी कंपनियों के शेयर सस्ते में ख़रीदे।",
+    "बाज़ार पर दो बड़ी चिंताएं रहीं। पहली ब्याज दरें, जो अमेरिकी फ़ेडरल रिज़र्व की हालिया बढ़ोतरी के बाद ऊंची बनी हुई हैं। इससे कई निवेशकों को शेयरों से ज़्यादा बॉन्ड फ़ायदेमंद लगते हैं। दूसरी चिंता कच्चा तेल है। होर्मुज़ जलडमरूमध्य को लेकर ईरान और अमेरिका के टकराव से तेल महंगा हो रहा है। भारत अपनी ज़रूरत का ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए महंगा तेल कंपनियों का ख़र्च और महंगाई दोनों बढ़ा सकता है।",
+    "तेल चढ़ने से इस हफ़्ते रुपया भी दबाव में है और डॉलर के मुक़ाबले 92 से नीचे चल रहा है।",
+    "जानकारों का कहना है कि आने वाले दिनों में बाज़ार की चाल पश्चिम एशिया की ख़बरों और विदेशी निवेशकों पर टिकी रहेगी, जो कमज़ोर दिनों में भारतीय शेयर बेचते रहे हैं। छोटे निवेशकों को आम तौर पर सलाह दी जाती है कि एक दिन की चाल देखकर घबराकर फ़ैसला न लें।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Bombay Stock Exchange building, Mumbai. File photo.",
+   "Ajay Tallam",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "Bombay_stock_exchange.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "bhajan-lal-sharma-pitches-rajasthan-as-a-global-stone-hub-at",
+  "cat": "Industry",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bhajan Lal Sharma pitches Rajasthan as a global stone hub at Udaipur forum; state has over 20,000 stone units employing 10 lakh people",
+  "d": "The Chief Minister spoke of stone parks and a stone mandi at Sikandra in Dausa; earlier in the day he walked through Delwara village meeting residents.",
+  "b": [
+   "Rajasthan Chief Minister Bhajan Lal Sharma said his government wants to turn the state into a major global hub for stone processing, technology, design, value addition and exports, speaking at the 11th Global Stone Technology Forum in Udaipur, according to NationPress and a press release carried by Udaipur Times.",
+   "Sharma said Rajasthan contributes more to India's total stone production than any other state, and that more than 20,000 stone units are now working in the state, giving jobs to over 10 lakh people. The state is famous for marble from Makrana and Rajsamand, granite from Jalore and sandstone from Dholpur and Karauli, which are used in buildings across India and abroad.",
+   "To grow the industry, Sharma said, the government is developing dedicated stone parks, and work is under way on a stone mandi, or market, at Sikandra in Dausa district. He called for wider use of modern technology, innovation and fresh investment so that more of the value from Rajasthan's stone stays in the state rather than going to processing centres elsewhere.",
+   "The forum was organised by the Centre for Development of Stones, set up by the state industrial body RIICO, along with Laghu Udyog Bharti. Organisers expected around 1,000 delegates, including experts from Italy, Germany and China, countries known for stone-cutting machinery and design. Reports differ on whether the Chief Minister spoke on Wednesday or Thursday.",
+   "The stone trade is a big employer in southern and western Rajasthan, but it has also faced criticism over illegal mining, dust-related lung disease among workers, and damage to the Aravalli hills. Sharma's speech focused on growth and exports; he did not announce new rules on mining or worker safety.",
+   "The Chief Minister has spent the past few days in the Mewar region. On Thursday morning he walked through the lanes of Delwara village in Rajsamand district, meeting elderly residents and children and hearing their complaints, according to Pratahkal. A day earlier, after a request from a local NCC cadet at a village meeting, he had ordered a Rajasthan Roadways bus for the village, and reports say a shuttle service has now been approved.",
+   "In February, Sharma had said his government was committed to making Rajasthan's stone industry the largest in the country."
+  ],
+  "s": [
+   {
+    "n": "NationPress: Rajasthan CM Sharma calls for stone industry technology push",
+    "u": "https://www.nationpress.com/national/rajasthan-cms-stone-industry-push"
+   },
+   {
+    "n": "Udaipur Times: Rajasthan CM highlights mineral sector",
+    "u": "https://udaipurtimes.com/press-release/rajasthan-cm-highlights-mineral-sector/cid19731061.htm"
+   },
+   {
+    "n": "NationPress: Rajasthan CM opens stone technology forum in Udaipur",
+    "u": "https://www.nationpress.com/national/rajasthan-cm-opens-udaipur-stone-forum"
+   },
+   {
+    "n": "Pratahkal: CM Bhajanlal Sharma in Delwara, roadways shuttle service approved",
+    "u": "https://www.pratahkal.com/jaipur/rajasthan-cm-bhajanlal-sharma-delwara-visit-roadways-shuttle-service-1661680"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "भजनलाल का एलान- राजस्थान को बनाएंगे पत्थर उद्योग का ग्लोबल हब",
+   "d": "उदयपुर में मुख्यमंत्री ने कहा कि राज्य में 20 हज़ार से ज़्यादा स्टोन यूनिट 10 लाख लोगों को रोज़गार दे रही हैं। दौसा के सिकंदरा में स्टोन मंडी बन रही है।",
+   "b": [
+    "राजस्थान के मुख्यमंत्री भजनलाल शर्मा ने कहा है कि उनकी सरकार राज्य को पत्थर की प्रोसेसिंग, तकनीक, डिज़ाइन, वैल्यू एडिशन और एक्सपोर्ट का बड़ा ग्लोबल हब बनाना चाहती है। नेशनप्रेस और उदयपुर टाइम्स में छपी प्रेस रिलीज़ के मुताबिक़ वे उदयपुर में 11वें ग्लोबल स्टोन टेक्नोलॉजी फ़ोरम में बोल रहे थे।",
+    "शर्मा ने कहा कि देश के कुल पत्थर उत्पादन में राजस्थान का हिस्सा सबसे ज़्यादा है। राज्य में 20 हज़ार से ज़्यादा स्टोन यूनिट चल रही हैं, जिनसे 10 लाख से ज़्यादा लोगों को काम मिला है। मकराना और राजसमंद का मार्बल, जालोर का ग्रेनाइट और धौलपुर-करौली का सैंडस्टोन देश-विदेश की इमारतों में लगता है।",
+    "मुख्यमंत्री ने बताया कि उद्योग को बढ़ाने के लिए सरकार ख़ास स्टोन पार्क बना रही है। दौसा ज़िले के सिकंदरा में स्टोन मंडी का काम चल रहा है। उन्होंने नई तकनीक, इनोवेशन और नए निवेश पर ज़ोर दिया, ताकि राजस्थान के पत्थर की असली कमाई राज्य में ही रहे और प्रोसेसिंग के लिए माल बाहर न जाए।",
+    "फ़ोरम का आयोजन राज्य की औद्योगिक संस्था रीको के सेंटर फ़ॉर डेवलपमेंट ऑफ़ स्टोन्स और लघु उद्योग भारती ने मिलकर किया। आयोजकों को क़रीब 1,000 प्रतिनिधियों के आने की उम्मीद थी। इनमें इटली, जर्मनी और चीन के विशेषज्ञ भी शामिल थे, जो पत्थर काटने की मशीनों और डिज़ाइन के लिए जाने जाते हैं। मुख्यमंत्री बुधवार को बोले या गुरुवार को, इस पर रिपोर्टों में फ़र्क़ है।",
+    "पत्थर का कारोबार दक्षिणी और पश्चिमी राजस्थान में बड़ा रोज़गार देता है। लेकिन अवैध खनन, मज़दूरों में धूल से होने वाली फेफड़ों की बीमारी और अरावली को हो रहे नुक़सान को लेकर इस पर सवाल भी उठते रहे हैं। शर्मा का भाषण विकास और एक्सपोर्ट पर रहा। खनन या मज़दूरों की सुरक्षा पर उन्होंने कोई नया नियम घोषित नहीं किया।",
+    "मुख्यमंत्री पिछले कुछ दिनों से मेवाड़ इलाक़े में हैं। प्रातःकाल के मुताबिक़ गुरुवार सुबह वे राजसमंद ज़िले के देलवाड़ा गांव की गलियों में पैदल घूमे और बुज़ुर्गों व बच्चों से मिलकर उनकी समस्याएं सुनीं। एक दिन पहले गांव की चौपाल में एक एनसीसी कैडेट की मांग पर उन्होंने गांव के लिए रोडवेज़ बस चलाने को कहा था। रिपोर्टों के मुताबिक़ अब शटल सेवा को मंज़ूरी मिल गई है।",
+    "फ़रवरी में भी शर्मा ने कहा था कि उनकी सरकार राजस्थान के पत्थर उद्योग को देश में सबसे बड़ा बनाने के लिए पूरी तरह तैयार है।"
+   ]
+  },
+  "st": "rajasthan",
+  "ph": [
+   "Rajasthan Chief Minister Bhajan Lal Sharma. File photo.",
+   "Vice President's Secretariat",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Bhajan_Lal_Sharma_and_deputies_meets_VP_of_India.jpg",
+   "50% 38%"
+  ]
+ },
+ {
+  "id": "samrat-choudhary-orders-steps-to-restore-the-closed-motihari",
+  "cat": "Industry",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Samrat Choudhary orders steps to restore the closed Motihari sugar mill, links revival to farm incomes and jobs",
+  "d": "The Chief Minister gave the direction at a review of the sugarcane industries department; no timeline or budget has been announced yet.",
+  "b": [
+   "Bihar Chief Minister Samrat Choudhary has directed officials to take the steps needed to restore the closed sugar mill in Motihari, the headquarters of East Champaran district, according to UNI and NationPress. He gave the instruction on Thursday during a review of the state's sugarcane industries department.",
+   "The Chief Minister tied the revival to two of his government's main promises: higher incomes for farmers and jobs for young people. Sugarcane is one of the main cash crops in north Bihar's Champaran belt, and the closure of mills over the years has left many growers dependent on factories farther away or on selling to local jaggery units at lower prices.",
+   "This is not the first time the Motihari mill has been promised a second life. At the Bapudham Mahotsav in Motihari on September 1 this year, Choudhary said work to restart the mill would begin soon, while announcing 145 schemes worth Rs 285 crore for the district, according to reports at the time.",
+   "The latest reports do not give a timeline, a budget or details of how the mill will be run. That last question is important: an earlier report by the trade publication ChiniMandi said the Motihari mill was in the private sector, which could complicate any state-led revival. The same report said the government planned to reopen nine closed sugar mills in Bihar in phases. That report is close to a year old, and it is not clear how far that plan has moved.",
+   "Bihar was once among India's larger sugar producers, but dozens of mills shut down from the 1990s onwards because of losses, old machinery and unpaid dues. Reviving them has been a promise of successive governments, and the NDA has repeated it since winning last year's Assembly election.",
+   "The direction comes a day after Choudhary launched the Navgati scholarship for children of transport workers in Patna and repeated his government's target of providing jobs and work to one crore people by 2030. Restarting closed industries such as the Motihari mill is part of that plan, officials say.",
+   "Farmers' groups in Champaran are likely to watch closely for a firm date. Until the government announces funds and an operator, the revival will remain a promise rather than a project."
+  ],
+  "s": [
+   {
+    "n": "UNI: News digest, December 17, 2026",
+    "u": "https://www.uniindia.com/national/uni-news-digest-at-1700-hrs/280418"
+   },
+   {
+    "n": "NationPress: Bihar CM orders action to restore Motihari sugar mill",
+    "u": "https://www.nationpress.com/national/bihar-cm-orders-motihari-mill-action"
+   },
+   {
+    "n": "Asianet Newsable: Bihar CM vows to restart Motihari sugar mill, unveils Rs 285 cr projects",
+    "u": "https://newsable.asianetnews.com/india/bihar-cm-vows-to-restart-motihari-sugar-mill-unveils-rs-285cr-projects-articleshow-2gri08g"
+   },
+   {
+    "n": "ChiniMandi: Bihar govt to reopen closed nine sugar mills in phases",
+    "u": "https://www.chinimandi.com/bihar-govt-to-reopen-closed-nine-sugar-mills-in-phases-deputy-cm-samarth-choudhary/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "मोतिहारी की बंद चीनी मिल फिर चलाने की तैयारी, सम्राट चौधरी ने दिए निर्देश",
+   "d": "मुख्यमंत्री ने गन्ना उद्योग विभाग की समीक्षा में यह आदेश दिया। अभी न कोई तारीख़ तय है, न बजट।",
+   "b": [
+    "बिहार के मुख्यमंत्री सम्राट चौधरी ने अफ़सरों से कहा है कि पूर्वी चंपारण के ज़िला मुख्यालय मोतिहारी की बंद चीनी मिल को फिर से चालू करने के लिए ज़रूरी क़दम उठाए जाएं। यूएनआई और नेशनप्रेस के मुताबिक़ उन्होंने गुरुवार को गन्ना उद्योग विभाग की समीक्षा बैठक में यह निर्देश दिया।",
+    "मुख्यमंत्री ने मिल को दोबारा चलाने को अपनी सरकार के दो बड़े वादों से जोड़ा, किसानों की आमदनी बढ़ाना और युवाओं को रोज़गार देना। उत्तर बिहार के चंपारण इलाक़े में गन्ना किसानों की बड़ी नक़दी फ़सल है। मिलें बंद होने से कई किसानों को दूर की फ़ैक्ट्रियों पर या कम दाम में गुड़ बनाने वालों पर निर्भर रहना पड़ता है।",
+    "मोतिहारी मिल को फिर चलाने का वादा पहली बार नहीं हुआ है। इस साल 1 सितंबर को मोतिहारी के बापूधाम महोत्सव में चौधरी ने कहा था कि मिल चालू करने का काम जल्द शुरू होगा। उस समय उन्होंने ज़िले के लिए 285 करोड़ रुपये की 145 योजनाओं का एलान भी किया था।",
+    "ताज़ा रिपोर्टों में कोई समय-सीमा, बजट या मिल चलाने के तरीक़े का ब्योरा नहीं है। यह आख़िरी सवाल अहम है। चीनी कारोबार की पत्रिका चीनीमंडी की एक पुरानी रिपोर्ट के मुताबिक़ मोतिहारी मिल निजी क्षेत्र की है, इसलिए सरकार के लिए इसे चलाना आसान नहीं होगा। उसी रिपोर्ट में कहा गया था कि सरकार बिहार की नौ बंद चीनी मिलों को चरणों में खोलना चाहती है। वह रिपोर्ट क़रीब एक साल पुरानी है और साफ़ नहीं है कि वह योजना कहां तक पहुंची।",
+    "एक समय बिहार देश के बड़े चीनी उत्पादक राज्यों में था। लेकिन 1990 के दशक से घाटे, पुरानी मशीनों और बक़ाया भुगतान की वजह से दर्जनों मिलें बंद हो गईं। हर सरकार ने इन्हें फिर चलाने का वादा किया है। पिछले साल विधानसभा चुनाव जीतने के बाद एनडीए भी यह वादा दोहराता रहा है।",
+    "यह निर्देश ऐसे समय आया है जब एक दिन पहले ही चौधरी ने पटना में ट्रांसपोर्ट कामगारों के बच्चों के लिए नवगति स्कॉलरशिप शुरू की थी। उन्होंने 2030 तक एक करोड़ लोगों को नौकरी और रोज़गार देने का लक्ष्य भी दोहराया था। अफ़सरों का कहना है कि मोतिहारी मिल जैसी बंद फ़ैक्ट्रियों को फिर चलाना इसी योजना का हिस्सा है।",
+    "चंपारण के किसान संगठन अब पक्की तारीख़ का इंतज़ार करेंगे। जब तक सरकार पैसे और मिल चलाने वाली कंपनी का एलान नहीं करती, तब तक यह एक वादा ही रहेगा, प्रोजेक्ट नहीं।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Bihar Chief Minister Samrat Choudhary. File photo.",
+   "Information and public relations department Government of Bihar",
+   "Attribution",
+   "https://commons.wikimedia.org/wiki/File:Samrat_Chaudhary_in_Rajgir.jpg",
+   "Samrat_Chaudhary_in_Rajgir.jpg",
+   "50% 25%"
+  ]
+ },
+ {
+  "id": "rekha-gupta-sets-up-task-force-under-kapil-mishra-to-speed",
+  "cat": "Housing",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Rekha Gupta sets up task force under Kapil Mishra to speed up property registration in Delhi's unauthorised colonies; free registry for women under study",
+  "d": "Thousands of PM-UDAY applications are stuck between agencies; the government wants registrations to move faster from the new year and is weighing lower fees.",
+  "b": [
+   "Delhi Chief Minister Rekha Gupta has ordered a special task force to clear the backlog under PM-UDAY, the scheme that gives residents of the capital's unauthorised colonies ownership rights over their homes, according to reports in The Statesman, ThePrint and Millennium Post. The task force will be headed by Cabinet Minister Kapil Mishra.",
+   "The decision came after a review meeting at the Delhi Secretariat on Wednesday with MLAs and officials. Reports said the scheme had been slowed by a system in which several agencies handle different stages of the work, and by a shortage of staff to process applications.",
+   "The task force has been asked to clear pending applications and remove technical and administrative hurdles. It will coordinate with the Revenue Department and the agencies concerned, look into problems raised by MLAs from their constituencies, and meet regularly so that issues do not pile up, The Statesman reported.",
+   "The government is also considering cutting the cost for families. According to ThePrint, the Chief Minister said Delhi was looking at waiving property registration charges for women and reducing the fees for others under the scheme. No final decision has been announced.",
+   "Officials want registrations to move faster from the start of the new year. The issue of conveyance deeds and authorisation slips, the two documents residents need to register their property under PM-UDAY, has been extended until January 2027.",
+   "The scale of the task is large. Of the 1,731 unauthorised colonies identified in 2019, 1,511 had been notified for regularisation as of April 6, 2026, according to earlier figures cited by the Chief Minister. The remaining 220 are held up because they fall on forest land, in the Yamuna's O-Zone, or close to protected monuments.",
+   "Unauthorised colonies are home to a large share of Delhi's population, and ownership papers have been a political promise in every recent election in the city. Residents without registered titles often struggle to get bank loans against their homes or to sell them at a fair price.",
+   "Kapil Mishra is expected to hold the task force's first meeting soon. Newswalas will report on any change in fees once the government announces it."
+  ],
+  "s": [
+   {
+    "n": "The Statesman: Delhi govt to simplify PM-UDAY rules for families in unauthorised colonies",
+    "u": "https://www.thestatesman.com/cities/delhi/delhi-govt-to-simplify-pm-uday-rules-for-families-living-in-unauthorised-colonies-to-secure-ownership-rights-of-their-homes-cm-1503675156.html"
+   },
+   {
+    "n": "ThePrint: Delhi govt mulls free property registration for women in unauthorised colonies",
+    "u": "https://theprint.in/india/delhi-govt-mulls-free-property-registration-for-women-in-unauthorised-colones-cm-gupta/3128661/"
+   },
+   {
+    "n": "Millennium Post: Delhi mulls free property registration for women",
+    "u": "https://www.millenniumpost.in/delhi/delhi-mulls-free-property-registration-for-women-in-unauthorised-colonies-gupta-687194"
+   },
+   {
+    "n": "The Statesman: 1,511 unauthorised colonies regularised under PM UDAY",
+    "u": "https://www.thestatesman.com/india/1511-unauthorised-colonies-regularised-under-pm-uday-scheme-in-delhi-cm-gupta-1503579035.html"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "कच्ची कॉलोनियों में रजिस्ट्री तेज़ करने को कपिल मिश्रा की अगुवाई में टास्क फ़ोर्स",
+   "d": "PM-UDAY की हज़ारों अर्ज़ियां अलग-अलग विभागों में अटकी हैं। सरकार नए साल से काम तेज़ करना चाहती है और महिलाओं के लिए मुफ़्त रजिस्ट्री पर विचार कर रही है।",
+   "b": [
+    "दिल्ली की मुख्यमंत्री रेखा गुप्ता ने PM-UDAY योजना का अटका काम निपटाने के लिए एक ख़ास टास्क फ़ोर्स बनाने का आदेश दिया है। इस योजना से राजधानी की कच्ची (अनधिकृत) कॉलोनियों में रहने वालों को उनके घरों का मालिकाना हक़ मिलता है। द स्टेट्समैन, द प्रिंट और मिलेनियम पोस्ट की रिपोर्टों के मुताबिक़ टास्क फ़ोर्स की कमान कैबिनेट मंत्री कपिल मिश्रा को दी गई है।",
+    "यह फ़ैसला बुधवार को दिल्ली सचिवालय में विधायकों और अफ़सरों के साथ हुई समीक्षा बैठक के बाद आया। रिपोर्टों के मुताबिक़ योजना की रफ़्तार इसलिए धीमी है क्योंकि अलग-अलग काम अलग-अलग एजेंसियों के पास हैं और अर्ज़ियां निपटाने के लिए स्टाफ़ भी कम है।",
+    "टास्क फ़ोर्स से कहा गया है कि वह अटकी अर्ज़ियां निपटाए और तकनीकी व प्रशासनिक अड़चनें दूर करे। द स्टेट्समैन के मुताबिक़ यह राजस्व विभाग और दूसरी एजेंसियों के साथ तालमेल रखेगी, विधायकों के इलाक़ों की दिक़्क़तें देखेगी और नियमित बैठकें करेगी ताकि मामले जमा न हों।",
+    "सरकार लोगों का ख़र्च घटाने पर भी सोच रही है। द प्रिंट के मुताबिक़ मुख्यमंत्री ने कहा कि दिल्ली इस योजना में महिलाओं के लिए प्रॉपर्टी रजिस्ट्री फ़ीस माफ़ करने और बाक़ी लोगों के लिए फ़ीस घटाने पर विचार कर रही है। अभी इस पर आख़िरी फ़ैसला नहीं हुआ है।",
+    "अफ़सर चाहते हैं कि नए साल की शुरुआत से रजिस्ट्री का काम तेज़ हो। PM-UDAY में रजिस्ट्री के लिए दो काग़ज़ चाहिए, कन्वेयंस डीड और ऑथराइज़ेशन स्लिप। इन्हें जारी करने की मियाद जनवरी 2027 तक बढ़ा दी गई है।",
+    "काम बहुत बड़ा है। मुख्यमंत्री के बताए पुराने आंकड़ों के मुताबिक़ 2019 में पहचानी गई 1,731 कच्ची कॉलोनियों में से 1,511 को 6 अप्रैल 2026 तक नियमित करने की अधिसूचना जारी हो चुकी थी। बाक़ी 220 इसलिए अटकी हैं क्योंकि वे जंगल की ज़मीन पर, यमुना के ओ-ज़ोन में या संरक्षित स्मारकों के पास बसी हैं।",
+    "दिल्ली की बड़ी आबादी कच्ची कॉलोनियों में रहती है। हर चुनाव में यहां मालिकाना हक़ के काग़ज़ देने का वादा होता रहा है। रजिस्ट्री न होने से लोगों को घर पर बैंक लोन लेने या उसे सही दाम पर बेचने में मुश्किल होती है।",
+    "कपिल मिश्रा जल्द ही टास्क फ़ोर्स की पहली बैठक कर सकते हैं। फ़ीस में बदलाव का एलान होते ही Newswalas इसकी ख़बर देगा।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "Delhi Cabinet Minister Kapil Mishra. File photo.",
+   "delhi.gov.in",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Kapil_Mishra.jpg",
+   "50% 1%"
+  ]
+ },
+ {
+  "id": "jharkhand-assembly-winter-session-opens-with-bjp-protest",
+  "cat": "Jharkhand",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Jharkhand Assembly winter session opens with BJP protest over JPSC and JSSC recruitment; opposition wants a longer sitting",
+  "d": "BJP MLAs raised the demands of job aspirants outside the House as the six-day session began; a vote on the delimitation bill is set for December 22.",
+  "b": [
+   "The winter session of the Jharkhand Assembly opened on Thursday with BJP legislators protesting outside the House over jobs and the state's recruitment examinations, according to IANS. The opposition MLAs took up the demands of candidates preparing for the Jharkhand Public Service Commission (JPSC) and the Jharkhand Staff Selection Commission (JSSC) exams, accusing the Hemant Soren government of delays and irregularities in hiring.",
+   "Recruitment has been one of the most sensitive issues in Jharkhand for years, in a state where government jobs remain the main hope for many educated young people. Young aspirants have often complained of exams being postponed, results held up and cases ending up in court, and the BJP has made the issue a central part of its attack on the JMM-led alliance.",
+   "Inside the House, the opening day was largely ceremonial. Chief Minister Hemant Soren welcomed Speaker Rabindranath Mahato at the start of the session, his office said in a post on social media, without giving details of the agenda.",
+   "The session is scheduled to run from December 17 to December 23, NationPress reported. The government is expected to present a supplementary budget on Friday, and extra time has been set aside on December 22 for a special debate and vote on the delimitation bill, which would change the number of seats in the Assembly. Soren had called a meeting of INDIA bloc legislators earlier this week to plan the alliance's strategy on the bill.",
+   "The BJP says the session is too short for the issues before the state. Its chief whip demanded that the session be extended to at least 15 days, UNI reported, so that the House can discuss unemployment, law and order and the recruitment exams in detail.",
+   "Jharkhand's ruling alliance has a comfortable majority in the 81-member House, so the government's business is not in danger. But with a vote on delimitation and a supplementary budget both due within a week, the opposition is expected to use every sitting to press its demands.",
+   "Newswalas will follow the debate on the delimitation bill and the supplementary budget as the session goes on."
+  ],
+  "s": [
+   {
+    "n": "The Hawk (IANS): BJP stages protest on first day of Jharkhand Assembly's Winter Session",
+    "u": "https://www.thehawk.in/news/states-and-uts/jharkhand/bjp-stages-protest-on-first-day-of-jharkhand-assemblys-winter-session-raises-jobs-recruitment-issues"
+   },
+   {
+    "n": "UNI: Jharkhand winter session opens amid BJP protest",
+    "u": "https://www.uniindia.com/east-india/agitation-jharkhand-student/280144"
+   },
+   {
+    "n": "NationPress: Soren welcomes Speaker as session begins",
+    "u": "https://www.nationpress.com/national/soren-welcomes-speaker-as-session-begins"
+   },
+   {
+    "n": "NationPress: Jharkhand Assembly session: delimitation vote on 22 December",
+    "u": "https://www.nationpress.com/all/jharkhand-delimitation-vote-on-22-december"
+   }
+  ],
+  "hi": {
+   "h": "झारखंड विधानसभा का शीतकालीन सत्र शुरू, JPSC-JSSC भर्ती पर भाजपा का प्रदर्शन",
+   "d": "छह दिन के सत्र के पहले दिन भाजपा विधायकों ने सदन के बाहर नौकरी की मांग उठाई। परिसीमन बिल पर 22 दिसंबर को वोटिंग होगी।",
+   "b": [
+    "झारखंड विधानसभा का शीतकालीन सत्र गुरुवार को शुरू हुआ और पहले ही दिन भाजपा विधायकों ने सदन के बाहर प्रदर्शन किया। आईएएनएस के मुताबिक़ विपक्षी विधायकों ने नौकरियों और भर्ती परीक्षाओं का मुद्दा उठाया। उन्होंने झारखंड लोक सेवा आयोग (JPSC) और झारखंड कर्मचारी चयन आयोग (JSSC) की परीक्षाओं की तैयारी कर रहे युवाओं की मांगें रखीं और हेमंत सोरेन सरकार पर भर्ती में देरी और गड़बड़ी का आरोप लगाया।",
+    "झारखंड में भर्ती का मुद्दा सालों से सबसे संवेदनशील रहा है। युवा अक्सर शिकायत करते हैं कि परीक्षाएं टलती हैं, नतीजे अटकते हैं और मामले अदालत तक पहुंच जाते हैं। भाजपा ने इसे झामुमो के नेतृत्व वाले गठबंधन पर हमले का बड़ा हथियार बना रखा है।",
+    "सदन के अंदर पहला दिन ज़्यादातर औपचारिक रहा। मुख्यमंत्री कार्यालय ने सोशल मीडिया पर बताया कि हेमंत सोरेन ने सत्र की शुरुआत में स्पीकर रवींद्रनाथ महतो का स्वागत किया। पोस्ट में कामकाज का ब्योरा नहीं दिया गया।",
+    "नेशनप्रेस के मुताबिक़ सत्र 17 से 23 दिसंबर तक चलेगा। सरकार शुक्रवार को अनुपूरक बजट पेश कर सकती है। 22 दिसंबर को परिसीमन बिल पर ख़ास बहस और वोटिंग के लिए अलग से समय रखा गया है। इस बिल से विधानसभा की सीटों की संख्या बदलेगी। सोरेन ने इसी हफ़्ते इंडिया गठबंधन के विधायकों की बैठक बुलाकर बिल पर रणनीति बनाई थी।",
+    "भाजपा का कहना है कि राज्य के मुद्दों के लिहाज़ से सत्र बहुत छोटा है। यूएनआई के मुताबिक़ पार्टी के चीफ़ व्हिप ने मांग की कि सत्र कम से कम 15 दिन का हो, ताकि बेरोज़गारी, क़ानून-व्यवस्था और भर्ती परीक्षाओं पर खुलकर चर्चा हो सके।",
+    "81 सदस्यों वाली विधानसभा में सत्ताधारी गठबंधन के पास आराम से बहुमत है, इसलिए सरकार के कामकाज पर कोई ख़तरा नहीं है। लेकिन एक हफ़्ते के अंदर परिसीमन पर वोटिंग और अनुपूरक बजट दोनों होने हैं, इसलिए विपक्ष हर बैठक में अपनी मांगें ज़ोर-शोर से उठा सकता है।",
+    "सत्र आगे बढ़ने के साथ Newswalas परिसीमन बिल और अनुपूरक बजट पर बहस की ख़बर देता रहेगा।"
+   ]
+  },
+  "st": "jharkhand",
+  "ph": [
+   "Jharkhand Chief Minister Hemant Soren. File photo.",
+   "Jharkhand Legislative Assembly",
+   "Attribution",
+   "https://commons.wikimedia.org/wiki/File:Kalpana_Soren_in_Jharkhand_Legislative_Assembly.jpg",
+   "Kalpana_Soren_in_Jharkhand_Legislative_Assembly.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "chhattisgarh-assembly-vandalism-two-aap-leaders-held-along",
+  "cat": "Chhattisgarh",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Chhattisgarh Assembly vandalism: two AAP leaders held along with Chitrakot sarpanch as police register four FIRs",
+  "d": "Arrests were made in Bastar; the BJP calls the storming of the Assembly a conspiracy and blames the Congress, which denies a role.",
+  "b": [
+   "Police in Chhattisgarh have arrested three people, including two local Aam Aadmi Party leaders, in the investigation into the vandalism at the state Assembly complex on December 15, according to Dainik Jagran. Besides Chitrakot sarpanch Bhanwar Maurya, whose arrest was reported on Thursday morning, the paper named AAP leaders Mansingh Netam and Birju Ram Salam. All three were picked up in the Bastar region, it said.",
+   "A report by IANS was more cautious, saying that three people had been arrested but that police had not yet officially confirmed that the arrests were linked to the Assembly incident.",
+   "Police have so far registered four FIRs at the Abhanpur and Rakhi police stations, IANS reported. The cases relate to the gherao of the Assembly by the Sarva Adivasi Samaj and the damage that followed, and include charges under the law on damage to public property among other sections.",
+   "Chief Minister Vishnu Deo Sai has told the police to identify those involved from video footage and arrest them immediately, ANI reported, and has ordered a full review of security arrangements at the Assembly. Earlier this week the state removed the state intelligence chief, the Raipur Collector and the Raipur Rural SP over the security lapse, and said it would try to recover the cost of the damage from those responsible.",
+   "The incident has quickly turned into a political fight. BJP state president Kiran Singh Deo told a press conference that the vandalism was part of a larger conspiracy. Deputy Chief Minister Arun Sao went further and accused the Congress of organising the protest that spilled into the Assembly complex. The Congress, whose state chief Deepak Baij was seen in a viral photograph with the arrested sarpanch, has rejected the charge and announced protests of its own across the state.",
+   "The arrest of AAP functionaries drags yet another party into the row. AAP had not responded to the arrests in detail by Thursday evening, and police have not said what role they believe the two leaders played on December 15.",
+   "The tribal groups behind the protest have been demanding action on land and forest rights. With more arrests expected, the police say the investigation into who planned the gherao is continuing."
+  ],
+  "s": [
+   {
+    "n": "Dainik Jagran (English): Chhattisgarh Assembly case: 3 arrested from Bastar",
+    "u": "https://english.dainikjagranmpcg.com/states/chhattisgarh/chhattisgarh-assembly-vandalism-aap%E2%80%99s-two-leaders-sarpanch-arrested/article-52083"
+   },
+   {
+    "n": "The Hawk (IANS): Police register four FIRs in Chhattisgarh Assembly vandalism case",
+    "u": "https://www.thehawk.in/news/states-and-uts/chhattisgarh/police-register-four-firs-in-chhattisgarh-assembly-vandalism-case"
+   },
+   {
+    "n": "ANI: Chhattisgarh CM orders strict action over Assembly vandalism",
+    "u": "https://www.aninews.in/news/national/general-news/chhattisgarh-cm-orders-strict-action-over-assembly-vandalism-directs-immediate-arrest-of-those-involved20261216202214/"
+   },
+   {
+    "n": "NationPress: Sai orders arrests after Assembly vandalism",
+    "u": "https://www.nationpress.com/national/sai-orders-arrests-after-assembly-vandalism"
+   }
+  ],
+  "hi": {
+   "h": "छत्तीसगढ़ विधानसभा में तोड़फोड़: सरपंच के साथ AAP के दो नेता गिरफ़्तार, चार FIR",
+   "d": "गिरफ़्तारियां बस्तर से हुईं। भाजपा ने इसे साज़िश बताया और कांग्रेस पर आरोप लगाया, कांग्रेस ने इनकार किया।",
+   "b": [
+    "छत्तीसगढ़ पुलिस ने 15 दिसंबर को विधानसभा परिसर में हुई तोड़फोड़ की जांच में तीन लोगों को गिरफ़्तार किया है। इनमें आम आदमी पार्टी के दो स्थानीय नेता भी हैं। दैनिक जागरण के मुताबिक़ चित्रकोट के सरपंच भंवर मौर्य के अलावा AAP नेता मानसिंह नेताम और बिरजू राम सलाम पकड़े गए हैं। मौर्य की गिरफ़्तारी की ख़बर गुरुवार सुबह आई थी। अख़बार के मुताबिक़ तीनों को बस्तर इलाक़े से पकड़ा गया।",
+    "आईएएनएस की रिपोर्ट थोड़ी सतर्क है। उसके मुताबिक़ तीन लोग गिरफ़्तार हुए हैं, लेकिन पुलिस ने अभी आधिकारिक तौर पर यह नहीं कहा है कि ये गिरफ़्तारियां विधानसभा वाली घटना से जुड़ी हैं।",
+    "आईएएनएस के अनुसार पुलिस अब तक अभनपुर और राखी थानों में चार एफ़आईआर दर्ज कर चुकी है। ये मामले सर्व आदिवासी समाज के विधानसभा घेराव और उसके बाद हुई तोड़फोड़ से जुड़े हैं। इनमें सरकारी संपत्ति को नुक़सान पहुंचाने वाले क़ानून समेत कई धाराएं लगाई गई हैं।",
+    "एएनआई के मुताबिक़ मुख्यमंत्री विष्णुदेव साय ने पुलिस से कहा है कि वीडियो फ़ुटेज से आरोपियों की पहचान करके उन्हें फ़ौरन गिरफ़्तार किया जाए। उन्होंने विधानसभा की सुरक्षा की पूरी समीक्षा के आदेश भी दिए हैं। इसी हफ़्ते सरकार ने सुरक्षा में चूक पर ख़ुफ़िया प्रमुख, रायपुर कलेक्टर और रायपुर ग्रामीण एसपी को हटा दिया था। सरकार ने यह भी कहा था कि नुक़सान की भरपाई दोषियों से की जाएगी।",
+    "यह मामला जल्दी ही सियासी लड़ाई बन गया है। भाजपा प्रदेश अध्यक्ष किरण सिंह देव ने प्रेस कॉन्फ़्रेंस में कहा कि तोड़फोड़ एक बड़ी साज़िश का हिस्सा थी। उपमुख्यमंत्री अरुण साव ने सीधे कांग्रेस पर आरोप लगाया कि उसी ने यह आंदोलन कराया जो विधानसभा परिसर तक पहुंच गया। कांग्रेस ने आरोप को ख़ारिज किया है और पूरे राज्य में विरोध प्रदर्शन का एलान किया है। गिरफ़्तार सरपंच की प्रदेश कांग्रेस अध्यक्ष दीपक बैज के साथ एक तस्वीर वायरल हुई थी।",
+    "AAP नेताओं की गिरफ़्तारी से इस विवाद में एक और पार्टी जुड़ गई है। गुरुवार शाम तक AAP ने इन गिरफ़्तारियों पर विस्तार से कुछ नहीं कहा था। पुलिस ने भी अभी नहीं बताया है कि 15 दिसंबर को इन दोनों नेताओं की क्या भूमिका थी।",
+    "इस आंदोलन के पीछे के आदिवासी संगठन ज़मीन और जंगल के अधिकारों पर कार्रवाई की मांग कर रहे हैं। पुलिस का कहना है कि घेराव की योजना किसने बनाई, इसकी जांच जारी है और आगे और गिरफ़्तारियां हो सकती हैं।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "Chhattisgarh Chief Minister Vishnu Deo Sai. File photo.",
+   "Ministry of Steel",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Vishnu_Deo_Sai_at_the_launch_of_the_MSTC_Metal_Mandi_“M3”_Portal,_on_the_occasion_of_the_National_seminar_on_“Steel_making_through_Induction_furnace_route_current_challenges_and_future_prospects”_(1).jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "at-saharanpur-rally-rahul-gandhi-says-he-is-looking-for",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "At Saharanpur rally, Rahul Gandhi says he is 'looking for fearless people', claims Congress has 'spies' even in the PM's house",
+  "d": "In their first joint UP rally before 2027, Rahul and Priyanka Gandhi put on a show of strength as seat-sharing talks with the Samajwadi Party hit their deadline day.",
+  "b": [
+   "Congress leader Rahul Gandhi used a large rally in Saharanpur on Thursday to attack Prime Minister Narendra Modi and the BJP, telling the crowd that his fight was against fear rather than any one person and that he was 'looking for fearless people in politics', according to UNI. He shared the stage with Priyanka Gandhi Vadra in what was billed as the siblings' first joint public meeting in Uttar Pradesh ahead of the 2027 Assembly election.",
+   "The remark that drew the most attention came when Gandhi claimed that his party had 'spies' in many government offices, including the Prime Minister's residence and agencies such as the ED, CBI and the Income Tax Department, The Statesman reported. The BJP has not yet responded in detail to the claim, which Gandhi offered without evidence.",
+   "Gandhi also turned on other opposition parties. According to National Herald and The Statesman, he criticised the DMK, Sharad Pawar's NCP (SP), the RJD, Asaduddin Owaisi and Chandrashekhar Azad over their stand on the delimitation bill, and said not a single Congress MP had backed down when the bill was put to vote in Parliament.",
+   "He also defended the party's UP in-charge Rajendra Pal Gautam over a recent remark about Jinnah. Gautam had made a mistake, admitted it and apologised, Gandhi said, but was still being attacked because he is a Dalit, ANI reported.",
+   "The rally came on the day the Congress had set as its own deadline for a seat-sharing deal with Akhilesh Yadav's Samajwadi Party. Reports say the Congress has turned down the SP's reported offer of 26 seats, and that Saharanpur became an early sore point after the SP named candidates for the Saharanpur Dehat and Behat seats. Daily Jagran described the rally as a message to the SP before final talks, with a meeting between the Gandhis and Akhilesh Yadav possible.",
+   "Local MP Imran Masood said before the rally that the BJP could not be defeated in UP without Rahul Gandhi, and accused the SP of stalling even though the Congress has accepted Akhilesh as the alliance's chief ministerial face. Suheldev Bharatiya Samaj Party chief Om Prakash Rajbhar mocked the two leaders as 'two princes of fallen kingdoms'.",
+   "Not all coverage was kind to the speech. The Hans India said Gandhi spent most of his time attacking Modi and offered little on a development agenda for the state's voters."
+  ],
+  "s": [
+   {
+    "n": "UNI: Looking for fearless people in politics: Rahul",
+    "u": "https://www.uniindia.com/north-india/politics-up-rahul-gandhi-saharanpur/280387"
+   },
+   {
+    "n": "The Statesman: Rahul Gandhi at Saharanpur rally",
+    "u": "https://www.thestatesman.com/india/we-have-spies-everywhere-inside-pms-house-in-ed-cbi-and-it-dept-rahul-gandhi-at-saharanpur-rally-1503675542.html"
+   },
+   {
+    "n": "National Herald: At Saharanpur rally, Rahul takes dig at NCP-SP, DMK, RJD, Owaisi, Azad",
+    "u": "https://www.nationalheraldindia.com/politics/rahul-gandhi-saharanpur-rally-targets-opposition-leaders-delimitation-bill"
+   },
+   {
+    "n": "Daily Jagran: Saharanpur rally a show of strength before seat-sharing talks",
+    "u": "https://www.thedailyjagran.com/india/news/up-poll-rahul-priyanka-gandhi-saharanpur-rally-show-of-strength-to-samajwadi-party-final-talks-on-seat-sharing-10340224"
+   },
+   {
+    "n": "Outlook: Rajbhar takes a dig at Akhilesh over Congress-SP seat talks",
+    "u": "https://www.outlookindia.com/elections/up-elections-2027-om-prakash-rajbhar-akhilesh-yadav-congress-sp-seat-sharing-rahul-gandhi"
+   }
+  ],
+  "hi": {
+   "h": "सहारनपुर में राहुल बोले- निडर लोगों की तलाश है, PM के घर तक हमारे जासूस",
+   "d": "2027 से पहले यूपी में राहुल और प्रियंका की पहली साझा रैली। उसी दिन सपा से सीट बंटवारे की कांग्रेस की डेडलाइन भी थी।",
+   "b": [
+    "कांग्रेस नेता राहुल गांधी ने गुरुवार को सहारनपुर की बड़ी रैली में प्रधानमंत्री नरेंद्र मोदी और भाजपा पर जमकर निशाना साधा। यूएनआई के मुताबिक़ उन्होंने कहा कि उनकी लड़ाई किसी एक व्यक्ति से नहीं, डर से है, और उन्हें राजनीति में निडर लोगों की तलाश है। मंच पर प्रियंका गांधी वाड्रा भी थीं। 2027 के विधानसभा चुनाव से पहले यूपी में यह दोनों भाई-बहन की पहली साझा जनसभा बताई जा रही थी।",
+    "सबसे ज़्यादा चर्चा उस बयान की हुई जिसमें राहुल ने दावा किया कि कांग्रेस के 'जासूस' कई सरकारी दफ़्तरों में हैं। द स्टेट्समैन के मुताबिक़ उन्होंने प्रधानमंत्री आवास, ईडी, सीबीआई और आयकर विभाग का नाम लिया। राहुल ने इस दावे का कोई सबूत नहीं दिया। भाजपा की ओर से अभी इस पर विस्तार से जवाब नहीं आया है।",
+    "राहुल ने दूसरी विपक्षी पार्टियों को भी नहीं छोड़ा। नेशनल हेराल्ड और द स्टेट्समैन के अनुसार उन्होंने परिसीमन बिल पर रुख़ को लेकर डीएमके, शरद पवार की एनसीपी (एसपी), आरजेडी, असदुद्दीन ओवैसी और चंद्रशेखर आज़ाद पर सवाल उठाए। उन्होंने कहा कि संसद में इस बिल पर वोटिंग के वक़्त कांग्रेस का एक भी सांसद पीछे नहीं हटा।",
+    "उन्होंने यूपी प्रभारी राजेंद्र पाल गौतम का भी बचाव किया, जिन्होंने हाल में जिन्ना पर बयान दिया था। एएनआई के मुताबिक़ राहुल ने कहा कि गौतम से ग़लती हुई, उन्होंने उसे माना और माफ़ी भी मांगी, फिर भी उन पर हमले हो रहे हैं क्योंकि वे दलित हैं।",
+    "यह रैली उसी दिन हुई जिसे कांग्रेस ने अखिलेश यादव की समाजवादी पार्टी से सीट बंटवारे की आख़िरी तारीख़ बताया था। रिपोर्टों के मुताबिक़ कांग्रेस ने सपा की कथित 26 सीटों की पेशकश ठुकरा दी है। सपा ने सहारनपुर देहात और बेहट सीटों पर उम्मीदवार घोषित कर दिए थे, जिससे सहारनपुर शुरू से विवाद की जड़ बना। दैनिक जागरण ने रैली को आख़िरी दौर की बातचीत से पहले सपा को दिया गया संदेश बताया। गांधी परिवार और अखिलेश की मुलाक़ात भी हो सकती है।",
+    "रैली से पहले स्थानीय सांसद इमरान मसूद ने कहा कि राहुल गांधी के बिना यूपी में भाजपा को हराया नहीं जा सकता। उन्होंने आरोप लगाया कि कांग्रेस ने अखिलेश को मुख्यमंत्री का चेहरा मान लिया है, फिर भी सपा बातचीत लटका रही है। सुभासपा प्रमुख ओम प्रकाश राजभर ने दोनों नेताओं को 'उजड़ी हुई सल्तनतों के दो शहज़ादे' कहकर तंज़ कसा।",
+    "भाषण की तारीफ़ हर जगह नहीं हुई। द हंस इंडिया ने लिखा कि राहुल ने ज़्यादातर वक़्त मोदी पर हमले में लगाया और राज्य के वोटरों के लिए विकास की कोई ठोस बात कम रखी।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Rahul Gandhi and Priyanka Gandhi Vadra at an earlier event. File photo.",
+   "The Times of India",
+   "CC BY 3.0",
+   "https://creativecommons.org/licenses/by/3.0",
+   "Rahul_Gandhi,_Priyanka_Gandhi_Vadra.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "yogi-government-tables-rs-80-447-crore-supplementary-budget",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 6:03 PM",
+  "ts": "2026-12-17T18:03:01+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi government tables Rs 80,447 crore supplementary budget, with Rs 60,000 crore set aside for the CM Kamal scheme for women",
+  "d": "Finance Minister Suresh Khanna's second supplementary budget for 2026-27 is far bigger than the Rs 50,000 crore first expected; the House will debate and vote on it on Friday.",
+  "b": [
+   "The Uttar Pradesh government on Thursday placed a second supplementary budget of Rs 80,446.96 crore for 2026-27 before the state Assembly, a much larger sum than the Rs 50,000 crore to Rs 75,000 crore that had been talked about in the days before the sitting. Finance Minister Suresh Khanna presented the demands in the winter session, which began on December 11, according to reports in Prabhat Khabar, Haribhoomi and other Hindi outlets.",
+   "Almost the entire amount is for day-to-day spending. Reports put revenue expenditure at Rs 79,359.24 crore, capital outlay at about Rs 1,079 crore and a small sum of Rs 8.46 crore for public debt. One report gave the capital portion as Rs 1,087.72 crore, so the final split will be clear only from the official documents.",
+   "The biggest single item, according to a breakdown published by News Watch India, is Rs 60,000 crore for the Mukhyamantri Kamal Yojana, the government's new scheme for women. Another Rs 12,500 crore is set aside for the Mukhyamantri Kisan Kalyan Yojana for farmers. The same list shows Rs 1,000 crore for Ayushman Bharat health cover and Rs 547.40 crore for the Jal Jeevan Mission, which brings piped water to rural homes.",
+   "The timing matters. Uttar Pradesh votes for a new Assembly in 2027, and both the women's scheme and the farmers' scheme are expected to be central to the BJP's campaign. Opposition parties have repeatedly accused the government of announcing large schemes close to an election, while the government says the money is for promises already made in the main budget.",
+   "A live report by Haribhoomi said the budget was tabled after noisy scenes in the House, and that proceedings were adjourned for a while after the uproar. With this supplementary budget, the report said, the state's total budget for the year goes past Rs 10.52 lakh crore.",
+   "The House is scheduled to debate and vote on the supplementary demands on Friday, December 18. Reports also say an interim budget for 2027-28 is on the session's agenda, since a full budget may not be possible before the election.",
+   "Thursday's sitting also took place against the backdrop of protests outside the Assembly, where police detained Nishad Party workers demanding reservation for the community. Newswalas will update this story with details of the debate."
+  ],
+  "s": [
+   {
+    "n": "Prabhat Khabar: UP Assembly winter session third day, supplementary budget",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-assembly-winter-session-2026-third-day-yogi-government-supplementary-budget-december-17"
+   },
+   {
+    "n": "Haribhoomi: UP Supplementary Budget 2026 live updates",
+    "u": "https://www.haribhoomi.com/state-local/uttar-pradesh/news/up-supplementary-budget-2026-live-updates-vidhan-sabha-suresh-khanna-women-farmers-focus-126256"
+   },
+   {
+    "n": "News Watch India: UP Supplementary Budget 2026-27 allocations",
+    "u": "https://newswatchindia.com/up-supplementary-budget-2026-27-yogi-government/"
+   },
+   {
+    "n": "Live Times: Rs 80,446.96 crore supplementary budget presented",
+    "u": "https://www.livetimes.news/regional/uttar-pradesh/up-budget-supplementary-budget-presented-legislative-assembly-235784"
+   },
+   {
+    "n": "TNP News: Yogi government presents Rs 80,447 crore supplementary budget",
+    "u": "https://tnpnews.in/state/yogi-government-presents-supplementary-budget-80447-crore-up-34836"
+   }
+  ],
+  "hi": {
+   "h": "योगी सरकार का 80,447 करोड़ का अनुपूरक बजट, महिलाओं की कमल योजना को 60 हज़ार करोड़",
+   "d": "वित्त मंत्री सुरेश खन्ना का यह दूसरा अनुपूरक बजट 50 हज़ार करोड़ के अनुमान से कहीं बड़ा है। शुक्रवार को सदन में इस पर बहस और वोटिंग होगी।",
+   "b": [
+    "उत्तर प्रदेश सरकार ने गुरुवार को विधानसभा में 2026-27 का दूसरा अनुपूरक बजट पेश किया। इसका आकार 80,446.96 करोड़ रुपये है। सत्र से पहले 50 हज़ार से 75 हज़ार करोड़ रुपये तक की बात हो रही थी, लेकिन बजट उससे कहीं बड़ा निकला। प्रभात ख़बर, हरिभूमि और दूसरे हिंदी अख़बारों के मुताबिक़ वित्त मंत्री सुरेश खन्ना ने इसे शीतकालीन सत्र में रखा, जो 11 दिसंबर से चल रहा है।",
+    "इस पैसे का लगभग पूरा हिस्सा रोज़मर्रा के ख़र्च के लिए है। रिपोर्टों के अनुसार राजस्व ख़र्च 79,359.24 करोड़ रुपये, पूंजीगत ख़र्च क़रीब 1,079 करोड़ रुपये और सरकारी क़र्ज़ के लिए 8.46 करोड़ रुपये हैं। एक रिपोर्ट में पूंजीगत हिस्सा 1,087.72 करोड़ रुपये बताया गया है, इसलिए सही आंकड़ा सरकारी दस्तावेज़ों से ही साफ़ होगा।",
+    "न्यूज़ वॉच इंडिया के ब्योरे के मुताबिक़ सबसे बड़ी रक़म, 60,000 करोड़ रुपये, मुख्यमंत्री कमल योजना के लिए है। यह महिलाओं के लिए सरकार की नई योजना है। किसानों की मुख्यमंत्री किसान कल्याण योजना को 12,500 करोड़ रुपये मिले हैं। इसी सूची में आयुष्मान भारत के लिए 1,000 करोड़ और गांवों में नल से पानी पहुंचाने वाले जल जीवन मिशन के लिए 547.40 करोड़ रुपये हैं।",
+    "इस बजट का समय अहम है। 2027 में यूपी में विधानसभा चुनाव हैं। महिलाओं और किसानों की ये दोनों योजनाएं भाजपा के प्रचार का बड़ा हिस्सा मानी जा रही हैं। विपक्ष बार-बार आरोप लगाता रहा है कि सरकार चुनाव से ठीक पहले बड़ी योजनाएं ला रही है। सरकार का कहना है कि यह पैसा उन वादों के लिए है जो मुख्य बजट में पहले ही किए गए थे।",
+    "हरिभूमि की लाइव रिपोर्ट के मुताबिक़ बजट सदन में हंगामे के बाद पेश हुआ और कुछ देर के लिए कार्यवाही रोकनी पड़ी। रिपोर्ट के अनुसार इस अनुपूरक बजट के बाद राज्य का इस साल का कुल बजट 10.52 लाख करोड़ रुपये से ऊपर चला गया है।",
+    "सदन में शुक्रवार, 18 दिसंबर को इस पर बहस और वोटिंग होनी है। रिपोर्टों के मुताबिक़ इस सत्र में 2027-28 का अंतरिम बजट भी रखा जा सकता है, क्योंकि चुनाव से पहले पूरा बजट लाना शायद मुमकिन न हो।",
+    "गुरुवार को विधानसभा के बाहर भी माहौल गर्म रहा। निषाद समाज के लिए आरक्षण की मांग कर रहे निषाद पार्टी के कार्यकर्ताओं को पुलिस ने हिरासत में लिया। बहस का ब्योरा आने पर Newswalas यह ख़बर अपडेट करेगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Uttar Pradesh Finance Minister Suresh Khanna. File photo.",
+   "Ministry of Water Resources, River Development and Ganga Rejuvenation",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_Minister_of_Urban_Development,_Uttar_Pradesh,_Shri_Suresh_Khanna_meeting_the_Union_Minister_for_Water_Resources,_River_Development_and_Ganga_Rejuvenation,_Sushri_Uma_Bharti,_in_New_Delhi_on_June_21,_2017.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "philippine-senate-votes-on-removing-vice-president-sara",
+  "cat": "Philippines",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Philippine Senate votes on removing Vice President Sara Duterte; 14 guilty votes out of 20 needed to convict on unexplained wealth charge",
+  "d": "Early votes reported by live coverage were for conviction. A guilty verdict would remove her from office and bar her from the 2028 presidential race she has already entered.",
+  "b": [
+   "The Philippine Senate, sitting as an impeachment court, began voting on Thursday on whether to convict Vice President Sara Duterte, the daughter of former President Rodrigo Duterte and a declared candidate for the 2028 presidential election, according to live coverage by the Inquirer, The Daily Tribune, GMA News and Rappler.",
+   "Only one charge remains. Article II accuses her of unexplained wealth and inaccurate statements of assets, amounting to a culpable violation of the Constitution and a betrayal of public trust. Three other articles of impeachment were dropped in October to speed up the trial. In final arguments this week, prosecutors cited about 817 million pesos in wealth they said she could not explain, while her lawyers said the case had not been proved.",
+   "The court has ruled that 14 guilty votes are needed to convict, out of 20 senators eligible to vote. Four senators, Robin Padilla, Bong Go, Loren Legarda and Ronald dela Rosa, were excluded from voting, and the Supreme Court upheld their exclusion by 9 votes to 5 on December 9, according to the reports. Earlier in the trial the bar had been 16 of all 24 senators.",
+   "Senators vote one by one in alphabetical order, with Senate President Francis Escudero, the presiding officer, voting last. Early in the voting, the live blogs reported guilty votes from Senators Bam Aquino, JV Ejercito and Pia Cayetano, while Senator Alan Peter Cayetano pushed for a mistrial. One outlet, ByteWire News, reported a 15-5 vote to convict, but the major Philippine outlets had not confirmed a final tally at the time of writing.",
+   "A conviction would remove Duterte from office and, depending on the court's ruling, could bar her from holding public office for life, ending her plan to run for president in 2028. An acquittal would leave her in office and strengthen her position against President Ferdinand Marcos Jr, whose allies led the impeachment in the House of Representatives in May.",
+   "The case has deepened the split between the Marcos and Duterte families, once allies who won the 2022 election together. Rodrigo Duterte is himself facing charges at the International Criminal Court over killings during his anti-drug campaign.",
+   "Newswalas will update this story when the Senate announces the final result."
+  ],
+  "s": [
+   {
+    "n": "Inquirer: Live updates: Sara Duterte impeachment verdict",
+    "u": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+   },
+   {
+    "n": "Daily Tribune: Live updates: Sara Duterte impeachment verdict",
+    "u": "https://tribune.net.ph/2026/12/17/live-updates-sara-duterte-impeachment-verdict"
+   },
+   {
+    "n": "Philippine News Agency: Senate court sets 14-vote threshold to convict VP Sara",
+    "u": "https://pna.gov.ph/article/senate-court-sets-14-vote-threshold-to-convict-vp-sara"
+   },
+   {
+    "n": "Rappler: Judgment day: Impeachment court decides on political fate of Sara Duterte",
+    "u": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/"
+   },
+   {
+    "n": "Manila Times: Judgement Day: Senate to decide Sara's fate",
+    "u": "https://www.manilatimes.net/2026/12/17/news/judgement-day-senate-to-decide-saras-fate/2492869"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "फिलीपींस की उपराष्ट्रपति सारा दुतेर्ते पर सीनेट में वोटिंग, दोषी ठहराने के लिए 20 में से 14 वोट ज़रूरी",
+   "d": "लाइव कवरेज में शुरुआती वोट दोषी ठहराने के पक्ष में बताए गए। दोषी पाए जाने पर वह पद से हटेंगी और 2028 के राष्ट्रपति चुनाव से बाहर हो जाएंगी।",
+   "b": [
+    "इन्क्वायरर, डेली ट्रिब्यून, जीएमए न्यूज़ और रैपलर की लाइव कवरेज के मुताबिक फिलीपींस की सीनेट ने महाभियोग अदालत के तौर पर गुरुवार को उपराष्ट्रपति सारा दुतेर्ते पर वोटिंग शुरू की। सारा पूर्व राष्ट्रपति रोड्रिगो दुतेर्ते की बेटी हैं और 2028 के राष्ट्रपति चुनाव में उतरने का ऐलान कर चुकी हैं।",
+    "अब सिर्फ एक आरोप बचा है। आर्टिकल II में उन पर ऐसी संपत्ति रखने का आरोप है जिसका हिसाब नहीं है, और संपत्ति के ब्योरे में गलत जानकारी देने का। इसे संविधान का उल्लंघन और जनता के भरोसे से धोखा बताया गया है। मुकदमा जल्दी निपटाने के लिए अक्टूबर में बाकी तीन आरोप हटा दिए गए थे। इस हफ्ते आखिरी बहस में अभियोजन ने करीब 81.7 करोड़ पेसो की ऐसी संपत्ति का ज़िक्र किया जिसका, उनके मुताबिक, हिसाब नहीं दिया गया। सारा के वकीलों ने कहा कि आरोप साबित नहीं हुए।",
+    "अदालत ने तय किया है कि दोषी ठहराने के लिए वोट डालने वाले 20 सीनेटरों में से 14 के वोट चाहिए। रिपोर्टों के मुताबिक चार सीनेटर, रॉबिन पडिला, बोंग गो, लॉरेन लेगार्डा और रोनाल्ड डेला रोसा, वोटिंग से बाहर रखे गए। 9 दिसंबर को सुप्रीम कोर्ट ने 9-5 के फैसले से इसे सही ठहराया। मुकदमे की शुरुआत में सभी 24 सीनेटरों में से 16 वोट की ज़रूरत थी।",
+    "सीनेटर वर्णमाला के क्रम में एक-एक कर वोट डालते हैं और अध्यक्षता कर रहे सीनेट प्रेसिडेंट फ्रांसिस एस्कुडेरो सबसे आखिर में वोट देते हैं। लाइव ब्लॉग के मुताबिक शुरुआत में सीनेटर बाम एक्विनो, जेवी एजेरसिटो और पिया कायेटानो ने दोषी के पक्ष में वोट दिया, जबकि सीनेटर एलन पीटर कायेटानो ने मुकदमा रद्द करने की मांग की। एक वेबसाइट बाइटवायर न्यूज़ ने 15-5 से दोषी ठहराए जाने की खबर दी, लेकिन यह खबर लिखे जाने तक फिलीपींस के बड़े मीडिया ने अंतिम आंकड़े की पुष्टि नहीं की थी।",
+    "दोषी ठहराए जाने पर सारा दुतेर्ते पद से हट जाएंगी। अदालत के फैसले के हिसाब से उन पर उम्र भर कोई सरकारी पद संभालने पर रोक भी लग सकती है, जिससे 2028 में राष्ट्रपति बनने की उनकी योजना खत्म हो जाएगी। बरी होने पर वह पद पर बनी रहेंगी और राष्ट्रपति फर्डिनांड मार्कोस जूनियर के खिलाफ उनकी स्थिति मज़बूत होगी। मई में संसद के निचले सदन में मार्कोस के समर्थकों ने ही महाभियोग चलाया था।",
+    "इस मामले ने मार्कोस और दुतेर्ते परिवारों के बीच की दरार और गहरी कर दी है। दोनों परिवार 2022 का चुनाव साथ मिलकर जीते थे। रोड्रिगो दुतेर्ते खुद नशे के खिलाफ अभियान में हुई हत्याओं को लेकर अंतरराष्ट्रीय अपराध अदालत (ICC) में मुकदमा झेल रहे हैं।",
+    "सीनेट के अंतिम नतीजे का ऐलान होते ही Newswalas यह खबर अपडेट करेगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "From the Philippine News Agency website: RECESS. The empty august hall of the Philippine Senate in Pasay City on Thursday (May 29, 2025). File photo.",
+   "Philippine News Agency photo by Avito Dalan",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Philippine_Senate_Session_Hall.jpg",
+   "Philippine_Senate_Session_Hall.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "three-former-sequoia-india-partners-close-a-335-million",
+  "cat": "Startups",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Three former Sequoia India partners close a $335 million debut fund, Mettle Capital, to back about 20 Indian start-ups",
+  "d": "Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma, who left Peak XV in February, will write cheques of $5 million to $30 million. Nearly 80% of the deals they see involve AI.",
+  "b": [
+   "A new Bengaluru venture capital firm started by three former partners of Sequoia Capital India has raised $335 million, about Rs 3,000 crore, for its first fund, according to a TechCrunch report summarised by Dealroom, NewsBytes and other outlets this week.",
+   "The firm, Mettle Capital, was founded by Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma. All three were partners at Sequoia Capital India and stayed on at Peak XV Partners, the name the Indian business took after it split from the US firm in 2023. They left Peak XV in February 2026, and Peak XV's managing director described the parting as the result of an internal disagreement, according to the reports.",
+   "Mettle plans to make about 20 investments from the fund, with first cheques of $5 million to $30 million, from the seed stage up to Series B. Most of the money has come from overseas institutions such as university endowments, pension funds and family offices, the reports said.",
+   "The partners point to their record. At Sequoia and Peak XV they backed companies including the investment app Groww, the payments firm Razorpay, Honasa Consumer, which owns the Mamaearth brand, and the data company Atlan. Mettle says more than ten companies its partners backed have passed $100 million in annual revenue, and six have listed on Indian stock exchanges.",
+   "The firm has not set aside a fixed share of the fund for artificial intelligence, but the partners said nearly 80 per cent of the deals they now see involve AI companies. That matches a wider trend: reports this month said AI is leading a revival in funding for Indian start-ups after two slow years.",
+   "The fund is much smaller than Peak XV's own $1.3 billion raise or Accel's $550 million India fund. But Dealroom said it ranks among the largest debut funds raised by Indian investors, at a time when many smaller funds have struggled to raise money.",
+   "For founders, the new fund adds another large investor at the stage where Indian start-ups have often found money hardest to get: after the first round and before the big growth rounds. Mettle has not yet announced its first investments."
+  ],
+  "s": [
+   {
+    "n": "Dealroom: Ex-Sequoia trio raises $335M debut fund for Indian startups",
+    "u": "https://app.dealroom.co/news/note/ex-sequoia-trio-raises-335m-debut-fund-for-indian-startups"
+   },
+   {
+    "n": "NewsBytes: Ex-Sequoia partners launch $335M fund to back Indian start-ups",
+    "u": "https://www.newsbytesapp.com/news/business/ex-sequoia-partners-launch-335m-fund-to-back-indian-start-ups/story"
+   },
+   {
+    "n": "FourWeekMBA: Ex-Sequoia trio raises $335M Mettle fund for 20 India bets",
+    "u": "https://fourweekmba.com/ai-ex-sequoia-trio-raises-335m-mettle-fund-for-20-india-bets/"
+   },
+   {
+    "n": "Tice News: AI leads India's startup revival as funding hits $857 million",
+    "u": "https://www.tice.news/tice-dispatch/startup-news-today-ai-funding-rebound-regulatory-shifts-india-12856475"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "सिकोइया इंडिया के तीन पूर्व पार्टनरों ने जुटाया 33.5 करोड़ डॉलर का पहला फंड, 20 स्टार्टअप में लगाएंगे पैसा",
+   "d": "फरवरी में पीक XV छोड़ने वाले आशीष अग्रवाल, ईशान मित्तल और तेजेश्वी शर्मा ने मेटल कैपिटल बनाई है। उनके पास आने वाली करीब 80% डील AI से जुड़ी हैं।",
+   "b": [
+    "सिकोइया कैपिटल इंडिया के तीन पूर्व पार्टनरों की बनाई बेंगलुरु की नई वेंचर कैपिटल कंपनी ने अपने पहले फंड के लिए 33.5 करोड़ डॉलर यानी करीब 3,000 करोड़ रुपये जुटाए हैं। इस हफ्ते डीलरूम, न्यूज़बाइट्स और दूसरी जगहों पर छपी टेकक्रंच की रिपोर्ट में यह जानकारी दी गई।",
+    "कंपनी का नाम मेटल कैपिटल है और इसे आशीष अग्रवाल, ईशान मित्तल और तेजेश्वी शर्मा ने बनाया है। तीनों सिकोइया कैपिटल इंडिया में पार्टनर थे और 2023 में अमेरिकी कंपनी से अलग होकर पीक XV पार्टनर्स नाम अपनाने के बाद भी वहीं रहे। रिपोर्टों के मुताबिक फरवरी 2026 में तीनों ने पीक XV छोड़ दिया। पीक XV के मैनेजिंग डायरेक्टर ने इसे अंदरूनी मतभेद का नतीजा बताया था।",
+    "मेटल इस फंड से करीब 20 कंपनियों में पैसा लगाएगी। पहली बार में हर कंपनी को 50 लाख से 3 करोड़ डॉलर तक मिलेंगे, सीड स्टेज से लेकर सीरीज़ बी तक। रिपोर्टों के मुताबिक ज़्यादातर पैसा विदेशी संस्थाओं से आया है, जैसे यूनिवर्सिटी एंडोमेंट, पेंशन फंड और अमीर परिवारों के फैमिली ऑफिस।",
+    "पार्टनर अपने पुराने रिकॉर्ड की बात करते हैं। सिकोइया और पीक XV में रहते हुए उन्होंने निवेश ऐप ग्रो, पेमेंट कंपनी रेज़रपे, मामाअर्थ ब्रांड वाली होनासा कंज़्यूमर और डेटा कंपनी एटलन जैसी कंपनियों में पैसा लगाया था। मेटल का कहना है कि उसके पार्टनरों की चुनी 10 से ज़्यादा कंपनियों की सालाना कमाई 10 करोड़ डॉलर पार कर चुकी है और छह भारतीय शेयर बाज़ार में लिस्ट हो चुकी हैं।",
+    "फर्म ने AI के लिए फंड का कोई तय हिस्सा अलग नहीं रखा है, लेकिन पार्टनरों का कहना है कि अब उनके पास आने वाली करीब 80 फीसदी डील AI कंपनियों की हैं। यह बड़े रुझान से मेल खाता है। इस महीने की रिपोर्टों में बताया गया कि दो सुस्त सालों के बाद भारतीय स्टार्टअप में निवेश की वापसी AI की अगुवाई में हो रही है।",
+    "यह फंड पीक XV के 1.3 अरब डॉलर और एक्सेल के 55 करोड़ डॉलर वाले इंडिया फंड से काफी छोटा है। लेकिन डीलरूम के मुताबिक भारतीय निवेशकों के पहले फंड में यह सबसे बड़े फंडों में गिना जाएगा, ऐसे वक्त में जब कई छोटे फंड पैसा जुटाने में जूझ रहे हैं।",
+    "स्टार्टअप शुरू करने वालों के लिए इससे उस दौर में एक और बड़ा निवेशक मिल गया है, जहां भारतीय स्टार्टअप को पैसा सबसे मुश्किल से मिलता है, यानी पहले राउंड के बाद और बड़े ग्रोथ राउंड से पहले। मेटल ने अपने पहले निवेश का ऐलान अभी नहीं किया है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "UB City in Bengaluru, India's start-up capital. File photo.",
+   "Unknown",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "UB_City.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "avengers-doomsday-opens-in-india-to-mixed-reviews-but-a-huge",
+  "cat": "Box office",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Avengers: Doomsday opens in India to mixed reviews but a huge start; early estimates put first-day net near Rs 50 crore by late morning",
+  "d": "Advance sales for the first day alone crossed Rs 100 crore, more than the India openings of Infinity War and Endgame put together. English shows lead, Hindi is second.",
+  "b": [
+   "Marvel's Avengers: Doomsday opened in Indian cinemas on Thursday, a day before its US release, and box office trackers say it is heading for one of the biggest first days ever for a Hollywood film in the country, even as early reviews are mixed.",
+   "By 11.03 am, the trade website Sacnilk's live estimate showed about Rs 49.95 crore India net across all languages, with the English version contributing Rs 29.87 crore and the Hindi dubbed version Rs 14.48 crore, from 10,202 shows. Live figures of this kind are largely driven by tickets sold in advance and change through the day. An earlier Sacnilk-based estimate cited by the Daily Pioneer had put the opening day net at Rs 31.82 crore, and the final number will be known only on Friday.",
+   "The advance figures are striking. Sacnilk reported that first-day advance booking closed at nearly Rs 109 crore excluding blocked seats, or about Rs 120 crore including them. That is more than the combined actual first-day India gross of Avengers: Infinity War (about Rs 41 crore) and Avengers: Endgame (about Rs 65 crore). Reports earlier this week said advance sales across the first five show dates had crossed Rs 200 crore.",
+   "Critics have been less enthusiastic. The Daily Pioneer noted a Rotten Tomatoes score of 45 per cent at the time of its report, and said the film had opened to mixed reviews. With such a large share of the first day sold in advance, the real test will be word of mouth over the weekend and how well the film holds once the early rush of fans has seen it.",
+   "The film, directed by Joe and Anthony Russo, brings Robert Downey Jr back to the Marvel universe, this time as the villain Doctor Doom. In India it is playing in English, Hindi and several other languages, and English shows have brought in the largest share of the money so far.",
+   "Indian films will soon test it. Shah Rukh Khan's King and Balakrishna's Telugu action drama Dada both release on December 24, and King's trailer drew strong reactions this week. Trade analysts expect the Christmas week to be crowded, which could cut into Doomsday's screens in its second week.",
+   "Newswalas will report the confirmed first-day numbers on Friday."
+  ],
+  "s": [
+   {
+    "n": "Sacnilk: Avengers: Doomsday box office collection, advance booking and records",
+    "u": "https://www.sacnilk.com/big-release/Avengers_Doomsday_2026"
+   },
+   {
+    "n": "Sacnilk: Avengers: Doomsday Rs 120 cr (incl. blocks) final day 1 advance surpasses combined India debuts of last two instalments",
+    "u": "https://www.sacnilk.com/news/avengers-doomsday-rs-120-cr-incl-blocks-final-day-1-advance-surpasses-combined-india-debuts-of-last-two-instalments"
+   },
+   {
+    "n": "Daily Pioneer: Avengers: Doomsday opens to mixed reviews, earns Rs 31.82 cr in India on day 1",
+    "u": "https://dailypioneer.com/entertainment/avengers-doomsday-reviews-india-day-one-collection"
+   },
+   {
+    "n": "MovieMint: Avengers: Doomsday box office collection",
+    "u": "https://moviemintbo.com/movie/avengers-doomsday"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "'एवेंजर्स: डूम्सडे' को मिले-जुले रिव्यू, पर पहले दिन की कमाई ज़बरदस्त; दोपहर से पहले करीब 50 करोड़",
+   "d": "सिर्फ पहले दिन की एडवांस बुकिंग 100 करोड़ के पार गई, जो इनफिनिटी वॉर और एंडगेम की भारत में पहले दिन की कुल कमाई से ज़्यादा है। अंग्रेज़ी शो आगे, हिंदी दूसरे नंबर पर।",
+   "b": [
+    "मार्वल की 'एवेंजर्स: डूम्सडे' गुरुवार को भारत के सिनेमाघरों में रिलीज़ हुई, अमेरिका से एक दिन पहले। बॉक्स ऑफिस पर नज़र रखने वालों का कहना है कि यह भारत में किसी हॉलीवुड फिल्म की सबसे बड़ी ओपनिंग में से एक हो सकती है, हालांकि शुरुआती रिव्यू मिले-जुले हैं।",
+    "ट्रेड वेबसाइट सैकनिल्क के लाइव अनुमान के मुताबिक सुबह 11:03 बजे तक सभी भाषाओं में करीब 49.95 करोड़ रुपये की नेट कमाई हो चुकी थी। इसमें अंग्रेज़ी वर्ज़न से 29.87 करोड़ और हिंदी डब से 14.48 करोड़ आए, और कुल 10,202 शो थे। ऐसे लाइव आंकड़े ज़्यादातर पहले से बिके टिकटों पर टिके होते हैं और दिन भर बदलते हैं। डेली पायनियर ने सैकनिल्क के एक पुराने अनुमान के हवाले से पहले दिन की नेट कमाई 31.82 करोड़ बताई थी। पक्का आंकड़ा शुक्रवार को ही आएगा।",
+    "एडवांस बुकिंग के आंकड़े चौंकाने वाले हैं। सैकनिल्क के मुताबिक पहले दिन की एडवांस बुकिंग ब्लॉक सीटों को छोड़कर करीब 109 करोड़ और उन्हें मिलाकर करीब 120 करोड़ रुपये पर बंद हुई। यह 'एवेंजर्स: इनफिनिटी वॉर' (करीब 41 करोड़) और 'एवेंजर्स: एंडगेम' (करीब 65 करोड़) की भारत में पहले दिन की कुल ग्रॉस कमाई से भी ज़्यादा है। इसी हफ्ते की रिपोर्टों में बताया गया था कि पहले पांच दिनों की एडवांस बिक्री 200 करोड़ रुपये पार कर गई।",
+    "समीक्षक उतने खुश नहीं हैं। डेली पायनियर ने अपनी रिपोर्ट के वक्त रॉटन टोमैटोज़ पर 45 फीसदी स्कोर बताया और लिखा कि फिल्म को मिले-जुले रिव्यू मिले हैं। पहले दिन का इतना बड़ा हिस्सा पहले ही बिक चुका था, इसलिए असली परीक्षा वीकेंड पर दर्शकों की ज़ुबानी राय से होगी। देखना होगा कि फैंस की शुरुआती भीड़ के बाद फिल्म कितना टिकती है।",
+    "जो और एंथनी रूसो के निर्देशन वाली इस फिल्म से रॉबर्ट डाउनी जूनियर मार्वल में लौटे हैं, इस बार विलेन डॉक्टर डूम बनकर। भारत में यह अंग्रेज़ी, हिंदी और कई दूसरी भाषाओं में चल रही है। अब तक सबसे ज़्यादा कमाई अंग्रेज़ी शो से हुई है।",
+    "जल्द ही भारतीय फिल्में इसे टक्कर देंगी। शाहरुख खान की 'किंग' और बालकृष्ण की तेलुगु एक्शन फिल्म 'दादा' 24 दिसंबर को रिलीज़ होंगी। 'किंग' के ट्रेलर पर इस हफ्ते ज़बरदस्त प्रतिक्रिया आई। ट्रेड जानकारों का मानना है कि क्रिसमस वाला हफ्ता भीड़ भरा रहेगा, जिससे दूसरे हफ्ते में 'डूम्सडे' के स्क्रीन घट सकते हैं।",
+    "Newswalas शुक्रवार को पहले दिन की पक्की कमाई बताएगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Robert Downey Jr. File photo.",
+   "PhilipRomano",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+   "50% 36%"
+  ]
+ },
+ {
+  "id": "sensex-sheds-over-500-points-in-early-trade-for-a-second-day",
+  "cat": "Markets",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Sensex sheds over 500 points in early trade for a second day of losses as oil climbs; Nifty slips below 25,500",
+  "d": "Infosys fell about 2% and auto shares dragged. Analysts pointed to higher crude, sticky inflation and foreign money moving to AI-heavy Asian markets.",
+  "b": [
+   "Indian shares extended their losses on Thursday morning, a day after their steepest fall in weeks. By about 10 am the BSE Sensex was down 524.50 points, or 0.63 per cent, at 83,012.82, and the NSE Nifty 50 had fallen 196.55 points, or 0.77 per cent, to 25,470.15, according to Kotak Neo's market update.",
+   "Both indices opened lower. The Sensex started near 83,407 and the Nifty around 25,596, down about 70 points, reports in Business Standard, India TV and HDFC Sky said. Selling picked up as the morning went on.",
+   "On Wednesday, the Sensex had crashed 922.59 points, or 1.09 per cent, to close at 83,537.32, while the Nifty lost 233.90 points, or 0.90 per cent, to end at 25,666.70. Thursday's early fall took the two-day loss on the Sensex to more than 1,400 points.",
+   "Market reports pointed to three pressures. Crude oil prices have been rising again as the stand-off between Iran and the US over the Strait of Hormuz drags on, which hurts India because it imports most of its oil. Inflation has been sticky, which makes early rate cuts less likely. And global funds have been moving money into Asian markets with large artificial intelligence and chip companies, such as Taiwan and South Korea, where India has few comparable listed firms.",
+   "Information technology stocks were among the main drags, with Infosys falling about 2 per cent, according to India TV. Most sectoral indices traded in the red. The Nifty Auto index was down 1.34 per cent, while the Nifty PSU Bank index was the main exception, recovering some of Wednesday's sharp fall. Among smaller companies, Tata Elxsi and CMPDI were among the top gainers in the small-cap index, Business Standard reported.",
+   "The rupee has also been under pressure. It slipped to 92.11 against the dollar on Wednesday, a day after touching a nine-month high, as oil prices rose and the dollar firmed.",
+   "Investors are also watching a busy week for new listings, with OYO parent PRISM and Atomberg due to list on Friday after their public issues closed this week. Brokers said markets could stay volatile until there is clarity on oil and on the next moves by the US Federal Reserve and the Reserve Bank of India."
+  ],
+  "s": [
+   {
+    "n": "Kotak Neo: Stock market update 17 December 2026: Sensex slumps over 500 pts; Nifty 50 below 25,500",
+    "u": "https://www.kotakneo.com/news/market-news/stock-market-update-17-december-2026-sensex-slumps-over-500-pts-nifty50-below-25500-in-early-trading/"
+   },
+   {
+    "n": "India TV: 17 December 2026 stock market updates: Sensex falls, Nifty below 25,600, Infosys drops 2%",
+    "u": "https://www.indiatvnews.com/business/markets/17-december-2026-stock-market-updates-sensex-falls-129-points-nifty-below-25-600-infosys-drops-2-pc-2026-12-17-1062094"
+   },
+   {
+    "n": "Business Standard: Stock market LIVE, December 17",
+    "u": "https://www.business-standard.com/markets/news/stock-market-live-december-17-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-listing-today-126121700093_1.html"
+   },
+   {
+    "n": "HDFC Sky: Sensex falls 380 points, Nifty below 25,600 as oil rises",
+    "u": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "लगातार दूसरे दिन बाज़ार में गिरावट, सेंसेक्स 500 अंक से ज़्यादा टूटा, निफ्टी 25,500 के नीचे",
+   "d": "इंफोसिस करीब 2% गिरा और ऑटो शेयरों ने भी दबाव बढ़ाया। जानकारों ने कच्चे तेल की तेज़ी, महंगाई और विदेशी पैसे के एशिया के AI बाज़ारों में जाने को वजह बताया।",
+   "b": [
+    "बुधवार की बड़ी गिरावट के बाद गुरुवार सुबह भी शेयर बाज़ार नीचे रहा। कोटक नियो की रिपोर्ट के मुताबिक सुबह करीब 10 बजे बीएसई सेंसेक्स 524.50 अंक यानी 0.63 फीसदी गिरकर 83,012.82 पर था। एनएसई निफ्टी 50 भी 196.55 अंक यानी 0.77 फीसदी टूटकर 25,470.15 पर आ गया।",
+    "बिज़नेस स्टैंडर्ड, इंडिया टीवी और एचडीएफसी स्काई की रिपोर्टों के मुताबिक दोनों इंडेक्स गिरावट के साथ खुले। सेंसेक्स करीब 83,407 पर और निफ्टी करीब 25,596 पर खुला, जो लगभग 70 अंक नीचे था। सुबह आगे बढ़ने के साथ बिकवाली तेज़ हो गई।",
+    "बुधवार को सेंसेक्स 922.59 अंक यानी 1.09 फीसदी गिरकर 83,537.32 पर बंद हुआ था। निफ्टी 233.90 अंक यानी 0.90 फीसदी टूटकर 25,666.70 पर बंद हुआ था। गुरुवार की शुरुआती गिरावट के साथ दो दिन में सेंसेक्स 1,400 अंक से ज़्यादा टूट चुका है।",
+    "बाज़ार की रिपोर्टों में तीन वजहें बताई गईं। पहली, होर्मुज़ जलडमरूमध्य पर ईरान और अमेरिका के बीच तनाव लंबा खिंचने से कच्चे तेल के दाम फिर बढ़ रहे हैं। भारत अपना ज़्यादातर तेल बाहर से खरीदता है, इसलिए इसका सीधा असर पड़ता है। दूसरी, महंगाई कम नहीं हो रही, इसलिए ब्याज दरें जल्दी घटने की उम्मीद कमज़ोर है। तीसरी, विदेशी फंड उन एशियाई बाज़ारों में पैसा लगा रहे हैं जहां AI और चिप की बड़ी कंपनियां हैं, जैसे ताइवान और दक्षिण कोरिया। भारत में ऐसी लिस्टेड कंपनियां कम हैं।",
+    "इंडिया टीवी के मुताबिक आईटी शेयरों ने बाज़ार को सबसे ज़्यादा नीचे खींचा और इंफोसिस करीब 2 फीसदी गिरा। ज़्यादातर सेक्टर इंडेक्स लाल निशान में रहे। निफ्टी ऑटो 1.34 फीसदी नीचे था। निफ्टी पीएसयू बैंक इंडेक्स अकेला अपवाद रहा, जिसने बुधवार की बड़ी गिरावट का कुछ हिस्सा वापस पाया। बिज़नेस स्टैंडर्ड के मुताबिक छोटी कंपनियों में टाटा एलेक्सी और सीएमपीडीआई सबसे ज़्यादा चढ़ने वालों में रहे।",
+    "रुपया भी दबाव में है। तेल के दाम बढ़ने और डॉलर मज़बूत होने से बुधवार को यह 92.11 प्रति डॉलर पर फिसल गया था, जबकि एक दिन पहले यह नौ महीने के ऊंचे स्तर पर था।",
+    "निवेशकों की नज़र इस हफ्ते की नई लिस्टिंग पर भी है। ओयो की पैरेंट कंपनी प्रिज़्म और एटमबर्ग के शेयर शुक्रवार को लिस्ट होने हैं। ब्रोकरों का कहना है कि जब तक तेल और अमेरिकी फेडरल रिज़र्व व रिज़र्व बैंक के अगले कदम पर तस्वीर साफ नहीं होती, बाज़ार में उतार-चढ़ाव बना रह सकता है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Bombay Stock Exchange building on Dalal Street, Mumbai. File photo.",
+   "Niyantha Shekhar",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "BSE_-_Bombay_Stock_Exchange_Building.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "special-educators-with-rci-qualifications-do-not-need-to",
+  "cat": "Courts",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Special educators with RCI qualifications do not need to clear the general TET, rules Supreme Court in Madhya Pradesh recruitment case",
+  "d": "The court said the Rehabilitation Council of India sets the professional qualifications for teachers of children with disabilities, and the NCTE cannot override it.",
+  "b": [
+   "The Supreme Court has ruled that special educators, who teach children with disabilities, cannot be required to pass the general Teachers' Eligibility Test (TET) if they already hold the qualifications laid down by the Rehabilitation Council of India (RCI). The judgment was delivered on Wednesday, according to LiveLaw, Verdictum and Law Trend.",
+   "The case, reported as Rajneesh Kumar Pandey v Union of India, arose from special educator recruitment in Madhya Pradesh. The state had argued that candidates needed both an RCI qualification and a pass in the TET. The RCI told the court that its Model Recruitment Rules of 2021 do not make the TET a compulsory qualification for special educators, the reports said.",
+   "The court held that the general TET 'cannot be insisted upon as a mandatory professional qualification for appointment of Special Educators over and above the requisite RCI qualification', according to LiveLaw. It said the RCI is the body with the authority to prescribe the professional qualifications of special educators, and the National Council for Teacher Education (NCTE), which regulates general teacher education, cannot displace the RCI's specialised role.",
+   "The court had reserved its decision on November 17, Law Trend reported. LiveLaw also noted that the court left room for any state or Union Territory that is unhappy with the ruling to come back to it, but said it would have to show reasonable grounds for a change.",
+   "The judgment matters for thousands of trained special educators. Under the Right to Education Act and the Rights of Persons with Disabilities Act, schools are expected to have special educators for children with disabilities, but most states have far fewer than they need. Candidates trained through RCI-approved courses in areas such as hearing, visual or intellectual disability have often been kept out of recruitment because they had not cleared a TET designed for general teachers.",
+   "The ruling does not change the rule for regular teachers. In September 2025, the Supreme Court had made the TET compulsory for aspiring and in-service teachers in schools covered by the Right to Education Act, as Careers360 reported at the time.",
+   "Recruitment rules in Madhya Pradesh and other states that require the TET for special educator posts may now have to be revised."
+  ],
+  "s": [
+   {
+    "n": "LiveLaw: TET not mandatory for special educators with RCI qualifications: Supreme Court",
+    "u": "https://www.livelaw.in/top-stories/tet-not-mandatory-for-special-educators-with-rci-qualifications-supreme-court-562771"
+   },
+   {
+    "n": "Verdictum: General TET not mandatory for appointment of special educators over requisite RCI qualification",
+    "u": "https://www.verdictum.in/supreme-court/rajneesh-kumar-pandey-v-union-of-india-2026-insc-1369-general-tet-special-educators-1627925"
+   },
+   {
+    "n": "Law Trend: General TET not mandatory for appointment of special educators with RCI qualifications",
+    "u": "https://lawtrend.in/supreme-court-tet-not-mandatory-special-educators/"
+   },
+   {
+    "n": "Daily Pioneer: SC says RCI-qualified special educators don't need to clear general TET",
+    "u": "https://dailypioneer.com/india/sc-says-rci-qualified-special-educators-dont-need-to-clear-general-tet-for-appointment"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "RCI की डिग्री वाले स्पेशल एजुकेटर के लिए TET ज़रूरी नहीं, सुप्रीम कोर्ट का फैसला",
+   "d": "मध्य प्रदेश की भर्ती से जुड़े मामले में कोर्ट ने कहा कि दिव्यांग बच्चों के शिक्षकों की योग्यता रिहैबिलिटेशन काउंसिल ऑफ इंडिया तय करेगी, NCTE नहीं।",
+   "b": [
+    "सुप्रीम कोर्ट ने फैसला दिया है कि दिव्यांग बच्चों को पढ़ाने वाले स्पेशल एजुकेटर से सामान्य शिक्षक पात्रता परीक्षा (TET) पास करने की शर्त नहीं रखी जा सकती, अगर उनके पास रिहैबिलिटेशन काउंसिल ऑफ इंडिया (RCI) की तय योग्यता है। लाइवलॉ, वर्डिक्टम और लॉ ट्रेंड के मुताबिक यह फैसला बुधवार को आया।",
+    "रजनीश कुमार पांडेय बनाम भारत सरकार नाम का यह मामला मध्य प्रदेश में स्पेशल एजुकेटर की भर्ती से जुड़ा था। राज्य का कहना था कि उम्मीदवार के पास RCI की योग्यता भी हो और वह TET भी पास हो। रिपोर्टों के मुताबिक RCI ने कोर्ट को बताया कि उसके 2021 के मॉडल भर्ती नियमों में स्पेशल एजुकेटर के लिए TET ज़रूरी नहीं है।",
+    "लाइवलॉ के मुताबिक कोर्ट ने कहा कि RCI की ज़रूरी योग्यता के ऊपर सामान्य TET को स्पेशल एजुकेटर की नियुक्ति की अनिवार्य शर्त नहीं बनाया जा सकता। कोर्ट ने कहा कि स्पेशल एजुकेटर की पेशेवर योग्यता तय करने का अधिकार RCI के पास है। आम शिक्षकों की ट्रेनिंग देखने वाली राष्ट्रीय अध्यापक शिक्षा परिषद (NCTE) RCI की इस खास भूमिका को नहीं हटा सकती।",
+    "लॉ ट्रेंड के मुताबिक कोर्ट ने 17 नवंबर को फैसला सुरक्षित रखा था। लाइवलॉ ने यह भी बताया कि अगर किसी राज्य या केंद्र शासित प्रदेश को इस फैसले से दिक्कत है, तो वह कोर्ट आ सकता है, लेकिन उसे बदलाव की ठोस वजह दिखानी होगी।",
+    "यह फैसला हज़ारों ट्रेंड स्पेशल एजुकेटर के लिए अहम है। शिक्षा का अधिकार कानून और दिव्यांगजन अधिकार कानून के तहत स्कूलों में दिव्यांग बच्चों के लिए स्पेशल एजुकेटर होने चाहिए, लेकिन ज़्यादातर राज्यों में इनकी भारी कमी है। सुनने, देखने या सीखने में दिक्कत वाले बच्चों को पढ़ाने की RCI से मान्य ट्रेनिंग लेने वाले उम्मीदवार अक्सर भर्ती से इसलिए बाहर रह जाते थे क्योंकि उन्होंने आम शिक्षकों वाली TET पास नहीं की थी।",
+    "इस फैसले से आम शिक्षकों के नियम नहीं बदलते। करियर्स360 की तब की रिपोर्ट के मुताबिक सितंबर 2025 में सुप्रीम कोर्ट ने शिक्षा का अधिकार कानून के दायरे वाले स्कूलों में नए और मौजूदा शिक्षकों के लिए TET ज़रूरी कर दिया था।",
+    "अब मध्य प्रदेश और दूसरे राज्यों को स्पेशल एजुकेटर के पदों के लिए TET मांगने वाले भर्ती नियम बदलने पड़ सकते हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Supreme Court of India, New Delhi. File photo.",
+   "Pinakpani",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Supreme_Court_of_India,_inside_buildings_03.jpg",
+   ""
+  ]
  }
 ]
