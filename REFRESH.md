@@ -24,6 +24,9 @@ nobody is watching the run.
   genuinely nothing new.
 - Strong focus on the Hindi belt (`config.PRIORITY_STATES`): UP, Bihar, MP, Chhattisgarh, Delhi, Himachal,
   Uttarakhand, Punjab, Rajasthan, Haryana, Jharkhand. Aim for at least 5 state stories per run, plus 1-2 from other states.
+- **Uttar Pradesh: at least 30-40% of every run** (Navneet, 20 Dec): 5-6 of 15 stories, 6-8 of 20, with `state` set to UP.
+  Search UP in Hindi and by district, city, CM Yogi Adityanath, ministers, Assembly, police and courts to find enough fresh items.
+  UP stories count toward the politics third and the other sections too (UP business, crime, education, health...).
 - Give each story an honest `importance` 1-5.
 
 ## 4. Write the drafts
