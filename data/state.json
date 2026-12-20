@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:03:04+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "shekhawat-and-sai-lay-stone-for-bhoramdev-corridor-in",
-    "sai-breaks-ground-for-rs-10-crore-mayali-bagicha-tourism"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:04:06+00:00",
    "mode": "manual",
@@ -2134,6 +2123,13 @@
   },
   {
    "at": "2026-12-20T16:03:59+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T19:58:18+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
