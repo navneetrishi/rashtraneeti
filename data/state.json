@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:11:55+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "at-kulaith-farmers-meet-mohan-yadav-opens-41-projects-worth",
-    "at-datia-kisan-sammelan-mohan-yadav-launches-12-projects"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:13:30+00:00",
    "mode": "manual",
@@ -2141,6 +2130,13 @@
   },
   {
    "at": "2026-12-20T21:30:25+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T21:33:39+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
