@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:44:50+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-opens-maa-purnagiri-mela-2026-at-thuligad-launches",
-    "at-sushasan-tihar-in-dhamtari-sai-lays-foundation-of-102"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:46:45+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "yogi-adityanath-launches-88-projects-worth-rs-697-crore-in",
-    "yogi-adityanath-launches-229-projects-worth-over-rs-710"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:48:13+00:00",
    "mode": "manual",
@@ -2140,6 +2118,37 @@
   },
   {
    "at": "2026-12-20T04:45:27+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T06:32:20+00:00",
+   "mode": "manual",
+   "written": [
+    "service-to-the-poor-must-define-the-bjp-alongside",
+    "rahul-gandhi-in-mapusa-accuses-goa-bjp-of-selling-land-and",
+    "sukhu-sarkar-guarantee-chor-sisodia-leads-aap-protest-in",
+    "free-land-grabbed-by-strongmen-and-reopen-blocked-roads-yogi",
+    "talk-of-a-chhattisgarh-cabinet-reshuffle-grows-as-vishnu-deo",
+    "upsc-rejects-madhya-pradesh-s-revised-panel-for-new-dgp",
+    "free-roadways-bus-rides-to-haridwar-kumbh-2027-for",
+    "patna-road-rage-man-stabbed-to-death-after-his-bike-brushed",
+    "delhi-s-private-universities-bill-25-seats-for-delhi",
+    "dense-fog-and-cold-days-to-grip-north-india-till-december-25",
+    "no-progress-towards-ending-the-iran-war-says-rubio-as-tehran",
+    "foreign-investors-keep-buying-indian-shares-in-december-but",
+    "gill-s-unbeaten-172-and-kohli-s-hundred-sink-sri-lanka-by",
+    "india-s-under-19-women-take-on-sri-lanka-in-asia-cup-final",
+    "king-trailer-lights-up-the-burj-khalifa-as-shah-rukh-khan"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T06:33:16+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

@@ -24895,5 +24895,985 @@
    "SpiceJet_Boeing_737-8AS_VT-SLF.jpg",
    ""
   ]
+ },
+ {
+  "id": "dense-fog-and-cold-day-warnings-across-north-india-fresh",
+  "cat": "Weather",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Dense fog and cold-day warnings across north India; fresh western disturbance from Friday to bring snow to Kashmir and Himachal",
+  "d": "IMD has warned of dense fog over northwest, east and northeast India for five days. Himachal has an orange alert for December 20 and 21, when Kashmir's Chilla-i-Kalan begins.",
+  "b": [
+   "Winter tightened its grip on north India on Thursday, with dense fog in Delhi-NCR, Punjab, Haryana and Uttar Pradesh and cold-day conditions in parts of the hills, according to India Meteorological Department forecasts reported by Business Standard, The Week and other outlets.",
+   "The IMD has warned of dense fog over northwest, eastern and northeastern India for the next five days, the reports said. Isolated cold-day conditions, when the day stays much colder than normal because the sun does not break through, were forecast for pockets of Himachal Pradesh and Jammu and Kashmir on Thursday. Dense fog usually slows trains and flights out of Delhi and makes highway driving in the early hours risky.",
+   "A fresh western disturbance, a weather system from the Mediterranean region, is expected to reach the western Himalayas from Friday, December 18, the reports said. It is likely to bring rain and snow to the hills over the following days. The IMD has forecast more snow in higher parts of Kashmir on December 20 and 21, which coincides with the start of Chilla-i-Kalan, the Valley's harshest 40-day spell of winter that begins on December 21.",
+   "In Himachal Pradesh, the state has issued an orange alert for cold-day conditions in some districts on December 20 and 21, according to the reports. Snow has already been reported at places such as Hansa, Keylong and Kukumseri in Lahaul-Spiti and at Kufri near Shimla. The Tribune reported a yellow warning for cold wave and dense fog in several districts. Snowfall in Gulmarg has also been drawing tourists to Kashmir.",
+   "In the plains, Rajasthan has a cold wave alert, and fog has covered large parts of Uttar Pradesh, where the government has already opened night shelters and set up bonfires in many districts. Delhi's air quality turned 'poor' again this week, as cold, still air trapped pollution close to the ground.",
+   "According to the IMD, conditions should start to improve gradually after about three days, with fog becoming less persistent and cold days less severe. Some reports said rain and snow could return around Christmas.",
+   "Doctors advise elderly people and young children to stay warm and avoid early morning walks in dense fog and smog, and drivers are asked to use fog lights and keep their speed down."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: Dense fog, cold wave sweep Delhi-NCR as winter intensifies in north India",
+    "u": "https://www.business-standard.com/amp/india-news/dense-fog-cold-wave-sweep-delhi-ncr-as-winter-intensifies-in-north-india-126121700157_1.html"
+   },
+   {
+    "n": "The Week: IMD weather alert: Cold wave in Delhi; rain and snow likely in hill states",
+    "u": "https://www.theweek.in/news/india/2026/12/16/imd-weather-alert-cold-wave-in-delhi-rain-and-snow-likely-in-hill-states.html"
+   },
+   {
+    "n": "News24: Weather today, December 17, 2026: dense fog, cold wave alert, snowfall in Kashmir, Himachal",
+    "u": "https://news24online.com/photos/india/weather-today-december-17-2026-dense-fog-cold-wave-alert-across-delhi-ncr-up-punjab-snowfall-in-kashmir-himachal-check-full-imd-forecast-963803"
+   },
+   {
+    "n": "Dainik Jagran English: Snowfall in Kashmir draws tourists to Gulmarg; dense fog grips UP",
+    "u": "https://english.dainikjagranmpcg.com/top-stories/weather-update-kashmir-snowfall-up-fog-rajasthan-cold-wave/article-51598"
+   },
+   {
+    "n": "The Tribune: IMD issues yellow warning for cold wave, dense fog in Himachal districts",
+    "u": "https://www.tribuneindia.com/news/himachal/imd-issues-yellow-warning-for-cold-wave-dense-fog-in-five-himachal-districts"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "उत्तर भारत में घना कोहरा और कड़ाके की ठंड, शुक्रवार से कश्मीर-हिमाचल में बर्फबारी के आसार",
+   "d": "मौसम विभाग ने पांच दिन घने कोहरे की चेतावनी दी है। हिमाचल में 20 और 21 दिसंबर के लिए ऑरेंज अलर्ट है। कश्मीर में 21 से चिल्ला-ए-कलां शुरू होगा।",
+   "b": [
+    "गुरुवार को उत्तर भारत में ठंड और बढ़ गई। बिज़नेस स्टैंडर्ड, द वीक और दूसरी रिपोर्टों में छपे मौसम विभाग (IMD) के अनुमान के मुताबिक दिल्ली-एनसीआर, पंजाब, हरियाणा और उत्तर प्रदेश में घना कोहरा रहा और पहाड़ों के कुछ हिस्सों में दिन भी ठंडे रहे।",
+    "रिपोर्टों के मुताबिक मौसम विभाग ने उत्तर-पश्चिम, पूर्व और पूर्वोत्तर भारत में अगले पांच दिन घने कोहरे की चेतावनी दी है। हिमाचल प्रदेश और जम्मू-कश्मीर के कुछ इलाकों में गुरुवार को 'कोल्ड डे' का अनुमान था। यानी धूप न निकलने से दिन का तापमान सामान्य से काफी नीचे रहता है। घने कोहरे से दिल्ली आने-जाने वाली ट्रेनें और उड़ानें अक्सर लेट होती हैं और सुबह के वक्त हाईवे पर गाड़ी चलाना खतरनाक हो जाता है।",
+    "रिपोर्टों के मुताबिक शुक्रवार, 18 दिसंबर से एक नया पश्चिमी विक्षोभ पश्चिमी हिमालय तक पहुंचेगा। इससे अगले कुछ दिनों में पहाड़ों पर बारिश और बर्फबारी हो सकती है। मौसम विभाग ने 20 और 21 दिसंबर को कश्मीर के ऊंचे इलाकों में और बर्फ गिरने का अनुमान जताया है। 21 दिसंबर से ही घाटी में चिल्ला-ए-कलां शुरू होता है, जो सर्दी के सबसे कड़े 40 दिन होते हैं।",
+    "रिपोर्टों के मुताबिक हिमाचल प्रदेश ने कुछ ज़िलों में 20 और 21 दिसंबर के लिए 'कोल्ड डे' का ऑरेंज अलर्ट जारी किया है। लाहौल-स्पीति के हांसा, केलांग और कुकुमसेरी और शिमला के पास कुफरी में बर्फ गिर चुकी है। द ट्रिब्यून के मुताबिक कई ज़िलों में शीतलहर और घने कोहरे का येलो अलर्ट है। गुलमर्ग में बर्फबारी से कश्मीर में सैलानी भी पहुंच रहे हैं।",
+    "मैदानी इलाकों में राजस्थान में शीतलहर का अलर्ट है। उत्तर प्रदेश के बड़े हिस्से कोहरे में ढके हैं, जहां सरकार कई ज़िलों में रैन बसेरे खोल चुकी है और अलाव जलवा रही है। ठंडी और ठहरी हवा की वजह से प्रदूषण ज़मीन के पास फंसा है और दिल्ली की हवा इस हफ्ते फिर 'खराब' श्रेणी में पहुंच गई।",
+    "मौसम विभाग के मुताबिक करीब तीन दिन बाद हालात धीरे-धीरे सुधरने लगेंगे। कोहरा कम देर टिकेगा और ठंडे दिनों की मार कुछ कम होगी। कुछ रिपोर्टों में कहा गया है कि क्रिसमस के आसपास फिर बारिश और बर्फबारी हो सकती है।",
+    "डॉक्टरों की सलाह है कि बुज़ुर्ग और छोटे बच्चे गर्म कपड़े पहनें और घने कोहरे व धुंध में सुबह की सैर से बचें। गाड़ी चलाने वाले फॉग लाइट जलाएं और रफ्तार कम रखें।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "A satellite view of fog over the north Indian plains along the Himalayas in December. File photo.",
+   "MODIS Land Rapid Response Team, NASA GSFC",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Cloud_Bank_Along_the_Himalayan_Mountains_%28MODIS_2019-12-24%29.jpg",
+   "Cloud_Bank_Along_the_Himalayan_Mountains_(MODIS_2019-12-24).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "rahul-and-priyanka-share-a-stage-in-saharanpur-today-a",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Rahul and Priyanka share a stage in Saharanpur today, a Congress show of strength before the final round of seat talks with the SP",
+  "d": "It is the siblings' first joint rally in western UP in the run-up to 2027. Priyanka said she expects the same enthusiasm the party saw in Mathura.",
+  "b": [
+   "Rahul Gandhi and Priyanka Gandhi Vadra were to address a joint public rally in Saharanpur in western Uttar Pradesh on Thursday, as the Congress steps up its preparations for the 2027 Assembly election, according to IANS reports carried by The Hans India, Siasat and other outlets.",
+   "Local Congress leaders spent several days on village-level meetings and outreach to bring in crowds, the reports said. Saharanpur MP Imran Masood, the party's best-known face in the region, told ETV Bharat that the two leaders coming together was a matter of pride for workers. Priyanka Gandhi said she expected a huge turnout and that she had seen the same enthusiasm among workers and people in Saharanpur as at the party's recent rally in Mathura.",
+   "The timing is being read as a message to the Samajwadi Party. Dainik Jagran and The Indian Express reported that the Congress high command is set to finalise seat-sharing talks with the SP for 2027, and that the Saharanpur rally is meant to show the party's strength and help it bargain for more seats in the next round. The two parties fought the 2024 Lok Sabha election together in Uttar Pradesh and won 43 of the state's 80 seats between them.",
+   "Western UP, with its large Muslim, Dalit and Jat populations and its sugarcane belt, is one region where the Congress believes it can claim a bigger share. Saharanpur is one of the few Lok Sabha seats the party won in the state in 2024.",
+   "Rahul Gandhi arrives after two days in Punjab, where he addressed an 'Insaaf Rally' in Phagwara and attacked Chief Minister Bhagwant Mann over drugs and law and order. In Punjab he also criticised the Centre's delimitation law and the India-US trade deal, saying it would open Indian markets to American farm produce. Similar themes are expected in Saharanpur, along with jobs and farm prices.",
+   "The BJP has been preparing on its own side. Union Home Minister Amit Shah held meetings with booth workers in Kanpur and Varanasi this week, and the party has named its state election committee under state president Pankaj Chaudhary.",
+   "Newswalas will report the main points of the speeches after the rally."
+  ],
+  "s": [
+   {
+    "n": "The Hans India (IANS): Rahul, Priyanka Gandhi to address joint Congress rally in Saharanpur today",
+    "u": "https://www.thehansindia.com/news/national/rahul-priyanka-gandhi-to-address-joint-congress-rally-in-saharanpur-today-1152441"
+   },
+   {
+    "n": "Daily Jagran: Rahul, Priyanka Gandhi Saharanpur rally, Congress's show of strength to SP before final seat-sharing talks",
+    "u": "https://www.thedailyjagran.com/india/news/up-poll-rahul-priyanka-gandhi-saharanpur-rally-show-of-strength-to-samajwadi-party-final-talks-on-seat-sharing-10340224"
+   },
+   {
+    "n": "ETV Bharat: Preparations for Rahul-Priyanka rally in Saharanpur, Imran Masood says it is a matter of pride",
+    "u": "https://www.etvbharat.com/hi/state/rahul-gandhi-priyanka-rally-in-saharanpur-on-december-17-congress-mp-imran-masood-trade-deal-ups26121502777"
+   },
+   {
+    "n": "National Herald: Rahul targets Bhagwant Mann over drugs",
+    "u": "https://www.nationalheraldindia.com/politics/rahul-targets-bhagwant-mann-over-drugs-alleges-kejriwal-runs-punjab-govt-remotely"
+   }
+  ],
+  "hi": {
+   "h": "सहारनपुर में आज राहुल और प्रियंका एक मंच पर, सपा से सीटों की बात से पहले कांग्रेस का शक्ति प्रदर्शन",
+   "d": "2027 की तैयारी में पश्चिमी यूपी में दोनों की यह पहली साझा रैली है। प्रियंका ने कहा कि यहां भी मथुरा जैसा जोश दिख रहा है।",
+   "b": [
+    "राहुल गांधी और प्रियंका गांधी वाड्रा गुरुवार को पश्चिमी उत्तर प्रदेश के सहारनपुर में साझा जनसभा करने वाले थे। द हंस इंडिया, सियासत और दूसरी जगह छपी आईएएनएस की रिपोर्टों के मुताबिक कांग्रेस 2027 के विधानसभा चुनाव की तैयारी तेज़ कर रही है।",
+    "रिपोर्टों के मुताबिक स्थानीय कांग्रेस नेताओं ने भीड़ जुटाने के लिए कई दिन तक गांव-गांव बैठकें कीं। सहारनपुर के सांसद इमरान मसूद इलाके में पार्टी का सबसे जाना-पहचाना चेहरा हैं। उन्होंने ईटीवी भारत से कहा कि दोनों नेताओं का एक साथ आना कार्यकर्ताओं के लिए गर्व की बात है। प्रियंका गांधी ने कहा कि उन्हें भारी भीड़ की उम्मीद है और सहारनपुर में भी वैसा ही जोश दिख रहा है जैसा हाल में मथुरा की रैली में दिखा था।",
+    "इस रैली को समाजवादी पार्टी के लिए संदेश के तौर पर देखा जा रहा है। दैनिक जागरण और इंडियन एक्सप्रेस की रिपोर्टों के मुताबिक कांग्रेस हाईकमान 2027 के लिए सपा के साथ सीटों के बंटवारे की बातचीत को अंतिम रूप देने वाला है। सहारनपुर रैली से पार्टी अपनी ताकत दिखाकर अगले दौर में ज़्यादा सीटें मांगना चाहती है। 2024 के लोकसभा चुनाव में दोनों पार्टियां यूपी में साथ लड़ी थीं और 80 में से 43 सीटें जीती थीं।",
+    "पश्चिमी यूपी में मुसलमान, दलित और जाट आबादी बड़ी है और यह गन्ना बेल्ट है। कांग्रेस को लगता है कि यहां वह बड़ा हिस्सा मांग सकती है। सहारनपुर उन गिनी-चुनी लोकसभा सीटों में है जो पार्टी ने 2024 में यूपी में जीती थीं।",
+    "राहुल गांधी पंजाब में दो दिन बिताकर आ रहे हैं। वहां फगवाड़ा की 'इंसाफ रैली' में उन्होंने नशे और कानून-व्यवस्था पर मुख्यमंत्री भगवंत मान को घेरा था। उन्होंने केंद्र के परिसीमन कानून और भारत-अमेरिका व्यापार समझौते की भी आलोचना की थी और कहा था कि इससे भारत का बाज़ार अमेरिकी खेती की उपज के लिए खुल जाएगा। सहारनपुर में भी नौकरियों और फसल के दाम के साथ ऐसे ही मुद्दे उठने की उम्मीद है।",
+    "भाजपा भी अपनी तैयारी में जुटी है। केंद्रीय गृह मंत्री अमित शाह ने इसी हफ्ते कानपुर और वाराणसी में बूथ कार्यकर्ताओं के साथ बैठकें कीं। पार्टी ने प्रदेश अध्यक्ष पंकज चौधरी की अगुवाई में चुनाव समिति भी बना दी है।",
+    "रैली के बाद Newswalas भाषणों की मुख्य बातें बताएगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Congress leader Rahul Gandhi. File photo.",
+   "joegoauk Last Namegoa",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "Rahul_Gandhi_in_Goa_-_2016.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "yogi-government-brings-its-second-supplementary-budget-for",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi government brings its second supplementary budget for 2026-27 today; over Rs 50,000 crore expected, with money for the CM Kamal scheme for women",
+  "d": "The cabinet cleared 12 proposals in the morning. It could be the state's biggest supplementary budget yet, and the last big spending plan before the 2027 election.",
+  "b": [
+   "Finance Minister Suresh Khanna was due to present the Uttar Pradesh government's second supplementary budget for 2026-27 in the Assembly on Thursday, on the third day of the winter session, according to India TV, Amrit Vichar and other outlets. Reports put his speech at 12.20 pm.",
+   "The state cabinet, chaired by Chief Minister Yogi Adityanath, met in the morning and approved 12 proposals, including the supplementary demands for grants, Amrit Vichar reported. Minister Sanjay Nishad stayed away from the meeting, citing ill health, as his party's workers marched on the Assembly over a reservation demand.",
+   "The size of the package was not official before it was tabled. India TV estimated it at more than Rs 50,000 crore and said it could be the largest supplementary budget the state government has brought so far. Other reports gave figures from Rs 50,000 crore to Rs 75,000 crore, so the final number will be known only when the documents are laid in the House.",
+   "Most reports expected the biggest new item to be money for the Mukhyamantri Kamal Yojana, under which eligible women are to get Rs 20,000. Provisions for farmers, workers and young people were also expected, according to MP Breaking News and Zoom News. The scheme was announced in the run-up to the 2027 Assembly election, and the opposition has questioned how the state will pay for it.",
+   "A supplementary budget asks the House for extra money beyond what was approved in the main budget in February, usually to fund new schemes or to cover departments that have run short. Uttar Pradesh has used it heavily in recent years. In August, during the monsoon session, Khanna presented a supplementary budget of Rs 59,019.54 crore, most of it for capital spending such as expressways and power. In December 2025, the winter session supplementary was Rs 24,496.98 crore.",
+   "The demands will be debated over the next days and are expected to pass easily, since the BJP-led alliance has a large majority in the 403-member Assembly. The Samajwadi Party is likely to use the debate to attack the government over jobs, prices and the stand-off with its own ally over Nishad reservation.",
+   "Newswalas will update this story with the final figures and the main allocations."
+  ],
+  "s": [
+   {
+    "n": "India TV: UP Assembly LIVE: Yogi government to present supplementary budget today",
+    "u": "https://www.indiatvnews.com/business/news/uttar-pradesh-supplementary-budget-of-yogi-government-live-finance-minister-suresh-khanna-2026-12-17-1062097"
+   },
+   {
+    "n": "India TV: UP supplementary budget today: Yogi government may set aside Rs 50,000 crore",
+    "u": "https://www.indiatvnews.com/uttar-pradesh/up-supplementary-budget-today-yogi-government-may-set-aside-rs-50-000-crore-for-women-youth-and-farmers-2026-12-17-1062087"
+   },
+   {
+    "n": "Amrit Vichar: Yogi cabinet approves 12 proposals, budget to be presented in House today",
+    "u": "https://www.amritvichar.com/uttar-pradesh/lucknow/up-supplementary-budget-yogi-cabinet-approved-12-proposals-budget-will/article-602513"
+   },
+   {
+    "n": "MP Breaking News: UP Budget 2026: Yogi government to present supplementary budget today",
+    "u": "https://www.mpbreakingnews.in/uttar-pradesh/up-supplementary-budget-2026-yogi-government-women-farmers-financial-assistance-947744"
+   },
+   {
+    "n": "Tehelka: UP bets on infra push with Rs 59,019 cr supplementary budget",
+    "u": "https://tehelka.com/yogi-govt-bets-on-infra-push-with-rs-59019-cr-supplementary-budget/"
+   }
+  ],
+  "hi": {
+   "h": "योगी सरकार आज लाएगी दूसरा अनुपूरक बजट, 50 हज़ार करोड़ से ज़्यादा का अनुमान",
+   "d": "सुबह कैबिनेट ने 12 प्रस्तावों पर मुहर लगाई। मुख्यमंत्री कमल योजना के लिए पैसा मिलने की उम्मीद है। 2027 चुनाव से पहले यह आखिरी बड़ा खर्च प्लान माना जा रहा है।",
+   "b": [
+    "उत्तर प्रदेश के वित्त मंत्री सुरेश खन्ना गुरुवार को विधानसभा में 2026-27 का दूसरा अनुपूरक बजट पेश करने वाले थे। इंडिया टीवी, अमृत विचार और दूसरी रिपोर्टों के मुताबिक यह शीतकालीन सत्र का तीसरा दिन है और बजट दोपहर 12:20 बजे पेश होना था।",
+    "अमृत विचार के मुताबिक मुख्यमंत्री योगी आदित्यनाथ की अध्यक्षता में सुबह हुई कैबिनेट बैठक में अनुपूरक मांगों समेत 12 प्रस्ताव पास हुए। मंत्री संजय निषाद तबीयत खराब होने की बात कहकर बैठक में नहीं आए। उसी वक्त उनकी पार्टी के कार्यकर्ता आरक्षण की मांग को लेकर विधानसभा की ओर कूच कर रहे थे।",
+    "बजट पेश होने से पहले इसका आकार आधिकारिक तौर पर नहीं बताया गया था। इंडिया टीवी ने इसे 50 हज़ार करोड़ रुपये से ज़्यादा का बताया और कहा कि यह राज्य सरकार का अब तक का सबसे बड़ा अनुपूरक बजट हो सकता है। दूसरी रिपोर्टों में 50 हज़ार से 75 हज़ार करोड़ रुपये तक के आंकड़े दिए गए। असली रकम सदन में दस्तावेज़ रखे जाने पर ही पता चलेगी।",
+    "ज़्यादातर रिपोर्टों के मुताबिक सबसे बड़ा नया प्रावधान मुख्यमंत्री कमल योजना के लिए हो सकता है। इस योजना में योग्य महिलाओं को 20 हज़ार रुपये मिलने हैं। एमपी ब्रेकिंग न्यूज़ और ज़ूम न्यूज़ के मुताबिक किसानों, मज़दूरों और युवाओं के लिए भी पैसा रखा जा सकता है। यह योजना 2027 के विधानसभा चुनाव से पहले घोषित हुई है। विपक्ष पूछ रहा है कि सरकार इसका पैसा कहां से लाएगी।",
+    "अनुपूरक बजट में सरकार सदन से फरवरी के मुख्य बजट के अलावा अतिरिक्त पैसा मांगती है। आम तौर पर यह नई योजनाओं के लिए या उन विभागों के लिए होता है जिनका पैसा कम पड़ गया हो। यूपी पिछले कुछ सालों में इसका खूब इस्तेमाल करता रहा है। अगस्त में मानसून सत्र में खन्ना ने 59,019.54 करोड़ रुपये का अनुपूरक बजट रखा था, जिसका ज़्यादातर हिस्सा एक्सप्रेसवे और बिजली जैसे कामों के लिए था। दिसंबर 2025 के शीतकालीन सत्र में यह 24,496.98 करोड़ रुपये का था।",
+    "अगले कुछ दिनों में इन मांगों पर बहस होगी। 403 सदस्यों वाली विधानसभा में भाजपा गठबंधन के पास बड़ा बहुमत है, इसलिए इनके आसानी से पास होने की उम्मीद है। समाजवादी पार्टी बहस में नौकरियों, महंगाई और निषाद आरक्षण पर सरकार और उसके सहयोगी के बीच खींचतान को मुद्दा बना सकती है।",
+    "बजट की असली रकम और मुख्य प्रावधान सामने आते ही Newswalas यह खबर अपडेट करेगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Yogi_Adityanath_2026.jpg",
+   "50% 33%"
+  ]
+ },
+ {
+  "id": "maharashtra-starts-building-a-bigger-vidhan-bhavan-in-nagpur",
+  "cat": "Maharashtra",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Maharashtra starts building a bigger Vidhan Bhavan in Nagpur for a possible 432-member Assembly after delimitation",
+  "d": "Fadnavis laid the stone for a Rs 1,002 crore complex with a 450-seat Assembly hall and wants the 2028 winter session held there.",
+  "b": [
+   "Maharashtra has become the first state to start enlarging its legislature for the seats that delimitation may bring. Chief Minister Devendra Fadnavis on Wednesday laid the foundation stone for a new and much larger legislative complex in Nagpur, where the state holds its winter session, according to Deccan Herald and the Free Press Journal.",
+   "The new Assembly chamber will seat 450 members and the Legislative Council chamber 180, the reports said. The complex will also have an 800-seat central hall, a cabinet hall for 75 members and up to 75 chambers for ministers, along with a 14-storey administrative building. The old heritage Vidhan Bhavan building will be preserved.",
+   "One report put the project's cost at Rs 1,002.76 crore. It has been designed with architect Hafeez Contractor and will be built by the Maharashtra State Infrastructure Development Corporation. Fadnavis asked the contractors to make sure the 2028 winter session can be held in the new building, according to the Free Press Journal.",
+   "The size is based on the new delimitation law passed by Parliament, which provides for about a 50 per cent increase in seats in the Lok Sabha and state Assemblies, linked to women's reservation. If it is applied to Maharashtra, the Assembly would grow from 288 to 432 members, an addition of 144 seats. The 432 figure is a projection for now, because the new seats will be fixed only after the Delimitation Commission finishes its work.",
+   "Fadnavis described Maharashtra as the first state in the country to begin expanding its legislature after the law was passed, the reports said. Under the 1953 Nagpur Pact, signed when Vidarbha joined the state, one session of the legislature is held every year in Nagpur, the region's main city.",
+   "The design leaves room to spare: 450 seats in the Assembly hall against a projected 432 members, and 180 in the Council hall. The Legislative Council, which now has 78 members, is also expected to grow once the Assembly is enlarged, since a share of its members are elected by MLAs.",
+   "In neighbouring Haryana, Chief Minister Nayab Singh Saini told the Assembly this month that its strength could rise from 90 to 135 after delimitation, so other states are likely to face the same question of space."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Maharashtra plans larger Nagpur legislature complex as delimitation may increase Assembly strength to 432",
+    "u": "https://www.deccanherald.com/india/maharashtra/maharashtra-plans-larger-nagpur-legislature-complex-as-delimitation-may-increase-assembly-strength-to-432-4256821"
+   },
+   {
+    "n": "Free Press Journal: Fadnavis lays foundation stone for expanded Nagpur Vidhan Bhavan, targets completion by December 2028",
+    "u": "https://www.freepressjournal.in/mumbai/maharashtra-cm-devendra-fadnavis-lays-foundation-stone-for-expanded-nagpur-vidhan-bhavan-targets-completion-by-december-2028"
+   },
+   {
+    "n": "Free Press Journal: Nagpur to get sprawling new legislative complex as Maharashtra eyes 432-seat Assembly",
+    "u": "https://www.freepressjournal.in/mumbai/nagpur-to-get-sprawling-new-legislative-complex-as-maharashtra-eyes-432-seat-assembly-after-delimitation"
+   },
+   {
+    "n": "Deccan Chronicle: Nagpur Vidhan Bhavan to get Rs 1,000-crore expansion",
+    "u": "https://www.deccanchronicle.com/nation/nagpur-vidhan-bhavan-to-get-rs-1000-crore-expansion-2014345"
+   }
+  ],
+  "hi": {
+   "h": "परिसीमन के बाद 432 विधायकों की तैयारी, नागपुर में बनेगा नया और बड़ा विधान भवन",
+   "d": "फडणवीस ने 1,002 करोड़ के परिसर की नींव रखी। इसमें विधानसभा हॉल में 450 सीटें होंगी। 2028 का शीतकालीन सत्र नई इमारत में कराने का लक्ष्य है।",
+   "b": [
+    "परिसीमन से बढ़ने वाली सीटों के लिए विधानमंडल को बड़ा करने का काम शुरू करने वाला महाराष्ट्र पहला राज्य बन गया है। डेक्कन हेराल्ड और फ्री प्रेस जर्नल के मुताबिक मुख्यमंत्री देवेंद्र फडणवीस ने बुधवार को नागपुर में नए और काफी बड़े विधान भवन परिसर की नींव रखी। महाराष्ट्र का शीतकालीन सत्र नागपुर में ही होता है।",
+    "रिपोर्टों के मुताबिक नए विधानसभा हॉल में 450 और विधान परिषद हॉल में 180 सदस्य बैठ सकेंगे। परिसर में 800 सीटों वाला सेंट्रल हॉल, 75 सदस्यों का कैबिनेट हॉल, मंत्रियों के लिए 75 तक कमरे और 14 मंज़िला प्रशासनिक इमारत भी होगी। पुरानी हेरिटेज विधान भवन इमारत को बचाकर रखा जाएगा।",
+    "एक रिपोर्ट में प्रोजेक्ट की लागत 1,002.76 करोड़ रुपये बताई गई है। इसका डिज़ाइन आर्किटेक्ट हफ़ीज़ कॉन्ट्रैक्टर के साथ बना है और महाराष्ट्र राज्य इंफ्रास्ट्रक्चर विकास निगम इसे बनाएगा। फ्री प्रेस जर्नल के मुताबिक फडणवीस ने ठेकेदारों से कहा कि 2028 का शीतकालीन सत्र नई इमारत में होना चाहिए।",
+    "यह आकार संसद से पास नए परिसीमन कानून को देखकर तय हुआ है। इस कानून में लोकसभा और विधानसभाओं की सीटें करीब 50 फीसदी बढ़ाने का प्रावधान है, जो महिला आरक्षण से जुड़ा है। महाराष्ट्र पर यह लागू हुआ तो विधानसभा 288 से बढ़कर 432 सदस्यों की हो जाएगी, यानी 144 सीटें और। फिलहाल 432 का आंकड़ा अनुमान है, क्योंकि नई सीटें परिसीमन आयोग का काम पूरा होने के बाद ही तय होंगी।",
+    "रिपोर्टों के मुताबिक फडणवीस ने कहा कि कानून पास होने के बाद विधानमंडल को बड़ा करना शुरू करने वाला महाराष्ट्र देश का पहला राज्य है। 1953 के नागपुर समझौते के तहत, जब विदर्भ राज्य में शामिल हुआ था, हर साल विधानमंडल का एक सत्र विदर्भ के सबसे बड़े शहर नागपुर में होता है।",
+    "डिज़ाइन में आगे की गुंजाइश रखी गई है। अनुमानित 432 सदस्यों के मुकाबले विधानसभा हॉल में 450 सीटें होंगी और परिषद हॉल में 180। विधान परिषद में अभी 78 सदस्य हैं। विधानसभा बढ़ने पर परिषद भी बढ़ सकती है, क्योंकि इसके कुछ सदस्य विधायक चुनते हैं।",
+    "पड़ोसी हरियाणा में मुख्यमंत्री नायब सिंह सैनी इसी महीने विधानसभा में कह चुके हैं कि परिसीमन के बाद वहां सीटें 90 से 135 हो सकती हैं। यानी दूसरे राज्यों के सामने भी जगह का यही सवाल आएगा।"
+   ]
+  },
+  "st": "maharashtra",
+  "tr": {
+   "h": "परिसीमनानंतर 432 आमदारांची तयारी, नागपुरात उभारणार नवे आणि मोठे विधान भवन",
+   "d": "फडणवीस यांनी 1,002 कोटींच्या संकुलाची पायाभरणी केली. विधानसभा सभागृहात 450 जागा असतील. 2028 चे हिवाळी अधिवेशन नव्या इमारतीत घेण्याचे लक्ष्य आहे.",
+   "b": [
+    "परिसीमनामुळे वाढणाऱ्या जागांसाठी विधिमंडळ मोठे करण्याचे काम सुरू करणारे महाराष्ट्र हे पहिले राज्य ठरले आहे. डेक्कन हेराल्ड आणि फ्री प्रेस जर्नलच्या वृत्तानुसार मुख्यमंत्री देवेंद्र फडणवीस यांनी बुधवारी नागपुरात नव्या आणि खूप मोठ्या विधान भवन संकुलाची पायाभरणी केली. महाराष्ट्राचे हिवाळी अधिवेशन नागपुरातच होते.",
+    "वृत्तानुसार नव्या विधानसभा सभागृहात 450 आणि विधान परिषद सभागृहात 180 सदस्य बसू शकतील. संकुलात 800 आसनांचे सेंट्रल हॉल, 75 सदस्यांचे मंत्रिमंडळ सभागृह, मंत्र्यांसाठी 75 पर्यंत दालने आणि 14 मजली प्रशासकीय इमारतही असेल. जुनी वारसा विधान भवन इमारत जतन केली जाईल.",
+    "एका वृत्तात प्रकल्पाचा खर्च 1,002.76 कोटी रुपये सांगितला आहे. त्याचे डिझाइन वास्तुविशारद हफीज कॉन्ट्रॅक्टर यांच्यासोबत तयार झाले असून महाराष्ट्र राज्य पायाभूत सुविधा विकास महामंडळ ते उभारेल. फ्री प्रेस जर्नलच्या वृत्तानुसार फडणवीस यांनी कंत्राटदारांना 2028 चे हिवाळी अधिवेशन नव्या इमारतीत होईल याची खात्री करण्यास सांगितले.",
+    "हा आकार संसदेने मंजूर केलेल्या नव्या परिसीमन कायद्यानुसार ठरवला आहे. या कायद्यात लोकसभा आणि विधानसभांच्या जागा सुमारे 50 टक्क्यांनी वाढवण्याची तरतूद आहे, जी महिला आरक्षणाशी जोडलेली आहे. महाराष्ट्राला ती लागू झाल्यास विधानसभा 288 वरून 432 सदस्यांची होईल, म्हणजे 144 जागा वाढतील. सध्या 432 हा अंदाज आहे, कारण नव्या जागा परिसीमन आयोगाचे काम पूर्ण झाल्यावरच ठरतील.",
+    "वृत्तानुसार फडणवीस म्हणाले की कायदा मंजूर झाल्यानंतर विधिमंडळाचा विस्तार सुरू करणारे महाराष्ट्र हे देशातील पहिले राज्य आहे. 1953 च्या नागपूर करारानुसार, विदर्भ राज्यात सामील झाला तेव्हा, दरवर्षी विधिमंडळाचे एक अधिवेशन विदर्भातील सर्वात मोठ्या शहरात, नागपुरात होते.",
+    "डिझाइनमध्ये पुढची सोय ठेवली आहे. अंदाजित 432 सदस्यांच्या तुलनेत विधानसभा सभागृहात 450 आसने असतील आणि परिषद सभागृहात 180. विधान परिषदेत सध्या 78 सदस्य आहेत. विधानसभा वाढल्यास परिषदही वाढू शकते, कारण तिचे काही सदस्य आमदार निवडतात.",
+    "शेजारच्या हरियाणात मुख्यमंत्री नायब सिंह सैनी यांनी याच महिन्यात विधानसभेत सांगितले की परिसीमनानंतर तेथील जागा 90 वरून 135 होऊ शकतात. म्हणजे इतर राज्यांनाही जागेचा हाच प्रश्न भेडसावणार आहे."
+   ]
+  },
+  "ph": [
+   "The Vidhan Bhavan in Nagpur, where Maharashtra holds its winter session. File photo.",
+   "Ganesh Dhamodkar",
+   "CC BY 3.0",
+   "https://creativecommons.org/licenses/by/3.0",
+   "Vidhan_Bhavan_(State_Legislative_Assembly)_Nagpur_-_panoramio.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "bhopal-s-first-people-s-international-film-festival-opens",
+  "cat": "Films",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bhopal's first People's International Film Festival opens today with over 100 films from 20 countries; Javed Akhtar, Kiran Rao and Madhur Bhandarkar among guests",
+  "d": "Chief Minister Mohan Yadav will inaugurate PIFFI-2026 at the Kushabhau Thakre convention centre. The four-day festival has prizes of up to Rs 15 lakh.",
+  "b": [
+   "Bhopal hosts an international film festival of its own from Thursday. The People's International Film Festival of India, PIFFI-2026, runs in the city from December 17 to 20 and will show more than 100 films from 20 countries, including India, according to Haribhoomi, Vistaar News, People's Update and IANS Hindi.",
+   "Chief Minister Mohan Yadav will open the festival as chief guest at 5.30 pm at the Kushabhau Thakre International Convention Centre at Minto Hall, the reports said. Film director Madhur Bhandarkar will be the special guest. Lyricist and writer Javed Akhtar, writer Rumi Jafri, directors Sudhir Mishra and Kiran Rao, and actor Sayani Gupta are among the other film personalities expected over the four days.",
+   "The festival is organised by the People's Art, Culture and Education Foundation, and this is the first time it is being held in Bhopal. The organisers have announced prizes worth up to Rs 15 lakh in all for winners in five competition categories, according to the reports.",
+   "The programme mixes screenings with talks and workshops for students and young filmmakers. On the first day, Dr Milind Damle, an associate professor at the Film and Television Institute of India in Pune, will hold a masterclass on 'The Art of Making and Watching Films', reports said.",
+   "The Madhya Pradesh government has spent the past few years trying to attract film shoots to the state with subsidies under its film tourism policy, and cities such as Bhopal, Indore, Maheshwar, Orchha and Pachmarhi have become regular locations for Hindi films and web series. A festival with well-known names gives the capital a chance to show itself as a film city and not only as a location.",
+   "It also comes in a busy week for cinema-goers. Avengers: Doomsday opened in Indian theatres on Thursday, and two big South Indian releases, King and Dada, are due on December 24. The Khajuraho International Film Festival, the state's better-known festival, is also held in December.",
+   "Entry details and the screening schedule have been put out by the organisers, and most sessions are open to the public, according to the reports."
+  ],
+  "s": [
+   {
+    "n": "Haribhoomi: PIFFI-2026 opens in Bhopal, CM Mohan Yadav to inaugurate, over 100 films from 20 countries",
+    "u": "https://www.haribhoomi.com/state-local/madhya-pradesh/news/bhopal-piffi-2026-film-festival-mohan-yadav-opening-100-films-126206"
+   },
+   {
+    "n": "Vistaar News: PIFFI-2026 begins in Bhopal, CM Mohan Yadav to inaugurate",
+    "u": "https://vistaarnews.com/madhya-pradesh/bhopal/bhopal-piffi-2026-peoples-international-film-festival-december-17-inauguration-cm-mohan-yadav/"
+   },
+   {
+    "n": "People's Update: Javed Akhtar to Madhur Bhandarkar, film greats gather at PIFFI-26",
+    "u": "https://peoplesupdate.com/piffi-2026-bhopal-film-festival-javed-akhtar-madhur-bhandarkar-215050"
+   },
+   {
+    "n": "Deshbandhu (IANS): Mohan Yadav to inaugurate PIFFI-2026 in Bhopal on December 17",
+    "u": "https://www.deshbandhu.co.in/madhyapardesh/chief-minister-mohan-yadav-will-inaugurate-pifi-2026-in-bhopal-on-december-17-336553"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "भोपाल में आज से पहला पीपुल्स इंटरनेशनल फिल्म फेस्टिवल, 20 देशों की 100 से ज़्यादा फिल्में",
+   "d": "मुख्यमंत्री मोहन यादव शाम को PIFFI-2026 का उद्घाटन करेंगे। जावेद अख्तर, किरण राव और मधुर भंडारकर जैसे नाम आएंगे। चार दिन चलेगा उत्सव।",
+   "b": [
+    "भोपाल गुरुवार से अपना अंतरराष्ट्रीय फिल्म फेस्टिवल मना रहा है। हरिभूमि, विस्तार न्यूज़, पीपुल्स अपडेट और आईएएनएस हिंदी की रिपोर्टों के मुताबिक पीपुल्स इंटरनेशनल फिल्म फेस्टिवल ऑफ इंडिया यानी PIFFI-2026 शहर में 17 से 20 दिसंबर तक चलेगा। इसमें भारत समेत 20 देशों की 100 से ज़्यादा फिल्में दिखाई जाएंगी।",
+    "रिपोर्टों के मुताबिक मुख्यमंत्री मोहन यादव मुख्य अतिथि के तौर पर शाम 5:30 बजे मिंटो हॉल के कुशाभाऊ ठाकरे इंटरनेशनल कन्वेंशन सेंटर में इसका उद्घाटन करेंगे। फिल्म निर्देशक मधुर भंडारकर विशेष अतिथि होंगे। गीतकार और लेखक जावेद अख्तर, लेखक रूमी जाफरी, निर्देशक सुधीर मिश्रा और किरण राव, और अभिनेत्री सयानी गुप्ता भी इन चार दिनों में आएंगी।",
+    "यह फेस्टिवल पीपुल्स आर्ट, कल्चर एंड एजुकेशन फाउंडेशन करा रहा है और भोपाल में पहली बार हो रहा है। रिपोर्टों के मुताबिक आयोजकों ने पांच प्रतियोगिता श्रेणियों के विजेताओं के लिए कुल 15 लाख रुपये तक के इनाम रखे हैं।",
+    "फिल्में दिखाने के साथ छात्रों और नए फिल्मकारों के लिए बातचीत और वर्कशॉप भी होंगी। पहले दिन पुणे के फिल्म एंड टेलीविज़न इंस्टिट्यूट (FTII) के एसोसिएट प्रोफेसर डॉ. मिलिंद दामले 'फिल्में बनाने और देखने की कला' पर मास्टरक्लास लेंगे।",
+    "मध्य प्रदेश सरकार पिछले कुछ सालों से फिल्म पर्यटन नीति के तहत सब्सिडी देकर फिल्मों की शूटिंग राज्य में लाने की कोशिश कर रही है। भोपाल, इंदौर, महेश्वर, ओरछा और पचमढ़ी हिंदी फिल्मों और वेब सीरीज़ की जानी-मानी लोकेशन बन चुके हैं। बड़े नामों वाला फेस्टिवल राजधानी को सिर्फ शूटिंग लोकेशन नहीं, बल्कि फिल्मों का शहर दिखाने का मौका देता है।",
+    "सिनेमा प्रेमियों के लिए यह हफ्ता वैसे भी व्यस्त है। गुरुवार को ही 'एवेंजर्स: डूम्सडे' भारत के सिनेमाघरों में आई है और 24 दिसंबर को दक्षिण की दो बड़ी फिल्में 'किंग' और 'दादा' रिलीज़ होंगी। राज्य का ज़्यादा मशहूर खजुराहो अंतरराष्ट्रीय फिल्म महोत्सव भी दिसंबर में ही होता है।",
+    "रिपोर्टों के मुताबिक आयोजकों ने एंट्री और फिल्मों का पूरा कार्यक्रम जारी कर दिया है और ज़्यादातर सत्र आम लोगों के लिए खुले हैं।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "Minto Hall in Bhopal, where the festival opens. File photo.",
+   "The open draft",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Minto_hall.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "dhami-opens-and-lays-stones-for-30-power-transmission",
+  "cat": "Power",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Dhami opens and lays stones for 30 power transmission projects worth Rs 2,333 crore; 16 lakh smart meters being fitted across Uttarakhand",
+  "d": "Eleven finished projects were inaugurated and 19 started. They are aimed at industrial areas, Char Dham routes, railways and border villages.",
+  "b": [
+   "Uttarakhand Chief Minister Pushkar Singh Dhami on Wednesday inaugurated and laid the foundation stones of 30 projects of the state's power transmission company, PTCUL, with a total cost of more than Rs 2,333 crore, according to Daily Excelsior, PSU Watch and several Hindi outlets.",
+   "Of the 30 projects, 11 have been completed and were inaugurated at the event in Dehradun, while work on the other 19 was formally started, the reports said. Some of them are funded by the Asian Development Bank. The new lines and substations are meant to carry more power to industrial corridors, the Char Dham pilgrimage routes, the new railway lines in the hills and remote villages near the border.",
+   "Hindi reports listed some of the works, including an additional 80 MVA transformer at Dhakrani, automation of substations in the Garhwal and Kumaon regions, and a 66 kV gas-insulated substation at Joshimath, the town hit by land subsidence in 2023. Gas-insulated substations take far less space than open ones, which matters in narrow mountain valleys.",
+   "Dhami said about 16 lakh smart meters are being installed across the state, according to NationPress. Reports said underground cabling is also under way in Dehradun with ADB money, and that the state distribution company UPCL is running an automated system to manage demand at peak hours. The smart meter programme is separate from the 30 PTCUL projects.",
+   "Reports also said PTCUL had made a profit of Rs 128.25 crore and paid a dividend of Rs 25.65 crore to the state government. Dhami praised the company's performance and asked officials to finish the remaining works on time.",
+   "Power supply is a constant problem in the hill state. Demand rises sharply in winter, when hydropower output falls as rivers run low, and in the pilgrimage season, when lakh of visitors travel to the shrines. Weak transmission also limits how much of the state's own hydropower can be moved to where it is needed.",
+   "The announcement comes as the Election Commission has begun reviewing preparations for Uttarakhand's 2027 Assembly election, and the government is holding a series of project launches across the state."
+  ],
+  "s": [
+   {
+    "n": "Daily Excelsior: CM Dhami unveils 30 power projects worth over Rs 2,333 crore to modernise Uttarakhand's grid",
+    "u": "https://www.dailyexcelsior.com/cm-dhami-unveils-30-power-projects-worth-over-rs-2333-crore-to-modernise-uttarakhands-grid"
+   },
+   {
+    "n": "PSU Watch: Uttarakhand to strengthen power grid with Rs 2,333 crore transmission projects",
+    "u": "https://psuwatch.com/newsupdates/uttarakhand-to-strengthen-power-grid-with-rs-2333-crore-transmission-projects"
+   },
+   {
+    "n": "NationPress: CM Dhami launches 30 Uttarakhand transmission projects",
+    "u": "https://www.nationpress.com/national/dhami-launches-30-power-grid-projects"
+   },
+   {
+    "n": "Samvad Janhvi: CM Dhami inaugurates and lays foundation stones for 30 projects worth over Rs 2,333 crore",
+    "u": "https://samvadjanhvi.com/dehradun-a-historic-initiative-in-uttarakhands-energy-sector-cm-dhami-inaugurates-and-lays-the-foundation-stones-for-30-projects-worth-over-2333-crore/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "धामी ने 2,333 करोड़ की 30 बिजली परियोजनाओं का लोकार्पण-शिलान्यास किया, लगेंगे 16 लाख स्मार्ट मीटर",
+   "d": "11 पूरी हो चुकी परियोजनाएं शुरू हुईं और 19 पर काम शुरू हुआ। इनसे उद्योगों, चारधाम रूट, रेलवे और सीमा के गांवों तक बेहतर बिजली पहुंचेगी।",
+   "b": [
+    "उत्तराखंड के मुख्यमंत्री पुष्कर सिंह धामी ने बुधवार को राज्य की बिजली ट्रांसमिशन कंपनी पिटकुल (PTCUL) की 30 परियोजनाओं का लोकार्पण और शिलान्यास किया। डेली एक्सेलसियर, पीएसयू वॉच और कई हिंदी अखबारों के मुताबिक इनकी कुल लागत 2,333 करोड़ रुपये से ज़्यादा है।",
+    "रिपोर्टों के मुताबिक 30 में से 11 परियोजनाएं पूरी हो चुकी हैं, जिनका देहरादून में लोकार्पण हुआ। बाकी 19 का काम औपचारिक तौर पर शुरू किया गया। इनमें से कुछ के लिए पैसा एशियाई विकास बैंक (ADB) दे रहा है। नई लाइनों और सबस्टेशनों से औद्योगिक इलाकों, चारधाम यात्रा के रास्तों, पहाड़ों में बन रही नई रेल लाइनों और सीमा के दूर-दराज़ गांवों तक ज़्यादा बिजली पहुंचेगी।",
+    "हिंदी रिपोर्टों में कुछ कामों के नाम दिए गए हैं। इनमें ढकरानी में 80 एमवीए का एक और ट्रांसफॉर्मर, गढ़वाल और कुमाऊं के सबस्टेशनों का ऑटोमेशन और जोशीमठ में 66 केवी का गैस इंसुलेटेड सबस्टेशन शामिल है। जोशीमठ वही शहर है जहां 2023 में ज़मीन धंसी थी। गैस इंसुलेटेड सबस्टेशन खुले सबस्टेशन से बहुत कम जगह लेते हैं, जो पहाड़ की तंग घाटियों में काम की बात है।",
+    "नेशनप्रेस के मुताबिक धामी ने बताया कि राज्य भर में करीब 16 लाख स्मार्ट मीटर लगाए जा रहे हैं। रिपोर्टों के मुताबिक देहरादून में ADB के पैसे से बिजली की तारें ज़मीन के नीचे बिछाई जा रही हैं। बिजली वितरण कंपनी यूपीसीएल पीक के समय मांग संभालने के लिए ऑटोमेटेड सिस्टम चला रही है। स्मार्ट मीटर का काम इन 30 परियोजनाओं से अलग है।",
+    "रिपोर्टों में यह भी बताया गया कि पिटकुल ने 128.25 करोड़ रुपये का मुनाफा कमाया और राज्य सरकार को 25.65 करोड़ रुपये का डिविडेंड दिया। धामी ने कंपनी के काम की तारीफ की और अफसरों से बाकी काम समय पर पूरे करने को कहा।",
+    "पहाड़ी राज्य में बिजली हमेशा बड़ी दिक्कत रही है। सर्दियों में नदियों में पानी कम होने से पनबिजली कम बनती है और मांग बढ़ जाती है। यात्रा के मौसम में लाखों श्रद्धालु आते हैं, तब भी मांग बढ़ती है। कमज़ोर ट्रांसमिशन की वजह से राज्य अपनी ही पनबिजली को ज़रूरत वाली जगहों तक पूरी तरह नहीं पहुंचा पाता।",
+    "यह घोषणा ऐसे समय हुई है जब चुनाव आयोग ने उत्तराखंड के 2027 विधानसभा चुनाव की तैयारियों की समीक्षा शुरू कर दी है और सरकार राज्य भर में एक के बाद एक परियोजनाएं शुरू कर रही है।"
+   ]
+  },
+  "st": "uttarakhand",
+  "ph": [
+   "Uttarakhand Chief Minister Pushkar Singh Dhami. File photo.",
+   "Government of India",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Pushkar_Singh_Dhami.jpg",
+   "50% 41%"
+  ]
+ },
+ {
+  "id": "return-in-three-days-or-face-suspension-bihar-government-s",
+  "cat": "Governance",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Return in three days or face suspension: Bihar government's ultimatum to striking revenue staff as land work stalls across circles",
+  "d": "The Revenue and Land Reforms department has told district magistrates to act against employees who stay away. Mutation, land records and certificates have been hit.",
+  "b": [
+   "The Samrat Choudhary government in Bihar has given striking revenue employees three days to return to work, warning that those who do not will be suspended, according to reports in Aaj Tak and First Bihar on Thursday.",
+   "The Revenue and Land Reforms department has asked district magistrates to seek explanations from employees on strike and to suspend those who stay away after the deadline, the reports said. Another report said striking staff had been told to hand in their official laptops within three days so that the work can be given to others. The department did not say anything new about the employees' demands, and Aaj Tak noted that this could deepen the stand-off.",
+   "Revenue employees and amins handle the most basic land work in the state's circle offices: mutation of land after a sale or inheritance, updating records, land measurement, and the caste, income and residence certificates that people need for jobs, admissions and schemes. With many of them away, work in many circles has slowed sharply, according to reports.",
+   "This is not the first time the government and its revenue staff have clashed. When revenue employees and amins went on strike in November, Revenue and Land Reforms Minister Dilip Jaiswal said the department had taken back their digital dongles, that work would not stop, and that around 3,200 to 4,000 special survey amins would be given charge in their place, according to Zee News and Deshbandhu. He had also issued a 24-hour ultimatum at the time. Earlier in March, officers in nearly all of Bihar's 537 circles went on an indefinite strike, and three revenue officials were suspended.",
+   "The land department is central to the government's plans. Chief Minister Samrat Choudhary has promised investors faster land approvals and a 'deemed approval' rule, and the state's land survey is still under way. A long strike in circle offices would slow both.",
+   "The reports did not set out the striking employees' demands in detail. It was not clear on Thursday how many staff were still on strike or whether talks were planned before the deadline ends."
+  ],
+  "s": [
+   {
+    "n": "Aaj Tak: Return to work or face suspension, Bihar government gives striking revenue staff a 3-day ultimatum",
+    "u": "https://aajtak.in/bihar/story/bihar-revenue-employees-strike-samrat-government-3-day-ultimatum-suspension-ntc-aktw-rptc-2723779-2026-12-17"
+   },
+   {
+    "n": "First Bihar: Revenue employees strike, department gives DMs orders",
+    "u": "https://firstbihar.com/bihar/patna-news/bihar-revenue-employees-strike-3-day-ultimatum-suspension-action-199402"
+   },
+   {
+    "n": "Mirror Media: Bihar revenue department asks striking employees to deposit laptops within three days",
+    "u": "https://mirrormedia.co.in/bihar-revenue-department-showed-hard-trend-to-striking-employees-submit-the-ultimatum-within-three-days-on-the-laptop-alternative-arrangement/"
+   },
+   {
+    "n": "Zee News Hindi: Action against revenue employees who do not return, special survey amins to take charge",
+    "u": "https://www.zeenews.com/bihar/article-action-will-be-taken-against-revenue-employees-in-bihar-who-not-return-from-strike-3415977"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "तीन दिन में काम पर लौटें, वरना सस्पेंड: हड़ताली राजस्व कर्मचारियों को बिहार सरकार का अल्टीमेटम",
+   "d": "राजस्व और भूमि सुधार विभाग ने डीएम से कार्रवाई को कहा है। दाखिल-खारिज, ज़मीन के रिकॉर्ड और प्रमाण पत्र का काम अटका है।",
+   "b": [
+    "बिहार की सम्राट चौधरी सरकार ने हड़ताल पर बैठे राजस्व कर्मचारियों को तीन दिन में काम पर लौटने को कहा है। आज तक और फर्स्ट बिहार की गुरुवार की रिपोर्टों के मुताबिक जो कर्मचारी तय समय में नहीं लौटेंगे, उन्हें सस्पेंड किया जाएगा।",
+    "रिपोर्टों के मुताबिक राजस्व और भूमि सुधार विभाग ने ज़िलाधिकारियों से कहा है कि हड़ताली कर्मचारियों से जवाब मांगें और डेडलाइन के बाद भी गैरहाज़िर रहने वालों को सस्पेंड करें। एक और रिपोर्ट के मुताबिक कर्मचारियों से तीन दिन में सरकारी लैपटॉप जमा करने को कहा गया है, ताकि काम दूसरों को सौंपा जा सके। विभाग ने कर्मचारियों की मांगों पर कुछ नया नहीं कहा। आज तक ने लिखा है कि इससे टकराव और बढ़ सकता है।",
+    "अंचल दफ्तरों में ज़मीन का सबसे बुनियादी काम राजस्व कर्मचारी और अमीन ही करते हैं। ज़मीन बिकने या विरासत में मिलने पर दाखिल-खारिज, रिकॉर्ड अपडेट करना, ज़मीन की नापी, और जाति, आय व निवास प्रमाण पत्र, जो नौकरी, दाखिले और योजनाओं के लिए चाहिए। रिपोर्टों के मुताबिक इनके न होने से कई अंचलों में काम बहुत धीमा हो गया है।",
+    "सरकार और राजस्व कर्मचारियों का यह पहला टकराव नहीं है। ज़ी न्यूज़ और देशबंधु के मुताबिक नवंबर में जब राजस्व कर्मचारी और अमीन हड़ताल पर गए थे, तब राजस्व मंत्री दिलीप जायसवाल ने कहा था कि उनके डोंगल वापस ले लिए गए हैं और काम नहीं रुकेगा। उनकी जगह करीब 3,200 से 4,000 विशेष सर्वेक्षण अमीनों को काम देने की बात कही गई थी। तब भी 24 घंटे का अल्टीमेटम दिया गया था। इससे पहले मार्च में बिहार के लगभग सभी 537 अंचलों के अफसर अनिश्चितकालीन हड़ताल पर गए थे और तीन राजस्व अफसर सस्पेंड हुए थे।",
+    "सरकार की योजनाओं में भूमि विभाग की बड़ी भूमिका है। मुख्यमंत्री सम्राट चौधरी ने निवेशकों से ज़मीन की मंज़ूरी जल्दी देने और 'डीम्ड अप्रूवल' का वादा किया है। राज्य में ज़मीन का सर्वे भी चल रहा है। अंचल दफ्तरों में लंबी हड़ताल से ये दोनों काम धीमे पड़ेंगे।",
+    "रिपोर्टों में हड़ताली कर्मचारियों की मांगों का पूरा ब्योरा नहीं है। गुरुवार को यह साफ नहीं था कि कितने कर्मचारी अभी हड़ताल पर हैं और डेडलाइन खत्म होने से पहले कोई बातचीत होगी या नहीं।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Bihar Revenue and Land Reforms Minister Dilip Jaiswal. File photo.",
+   "Mguonlineclass",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Dilip_Kumar_Jaiswal.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "supreme-court-gives-delhi-voters-till-december-31-to-file",
+  "cat": "Elections",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Supreme Court gives Delhi voters till December 31 to file SIR forms; final electoral roll pushed to January 31",
+  "d": "The court said no eligible voter should be left out for want of time. Every booth-level officer must keep printed forms so people can apply offline.",
+  "b": [
+   "Delhi residents who have not yet filled in their enumeration forms in the Special Intensive Revision of the electoral roll now have two more weeks. The Supreme Court on Wednesday asked the Election Commission of India to extend the deadline to December 31, according to reports in Business Standard, LawBeat and Law Chakra.",
+   "The earlier cut-off was December 7, and the final roll was to be published on December 22. Under the new timetable, claims and objections will be decided by January 15, 2027, and the final electoral roll will be published on January 31, the reports said.",
+   "The court observed that no eligible voter should be left out of the exercise for want of time. It also directed that every Booth Level Officer keep printed copies of the enumeration form, so that voters who cannot use the online system can submit their details on paper.",
+   "The order came on a writ petition challenging the Delhi revision. Advocate Prashant Bhushan, appearing for the petitioners, argued that only about 17 days had effectively been available for people to file their forms, which was too short for a city of Delhi's size and its large migrant and working population, according to the reports. The petition itself remains pending, and the court will hear the wider challenge later.",
+   "The Special Intensive Revision is a door-to-door check of the voter list in which every elector has to fill in a form, with documents in some cases, to stay on the roll. The exercise has been contested in several states. Opposition parties say it risks cutting poor and migrant voters from the rolls, while the Election Commission says it is needed to remove dead, shifted and duplicate entries.",
+   "The extension matters because the final roll will be the base for the next elections in the capital, and the Delimitation Bill and Women's Reservation Bill passed by the Delhi Assembly this month mean constituency maps are also set to change.",
+   "Voters can check their status and submit forms through the Election Commission's portal or with their local booth-level officer until December 31."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: SC extends deadline for Delhi SIR enumeration form submission to Dec 31",
+    "u": "https://www.business-standard.com/amp/india-news/sc-extends-deadline-for-delhi-sir-enumeration-form-submission-to-dec-31-126121601350_1.html"
+   },
+   {
+    "n": "Law Chakra: Delhi SIR: Supreme Court extends enumeration deadline to December 31, final roll by January 31",
+    "u": "https://lawchakra.in/supreme-court/delhi-sir-deadline/"
+   },
+   {
+    "n": "LawBeat: Delhi SIR: Supreme Court extends deadline for submitting enumeration forms till Dec 31",
+    "u": "https://lawbeat.in/top-stories/delhi-sir-supreme-court-extends-deadline-for-submitting-enumeration-forms-till-dec-31-1661386"
+   },
+   {
+    "n": "Deccan Herald: Supreme Court asks ECI to extend Delhi voter enrolment deadline to Dec 31",
+    "u": "https://www.deccanherald.com/india/supreme-court-asks-eci-to-extend-delhi-voter-enrolment-deadline-to-dec-31-4256238"
+   }
+  ],
+  "hi": {
+   "h": "दिल्ली में SIR फॉर्म भरने के लिए 31 दिसंबर तक का समय, सुप्रीम कोर्ट का आदेश",
+   "d": "कोर्ट ने कहा कि समय की कमी से कोई योग्य वोटर न छूटे। अब अंतिम वोटर लिस्ट 31 जनवरी को आएगी। हर बूथ लेवल अफसर के पास छपे फॉर्म रहेंगे।",
+   "b": [
+    "दिल्ली में जिन लोगों ने वोटर लिस्ट के विशेष गहन पुनरीक्षण (SIR) का फॉर्म अब तक नहीं भरा है, उन्हें दो हफ्ते और मिल गए हैं। बिज़नेस स्टैंडर्ड, लॉबीट और लॉ चक्रा की रिपोर्टों के मुताबिक सुप्रीम कोर्ट ने बुधवार को चुनाव आयोग से कहा कि आखिरी तारीख 31 दिसंबर तक बढ़ाई जाए।",
+    "पहले आखिरी तारीख 7 दिसंबर थी और अंतिम वोटर लिस्ट 22 दिसंबर को आनी थी। नए कार्यक्रम के मुताबिक दावे और आपत्तियां 15 जनवरी 2027 तक निपटाई जाएंगी और अंतिम वोटर लिस्ट 31 जनवरी को छपेगी।",
+    "कोर्ट ने कहा कि समय की कमी की वजह से कोई भी योग्य वोटर इस प्रक्रिया से बाहर नहीं रहना चाहिए। कोर्ट ने यह भी कहा कि हर बूथ लेवल अफसर (BLO) अपने पास फॉर्म की छपी कॉपियां रखे, ताकि जो लोग ऑनलाइन फॉर्म नहीं भर सकते, वे कागज़ पर जानकारी दे सकें।",
+    "यह आदेश दिल्ली में SIR को चुनौती देने वाली याचिका पर आया। रिपोर्टों के मुताबिक याचिकाकर्ताओं की ओर से वकील प्रशांत भूषण ने कहा कि लोगों को फॉर्म भरने के लिए असल में करीब 17 दिन ही मिले। दिल्ली जैसे बड़े शहर और यहां की बड़ी प्रवासी व मज़दूर आबादी के लिए यह समय बहुत कम है। याचिका अभी कोर्ट में लंबित है और बड़े सवालों पर सुनवाई बाद में होगी।",
+    "SIR में घर-घर जाकर वोटर लिस्ट की जांच होती है। लिस्ट में नाम बनाए रखने के लिए हर वोटर को फॉर्म भरना होता है और कुछ मामलों में दस्तावेज़ भी देने होते हैं। कई राज्यों में इस पर विवाद हुआ है। विपक्षी दलों का कहना है कि इससे गरीब और प्रवासी वोटरों के नाम कट सकते हैं। चुनाव आयोग का कहना है कि मृत, दूसरी जगह गए और दोहरे नाम हटाने के लिए यह ज़रूरी है।",
+    "यह फैसला इसलिए अहम है क्योंकि अंतिम वोटर लिस्ट ही राजधानी के अगले चुनावों का आधार बनेगी। दिल्ली विधानसभा इसी महीने परिसीमन बिल और महिला आरक्षण बिल पास कर चुकी है, यानी सीटों का नक्शा भी बदलने वाला है।",
+    "वोटर 31 दिसंबर तक चुनाव आयोग के पोर्टल पर या अपने बूथ लेवल अफसर के ज़रिए फॉर्म भर सकते हैं और अपना स्टेटस देख सकते हैं।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "The Supreme Court of India, New Delhi. File photo.",
+   "Subhashish Panigrahi",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Supreme_Court_of_India_01.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "kamal-kishore-sharma-murder-police-detain-shooters-aide",
+  "cat": "Crime",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Kamal Kishore Sharma murder: police detain shooters' aide; Kharar Police had warned the Congress leader he was being followed",
+  "d": "A social media post claiming the killing for the Lawrence Bishnoi gang is being checked. Congress says the warning without protection makes the Mann government answerable.",
+  "b": [
+   "A day after Mohali district Congress chief Kamal Kishore Sharma was shot dead outside the Punjab Congress Bhawan in Chandigarh, police have detained a close aide of the suspected shooters and are questioning him to trace them, The Tribune and the Punjabi Tribune reported on Thursday.",
+   "According to The Tribune, Chandigarh Police are working with the Kharar Police in Mohali district, which had told Sharma and his son a few days before the killing that suspects were following them. That detail has become the centre of the political row. Congress leaders say police knew he was in danger but did not give him security.",
+   "Police say three main accused, all believed to be from Mohali district, were involved. Two came in a Maruti Alto and fired at Sharma's vehicle, while the third followed on a motorcycle, the reports said. Personal rivalry has emerged as the main line of investigation, though police said they are working on several theories. Earlier, officers had said the shooters appeared to have fled towards Himachal Pradesh.",
+   "A post on social media has claimed responsibility for the killing on behalf of the Lawrence Bishnoi gang, saying the gang had warned Sharma twice, according to Oneindia and India.com. Chandigarh Police have not confirmed any gang link and said they are verifying whether the post is genuine.",
+   "The killing has turned into a major political fight months before the 2027 Punjab election. Congress working president Raj Kumar Verka held Chief Minister Bhagwant Mann responsible, pointing out that Mann also holds the Home portfolio. Leader of the Opposition Partap Singh Bajwa said police knew people were following Sharma but provided no security, and Congress general secretary K C Venugopal made the same charge. The BJP and the Shiromani Akali Dal have demanded Mann's resignation.",
+   "The AAP government has not responded in detail to the charge that a warning was given without protection. Chandigarh, where the killing took place, is a Union Territory whose police report to the Centre, not to the Punjab government, while Kharar falls under Punjab Police.",
+   "Police said more arrests were likely once the main shooters are caught."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: Kamal Kishore murder: police close in on shooters; had warned Congress leader, son of threat days before killing",
+    "u": "https://www.tribuneindia.com/news/chandigarh/kamal-kishore-murder-police-close-in-on-shooters-had-warned-congress-leader-son-of-threat-days-before-killing"
+   },
+   {
+    "n": "Punjabi Tribune: Police detain an accomplice of the shooters in Kamal Kishore Sharma murder case",
+    "u": "https://punjabitribuneonline.com/news/chandigarh/congress-leader-murder-police-have-detained-an-accomplice-of-the-shooters-in-the-kamal-kishore-sharma-murder-case"
+   },
+   {
+    "n": "Oneindia: Lawrence Bishnoi gang claims responsibility for killing Congress leader Kamal Kishore",
+    "u": "https://www.oneindia.com/india/we-warned-him-twice-lawrence-bishnoi-gang-claims-responsibility-for-killing-mohali-congress-chief-k-8291933.html"
+   },
+   {
+    "n": "The Federal: Mohali Congress chief Kamal Kishore Sharma shot dead; 'police had warned of threat'",
+    "u": "https://thefederal.com/category/states/north/punjab/punjab-congress-leader-kamal-kishore-sharma-killed-in-shooting-near-party-office-266402"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "कमल किशोर शर्मा हत्याकांड: शूटरों का साथी हिरासत में, खरड़ पुलिस ने पहले ही दी थी चेतावनी",
+   "d": "लॉरेंस बिश्नोई गैंग के नाम से ज़िम्मेदारी लेने वाली पोस्ट की जांच हो रही है। कांग्रेस का कहना है कि चेतावनी के बाद भी सुरक्षा नहीं दी गई।",
+   "b": [
+    "मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा की चंडीगढ़ में पंजाब कांग्रेस भवन के बाहर गोली मारकर हत्या के एक दिन बाद पुलिस ने शूटरों के एक करीबी साथी को हिरासत में लिया है। द ट्रिब्यून और पंजाबी ट्रिब्यून की गुरुवार की रिपोर्ट के मुताबिक उससे पूछताछ कर शूटरों का पता लगाया जा रहा है।",
+    "द ट्रिब्यून के मुताबिक चंडीगढ़ पुलिस मोहाली ज़िले की खरड़ पुलिस के साथ मिलकर काम कर रही है। खरड़ पुलिस ने हत्या से कुछ दिन पहले शर्मा और उनके बेटे को बताया था कि कुछ संदिग्ध उनका पीछा कर रहे हैं। यही बात अब सियासी झगड़े की जड़ बन गई है। कांग्रेस नेताओं का कहना है कि पुलिस को खतरे का पता था, फिर भी सुरक्षा नहीं दी गई।",
+    "पुलिस के मुताबिक तीन मुख्य आरोपी हैं और तीनों मोहाली ज़िले के बताए जा रहे हैं। रिपोर्टों के मुताबिक दो लोग मारुति ऑल्टो में आए और शर्मा की गाड़ी पर गोलियां चलाईं, जबकि तीसरा मोटरसाइकिल से पीछे था। अभी आपसी रंजिश को हत्या की मुख्य वजह माना जा रहा है, हालांकि पुलिस कई पहलुओं पर जांच कर रही है। पहले पुलिस ने कहा था कि शूटर हिमाचल की ओर भागे हैं।",
+    "वनइंडिया और इंडिया डॉट कॉम के मुताबिक सोशल मीडिया पर एक पोस्ट में लॉरेंस बिश्नोई गैंग के नाम से हत्या की ज़िम्मेदारी ली गई है। उसमें लिखा है कि शर्मा को दो बार चेतावनी दी गई थी। चंडीगढ़ पुलिस ने गैंग का हाथ होने की पुष्टि नहीं की है और कहा है कि पोस्ट असली है या नहीं, इसकी जांच हो रही है।",
+    "2027 के पंजाब चुनाव से कुछ महीने पहले यह हत्या बड़ा सियासी मुद्दा बन गई है। कांग्रेस के कार्यकारी अध्यक्ष राजकुमार वेरका ने मुख्यमंत्री भगवंत मान को ज़िम्मेदार ठहराया, क्योंकि गृह विभाग भी उन्हीं के पास है। विपक्ष के नेता प्रताप सिंह बाजवा ने कहा कि पुलिस जानती थी कि शर्मा का पीछा हो रहा है, फिर भी सुरक्षा नहीं दी। कांग्रेस महासचिव के सी वेणुगोपाल ने भी यही आरोप लगाया। भाजपा और अकाली दल ने मान से इस्तीफा मांगा है।",
+    "आप सरकार ने चेतावनी के बावजूद सुरक्षा न देने के आरोप पर अभी विस्तार से जवाब नहीं दिया है। जिस चंडीगढ़ में हत्या हुई, वह केंद्र शासित प्रदेश है और वहां की पुलिस केंद्र के तहत आती है, पंजाब सरकार के नहीं। वहीं खरड़ पंजाब पुलिस के तहत आता है।",
+    "पुलिस का कहना है कि मुख्य शूटरों के पकड़े जाने के बाद और गिरफ्तारियां हो सकती हैं।"
+   ]
+  },
+  "st": "punjab",
+  "tr": {
+   "h": "ਕਮਲ ਕਿਸ਼ੋਰ ਸ਼ਰਮਾ ਕਤਲ: ਸ਼ੂਟਰਾਂ ਦਾ ਸਾਥੀ ਹਿਰਾਸਤ ਵਿੱਚ, ਖਰੜ ਪੁਲਿਸ ਨੇ ਪਹਿਲਾਂ ਹੀ ਦਿੱਤੀ ਸੀ ਚੇਤਾਵਨੀ",
+   "d": "ਲਾਰੈਂਸ ਬਿਸ਼ਨੋਈ ਗੈਂਗ ਦੇ ਨਾਂ 'ਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣ ਵਾਲੀ ਪੋਸਟ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ। ਕਾਂਗਰਸ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ ਚੇਤਾਵਨੀ ਤੋਂ ਬਾਅਦ ਵੀ ਸੁਰੱਖਿਆ ਨਹੀਂ ਦਿੱਤੀ ਗਈ।",
+   "b": [
+    "ਮੋਹਾਲੀ ਜ਼ਿਲ੍ਹਾ ਕਾਂਗਰਸ ਪ੍ਰਧਾਨ ਕਮਲ ਕਿਸ਼ੋਰ ਸ਼ਰਮਾ ਦੇ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਪੰਜਾਬ ਕਾਂਗਰਸ ਭਵਨ ਦੇ ਬਾਹਰ ਗੋਲੀ ਮਾਰ ਕੇ ਕਤਲ ਤੋਂ ਇੱਕ ਦਿਨ ਬਾਅਦ ਪੁਲਿਸ ਨੇ ਸ਼ੂਟਰਾਂ ਦੇ ਇੱਕ ਨੇੜਲੇ ਸਾਥੀ ਨੂੰ ਹਿਰਾਸਤ ਵਿੱਚ ਲਿਆ ਹੈ। ਦ ਟ੍ਰਿਬਿਊਨ ਅਤੇ ਪੰਜਾਬੀ ਟ੍ਰਿਬਿਊਨ ਦੀ ਵੀਰਵਾਰ ਦੀ ਰਿਪੋਰਟ ਮੁਤਾਬਕ ਉਸ ਤੋਂ ਪੁੱਛਗਿੱਛ ਕਰਕੇ ਸ਼ੂਟਰਾਂ ਦਾ ਪਤਾ ਲਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।",
+    "ਦ ਟ੍ਰਿਬਿਊਨ ਮੁਤਾਬਕ ਚੰਡੀਗੜ੍ਹ ਪੁਲਿਸ ਮੋਹਾਲੀ ਜ਼ਿਲ੍ਹੇ ਦੀ ਖਰੜ ਪੁਲਿਸ ਨਾਲ ਮਿਲ ਕੇ ਕੰਮ ਕਰ ਰਹੀ ਹੈ। ਖਰੜ ਪੁਲਿਸ ਨੇ ਕਤਲ ਤੋਂ ਕੁਝ ਦਿਨ ਪਹਿਲਾਂ ਸ਼ਰਮਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਨੂੰ ਦੱਸਿਆ ਸੀ ਕਿ ਕੁਝ ਸ਼ੱਕੀ ਉਨ੍ਹਾਂ ਦਾ ਪਿੱਛਾ ਕਰ ਰਹੇ ਹਨ। ਇਹੀ ਗੱਲ ਹੁਣ ਸਿਆਸੀ ਝਗੜੇ ਦੀ ਜੜ੍ਹ ਬਣ ਗਈ ਹੈ। ਕਾਂਗਰਸੀ ਆਗੂਆਂ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ ਪੁਲਿਸ ਨੂੰ ਖ਼ਤਰੇ ਦਾ ਪਤਾ ਸੀ, ਫਿਰ ਵੀ ਸੁਰੱਖਿਆ ਨਹੀਂ ਦਿੱਤੀ ਗਈ।",
+    "ਪੁਲਿਸ ਮੁਤਾਬਕ ਤਿੰਨ ਮੁੱਖ ਮੁਲਜ਼ਮ ਹਨ ਅਤੇ ਤਿੰਨੇ ਮੋਹਾਲੀ ਜ਼ਿਲ੍ਹੇ ਦੇ ਦੱਸੇ ਜਾ ਰਹੇ ਹਨ। ਰਿਪੋਰਟਾਂ ਮੁਤਾਬਕ ਦੋ ਜਣੇ ਮਾਰੂਤੀ ਆਲਟੋ ਵਿੱਚ ਆਏ ਅਤੇ ਸ਼ਰਮਾ ਦੀ ਗੱਡੀ 'ਤੇ ਗੋਲੀਆਂ ਚਲਾਈਆਂ, ਜਦਕਿ ਤੀਜਾ ਮੋਟਰਸਾਈਕਲ 'ਤੇ ਪਿੱਛੇ ਸੀ। ਹਾਲੇ ਨਿੱਜੀ ਰੰਜਿਸ਼ ਨੂੰ ਕਤਲ ਦੀ ਮੁੱਖ ਵਜ੍ਹਾ ਮੰਨਿਆ ਜਾ ਰਿਹਾ ਹੈ, ਹਾਲਾਂਕਿ ਪੁਲਿਸ ਕਈ ਪਹਿਲੂਆਂ 'ਤੇ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ। ਪਹਿਲਾਂ ਪੁਲਿਸ ਨੇ ਕਿਹਾ ਸੀ ਕਿ ਸ਼ੂਟਰ ਹਿਮਾਚਲ ਵੱਲ ਭੱਜੇ ਹਨ।",
+    "ਵਨਇੰਡੀਆ ਅਤੇ ਇੰਡੀਆ ਡਾਟ ਕਾਮ ਮੁਤਾਬਕ ਸੋਸ਼ਲ ਮੀਡੀਆ 'ਤੇ ਇੱਕ ਪੋਸਟ ਵਿੱਚ ਲਾਰੈਂਸ ਬਿਸ਼ਨੋਈ ਗੈਂਗ ਦੇ ਨਾਂ 'ਤੇ ਕਤਲ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲਈ ਗਈ ਹੈ, ਜਿਸ ਵਿੱਚ ਲਿਖਿਆ ਹੈ ਕਿ ਸ਼ਰਮਾ ਨੂੰ ਦੋ ਵਾਰ ਚੇਤਾਵਨੀ ਦਿੱਤੀ ਗਈ ਸੀ। ਚੰਡੀਗੜ੍ਹ ਪੁਲਿਸ ਨੇ ਗੈਂਗ ਦੇ ਹੱਥ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ ਅਤੇ ਕਿਹਾ ਹੈ ਕਿ ਪੋਸਟ ਅਸਲੀ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਸ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ।",
+    "2027 ਦੀਆਂ ਪੰਜਾਬ ਚੋਣਾਂ ਤੋਂ ਕੁਝ ਮਹੀਨੇ ਪਹਿਲਾਂ ਇਹ ਕਤਲ ਵੱਡਾ ਸਿਆਸੀ ਮੁੱਦਾ ਬਣ ਗਿਆ ਹੈ। ਕਾਂਗਰਸ ਦੇ ਕਾਰਜਕਾਰੀ ਪ੍ਰਧਾਨ ਰਾਜ ਕੁਮਾਰ ਵੇਰਕਾ ਨੇ ਮੁੱਖ ਮੰਤਰੀ ਭਗਵੰਤ ਮਾਨ ਨੂੰ ਜ਼ਿੰਮੇਵਾਰ ਠਹਿਰਾਇਆ, ਕਿਉਂਕਿ ਗ੍ਰਹਿ ਵਿਭਾਗ ਵੀ ਉਨ੍ਹਾਂ ਕੋਲ ਹੈ। ਵਿਰੋਧੀ ਧਿਰ ਦੇ ਆਗੂ ਪ੍ਰਤਾਪ ਸਿੰਘ ਬਾਜਵਾ ਨੇ ਕਿਹਾ ਕਿ ਪੁਲਿਸ ਜਾਣਦੀ ਸੀ ਕਿ ਸ਼ਰਮਾ ਦਾ ਪਿੱਛਾ ਹੋ ਰਿਹਾ ਹੈ, ਫਿਰ ਵੀ ਸੁਰੱਖਿਆ ਨਹੀਂ ਦਿੱਤੀ। ਕਾਂਗਰਸ ਜਨਰਲ ਸਕੱਤਰ ਕੇ ਸੀ ਵੇਣੂਗੋਪਾਲ ਨੇ ਵੀ ਇਹੀ ਦੋਸ਼ ਲਾਇਆ। ਭਾਜਪਾ ਅਤੇ ਅਕਾਲੀ ਦਲ ਨੇ ਮਾਨ ਦਾ ਅਸਤੀਫ਼ਾ ਮੰਗਿਆ ਹੈ।",
+    "ਆਪ ਸਰਕਾਰ ਨੇ ਚੇਤਾਵਨੀ ਦੇ ਬਾਵਜੂਦ ਸੁਰੱਖਿਆ ਨਾ ਦੇਣ ਦੇ ਦੋਸ਼ 'ਤੇ ਹਾਲੇ ਵਿਸਥਾਰ ਨਾਲ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਜਿਸ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਕਤਲ ਹੋਇਆ, ਉਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਹੈ ਅਤੇ ਉੱਥੋਂ ਦੀ ਪੁਲਿਸ ਕੇਂਦਰ ਅਧੀਨ ਆਉਂਦੀ ਹੈ, ਪੰਜਾਬ ਸਰਕਾਰ ਅਧੀਨ ਨਹੀਂ। ਜਦਕਿ ਖਰੜ ਪੰਜਾਬ ਪੁਲਿਸ ਅਧੀਨ ਆਉਂਦਾ ਹੈ।",
+    "ਪੁਲਿਸ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ ਮੁੱਖ ਸ਼ੂਟਰਾਂ ਦੇ ਫੜੇ ਜਾਣ ਤੋਂ ਬਾਅਦ ਹੋਰ ਗ੍ਰਿਫ਼ਤਾਰੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।"
+   ]
+  },
+  "ph": [
+   "Punjab Leader of the Opposition Partap Singh Bajwa, who said police knew Sharma was being followed. File photo.",
+   "ABP Sanjha",
+   "CC BY 3.0",
+   "https://creativecommons.org/licenses/by/3.0",
+   "Pratap_Singh_Bajwa.jpg",
+   "50% 49%"
+  ]
+ },
+ {
+  "id": "first-arrest-in-chhattisgarh-assembly-vandalism-chitrakot",
+  "cat": "Chhattisgarh",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "First arrest in Chhattisgarh Assembly vandalism: Chitrakot sarpanch Bhanwar Maurya, whose photo with PCC chief Deepak Baij went viral, picked up at dawn",
+  "d": "Police have registered four FIRs at two police stations. The BJP has blamed the Congress for the storming, and the arrest is likely to sharpen that fight.",
+  "b": [
+   "Chhattisgarh Police have made the first arrest in the case of the December 15 storming and vandalism of the state Assembly in Raipur. Bhanwar Maurya, the sarpanch of Chitrakot village in Bastar district, was taken from his home at about 5 am, according to reports in Patrika, IBC24, Lalluram and other outlets.",
+   "Reports describe Maurya as a Congress functionary. Several of them noted that a photograph of him with Pradesh Congress Committee chief Deepak Baij had spread widely on social media after the violence. Police had not given a detailed account of the charges against him by Thursday morning, the reports said.",
+   "The arrest follows orders from Chief Minister Vishnu Deo Sai, who has told police to identify everyone involved in the violence from video footage and arrest them without delay, whatever their position. Police have so far registered four FIRs at two police stations, covering attacks on security staff and damage to government property, according to the reports.",
+   "On Tuesday, thousands of tribal protesters marching under the banner of the Sarva Adivasi Samaj to press for land-rights legislation broke into the Assembly complex. The Chief Minister, the Speaker, ministers and MLAs were moved out before the crowd reached them. Some protesters entered the chamber, sat in legislators' seats and smashed microphones and furniture.",
+   "The government has since removed the state intelligence chief, the Raipur Collector and the Raipur Rural Superintendent of Police, ordered a full review of Assembly security, and said it will recover the cost of the damage from the rioters. Leaders of the Sarva Adivasi Samaj have said 'anti-social elements' joined their march and that they do not support the violence.",
+   "The BJP has accused the Congress of encouraging the crowd, a charge the Congress denies. It has said the government is using the incident to divert attention from tribal demands, and it plans protests across the state. The arrest of a sarpanch linked in public to the Congress chief is likely to deepen that fight.",
+   "Police are using mobile tower data and video to identify more people, and further arrests are expected in the coming days."
+  ],
+  "s": [
+   {
+    "n": "Patrika: First arrest in Assembly gherao and vandalism case, sarpanch arrested after photo with Deepak Baij went viral",
+    "u": "https://www.patrika.com/jagdalpur-news/cg-assembly-violence-sarpanch-bhanwar-maurya-arrested-21234589"
+   },
+   {
+    "n": "Lalluram: First arrest in Assembly vandalism case, Chitrakot sarpanch Bhanwar Maurya held at home",
+    "u": "https://lalluram.com/first-arrest-in-the-assembly-vandalism-case-chitrakot-sarpanch-bhanwar-maurya-arrested/"
+   },
+   {
+    "n": "IBC24: Chhattisgarh Vidhan Sabha violence, Chitrakot sarpanch and Congress leader Bhanwar Maurya arrested",
+    "u": "https://www.ibc24.in/chhattisgarh/raipur/chhattisgarh-vidhan-sabha-violence-chitrakoot-sarpanch-and-congress-leader-bhanwar-maurya-arrested-3863994.html"
+   },
+   {
+    "n": "Aaj Tak: Arrests of rioters, recovery of losses, CM's action on Assembly vandalism",
+    "u": "https://www.aajtak.in/india/news/story/chhattisgarh-assembly-violence-cm-vishnu-dev-sai-strict-action-ntc-drmt-rptc-2723449-2026-12-16"
+   }
+  ],
+  "hi": {
+   "h": "छत्तीसगढ़ विधानसभा तोड़फोड़ में पहली गिरफ्तारी, चित्रकोट के सरपंच भंवर मौर्य पकड़े गए",
+   "d": "दीपक बैज के साथ इनकी तस्वीर वायरल हुई थी। पुलिस ने दो थानों में चार एफआईआर दर्ज की हैं। भाजपा पहले से कांग्रेस पर उकसाने का आरोप लगा रही है।",
+   "b": [
+    "रायपुर में 15 दिसंबर को विधानसभा में घुसकर हुई तोड़फोड़ के मामले में छत्तीसगढ़ पुलिस ने पहली गिरफ्तारी की है। पत्रिका, आईबीसी24, लल्लूराम और दूसरी रिपोर्टों के मुताबिक बस्तर जिले के चित्रकोट गांव के सरपंच भंवर मौर्य को सुबह करीब 5 बजे उनके घर से उठाया गया।",
+    "रिपोर्टों में मौर्य को कांग्रेस से जुड़ा बताया गया है। कई रिपोर्टों में लिखा है कि हिंसा के बाद प्रदेश कांग्रेस अध्यक्ष दीपक बैज के साथ उनकी एक तस्वीर सोशल मीडिया पर खूब फैली थी। गुरुवार सुबह तक पुलिस ने यह नहीं बताया था कि उन पर कौन से आरोप हैं।",
+    "यह गिरफ्तारी मुख्यमंत्री विष्णु देव साय के आदेश के बाद हुई है। उन्होंने पुलिस से कहा है कि वीडियो से हिंसा में शामिल हर व्यक्ति की पहचान करो और फौरन गिरफ्तार करो, चाहे वह किसी भी पद पर हो। रिपोर्टों के मुताबिक पुलिस अब तक दो थानों में चार एफआईआर दर्ज कर चुकी है। इनमें सुरक्षाकर्मियों पर हमले और सरकारी संपत्ति के नुकसान के आरोप हैं।",
+    "मंगलवार को सर्व आदिवासी समाज के बैनर तले ज़मीन के अधिकार से जुड़े कानून की मांग लेकर हज़ारों आदिवासी प्रदर्शनकारी विधानसभा परिसर में घुस गए थे। भीड़ के पहुंचने से पहले मुख्यमंत्री, स्पीकर, मंत्रियों और विधायकों को बाहर निकाल लिया गया। कुछ लोग सदन के अंदर तक पहुंच गए, विधायकों की सीटों पर बैठ गए और माइक व फर्नीचर तोड़ डाले।",
+    "इसके बाद सरकार ने राज्य के खुफिया प्रमुख, रायपुर कलेक्टर और रायपुर ग्रामीण एसपी को हटा दिया। विधानसभा की सुरक्षा की पूरी समीक्षा का आदेश दिया गया है। सरकार ने यह भी कहा है कि नुकसान की भरपाई उपद्रवियों से होगी। सर्व आदिवासी समाज के नेताओं का कहना है कि उनके मार्च में 'असामाजिक तत्व' घुस आए थे और वे हिंसा के साथ नहीं हैं।",
+    "भाजपा ने कांग्रेस पर भीड़ को उकसाने का आरोप लगाया है। कांग्रेस यह आरोप नकारती है। उसका कहना है कि सरकार इस घटना के बहाने आदिवासियों की मांगों से ध्यान हटा रही है, और वह पूरे राज्य में प्रदर्शन करेगी। कांग्रेस अध्यक्ष के साथ तस्वीर वाले सरपंच की गिरफ्तारी से यह लड़ाई और तेज़ हो सकती है।",
+    "पुलिस मोबाइल टावर के डेटा और वीडियो से और लोगों की पहचान कर रही है। आने वाले दिनों में और गिरफ्तारियां होने की उम्मीद है।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "The new Chhattisgarh Vidhan Sabha building at Atal Nagar, Raipur. File photo.",
+   "Wikiuser829",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Chhattisgarh_New_Vidhan_Sabha,_Sector_19,_Atal_Nagar.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "jharkhand-assembly-s-winter-session-opens-supplementary",
+  "cat": "Jharkhand",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Jharkhand Assembly's winter session opens; supplementary budget on Friday and a vote on the delimitation bill on December 22",
+  "d": "The five-day sitting runs till December 23. Hemant Soren's INDIA bloc has met to plan its stand on delimitation, while the BJP is expected to raise law and order and mine safety.",
+  "b": [
+   "The winter session of the Jharkhand Assembly opened in Ranchi on Thursday, and its main business is likely to be the debate and vote on the Centre's delimitation law, which every state legislature has been asked to ratify.",
+   "Governor Santosh Kumar Gangwar summoned the House for five working days, from December 17 to December 23, according to the provisional schedule issued by the Assembly Secretariat and reported by PTI and UNI. The House will sit on December 17, 18, 21, 22 and 23, and will not meet on the weekend of December 19 and 20. Proceedings began at 11 am.",
+   "The second supplementary budget for 2026-27 will be tabled on Friday, December 18, and taken up for discussion on December 21. On December 22, Speaker Rabindra Nath Mahato has set aside a special two-hour debate on the delimitation Act in the second half of the sitting, with extra time allotted the same day for a vote, reports said.",
+   "The delimitation law, which raises the number of seats in the Lok Sabha and state Assemblies by about half and is linked to women's reservation, has split states along party lines. Several BJP-ruled Assemblies, including Rajasthan, Haryana and Delhi, have already ratified it. Chief Minister Hemant Soren called a meeting of INDIA bloc legislators earlier this week to settle a common strategy before the session, and the JMM-led alliance has a comfortable majority in the 81-member House.",
+   "The Speaker held an all-party meeting before the session and appealed to members to let the House run smoothly. The BJP-led opposition is expected to raise law and order, recruitment and the safety of coal miners after the Asansol disaster in neighbouring West Bengal. Soren had said earlier this week that a stalled plan to extract methane from coal seams had left mines more dangerous.",
+   "One report in Amar Ujala gave the session's last day as December 22, but most reports, including those of PTI and UNI, say it ends on December 23.",
+   "How Jharkhand votes will be watched closely. A rejection by the Assembly would not stop the law, which needs ratification by half the states, but it would add to the list of opposition-ruled states that have refused to back it."
+  ],
+  "s": [
+   {
+    "n": "ThePrint (PTI): Winter session of Jharkhand assembly from December 17-23",
+    "u": "https://theprint.in/india/winter-session-of-jharkhand-assembly-from-december-17-23/3120912/"
+   },
+   {
+    "n": "Amar Ujala: Jharkhand winter session from December 17, two-hour debate on delimitation on December 22",
+    "u": "https://www.amarujala.com/jharkhand/ranchi/the-winter-session-of-the-jharkhand-assembly-will-begin-on-december-17-and-a-two-hour-discussion-on-delimitation-will-take-place-on-december-22-ranchi-news-c-1-1-noi1475-5040371-2026-12-16"
+   },
+   {
+    "n": "ThePrint: Jharkhand Assembly Speaker chairs all-party meeting ahead of winter session",
+    "u": "https://theprint.in/india/jharkhand-assembly-speaker-chairs-all-party-meeting-ahead-of-winter-session/3128221/"
+   },
+   {
+    "n": "Udit Vani: Second supplementary budget to be tabled on December 18",
+    "u": "https://uditvani.in/jharkhand/jamshedpur/jharkhand-assemblys-winter-session-begins-tomorrow-second-supplementary-budget-to-be-tabled-on-december-18/"
+   },
+   {
+    "n": "NationPress: Jharkhand delimitation vote on 22 December",
+    "u": "https://www.nationpress.com/all/jharkhand-delimitation-vote-on-22-december"
+   }
+  ],
+  "hi": {
+   "h": "झारखंड विधानसभा का शीतकालीन सत्र शुरू, 22 दिसंबर को परिसीमन बिल पर वोटिंग",
+   "d": "पांच दिन का सत्र 23 दिसंबर तक चलेगा। शुक्रवार को अनुपूरक बजट आएगा। हेमंत सोरेन का इंडिया गठबंधन परिसीमन पर रणनीति बना चुका है।",
+   "b": [
+    "झारखंड विधानसभा का शीतकालीन सत्र गुरुवार को रांची में शुरू हो गया। इस सत्र की सबसे बड़ी बहस केंद्र के परिसीमन कानून पर होगी, जिस पर हर राज्य की विधानसभा से मंज़ूरी मांगी गई है।",
+    "पीटीआई और यूएनआई की रिपोर्ट के मुताबिक राज्यपाल संतोष कुमार गंगवार ने 17 से 23 दिसंबर तक पांच कामकाजी दिनों के लिए सदन बुलाया है। सदन 17, 18, 21, 22 और 23 दिसंबर को बैठेगा। 19 और 20 दिसंबर को शनिवार-रविवार की छुट्टी रहेगी। गुरुवार को कार्यवाही सुबह 11 बजे शुरू हुई।",
+    "2026-27 का दूसरा अनुपूरक बजट शुक्रवार, 18 दिसंबर को पेश होगा और 21 दिसंबर को उस पर चर्चा होगी। रिपोर्टों के मुताबिक स्पीकर रवींद्रनाथ महतो ने 22 दिसंबर को दूसरे हाफ में परिसीमन कानून पर दो घंटे की खास बहस रखी है। उसी दिन वोटिंग के लिए अलग से समय दिया गया है।",
+    "परिसीमन कानून से लोकसभा और विधानसभाओं की सीटें करीब डेढ़ गुना हो जाएंगी और यह महिला आरक्षण से जुड़ा है। इस पर राज्य पार्टी लाइन पर बंटे हैं। राजस्थान, हरियाणा और दिल्ली जैसी भाजपा शासित विधानसभाएं इसे मंज़ूरी दे चुकी हैं। मुख्यमंत्री हेमंत सोरेन ने इसी हफ्ते इंडिया गठबंधन के विधायकों की बैठक बुलाकर साझा रणनीति तय की। 81 सदस्यों वाले सदन में झामुमो की अगुवाई वाले गठबंधन के पास आराम से बहुमत है।",
+    "सत्र से पहले स्पीकर ने सर्वदलीय बैठक की और सदन ठीक से चलाने की अपील की। भाजपा की अगुवाई वाला विपक्ष कानून-व्यवस्था, भर्तियों और पड़ोसी पश्चिम बंगाल के आसनसोल हादसे के बाद कोयला खदानों में सुरक्षा का मुद्दा उठा सकता है। सोरेन ने इसी हफ्ते कहा था कि कोयले की परतों से मीथेन निकालने की योजना अटकने से खदानें ज़्यादा खतरनाक हो गई हैं।",
+    "अमर उजाला की एक रिपोर्ट में सत्र का आखिरी दिन 22 दिसंबर बताया गया है, लेकिन पीटीआई और यूएनआई समेत ज़्यादातर रिपोर्टों के मुताबिक सत्र 23 दिसंबर को खत्म होगा।",
+    "झारखंड का फैसला अहम माना जा रहा है। विधानसभा इसे नामंज़ूर भी कर दे तो कानून नहीं रुकेगा, क्योंकि इसके लिए आधे राज्यों की मंज़ूरी काफी है। लेकिन इससे उन विपक्षी राज्यों की सूची लंबी होगी जिन्होंने इसका साथ देने से इनकार किया है।"
+   ]
+  },
+  "st": "jharkhand",
+  "ph": [
+   "The Jharkhand Vidhan Sabha building in Ranchi. File photo.",
+   "Jayantamitra980",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Jharkhand_Legislative_Assembly.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "nishad-party-workers-detained-on-march-to-up-assembly-over",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 12:04 PM",
+  "ts": "2026-12-17T12:04:17+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Nishad Party workers detained on march to UP Assembly over SC quota; Sanjay Nishad skips cabinet meeting, says 'we are not terrorists'",
+  "d": "A day after meeting Yogi Adityanath and saying he was satisfied, the BJP ally's minister went ahead with the protest as the government prepared to table its supplementary budget.",
+  "b": [
+   "The reservation row inside Uttar Pradesh's ruling alliance spilled onto the streets of Lucknow on Thursday. Police detained supporters of the Nishad Party, a BJP ally, as they tried to march to the state Assembly to demand Scheduled Caste status for the Nishad community, according to ANI and other reports.",
+   "Party chief Sanjay Nishad, who is a minister in the Yogi Adityanath government, did not attend the state cabinet meeting held in the morning, citing ill health, reports said. The cabinet met to clear proposals for the second supplementary budget of 2026-27, which the government was due to present in the House the same day.",
+   "Barricades went up outside the minister's residence and police were deployed in large numbers along the route to Vidhan Bhavan. Video reports showed protesters climbing police barricades before they were stopped and several were taken away. A DNA report said the minister's son was among those detained. Reacting to the detentions, Sanjay Nishad told reporters, 'Let us go to the Vidhan Sabha, we are not terrorists,' and called the police action wrong.",
+   "The protest came only a day after Nishad met the Chief Minister for about 15 minutes at his official residence. After that meeting he had said Yogi Adityanath understood the community's point of view, that he was satisfied with the response, and that his party remained with the NDA. He had also said the December 17 march would go ahead.",
+   "The demand is old. The Nishads and related boat-working and fishing castes are classed as Other Backward Classes in Uttar Pradesh, and the community has long asked to be moved into the Scheduled Caste list. Only Parliament can change that list. BJP leader Ashok Bajpai said reservation decisions are made under the Constitution and cannot follow individual demands, according to reports.",
+   "Earlier this month Nishad turned emotional while raising the issue in the Assembly in front of the Chief Minister, and he has warned that if the demand is not met, the community will not vote for the alliance. The Samajwadi Party has moved quickly to use the rift. SP chief Akhilesh Yadav wrote on social media that a 'PDA' government would secure the community's reservation, and repeated his slogan 'BJP hatao, naukri pao'.",
+   "With the 2027 Assembly election months away, the BJP needs the Nishad vote along the rivers of eastern and central UP. Neither the party nor the government had announced any new step on the demand by Thursday afternoon."
+  ],
+  "s": [
+   {
+    "n": "ANI: 'Let us go to Vidhan Sabha, we are not terrorists': Sanjay Nishad leads community protest",
+    "u": "https://www.aninews.in/news/national/politics/let-us-go-to-vidhan-sabha-we-are-not-terrorists-sanjay-nishad-leads-community-protest-over-reservation-demand20261217105841/"
+   },
+   {
+    "n": "ANI: Nishad community stages protests in Lucknow; Sanjay Nishad cites ill-health, skips cabinet meet",
+    "u": "https://www.aninews.in/news/national/politics/nishad-community-stages-protests-over-reservation-demand-in-lucknow-sanjay-nishad-cites-ill-health-skips-cabinet-meet20261217103012/"
+   },
+   {
+    "n": "DNA: UP Minister Sanjay Nishad boycotts Yogi cabinet meet, hits streets over SC reservation",
+    "u": "https://www.dnaindia.com/india/report-up-minister-sanjay-nishad-boycotts-yogi-cabinet-meet-hits-streets-over-sc-reservation-his-son-detained-3225621"
+   },
+   {
+    "n": "Asianet Newsable: Nishad Party supporters detained while protesting for SC reservation",
+    "u": "https://newsable.asianetnews.com/india/nishad-party-supporters-detained-while-protesting-for-sc-reservation-articleshow-960afkn"
+   },
+   {
+    "n": "News Nation: Sanjay Nishad supporters march on Assembly",
+    "u": "https://www.newsnationtv.com/states/uttar-pradesh/uttar-pradeshsanjay-nishad-assembly-gherao-reservation-protest-yogi-akhilesh-nda-2027-explained-12917391"
+   }
+  ],
+  "hi": {
+   "h": "आरक्षण की मांग पर विधानसभा कूच, निषाद पार्टी के कार्यकर्ता हिरासत में; संजय निषाद बोले, हम आतंकवादी नहीं",
+   "d": "योगी आदित्यनाथ से मिलकर संतुष्ट होने की बात कहने के अगले ही दिन मंत्री ने प्रदर्शन किया। वह कैबिनेट बैठक में भी नहीं पहुंचे।",
+   "b": [
+    "उत्तर प्रदेश के सत्ताधारी गठबंधन में आरक्षण को लेकर चल रही खींचतान गुरुवार को लखनऊ की सड़कों पर आ गई। भाजपा की सहयोगी निषाद पार्टी के कार्यकर्ता निषाद समाज को अनुसूचित जाति का दर्जा देने की मांग लेकर विधानसभा की ओर बढ़े। एएनआई और दूसरी रिपोर्टों के मुताबिक पुलिस ने उन्हें रास्ते में रोककर हिरासत में ले लिया।",
+    "पार्टी प्रमुख संजय निषाद योगी सरकार में मंत्री हैं। वह सुबह हुई कैबिनेट बैठक में नहीं पहुंचे और तबीयत खराब होने की बात कही। इसी बैठक में 2026-27 के दूसरे अनुपूरक बजट के प्रस्ताव पास होने थे, जिसे सरकार उसी दिन सदन में पेश करने वाली थी।",
+    "मंत्री के घर के बाहर बैरिकेड लगाए गए और विधान भवन के रास्ते पर भारी पुलिस तैनात रही। वीडियो में दिखा कि प्रदर्शनकारी बैरिकेड पर चढ़ गए, फिर पुलिस ने कई लोगों को उठा लिया। डीएनए की रिपोर्ट के मुताबिक हिरासत में लिए गए लोगों में मंत्री का बेटा भी था। संजय निषाद ने कहा, 'हमें विधानसभा जाने दीजिए, हम आतंकवादी नहीं हैं।' उन्होंने पुलिस की कार्रवाई को गलत बताया।",
+    "यह प्रदर्शन मुख्यमंत्री से मुलाकात के ठीक एक दिन बाद हुआ। बुधवार को संजय निषाद करीब 15 मिनट तक योगी आदित्यनाथ से उनके सरकारी आवास पर मिले थे। इसके बाद उन्होंने कहा था कि मुख्यमंत्री ने उनकी बात समझी है, वह जवाब से संतुष्ट हैं और उनकी पार्टी एनडीए के साथ है। लेकिन उन्होंने यह भी कहा था कि 17 दिसंबर का कूच होगा।",
+    "यह मांग पुरानी है। यूपी में निषाद और मछली पकड़ने व नाव चलाने से जुड़ी दूसरी जातियां पिछड़ा वर्ग में आती हैं। समाज लंबे समय से अनुसूचित जाति की सूची में शामिल होने की मांग कर रहा है। यह सूची सिर्फ संसद बदल सकती है। रिपोर्टों के मुताबिक भाजपा नेता अशोक बाजपेयी ने कहा कि आरक्षण के फैसले संविधान के हिसाब से होते हैं, किसी एक की मांग पर नहीं।",
+    "इसी महीने विधानसभा में मुख्यमंत्री के सामने यह मुद्दा उठाते हुए संजय निषाद भावुक हो गए थे। उन्होंने चेतावनी दी है कि मांग पूरी न हुई तो निषाद समाज गठबंधन को वोट नहीं देगा। समाजवादी पार्टी इस दरार का फायदा उठाने में जुट गई है। सपा प्रमुख अखिलेश यादव ने सोशल मीडिया पर लिखा कि पीडीए की सरकार आएगी तो आरक्षण दिलाएगी। उन्होंने फिर नारा दिया, 'भाजपा हटाओ, नौकरी पाओ'।",
+    "2027 का विधानसभा चुनाव कुछ ही महीने दूर है। पूर्वी और मध्य यूपी में नदियों के किनारे बसे निषाद वोट भाजपा के लिए अहम हैं। गुरुवार दोपहर तक पार्टी या सरकार ने इस मांग पर कोई नया कदम नहीं बताया था।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Vidhan Bhawan in Lucknow, where Nishad Party workers tried to march. File photo.",
+   "ArmouredCyborg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Lucknow_Vidhan_Bhawan.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "health-ministry-year-end-review-full-immunisation-at-98-for",
+  "cat": "Public health",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Health Ministry year-end review: full immunisation at 98% for April-October, RBSK 2.0 to give every child a digital health report card",
+  "d": "The review also counts 14.19 crore hospital admissions under Ayushman Bharat worth over Rs 2.21 lakh crore since the scheme began.",
+  "b": [
+   "The Union Health Ministry has released its year-end review for 2026, saying full immunisation coverage among children stood at 98 per cent for April to October this year and that a revamped child health programme will create a digital health report card for every child.",
+   "The review, reported by The Kashmir Images, covers health insurance, digital health, primary care, disease control and maternal and child health. Most of its figures are as of late November or early December.",
+   "Under the Rashtriya Bal Swasthya Karyakram, the national programme that screens children for diseases, deficiencies, disabilities and developmental delays, the ministry said version 2.0 now covers 38 health conditions. Each child screened will have a digital health report card, which the ministry says will help track follow-up treatment as children move between schools and health centres.",
+   "On Ayushman Bharat-Pradhan Mantri Jan Arogya Yojana, the government's health insurance scheme for poor families, the Press Information Bureau has reported that it has facilitated 14.19 crore hospital admissions since it began, with pre-authorised treatment worth Rs 2,21,351 crore. Health Minister JP Nadda marked the milestone at an event on December 12.",
+   "A 98 per cent full immunisation figure, if confirmed by independent surveys, would be among the highest coverage levels India has reported. Full immunisation means a child has received all the vaccines due in the first year of life, including those against tuberculosis, polio, measles and diphtheria. Public health experts have noted in the past that administrative data often shows higher coverage than household surveys such as the National Family Health Survey.",
+   "Other recent actions listed by the ministry include a December 9 public notice on registering patients who received stem cell therapy for autism before January 30, 2026, and the start of a training programme for 50 newly recruited Central Health Service medical officers at the National Institute of Health and Family Welfare in New Delhi.",
+   "The review comes as states deal with health emergencies of their own. Telangana has been fighting its first Nipah outbreak, with all 36 samples tested on December 16 coming back negative and no new cases or deaths reported, while north India braces for the winter rise in respiratory illness linked to cold and pollution.",
+   "The full review is available on the Press Information Bureau website."
+  ],
+  "s": [
+   {
+    "n": "The Kashmir Images: Ministry of Health and Family Welfare releases year-end review",
+    "u": "https://thekashmirimages.com/2026/12/16/ministry-of-health-and-family-welfare-releases-year-end-review-of-achievements-and-key-initiatives/"
+   },
+   {
+    "n": "ANI: Telangana reports no new Nipah cases, 36 samples test negative on December 16",
+    "u": "https://www.aninews.in/news/national/general-news/telangana-reports-no-new-nipah-cases-36-samples-test-negative-on-december-1620261216215726/"
+   },
+   {
+    "n": "Perivis: Sixth foundation training programme for CHS medical officers inaugurated at NIHFW",
+    "u": "https://blog.perivis.com/2026/12/14/sixth-foundation-training-programme-for-newly-recruited-central-health-service-medical-officers-inaugurated-at-nihfw-new-delhi/"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "स्वास्थ्य मंत्रालय का सालाना हिसाब: बच्चों का पूरा टीकाकरण 98%, हर बच्चे का बनेगा डिजिटल हेल्थ कार्ड",
+   "d": "समीक्षा में बताया गया कि आयुष्मान भारत के तहत अब तक 14.19 करोड़ बार अस्पताल में भर्ती हुए और 2.21 लाख करोड़ रुपये से ज़्यादा का इलाज मंज़ूर हुआ।",
+   "b": [
+    "केंद्रीय स्वास्थ्य मंत्रालय ने 2026 की सालाना समीक्षा जारी की है। इसमें बताया गया है कि इस साल अप्रैल से अक्टूबर के बीच बच्चों का पूरा टीकाकरण 98 फीसदी रहा। मंत्रालय का कहना है कि बच्चों की सेहत के नए कार्यक्रम में हर बच्चे का डिजिटल हेल्थ रिपोर्ट कार्ड बनेगा।",
+    "द कश्मीर इमेजेज़ में छपी इस समीक्षा में स्वास्थ्य बीमा, डिजिटल हेल्थ, प्राथमिक इलाज, बीमारियों की रोकथाम और मां-बच्चे की सेहत का हिसाब है। इसके ज़्यादातर आंकड़े नवंबर के आखिर या दिसंबर की शुरुआत तक के हैं।",
+    "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम यानी आरबीएसके में बच्चों की बीमारियों, पोषण की कमी, विकलांगता और विकास में देरी की जांच होती है। मंत्रालय के मुताबिक इसका नया रूप आरबीएसके 2.0 अब 38 तरह की दिक्कतों को कवर करता है। जांच के बाद हर बच्चे का डिजिटल रिपोर्ट कार्ड बनेगा। मंत्रालय का कहना है कि इससे बच्चा स्कूल या अस्पताल बदले, तब भी उसके इलाज पर नज़र रखी जा सकेगी।",
+    "गरीब परिवारों के लिए सरकार की बीमा योजना आयुष्मान भारत पर प्रेस सूचना ब्यूरो ने बताया है कि शुरुआत से अब तक इसके तहत 14.19 करोड़ बार मरीज़ अस्पताल में भर्ती हुए। इसमें 2,21,351 करोड़ रुपये का इलाज पहले से मंज़ूर हुआ। स्वास्थ्य मंत्री जेपी नड्डा ने 12 दिसंबर को एक कार्यक्रम में यह उपलब्धि बताई थी।",
+    "अगर स्वतंत्र सर्वे भी 98 फीसदी पूरे टीकाकरण की पुष्टि करते हैं, तो यह देश में अब तक के सबसे ऊंचे आंकड़ों में से एक होगा। पूरे टीकाकरण का मतलब है कि बच्चे को पहले साल में लगने वाले सारे टीके लग गए हैं। इनमें टीबी, पोलियो, खसरा और डिप्थीरिया के टीके शामिल हैं। जानकार पहले भी कह चुके हैं कि सरकारी आंकड़े अक्सर राष्ट्रीय परिवार स्वास्थ्य सर्वे जैसे घर-घर के सर्वे से ज़्यादा दिखते हैं।",
+    "मंत्रालय ने दूसरे हालिया कदम भी गिनाए। 9 दिसंबर को एक नोटिस जारी हुआ, जिसमें 30 जनवरी 2026 से पहले ऑटिज़्म के लिए स्टेम सेल थेरेपी लेने वाले मरीज़ों का रजिस्ट्रेशन कराने को कहा गया। नई दिल्ली में नए भर्ती हुए 50 डॉक्टरों की ट्रेनिंग भी शुरू हुई है।",
+    "यह समीक्षा ऐसे वक्त आई है, जब कई राज्य अपनी-अपनी स्वास्थ्य चुनौतियों से जूझ रहे हैं। तेलंगाना में पहली बार निपाह फैला है। 16 दिसंबर को जांचे गए सभी 36 सैंपल नेगेटिव आए और कोई नया केस या मौत नहीं हुई। उधर उत्तर भारत में ठंड और प्रदूषण से सांस की बीमारियां बढ़ने का खतरा है।",
+    "पूरी समीक्षा प्रेस सूचना ब्यूरो की वेबसाइट पर देखी जा सकती है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Nirman Bhawan in New Delhi, home of the Union Health Ministry. File photo.",
+   "Ministry of Health and Family Welfare",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Harsh_Vardhan_administering_the_cleanliness_pledge_as_part_of_the_Swachh_Bharat_Mission_to_officers_&_staffs_of_the_Ministry_of_Health_and_Family_Welfare_Ministry,_at_Nirman_Bhawan,_in_New_Delhi_on_October_02,_2014.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "miami-g20-ends-with-a-doral-declaration-that-leaves-out",
+  "cat": "Diplomacy",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Miami G20 ends with a 'Doral Declaration' that leaves out Ukraine and climate change; Brazil refuses to sign",
+  "d": "The text backed by 19 members focuses on deregulation, trade and energy and condemns terrorism and food weaponisation; the UK will host the G20 in 2027.",
+  "b": [
+   "The G20 summit hosted by US President Donald Trump in Miami has ended with a leaders' text called the Doral Declaration that, for the first time since Russia's 2022 invasion, says nothing about the war in Ukraine and, for the first time since 2008, makes no mention of climate change, according to several reports.",
+   "The declaration was backed by 19 of the G20 members along with the European Union and the African Union, while Brazil chose not to join the text, reports said. Accounts differ on how Brazil described its decision. A day earlier, the final text had been in doubt as negotiators argued over its wording.",
+   "Kyiv Post reported that the roughly 3,200-word document does not mention Ukraine, and that Russian President Vladimir Putin, who joined by video, had to approve the text. French President Emmanuel Macron said he regretted the omission. Ukraine was not invited to the summit, according to one account.",
+   "The declaration focuses on deregulation, freer trade, economic growth and energy. It condemns terrorism, the use of food as a weapon, forced labour and trade coercion, Republic reported. It also names the next hosts: the United Kingdom in 2027, South Korea in 2028, Mexico in 2029 and Saudi Arabia in 2030.",
+   "The White House presented the summit as a success and cited 625 billion dollars in investments and purchases announced around it. Independent analysts were more sceptical, noting the divisions on show and the absence of agreement on issues that past summits treated as central.",
+   "Trade tensions also remained. Mexico failed to reach a deal with the United States on reducing tariffs during the summit. On the final day, Trump signed a declaration on a 'Trump Route' transport corridor with Armenia, Azerbaijan, Kazakhstan, Uzbekistan and Turkey.",
+   "For India, the summit was a stop on Prime Minister Narendra Modi's four-nation tour, which ended in Brussels with the signing of the India-EU free trade agreement. Foreign Secretary Vikram Misri said in Miami that India was working to strengthen other areas of cooperation as its trade talks progressed.",
+   "The UK takes over the G20 presidency next year, and diplomats expect climate finance to return to the agenda under London's chairmanship."
+  ],
+  "s": [
+   {
+    "n": "Kyiv Post: G20's 3,200-word declaration leaves out Ukraine as Putin joins summit",
+    "u": "https://www.kyivpost.com/post/93104"
+   },
+   {
+    "n": "Republic: Miami G20 ends with Doral Declaration",
+    "u": "https://www.republicworld.com/global-news/miami-g20-ends-with-doral-declaration-condemns-terrorism-food-weaponisation-forced-labour-and-trade-coercion-2026-12-15-143408"
+   },
+   {
+    "n": "Pollar: G20 leaders' Doral Declaration omits climate change for first time",
+    "u": "https://pollar.news/en/event/g20-omits-climate-change"
+   },
+   {
+    "n": "IBTimes Mexico: G20 summit sends warning to Mexico as tariffs persist",
+    "u": "https://mx.ibtimes.com/g20-mexico-tariffs-trade-uncertainty-6076"
+   },
+   {
+    "n": "The Tribune: India-EU FTA signing on cards, PM Modi lands in Brussels",
+    "u": "https://www.tribuneindia.com/news/bilateral-trade/india-eu-fta-signing-on-cards-pm-modi-lands-in-brussels"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "मियामी जी20 'डोरल घोषणा' के साथ खत्म, यूक्रेन और जलवायु का ज़िक्र तक नहीं",
+   "d": "19 सदस्यों ने घोषणा का समर्थन किया, ब्राज़ील ने दस्तखत नहीं किए। इसमें कारोबार, ऊर्जा और नियम घटाने पर ज़ोर है। 2027 में जी20 ब्रिटेन में होगा।",
+   "b": [
+    "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की मेज़बानी में मियामी में हुआ जी20 सम्मेलन 'डोरल घोषणा' के साथ खत्म हो गया। कई रिपोर्टों के मुताबिक 2022 में रूस के हमले के बाद पहली बार जी20 के साझा बयान में यूक्रेन युद्ध का ज़िक्र नहीं है। 2008 के बाद पहली बार इसमें जलवायु परिवर्तन की बात भी नहीं है।",
+    "रिपोर्टों के मुताबिक इस घोषणा को जी20 के 19 सदस्यों के साथ यूरोपीय संघ और अफ्रीकी संघ ने समर्थन दिया। ब्राज़ील इसमें शामिल नहीं हुआ। ब्राज़ील ने अपने फैसले को कैसे समझाया, इस पर रिपोर्टें अलग-अलग हैं। एक दिन पहले तक शब्दों पर बहस की वजह से साझा बयान पर ही सवाल था।",
+    "कीव पोस्ट के मुताबिक करीब 3,200 शब्दों के इस दस्तावेज़ में यूक्रेन का नाम नहीं है। वीडियो से जुड़े रूसी राष्ट्रपति व्लादिमीर पुतिन की मंज़ूरी भी इस पर ली गई। फ्रांस के राष्ट्रपति इमैनुएल मैक्रों ने इस पर अफसोस जताया। एक रिपोर्ट के मुताबिक यूक्रेन को सम्मेलन में बुलाया ही नहीं गया था।",
+    "घोषणा में नियमों को आसान करने, खुले व्यापार, आर्थिक तरक्की और ऊर्जा पर ज़ोर है। रिपब्लिक के मुताबिक इसमें आतंकवाद, खाने को हथियार बनाने, जबरन मज़दूरी और व्यापार में दबाव की निंदा की गई है। इसमें अगले मेज़बानों के नाम भी हैं: 2027 में ब्रिटेन, 2028 में दक्षिण कोरिया, 2029 में मेक्सिको और 2030 में सऊदी अरब।",
+    "व्हाइट हाउस ने सम्मेलन को कामयाब बताया और कहा कि इसके दौरान 625 अरब डॉलर के निवेश और खरीद के ऐलान हुए। लेकिन स्वतंत्र जानकारों ने ज़्यादा भरोसा नहीं जताया। उनका कहना है कि सम्मेलन में मतभेद साफ दिखे और उन मुद्दों पर सहमति नहीं बनी, जो पहले के सम्मेलनों में सबसे अहम थे।",
+    "व्यापार को लेकर तनाव भी बना रहा। सम्मेलन में मेक्सिको टैरिफ घटाने पर अमेरिका से समझौता नहीं कर पाया। आखिरी दिन ट्रंप ने आर्मेनिया, अज़रबैजान, कज़ाखस्तान, उज़्बेकिस्तान और तुर्की के साथ 'ट्रंप रूट' नाम के ट्रांसपोर्ट कॉरिडोर की घोषणा पर दस्तखत किए।",
+    "भारत के लिए यह सम्मेलन प्रधानमंत्री नरेंद्र मोदी के चार देशों के दौरे का एक पड़ाव था। दौरा ब्रसेल्स में भारत-ईयू मुक्त व्यापार समझौते पर दस्तखत के साथ खत्म हुआ। विदेश सचिव विक्रम मिस्री ने मियामी में कहा कि व्यापार बातचीत आगे बढ़ने के साथ भारत सहयोग के दूसरे क्षेत्रों को भी मज़बूत कर रहा है।",
+    "अगले साल जी20 की अध्यक्षता ब्रिटेन के पास होगी। राजनयिकों को उम्मीद है कि लंदन की अध्यक्षता में जलवायु के लिए पैसे का मुद्दा फिर एजेंडे पर लौटेगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Trump National Doral resort in Miami, venue of the G20 summit. File photo.",
+   "The White House",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:P20260307DT-0642_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
+   "P20260307DT-0642_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
+   "50% 19%"
+  ]
+ },
+ {
+  "id": "avengers-doomsday-opens-in-india-today-with-about-rs-225",
+  "cat": "Films",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Avengers: Doomsday opens in India today with about Rs 225 crore in advance sales; opening day alone near Rs 97 crore gross",
+  "d": "The English version accounts for most bookings as the Marvel film eyes Endgame's India opening record, a day before its US release.",
+  "b": [
+   "Marvel's Avengers: Doomsday opens in Indian cinemas on Thursday, a day ahead of its release in the United States, with advance bookings that trade reports say have crossed Rs 225 crore across its first five days.",
+   "According to Business Today, citing trade data, the film had sold about Rs 225.42 crore worth of tickets in advance in India, including blocked seats, across five show dates. The opening day alone accounted for about Rs 97.09 crore in gross advance sales. Those figures include blocked seats, which are not always turned into sales, so the final collections could differ.",
+   "The English version is driving most of the demand, with about Rs 150.90 crore of the advance sales, the report said, a sign of how strongly the Marvel series has built an audience in Indian cities.",
+   "Trade website Koimoi had reported a week earlier that day-one pre-sales were close to beating Avengers: Endgame's 2019 India opening of Rs 53.1 crore net, which made it the second-biggest Marvel opener in the country. The difference between the two sets of numbers is largely because one counts gross sales and the other net figures after tax.",
+   "Avengers: Doomsday brings back several Marvel heroes and introduces Robert Downey Jr as the villain Doctor Doom, a casting that drew huge attention when it was announced. Multiplex chains have added early-morning and late-night shows in many cities to meet demand.",
+   "The film's arrival sets up a crowded December at Indian theatres. Shah Rukh Khan's King, whose trailer came out this week, and Nandamuri Balakrishna's Telugu action drama Dada are both due on December 24. Exhibitors say the Marvel film's run in its first week will shape how many screens it keeps once the big Indian releases arrive.",
+   "Industry watchers expect the first official box office figures on Friday. If the advance numbers hold, Avengers: Doomsday could post the biggest opening for a Hollywood film in India.",
+   "Word of mouth from Thursday's early shows will matter as much as the advance numbers. Marvel's recent films have had mixed fortunes in India, and trade analysts say a strong first weekend would show that the audience for big superhero events has returned after a few quieter years."
+  ],
+  "s": [
+   {
+    "n": "Business Today: Avengers: Doomsday advance booking crosses Rs 200 crore in India",
+    "u": "https://www.businesstoday.in/trending/box-office/story/avengers-doomsday-advance-booking-marvels-upcoming-film-crosses-rs200-crore-in-india-eyes-endgames-opening-day-biz-573275-2026-12-15"
+   },
+   {
+    "n": "Koimoi: Avengers: Doomsday India box office day 1 advance booking",
+    "u": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-1-advance-booking-7-days-to-go-only-2-2-crore-away-from-becoming-2nd-biggest-mcu-opener-of-all-time/"
+   },
+   {
+    "n": "AOL: Avengers: Doomsday believed to be 2026's biggest box office hit",
+    "u": "https://www.aol.com/articles/avengers-doomsday-believed-2026-biggest-133200067.html"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "'एवेंजर्स: डूम्सडे' आज भारत में रिलीज़, एडवांस बुकिंग करीब 225 करोड़ तक पहुंची",
+   "d": "सिर्फ पहले दिन की एडवांस बुकिंग करीब 97 करोड़ रुपये ग्रॉस है। ज़्यादातर टिकट अंग्रेज़ी वर्ज़न के बिके हैं। फिल्म अमेरिका से एक दिन पहले भारत में आ रही है।",
+   "b": [
+    "मार्वल की 'एवेंजर्स: डूम्सडे' गुरुवार को भारत के सिनेमाघरों में रिलीज़ हो रही है। यह अमेरिका से एक दिन पहले यहां आ रही है। ट्रेड रिपोर्टों के मुताबिक पहले पांच दिनों के लिए इसकी एडवांस बुकिंग 225 करोड़ रुपये से ज़्यादा हो चुकी है।",
+    "ट्रेड आंकड़ों के हवाले से बिज़नेस टुडे ने बताया कि ब्लॉक की गई सीटें मिलाकर फिल्म के करीब 225.42 करोड़ रुपये के टिकट पहले ही बिक चुके हैं। अकेले पहले दिन की एडवांस बुकिंग करीब 97.09 करोड़ रुपये ग्रॉस है। ब्लॉक सीटें हमेशा बिक्री में नहीं बदलतीं, इसलिए असली कमाई इससे अलग हो सकती है।",
+    "रिपोर्ट के मुताबिक सबसे ज़्यादा मांग अंग्रेज़ी वर्ज़न की है, जिसके करीब 150.90 करोड़ रुपये के टिकट बिके हैं। इससे पता चलता है कि भारतीय शहरों में मार्वल फिल्मों के कितने दीवाने हैं।",
+    "ट्रेड वेबसाइट कोईमोई ने एक हफ्ते पहले बताया था कि पहले दिन की बुकिंग 2019 में 'एवेंजर्स: एंडगेम' की भारत में 53.1 करोड़ नेट की ओपनिंग के करीब पहुंच गई है। दोनों आंकड़ों में फर्क इसलिए है, क्योंकि एक में ग्रॉस और दूसरे में टैक्स कटने के बाद की नेट कमाई गिनी गई है।",
+    "'एवेंजर्स: डूम्सडे' में मार्वल के कई हीरो लौट रहे हैं। रॉबर्ट डाउनी जूनियर इसमें विलेन डॉक्टर डूम बने हैं। उनके इस रोल के ऐलान पर ही काफी चर्चा हुई थी। मांग को देखते हुए कई शहरों में मल्टीप्लेक्स ने सुबह जल्दी और देर रात के शो बढ़ा दिए हैं।",
+    "दिसंबर में सिनेमाघरों में कड़ा मुकाबला होगा। शाहरुख खान की 'किंग', जिसका ट्रेलर इसी हफ्ते आया, और नंदमुरी बालकृष्ण की तेलुगु एक्शन फिल्म 'दादा' 24 दिसंबर को रिलीज़ होंगी। सिनेमाघर मालिकों का कहना है कि पहले हफ्ते की कमाई से तय होगा कि बड़ी भारतीय फिल्में आने के बाद मार्वल की फिल्म को कितनी स्क्रीन मिलेंगी।",
+    "फिल्म कारोबार के जानकार शुक्रवार को पहले आधिकारिक आंकड़ों की उम्मीद कर रहे हैं। अगर एडवांस बुकिंग वाले आंकड़े टिके रहे, तो यह भारत में किसी हॉलीवुड फिल्म की सबसे बड़ी ओपनिंग हो सकती है।",
+    "गुरुवार के शुरुआती शो देखने वालों की राय भी एडवांस बुकिंग जितनी ही अहम होगी। पिछले कुछ सालों में मार्वल की फिल्मों का भारत में मिला-जुला प्रदर्शन रहा है। ट्रेड जानकारों का कहना है कि पहला वीकेंड अच्छा रहा, तो साफ होगा कि सुपरहीरो फिल्मों के दर्शक फिर लौट आए हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Viking Raider Doomsday Stone; Kloster Lindisfarne, Holy Island; ca. 1. File photo.",
+   "User:Schillerwein",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Viking_Raider_Doomsday_Stone_front.jpg",
+   ""
+  ]
  }
 ]
