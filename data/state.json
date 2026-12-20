@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:15:14+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "uttarakhand-high-court-quashes-appointment-of-power",
-    "allahabad-high-court-says-up-is-using-the-goonda-act-as-a"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:16:41+00:00",
    "mode": "manual",
@@ -2133,6 +2122,13 @@
   },
   {
    "at": "2026-12-20T21:36:09+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T21:38:19+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
