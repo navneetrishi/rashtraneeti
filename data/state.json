@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:38:52+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "on-gaurela-pendra-marwahi-s-sixth-foundation-day-sai",
-    "in-sukma-sai-launches-228-projects-worth-over-rs-308-crore"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:41:04+00:00",
    "mode": "manual",
@@ -2148,6 +2137,13 @@
   },
   {
    "at": "2026-12-20T00:46:35+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T00:53:35+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
