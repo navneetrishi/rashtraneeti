@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:48:13+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-opens-dhawari-cricket-stadium-in-satna-and-gives",
-    "mohan-yadav-opens-rs-20-crore-water-park-in-dhanpuri"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:50:01+00:00",
    "mode": "manual",
@@ -2149,6 +2138,13 @@
   },
   {
    "at": "2026-12-20T06:33:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T06:37:57+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
