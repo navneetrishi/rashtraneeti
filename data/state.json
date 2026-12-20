@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:59:01+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "mohan-yadav-opens-rs-33-crore-sandipani-school-in-khachrod",
-    "mohan-yadav-launches-127-projects-worth-rs-363-82-crore-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:00:51+00:00",
    "mode": "manual",
@@ -2142,6 +2131,13 @@
   },
   {
    "at": "2026-12-20T12:34:07+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T12:38:57+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
