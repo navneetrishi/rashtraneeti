@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:53:28+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "supreme-court-bars-further-exhumation-of-tribal-christians",
-    "mp-high-court-dismisses-pil-seeking-reopening-of-ladli-behna"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:54:30+00:00",
    "mode": "manual",
@@ -2137,6 +2126,13 @@
   },
   {
    "at": "2026-12-20T06:48:43+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T06:51:28+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
