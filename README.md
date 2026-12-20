@@ -40,5 +40,6 @@ All ad and contact settings live in `site.json`. Edit it and push; the workflow 
 - `adsense.slots`: ad unit IDs for four positions: `top` (home, under the lead), `list` (home and state pages, after the story grid), `article` (inside stories, after the third paragraph), `end` (after each story). Leave them empty to use AdSense Auto ads only.
 - `direct_ads`: government (CBC, state DIPR) or sponsor campaigns, shown before AdSense in the same position. Each entry: `{"pos": "top", "img": "ads/campaign.jpg", "url": "https://…", "alt": "…", "from": "2026-12-15", "to": "2026-12-31", "lang": "hi"}` (`url`, dates and `lang` are optional). Put the creative under `site/ads/`.
 - `ads_txt_extra`: extra lines for `ads.txt` from other ad networks.
+- `google_analytics_id`: the Google Analytics 4 measurement ID (`G-…`). Every publish puts the Google tag at the top of every page in `site/`, old story pages included, and adds a Google Analytics paragraph to the Privacy page. Change it to switch properties, or empty it to remove the tag everywhere.
 
 Every publish also writes `sitemap.xml`, `robots.txt`, static policy pages (`about`, `editorial-standards`, `corrections`, `privacy`, `terms`, `contact`, `advertise`, `photo-credits`) and a crawlable page per story in `site/news/`, so search engines and ad reviewers can read the articles.

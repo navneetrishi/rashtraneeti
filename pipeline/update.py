@@ -519,11 +519,11 @@ def build_site(stories, briefs):
           f"window.PHOTOS={json.dumps(photos, ensure_ascii=False)};\n")
     open(os.path.join(SITE, "news.js"), "w", encoding="utf-8").write(js)
     open(os.path.join(SITE, "version.txt"), "w").write(stamp)
-    idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour
-    page = open(idx, encoding="utf-8").read()
     import timeline  # archive of past events: archive.js, archive.html and their story pages
     arc_dates, arc_photos, arc_stories = timeline.build()
     cfg = sitegen.build(stories, photos, NOW, arc_dates, arc_photos, arc_stories)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
+    idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour (read after build, which sets the analytics tag)
+    page = open(idx, encoding="utf-8").read()
     page = re.sub(r'(news|config|archive)\.js\?v=[^"]*"', lambda m: f'{m.group(1)}.js?v={NOW:%Y%m%d%H%M}"', page)
     page = re.sub(r'<meta name="google-adsense-account" content="[^"]*">',
                   f'<meta name="google-adsense-account" content="{html.escape(cfg["adsense"]["client"])}">', page)

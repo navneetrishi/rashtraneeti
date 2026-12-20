@@ -2,6 +2,7 @@
 
 Reads site.json (repo root) and writes into site/:
   config.js      window.SITE: contact details and ad settings for index.html
+  every .html    the Google Analytics tag, from site.json google_analytics_id (old story pages included)
   ads.txt        authorised ad sellers (AdSense line plus any extra lines)
   robots.txt     lets crawlers in and points them to the sitemap
   sitemap.xml    home page, policy pages and one page per story
@@ -13,6 +14,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -26,6 +28,7 @@ DEFAULTS = {
     "adsense": {"client": "", "slots": {}},
     "direct_ads": [],
     "ads_txt_extra": [],
+    "google_analytics_id": "",
 }
 POLICY_PAGES = ["about", "editorial-standards", "corrections", "privacy", "terms", "contact", "advertise", "photo-credits"]
 
@@ -40,6 +43,7 @@ def settings():
     client = (cfg.get("adsense") or {}).get("client", "").strip()
     if client and not client.startswith("ca-pub-"):
         client = "ca-" + client if client.startswith("pub-") else "ca-pub-" + client
+    cfg["google_analytics_id"] = str(cfg.get("google_analytics_id") or "").strip()
     cfg["adsense"] = {"client": client, "slots": (cfg.get("adsense") or {}).get("slots", {})}
     return cfg
 
@@ -187,7 +191,40 @@ def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=())
     body = "".join(f"<url><loc>{esc(u)}</loc>{f'<lastmod>{m}</lastmod>' if m else ''}</url>" for u, m in urls)
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
+    apply_analytics(cfg)
     return cfg
+
+
+# ---------------------------------------------------------------- Google Analytics
+# One pass over every page in site/, so the homepage, archive, policy pages and every story page ever written
+# carry the same tag. The tag sits between GA_START and GA_END right after <head>; changing or clearing
+# google_analytics_id in site.json updates or removes it everywhere on the next publish.
+
+GA_START, GA_END = "<!-- google-analytics -->", "<!-- /google-analytics -->"
+GA_RE = re.compile(re.escape(GA_START) + r".*?" + re.escape(GA_END) + r"\n?", re.S)
+
+
+def analytics_tag(ga_id):
+    if not re.fullmatch(r"G-[A-Z0-9]+", ga_id or ""):
+        return ""
+    return (f'{GA_START}\n<script async src="https://www.googletagmanager.com/gtag/js?id={ga_id}"></script>\n'
+            "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            f"gtag('js',new Date());gtag('config','{ga_id}');</script>\n{GA_END}\n")
+
+
+def apply_analytics(cfg):
+    tag = analytics_tag(cfg.get("google_analytics_id", ""))
+    pages = [os.path.join(SITE, f) for f in os.listdir(SITE) if f.endswith(".html")]
+    news = os.path.join(SITE, "news")
+    if os.path.isdir(news):
+        pages += [os.path.join(news, f) for f in os.listdir(news) if f.endswith(".html")]
+    for path in pages:
+        old = open(path, encoding="utf-8").read()
+        new = GA_RE.sub("", old)
+        if tag:
+            new = new.replace("<head>\n", "<head>\n" + tag, 1) if "<head>\n" in new else new.replace("<head>", "<head>\n" + tag, 1)
+        if new != old:
+            open(path, "w", encoding="utf-8").write(new)
 
 
 # ---------------------------------------------------------------- policy pages
@@ -230,7 +267,7 @@ POLICY = {
 <p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
 <p><b>होस्टिंग और फ़ॉन्ट।</b> साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए आपका आईपी पता लॉग कर सकता है। अक्षर Google Fonts से लोड होते हैं।</p>
 <p><b>विज्ञापन और कुकी।</b> हम Google AdSense समेत तीसरे पक्ष के विज्ञापन दिखा सकते हैं। Google जैसे तीसरे पक्ष के विक्रेता इस और दूसरी वेबसाइटों पर आपकी पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकी का उपयोग करते हैं। Google की विज्ञापन कुकी उसे और उसके भागीदारों को आपकी विज़िट के आधार पर विज्ञापन दिखाने देती हैं। आप <a href="https://adssettings.google.com" rel="noopener">Google विज्ञापन सेटिंग</a> में वैयक्तिकृत विज्ञापन बंद कर सकते हैं, या <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a> पर दूसरे विक्रेताओं की कुकी से बाहर निकल सकते हैं। Google डेटा का उपयोग कैसे करता है, यह <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">यहां</a> पढ़ें।</p>
-<p><b>सरकारी और सीधे विज्ञापन</b> हमारी अपनी साइट से तस्वीर के रूप में दिखते हैं और कोई कुकी नहीं रखते।</p>
+{analytics_hi}<p><b>सरकारी और सीधे विज्ञापन</b> हमारी अपनी साइट से तस्वीर के रूप में दिखते हैं और कोई कुकी नहीं रखते।</p>
 <p><b>आपके अधिकार।</b> डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत आप अपने बारे में रखे गए डेटा की जानकारी मांग सकते हैं, उसे सुधारने या मिटाने को कह सकते हैं। इसके लिए {email_or_soon} पर लिखें। शिकायत अधिकारी: {go}।</p>
 <p>इस नीति में बदलाव होने पर यह पेज अपडेट किया जाएगा।</p>
 """, """
@@ -238,7 +275,7 @@ POLICY = {
 <p><b>In your browser.</b> Your language choice and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
 <p><b>Hosting and fonts.</b> The site is hosted on GitHub Pages, which may log your IP address for security. Fonts load from Google Fonts.</p>
 <p><b>Advertising and cookies.</b> We may show third-party ads, including Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>, or opt out of other vendors' cookies at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data when you use partners' sites</a>.</p>
-<p><b>Government and direct ads</b> are shown as images from our own site and set no cookies.</p>
+{analytics_en}<p><b>Government and direct ads</b> are shown as images from our own site and set no cookies.</p>
 <p><b>Your rights.</b> Under the Digital Personal Data Protection Act, 2023, you can ask what data we hold about you and ask us to correct or erase it. Write to {email_or_soon_en}. Grievance officer: {go_en}.</p>
 <p>If this policy changes, this page will be updated.</p>
 """),
@@ -287,6 +324,14 @@ def _fill(cfg):
     go_line = ", ".join(x for x in [esc(go.get("name", "")), f'<a href="mailto:{esc(go_mail)}">{esc(go_mail)}</a>' if go_mail else ""] if x)
     return {
         "publisher": esc(cfg["publisher_name"]),
+        "analytics_hi": ('<p><b>विज़िटर गिनती।</b> हम Google Analytics से गिनते हैं कि कितने लोग साइट पढ़ते हैं और कौन-सी ख़बरें पढ़ी जाती हैं। '
+                         'इसके लिए Google कुकी रखता है और आपके ब्राउज़र, डिवाइस और लगभग जगह की जानकारी लेता है। इससे हमें यह पता नहीं चलता कि आप कौन हैं। '
+                         'आप <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics ऑप्ट-आउट ऐड-ऑन</a> से इसे बंद कर सकते हैं।</p>\n')
+                        if analytics_tag(cfg.get("google_analytics_id", "")) else "",
+        "analytics_en": ('<p><b>Visitor statistics.</b> We use Google Analytics to count how many people read the site and which stories they read. '
+                         'Google sets cookies for this and collects your browser, device and approximate location. It does not tell us who you are. '
+                         'You can turn it off with the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a>.</p>\n')
+                        if analytics_tag(cfg.get("google_analytics_id", "")) else "",
         "email_or_soon": mail or "हमारे संपर्क ईमेल (जल्द यहां दिया जाएगा)",
         "email_or_soon_en": mail or "our contact email (to be listed here shortly)",
         "contact_line": f"संपर्क: {mail}" if mail else "",
