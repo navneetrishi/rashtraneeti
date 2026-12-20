@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T19:34:48+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "dhami-launches-13-works-worth-rs-121-52-crore-in-nainital",
-    "sai-gives-arang-seat-works-worth-over-rs-128-crore-at-samoda"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T19:36:00+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "in-maihar-mohan-yadav-pays-39th-ladli-behna-instalment-with",
-    "after-prayers-at-devi-patan-yogi-adityanath-launches-78"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T19:37:30+00:00",
    "mode": "manual",
@@ -2142,6 +2120,38 @@
   },
   {
    "at": "2026-12-19T23:49:58+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T00:31:59+00:00",
+   "mode": "manual",
+   "written": [
+    "bjp-national-executive-adopts-10-point-resolution-on-the",
+    "akhilesh-and-azam-khan-show-plates-they-say-were-made-from",
+    "bihar-youth-congress-mails-rs-101-money-orders-to-tejashwi",
+    "fir-against-nagaur-mp-hanuman-beniwal-for-allegedly-abusing",
+    "mann-says-monthly-aid-for-punjab-s-women-will-go-up-to-rs-2",
+    "tirunelveli-gangrape-four-arrested-as-udhayanidhi-and",
+    "delhi-cabinet-approves-a-dedicated-123-officer-gst-cadre-and",
+    "pet-scan-now-installed-at-igmc-shimla-linac-to-follow-sukhu",
+    "bhopal-s-international-forest-fair-draws-herb-collectors-and",
+    "patna-metro-s-underground-stretch-tunnel-boring-machine-to",
+    "india-women-crush-south-africa-by-130-runs-at-newlands-to",
+    "avengers-doomsday-collects-about-rs-79-crore-on-saturday",
+    "ships-in-hormuz-are-being-hit-by-iranian-drones-and-missiles",
+    "blume-ventures-closes-its-fifth-fund-at-rs-2-400-crore-with",
+    "upsc-engineering-services-final-result-469-recommended",
+    "bullock-cart-races-thunder-back-at-kila-raipur-s-rural"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T00:33:19+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

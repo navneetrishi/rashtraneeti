@@ -23831,5 +23831,1069 @@
    "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg",
    ""
   ]
+ },
+ {
+  "id": "nvidia-buys-a-14-04-stake-in-l-t-s-ai-infrastructure-arm-ltn",
+  "cat": "AI",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Nvidia buys a 14.04% stake in L&T's AI infrastructure arm LTN Compute for Rs 218.6 crore",
+  "d": "The money will fund 'gigawatt-scale-ready' AI data centre capacity in India; L&T's Vyoma.AI keeps control with 85.96%, and this is Nvidia's second Indian AI bet this year.",
+  "b": [
+   "Chip giant Nvidia has taken a 14.04 per cent stake in LTN Compute, the artificial intelligence infrastructure company of engineering major Larsen and Toubro, in a deal worth about Rs 218.6 crore, according to L&T's stock exchange filing.",
+   "LTN Compute issued 2,186 equity shares to Nvidia at Rs 10 lakh each through a preferential allotment on a private placement basis, Business Today and MediaNama reported. In dollar terms, the investment is worth roughly 24 million dollars.",
+   "L&T's subsidiary Vyoma.AI will keep 85.96 per cent of LTN Compute. Under the shareholders' agreement, Vyoma can appoint a majority of the board and nominate the management, and Nvidia will remain a minority shareholder, according to the filing as reported.",
+   "The money is meant to build what L&T calls 'gigawatt-scale-ready' AI factory capacity in India, meaning large data centres packed with the graphics processors needed to train and run AI models. The target customers include global cloud companies, Indian enterprises, newer specialised cloud providers and frontier AI labs.",
+   "LTN Compute was set up only on June 20 this year as a wholly owned unit of Vyoma.AI, so Nvidia is its first outside shareholder. The deal is Nvidia's second investment in an Indian AI company in 2026, after it took a 1.66 per cent stake in Axonwise, the company behind Sarvam AI.",
+   "The investment comes as demand for computing power in India grows quickly. The government's IndiaAI Mission has been subsidising access to graphics processors for startups and researchers, and several large Indian groups have announced plans for AI data centres. Analysts say a tie-up with Nvidia, whose chips dominate the market, could help L&T secure supplies in a tight market.",
+   "L&T shares were in focus after the announcement, though the wider market fell sharply on Wednesday because of a global sell-off.",
+   "Other recent moves in Indian AI include Meta's launch of its Muse AI agent in India on Wednesday and Bengaluru startup Soket AI's 27 million dollar seed round to build a large foundational model.",
+   "Neither company has said when the first data centres funded by the investment will be ready."
+  ],
+  "s": [
+   {
+    "n": "MediaNama: NVIDIA acquires 14.04% stake in L&T's AI arm",
+    "u": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/"
+   },
+   {
+    "n": "Business Today: NVIDIA invests Rs 218.6 crore in AI subsidiary LTN Compute",
+    "u": "https://www.businesstoday.in/markets/stocks/story/lt-shares-in-focus-nvidia-invests-rs-218-6-crore-in-ai-subsidiary-ltn-compute-573265-2026-12-15"
+   },
+   {
+    "n": "Digitimes: Nvidia takes stake in L&T's AI infrastructure unit LTN Compute",
+    "u": "https://digitimes.com/news/a20261216PR200/nvidia-infrastructure-investment-subsidiary-capacity.html"
+   },
+   {
+    "n": "Inc42: AI startups bet beyond the core",
+    "u": "https://inc42.com/features/ai-startups-bet-beyond-the-core/"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "एनवीडिया ने एलएंडटी की एआई कंपनी एलटीएन कंप्यूट में 14.04% हिस्सा 218.6 करोड़ में खरीदा",
+   "d": "पैसा भारत में बड़े एआई डेटा सेंटर बनाने में लगेगा। कंट्रोल एलएंडटी की व्योमा.एआई के पास रहेगा। इस साल भारत में यह एनवीडिया का दूसरा एआई निवेश है।",
+   "b": [
+    "चिप बनाने वाली दिग्गज कंपनी एनवीडिया ने लार्सन एंड टुब्रो की एआई इंफ्रास्ट्रक्चर कंपनी एलटीएन कंप्यूट में 14.04 फीसदी हिस्सेदारी खरीदी है। एलएंडटी की स्टॉक एक्सचेंज फाइलिंग के मुताबिक यह सौदा करीब 218.6 करोड़ रुपये का है।",
+    "बिज़नेस टुडे और मीडियानामा के मुताबिक एलटीएन कंप्यूट ने एनवीडिया को 10 लाख रुपये प्रति शेयर के भाव पर 2,186 शेयर जारी किए। डॉलर में यह निवेश करीब 2.4 करोड़ डॉलर का बैठता है।",
+    "कंपनी में 85.96 फीसदी हिस्सा एलएंडटी की सब्सिडियरी व्योमा.एआई के पास रहेगा। समझौते के तहत बोर्ड के ज़्यादातर सदस्य और मैनेजमेंट व्योमा ही तय करेगी। एनवीडिया छोटी हिस्सेदार बनी रहेगी।",
+    "यह पैसा भारत में बड़े एआई डेटा सेंटर बनाने में लगेगा, जिन्हें एलएंडटी 'गीगावॉट स्तर के लिए तैयार' एआई फैक्ट्री कहती है। इनमें एआई मॉडल को ट्रेन करने और चलाने वाले ग्राफिक्स प्रोसेसर लगते हैं। इनके ग्राहक दुनिया की बड़ी क्लाउड कंपनियां, भारतीय कंपनियां, नई क्लाउड कंपनियां और एआई लैब होंगी।",
+    "एलटीएन कंप्यूट इसी साल 20 जून को बनी थी। एनवीडिया इसकी पहली बाहरी हिस्सेदार है। 2026 में किसी भारतीय एआई कंपनी में यह एनवीडिया का दूसरा निवेश है। इससे पहले उसने सर्वम एआई चलाने वाली कंपनी एक्सनवाइज़ में 1.66 फीसदी हिस्सा लिया था।",
+    "भारत में कंप्यूटिंग पावर की मांग तेज़ी से बढ़ रही है। सरकार का इंडिया एआई मिशन स्टार्टअप और रिसर्च करने वालों को सस्ते में ग्राफिक्स प्रोसेसर दिला रहा है। कई बड़े भारतीय समूह एआई डेटा सेंटर बनाने का ऐलान कर चुके हैं। जानकारों का कहना है कि एनवीडिया के चिप बाज़ार में सबसे आगे हैं, इसलिए उसके साथ जुड़ने से एलएंडटी को चिप की सप्लाई आसानी से मिल सकती है।",
+    "इस खबर के बाद एलएंडटी के शेयर पर निवेशकों की नज़र रही, हालांकि बुधवार को दुनिया भर में बिकवाली से पूरा बाज़ार गिरा।",
+    "भारतीय एआई में दूसरी बड़ी खबरें भी हैं। बुधवार को मेटा ने भारत में अपना एआई एजेंट म्यूज़ लॉन्च किया। बेंगलुरु के स्टार्टअप सॉकेट एआई ने बड़ा एआई मॉडल बनाने के लिए 2.7 करोड़ डॉलर जुटाए हैं।",
+    "दोनों कंपनियों ने यह नहीं बताया है कि इस निवेश से पहले डेटा सेंटर कब तक तैयार होंगे।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "India Gate, New Delhi. File photo.",
+   "Nikhilb239",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "India_Gate_2014-11-01.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "rupee-slips-12-paise-to-92-11-a-dollar-as-oil-climbs-and-the",
+  "cat": "Markets",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Rupee slips 12 paise to 92.11 a dollar as oil climbs and the dollar firms, a day after hitting a nine-month high",
+  "d": "Dealers said the Hormuz tension and a record trade gap weighed on the currency, while foreign equity inflows and the India-EU trade deal limited the fall.",
+  "b": [
+   "The rupee fell 12 paise to settle at 92.11 against the US dollar on Wednesday, giving up part of the gain that took it to a nine-month high a day earlier, as crude oil prices rose and the dollar strengthened overseas, according to reports.",
+   "The currency had touched 91.99 on Tuesday after gaining 18 paise, its strongest level in about nine months. In early trade on Wednesday it slipped 11 paise to 92.10, and it ended the day close to that level, Business Standard reported, citing forex dealers.",
+   "Dealers said higher oil prices were the main pressure. India imports most of the crude it uses, so a rise in oil prices increases demand for dollars from importers. Oil has been volatile because of the stand-off between Iran and the United States around the Strait of Hormuz, where Iran has ordered its forces to break the US naval blockade and several ships have been struck in recent days.",
+   "A stronger dollar against other major currencies also weighed on the rupee. In a note, Commerzbank said India's record trade deficit was capping any upside for the rupee against the dollar, according to FXStreet.",
+   "On the other side, steady buying of Indian shares by foreign investors and optimism about India's trade deals have supported the currency. India and the European Union signed their long-awaited free trade agreement in Brussels on Tuesday, though it still needs legal scrubbing and ratification before tariffs come down. An analysis on FXStreet also pointed to strong purchasing managers' index data.",
+   "Indian equities had a difficult day. The Sensex crashed 923 points to 83,537 and the Nifty ended at 25,667 on Wednesday amid a global sell-off, with the PSU bank index sinking nearly 4 per cent.",
+   "Analysts said the rupee is likely to trade in a narrow range in the near term, with the Reserve Bank of India expected to step in to smooth any sharp moves. Oil prices and news from the Gulf will be the main factors to watch, they said.",
+   "A weaker rupee makes imports such as fuel, electronics and foreign education more expensive, but helps exporters who earn in dollars."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+    "u": "https://www.business-standard.com/amp/finance/news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-during-early-trade-126121600231_1.html"
+   },
+   {
+    "n": "NewsBytes: Rupee drops to 92.11 per dollar on oil, dollar gains",
+    "u": "https://www.newsbytesapp.com/news/business/rupee-drops-to-9211-per-dollar-on-oil-dollar-gains/tldr"
+   },
+   {
+    "n": "FXStreet: Indian Rupee, record trade gap caps upside against US Dollar, Commerzbank",
+    "u": "https://fxstreet.com/news/indian-rupee-record-trade-gap-caps-upside-against-us-dollar-commerzbank-202612160616"
+   },
+   {
+    "n": "FXStreet: Indian Rupee rises amid continuous equity inflows, strong PMI figures",
+    "u": "https://www.fxstreet.com/news/indian-rupee-remains-broadly-firm-amid-consistent-equity-inflows-us-india-deal-202612160512"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "रुपया 12 पैसे गिरकर 92.11 प्रति डॉलर पर, कच्चा तेल महंगा होने से दबाव",
+   "d": "एक दिन पहले रुपया नौ महीने के ऊंचे स्तर पर था। होर्मुज़ का तनाव और रिकॉर्ड व्यापार घाटा भारी पड़ा, जबकि विदेशी निवेश और भारत-ईयू डील से गिरावट थमी।",
+   "b": [
+    "बुधवार को रुपया डॉलर के मुकाबले 12 पैसे गिरकर 92.11 पर बंद हुआ। एक दिन पहले रुपया नौ महीने के सबसे मज़बूत स्तर पर पहुंचा था। रिपोर्टों के मुताबिक कच्चे तेल के दाम बढ़ने और विदेशी बाज़ार में डॉलर मज़बूत होने से रुपये ने उस बढ़त का कुछ हिस्सा गंवा दिया।",
+    "मंगलवार को 18 पैसे की बढ़त के साथ रुपया 91.99 तक पहुंच गया था। यह करीब नौ महीने का सबसे मज़बूत स्तर था। बिज़नेस स्टैंडर्ड के मुताबिक बुधवार सुबह रुपया 11 पैसे गिरकर 92.10 पर आया और दिन के आखिर में भी इसी के आसपास बंद हुआ।",
+    "डीलरों का कहना है कि सबसे बड़ा दबाव तेल का रहा। भारत अपनी ज़रूरत का ज़्यादातर कच्चा तेल बाहर से खरीदता है। तेल महंगा होने पर आयात करने वालों को ज़्यादा डॉलर चाहिए होते हैं। होर्मुज़ जलडमरूमध्य में ईरान और अमेरिका के टकराव से तेल के दाम ऊपर-नीचे हो रहे हैं। ईरान ने अपनी सेना को अमेरिकी नाकेबंदी तोड़ने का आदेश दिया है और हाल के दिनों में कई जहाज़ों पर हमले हुए हैं।",
+    "दुनिया की बड़ी मुद्राओं के मुकाबले डॉलर की मज़बूती ने भी रुपये को कमज़ोर किया। एफएक्सस्ट्रीट के मुताबिक कॉमर्ज़बैंक ने अपनी रिपोर्ट में कहा कि भारत का रिकॉर्ड व्यापार घाटा रुपये की तेज़ी को रोक रहा है।",
+    "दूसरी तरफ भारतीय शेयरों में विदेशी निवेशकों की खरीदारी और व्यापार समझौतों की उम्मीद ने रुपये को सहारा दिया है। भारत और यूरोपीय संघ ने मंगलवार को ब्रसेल्स में मुक्त व्यापार समझौते पर दस्तखत किए। हालांकि टैक्स घटने से पहले इसकी कानूनी जांच और मंज़ूरी बाकी है।",
+    "शेयर बाज़ार के लिए बुधवार बुरा दिन रहा। दुनिया भर में बिकवाली के बीच सेंसेक्स 923 अंक टूटकर 83,537 पर और निफ्टी 25,667 पर बंद हुआ। सरकारी बैंकों का इंडेक्स करीब 4 फीसदी गिरा।",
+    "जानकारों का कहना है कि आने वाले दिनों में रुपया एक छोटे दायरे में रह सकता है। तेज़ उतार-चढ़ाव रोकने के लिए रिज़र्व बैंक दखल दे सकता है। तेल के दाम और खाड़ी की खबरें सबसे अहम रहेंगी।",
+    "कमज़ोर रुपये से तेल, इलेक्ट्रॉनिक सामान और विदेश में पढ़ाई जैसी चीज़ें महंगी होती हैं। लेकिन डॉलर में कमाने वाले निर्यातकों को फायदा होता है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "2018 (₹1) Indian 1 Rupee Note in Jamshedpur, Jharkhand (2023). File photo.",
+   "Ank Kumar",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "2018_(₹1)_Indian_1_Rupee_Note,_Jamshedpur,_Jharkhand_(_Ank_Kumar,_Infosys_Limited_)_01.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "ipl-auction-ends-with-68-players-sold-for-rs-223-25-crore",
+  "cat": "Cricket",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "IPL auction ends with 68 players sold for Rs 223.25 crore; Sonny Baker goes to Delhi Capitals for Rs 24 crore",
+  "d": "After Pathirana's record Rs 28 crore and Siddharth Joon's uncapped record, Sunrisers spent Rs 15.25 crore on Bailapudi Yeswanth and Rajasthan took Nahid Rana for Rs 15 crore.",
+  "b": [
+   "The IPL 2027 mini-auction in Goa ended on Wednesday night with the ten franchises spending a combined Rs 223.25 crore on 68 players, according to reports of the final tally, in an auction that broke two records and saw several young Indian players earn huge contracts.",
+   "The day's headline buy remained Sri Lankan fast bowler Matheesha Pathirana, whom Mumbai Indians bought for Rs 28 crore, making him the most expensive player in IPL auction history. Lucknow Super Giants paid Rs 19.75 crore for Siddharth Joon, the highest price ever paid for an uncapped player.",
+   "The second-biggest purchase of the day was English fast bowler Sonny Baker, who went to Delhi Capitals for Rs 24 crore, reports said. Sunrisers Hyderabad bought Bailapudi Yeswanth for Rs 15.25 crore, and Rajasthan Royals signed Bangladesh pacer Nahid Rana for Rs 15 crore, according to the sold-players lists published by several outlets.",
+   "Kolkata Knight Riders landed England all-rounder Ben Stokes, with most lists putting his price at Rs 14 crore. Some prices and spellings differ slightly between sources, and the official IPL list is expected to confirm the final figures.",
+   "The pattern of the auction was clear. Teams were cautious in the first hour, when established batters such as New Zealand's Devon Conway and India's Mayank Agarwal and Karun Nair went unsold and Shimron Hetmyer was bought by Sunrisers at his base price. Then they spent heavily on fast bowlers and on a handful of young domestic players they see as long-term picks.",
+   "Fast bowling was the most sought-after skill. Apart from Pathirana, Baker and Rana, several overseas and Indian seamers drew bidding wars, reflecting how teams value pace and death bowling under the impact player rule, which allows an extra batter and pushes scores higher.",
+   "Franchises now have their squads largely in place for the 2027 season, which is expected to start in March. Mumbai Indians' big spend on Pathirana is meant to give them a strike bowler alongside Jasprit Bumrah, while Delhi Capitals have added pace that their attack lacked last season.",
+   "Fans will get a look at some of the new signings in domestic cricket over the coming months, while the international players return to their national sides."
+  ],
+  "s": [
+   {
+    "n": "Yahoo Sports: IPL 2027 mini auction results, complete list of players sold with price",
+    "u": "https://sports.yahoo.com/cricket/articles/ipl-2027-mini-auction-results-040001664.html"
+   },
+   {
+    "n": "Oneindia: IPL 2027 auction results, who got how much",
+    "u": "https://www.oneindia.com/sports/cricket/ipl-2027-auction-results-who-got-how-much-check-complete-sold-and-unsold-players-list-8291689.html"
+   },
+   {
+    "n": "The Open Press: IPL 2027 auction results, 68 players sold for Rs 223.25 crore",
+    "u": "https://theopenpress.in/article/ipl-2027-auction-results-full-sold-players-list-teams-prices"
+   },
+   {
+    "n": "Cricket News: IPL 2027 mini auction results",
+    "u": "https://www.cricketnews.com/en/cricket/news/ipl-2027-mini-auction-results-complete-list-players-sold/58e079d8a215d880b9ae6b25"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "आईपीएल नीलामी खत्म: 68 खिलाड़ी 223.25 करोड़ में बिके, सोनी बेकर 24 करोड़ में दिल्ली पहुंचे",
+   "d": "पथिराना के रिकॉर्ड 28 करोड़ और सिद्धार्थ जून के अनकैप्ड रिकॉर्ड के बाद सनराइज़र्स ने बैलापुडी यशवंत पर 15.25 करोड़ और राजस्थान ने नाहिद राणा पर 15 करोड़ लगाए।",
+   "b": [
+    "गोवा में आईपीएल 2027 की मिनी नीलामी बुधवार रात खत्म हो गई। रिपोर्टों के मुताबिक दस टीमों ने कुल 68 खिलाड़ियों पर 223.25 करोड़ रुपये खर्च किए। इस नीलामी में दो रिकॉर्ड टूटे और कई युवा भारतीय खिलाड़ियों को मोटी रकम मिली।",
+    "सबसे बड़ी खरीद श्रीलंका के तेज़ गेंदबाज़ मथीशा पथिराना की रही। मुंबई इंडियंस ने उन्हें 28 करोड़ रुपये में खरीदा। वे आईपीएल नीलामी के इतिहास के सबसे महंगे खिलाड़ी बन गए। लखनऊ सुपर जायंट्स ने सिद्धार्थ जून को 19.75 करोड़ में खरीदा। यह किसी अनकैप्ड खिलाड़ी के लिए अब तक की सबसे ऊंची कीमत है।",
+    "रिपोर्टों के मुताबिक दिन की दूसरी सबसे बड़ी खरीद इंग्लैंड के तेज़ गेंदबाज़ सोनी बेकर रहे, जिन्हें दिल्ली कैपिटल्स ने 24 करोड़ में लिया। सनराइज़र्स हैदराबाद ने बैलापुडी यशवंत को 15.25 करोड़ में और राजस्थान रॉयल्स ने बांग्लादेश के तेज़ गेंदबाज़ नाहिद राणा को 15 करोड़ में खरीदा।",
+    "कोलकाता नाइट राइडर्स ने इंग्लैंड के ऑलराउंडर बेन स्टोक्स को अपनी टीम में लिया। ज़्यादातर सूचियों में उनकी कीमत 14 करोड़ बताई गई है। अलग-अलग सूचियों में कुछ कीमतों और नामों में थोड़ा फर्क है। आईपीएल की आधिकारिक सूची से अंतिम आंकड़े पक्के होंगे।",
+    "नीलामी का रुख साफ था। पहले घंटे में टीमें संभलकर चलीं। डेवोन कॉनवे, मयंक अग्रवाल और करुण नायर जैसे खिलाड़ी नहीं बिके और शिमरॉन हेटमायर बेस प्राइस पर सनराइज़र्स के पास गए। इसके बाद टीमों ने तेज़ गेंदबाज़ों और कुछ युवा घरेलू खिलाड़ियों पर दिल खोलकर पैसा लगाया।",
+    "तेज़ गेंदबाज़ों की सबसे ज़्यादा मांग रही। पथिराना, बेकर और राणा के अलावा कई और तेज़ गेंदबाज़ों के लिए भी जमकर बोली लगी। इम्पैक्ट प्लेयर नियम से टीमों को एक बल्लेबाज़ ज़्यादा मिलता है और स्कोर बड़े बनते हैं। इसलिए टीमें तेज़ रफ्तार और डेथ ओवर के गेंदबाज़ों को ज़्यादा अहमियत दे रही हैं।",
+    "2027 सीज़न मार्च में शुरू होने की उम्मीद है और टीमों के स्क्वॉड अब लगभग तैयार हैं। मुंबई ने पथिराना को जसप्रीत बुमराह के साथ एक और धारदार गेंदबाज़ के तौर पर लिया है। दिल्ली ने अपनी उस तेज़ गेंदबाज़ी को मज़बूत किया है, जो पिछले सीज़न में कमज़ोर दिखी थी।",
+    "आने वाले महीनों में कई नए खिलाड़ी घरेलू क्रिकेट में दिखेंगे, जबकि विदेशी खिलाड़ी अपनी राष्ट्रीय टीमों के साथ खेलेंगे।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "India Gate, New Delhi. File photo.",
+   "Yann",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "India_Gate,_detail,_New_Delhi.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "silkyara-hero-arnold-dix-joins-chinakuri-mine-rescue-as-toll",
+  "cat": "Disaster",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Silkyara hero Arnold Dix joins Chinakuri mine rescue as toll stays at 18 and about 40 miners remain trapped",
+  "d": "The Australian tunnelling expert met ECL officials after the Coal Ministry sought his help; rescuers have set up a fresh-air base and phone link deep inside the Asansol colliery.",
+  "b": [
+   "Australian tunnelling expert Arnold Dix, who helped guide the rescue of 41 workers from the Silkyara tunnel in Uttarakhand in 2023, has joined the operation at the blast-hit Chinakuri No. 3 colliery near Asansol in West Bengal, where about 40 miners are still feared trapped four days after the explosion.",
+   "Eastern Coalfields Limited said in a statement that Dix had joined the mine rescue teams and met company officials to discuss conditions underground and possible technical steps. Union Coal Minister G Kishan Reddy said the Centre had sought his help to intensify the rescue, according to reports.",
+   "Dix was returning from a coal mine safety mission in China and confirmed he was heading to the disaster site in a video message recorded at Kathmandu airport, The Statesman reported. He said his work would focus on finding anyone who might still be alive and on protecting the rescue workers, some of whom have already been taken to hospital.",
+   "The death toll stood at 18 on Wednesday evening after rescuers recovered 17 more bodies since Tuesday, according to ECL. Officials put the number still unaccounted for at about 40, although some reports have given higher figures, and the Chief Minister has spoken of 55 to 60 people possibly missing.",
+   "ECL said teams had set up a new fresh-air base and a telecommunication system at Pillar No. 28. Rescuers have advanced about 1,190 metres from the mine's incline entrance and are fighting toxic gases, debris and damaged ventilation. Teams from Coal India subsidiaries and the National Disaster Response Force are working round the clock, and help from Singareni Collieries has also been discussed.",
+   "Grieving families gathered near the mine have demanded to see the bodies of their relatives, India TV reported, and anger is growing over safety at the colliery.",
+   "The cause of Sunday's blast has not been established. A contract workers' union had written to senior officials on December 11, two days before the explosion, warning that safety conditions in the mine were getting worse. Two company officials have been taken into custody.",
+   "The disaster is the deadliest in India's coal mines in years, and it has renewed questions about methane monitoring and contract labour in older underground pits."
+  ],
+  "s": [
+   {
+    "n": "ThePrint: Australian expert Arnold Dix joins rescue operations at Chinakuri mine: ECL",
+    "u": "https://theprint.in/india/australian-expert-arnold-dix-joins-rescue-operations-at-chinakuri-mine-ecl/3128735/"
+   },
+   {
+    "n": "The Statesman: Arnold Dix to join rescue operations at blast-hit Chinakuri coal mine",
+    "u": "https://www.thestatesman.com/cities/kolkata/australian-tunnelling-expert-arnold-dix-to-join-rescue-operations-at-blast-hit-chinakuri-coal-mine-1503675099.html"
+   },
+   {
+    "n": "India TV: Asansol coal mine explosion live updates",
+    "u": "https://www.indiatvnews.com/west-bengal/news-asansol-chinakuri-coal-mine-blast-deaths-trapped-workers-rescue-operation-live-updates-expert-arnold-dix-to-join-ndrf-army-operation-latest-news-1061992"
+   },
+   {
+    "n": "Free Press Journal: Asansol mine blast death toll rises to 18",
+    "u": "https://www.freepressjournal.in/india/chinakuri-mine-blast-death-toll-rises-to-8-around-50-feared-trapped-as-rescue-operations-continue"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "सिलक्यारा वाले अर्नोल्ड डिक्स चिनाकुड़ी खदान बचाव में जुटे, 40 मज़दूर अब भी फंसे",
+   "d": "कोयला मंत्रालय के कहने पर ऑस्ट्रेलियाई सुरंग विशेषज्ञ ईसीएल अफसरों से मिले। मौतों का आंकड़ा 18 पर है और खदान के अंदर फ्रेश एयर बेस बनाया गया है।",
+   "b": [
+    "ऑस्ट्रेलिया के सुरंग विशेषज्ञ अर्नोल्ड डिक्स पश्चिम बंगाल में आसनसोल के पास चिनाकुड़ी नंबर 3 खदान के बचाव अभियान में जुट गए हैं। डिक्स ने 2023 में उत्तराखंड की सिलक्यारा सुरंग से 41 मज़दूरों को निकालने में अहम भूमिका निभाई थी। धमाके के चार दिन बाद भी खदान में करीब 40 मज़दूरों के फंसे होने की आशंका है।",
+    "ईस्टर्न कोलफील्ड्स लिमिटेड यानी ईसीएल ने बयान में कहा कि डिक्स बचाव टीमों के साथ जुड़ गए हैं। उन्होंने कंपनी के अफसरों से मिलकर खदान के अंदर के हालात और तकनीकी उपायों पर बात की। रिपोर्टों के मुताबिक केंद्रीय कोयला मंत्री जी किशन रेड्डी ने कहा कि बचाव को तेज़ करने के लिए केंद्र ने उनकी मदद मांगी है।",
+    "द स्टेट्समैन के मुताबिक डिक्स चीन में कोयला खदान सुरक्षा के एक मिशन से लौट रहे थे। काठमांडू एयरपोर्ट से भेजे वीडियो संदेश में उन्होंने बताया कि वे हादसे की जगह जा रहे हैं। उन्होंने कहा कि उनका ध्यान इस पर होगा कि अगर कोई ज़िंदा है तो उसे ढूंढा जाए और बचाव कर्मियों की जान भी सुरक्षित रहे। कुछ बचाव कर्मी पहले ही अस्पताल पहुंच चुके हैं।",
+    "ईसीएल के मुताबिक मंगलवार से अब तक 17 और शव निकाले गए हैं और बुधवार शाम तक मौतों का आंकड़ा 18 था। अफसरों के मुताबिक करीब 40 लोगों का अब भी पता नहीं है। कुछ रिपोर्टों में यह संख्या ज़्यादा बताई गई है। मुख्यमंत्री ने 55 से 60 लोगों के लापता होने की बात कही है।",
+    "ईसीएल ने बताया कि पिलर नंबर 28 पर नया फ्रेश एयर बेस और फोन लाइन लगाई गई है। बचाव दल खदान के ढलान वाले मुहाने से करीब 1,190 मीटर अंदर तक पहुंच गए हैं। अंदर ज़हरीली गैस, मलबा और टूटा वेंटिलेशन सबसे बड़ी चुनौती है। कोल इंडिया की कंपनियों और एनडीआरएफ की टीमें दिन-रात काम कर रही हैं। सिंगरेनी कोलियरीज़ की टीम बुलाने पर भी बात हुई है।",
+    "इंडिया टीवी के मुताबिक खदान के पास जुटे परिवार अपने लोगों के शव दिखाने की मांग कर रहे हैं। खदान की सुरक्षा को लेकर लोगों का गुस्सा बढ़ रहा है।",
+    "रविवार के धमाके की वजह अभी साफ नहीं है। धमाके से दो दिन पहले, 11 दिसंबर को, ठेका मज़दूरों की यूनियन ने बड़े अफसरों को चिट्ठी लिखकर बताया था कि खदान में सुरक्षा के हालात बिगड़ रहे हैं। कंपनी के दो अफसर हिरासत में हैं।",
+    "यह कई सालों में देश की कोयला खदानों का सबसे बड़ा हादसा है। इसने पुरानी भूमिगत खदानों में मीथेन की निगरानी और ठेका मज़दूरी पर फिर सवाल खड़े कर दिए हैं।"
+   ]
+  },
+  "st": "west-bengal",
+  "tr": {
+   "h": "সিলকিয়ারার নায়ক আর্নল্ড ডিক্স চিনাকুড়ি খনির উদ্ধারে যোগ দিলেন, এখনও আটকে প্রায় ৪০ জন",
+   "d": "কয়লা মন্ত্রকের অনুরোধে অস্ট্রেলীয় সুড়ঙ্গ বিশেষজ্ঞ ইসিএল আধিকারিকদের সঙ্গে বৈঠক করেছেন। মৃতের সংখ্যা ১৮, খনির ভেতরে নতুন ফ্রেশ এয়ার বেস তৈরি হয়েছে।",
+   "b": [
+    "অস্ট্রেলিয়ার সুড়ঙ্গ বিশেষজ্ঞ আর্নল্ড ডিক্স আসানসোলের কাছে চিনাকুড়ি ৩ নম্বর খনির উদ্ধার অভিযানে যোগ দিয়েছেন। ২০২৩ সালে উত্তরাখণ্ডের সিলকিয়ারা সুড়ঙ্গ থেকে ৪১ জন শ্রমিককে বের করে আনায় তিনি বড় ভূমিকা নিয়েছিলেন। বিস্ফোরণের চার দিন পরেও খনিতে প্রায় ৪০ জন শ্রমিক আটকে থাকার আশঙ্কা।",
+    "ইস্টার্ন কোলফিল্ডস লিমিটেড বা ইসিএল জানিয়েছে, ডিক্স উদ্ধারকারী দলের সঙ্গে যোগ দিয়েছেন এবং খনির ভেতরের অবস্থা ও প্রযুক্তিগত পদক্ষেপ নিয়ে আধিকারিকদের সঙ্গে কথা বলেছেন। কেন্দ্রীয় কয়লামন্ত্রী জি কিষাণ রেড্ডি বলেছেন, উদ্ধারকাজে গতি আনতে কেন্দ্র তাঁর সাহায্য চেয়েছে।",
+    "ডিক্স চিনে একটি খনি নিরাপত্তা মিশন থেকে ফিরছিলেন। কাঠমান্ডু বিমানবন্দর থেকে ভিডিও বার্তায় তিনি জানান, কেউ বেঁচে থাকলে তাঁকে খুঁজে বের করা এবং উদ্ধারকর্মীদের সুরক্ষাই তাঁর মূল লক্ষ্য।",
+    "ইসিএল জানিয়েছে, মঙ্গলবার থেকে আরও ১৭টি দেহ উদ্ধার হয়েছে, বুধবার সন্ধ্যা পর্যন্ত মৃতের সংখ্যা ১৮। প্রায় ৪০ জনের খোঁজ মেলেনি। কিছু রিপোর্টে সংখ্যাটা আরও বেশি বলা হয়েছে।",
+    "পিলার নম্বর ২৮-এ নতুন ফ্রেশ এয়ার বেস ও টেলিফোন ব্যবস্থা বসানো হয়েছে। উদ্ধারকারীরা খনির মুখ থেকে প্রায় ১,১৯০ মিটার ভেতরে পৌঁছেছেন। বিষাক্ত গ্যাস, ধ্বংসস্তূপ আর ভাঙা বায়ুচলাচল ব্যবস্থা সবচেয়ে বড় বাধা। কোল ইন্ডিয়া ও এনডিআরএফের দল দিনরাত কাজ করছে।",
+    "খনির কাছে জড়ো হওয়া পরিবারগুলি প্রিয়জনদের দেহ দেখানোর দাবি জানিয়েছে। নিরাপত্তা নিয়ে ক্ষোভ বাড়ছে।",
+    "রবিবারের বিস্ফোরণের কারণ এখনও জানা যায়নি। বিস্ফোরণের দু'দিন আগে, ১১ ডিসেম্বর, ঠিকা শ্রমিকদের ইউনিয়ন খনির নিরাপত্তা খারাপ হওয়ার কথা জানিয়ে চিঠি দিয়েছিল। সংস্থার দুই আধিকারিক হেফাজতে রয়েছেন।"
+   ]
+  },
+  "ph": [
+   "Howrah Bridge, Kolkata. File photo.",
+   "Bernard Gagnon",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "Howrah_Bridge_02.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "ayushman-row-in-haryana-assembly-saini-says-no-poor-family",
+  "cat": "Haryana",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Ayushman row in Haryana Assembly: Saini says no poor family will go without treatment, minister warns hospitals; Congress walks out a third time",
+  "d": "Health Minister Arti Singh Rao said hospitals cannot turn away eligible Ayushman Bharat and Chirayu patients, as the opposition accused the government of unpaid dues and denied care.",
+  "b": [
+   "The Haryana Assembly saw another stormy day on Wednesday as the opposition Congress pressed the BJP government over complaints that hospitals are turning away patients covered by the Ayushman Bharat and the state's Chirayu health schemes, and staged its third walkout of the day.",
+   "Chief Minister Nayab Singh Saini told the House that his government's aim was that no poor family should go without treatment because of the cost, according to UNI. He said the government had widened coverage under the schemes and would act on every complaint of denial.",
+   "Health Minister Arti Singh Rao warned private hospitals empanelled under the schemes that they could not refuse eligible patients. She said action, including removal from the list of empanelled hospitals, would be taken against those who did so. Congress members alleged that many hospitals had stopped treating scheme card holders because their payments were delayed, a charge the government denied.",
+   "Ayushman Bharat-Pradhan Mantri Jan Arogya Yojana gives poor families free hospital treatment of up to Rs 5 lakh a year. Haryana's Chirayu scheme extends the same cover to families with higher incomes than the central scheme allows, making it one of the larger state health insurance programmes in the country.",
+   "The debate came on the same day that Saini announced a bonus of Rs 5,001 an acre for sugarcane farmers for this crushing season. The government said the bonus would also go to farmers who had already supplied cane to mills. Farmers have been demanding that the price be raised from Rs 430 to Rs 600 a quintal, and the Congress called the bonus inadequate and walked out after its adjournment motion was rejected.",
+   "Outside the House, Saini welcomed African delegates to the Panchjanya-2026 partnership conclave at Jyotisar in Kurukshetra, where he pitched the state for trade and supply-chain cooperation. He also praised what he called a historic interim trade agreement between India and the United States.",
+   "The winter session of the Haryana Assembly is scheduled to end on Friday, December 18. The opposition has said it will keep raising farmers' and health issues until the last day."
+  ],
+  "s": [
+   {
+    "n": "UNI: Haryana expands Ayushman coverage; Saini pledge",
+    "u": "https://www.uniindia.com/north-india/assembly-haryana-health-ayushman-scheme/279811"
+   },
+   {
+    "n": "The Tribune: Cane price row rocks Haryana Assembly as CM announces Rs 5,001 bonus",
+    "u": "https://www.tribuneindia.com/news/haryana/cane-price-row-rocks-haryana-assembly-as-cm-saini-announces-rs-5001-bonus-congress-stages-walkout"
+   },
+   {
+    "n": "Asianet Newsable: Haryana Govt announces bonus of Rs 5001 per acre for cane farmers",
+    "u": "https://newsable.asianetnews.com/india/haryana-govt-announces-bonus-of-rs-5001-per-acre-for-cane-farmers-articleshow-3w5w8zg"
+   },
+   {
+    "n": "NationPress: Haryana CM Saini welcomes African delegates at conclave",
+    "u": "https://www.nationpress.com/national/haryana-cm-welcomes-african-delegates"
+   }
+  ],
+  "hi": {
+   "h": "हरियाणा विधानसभा में आयुष्मान पर हंगामा, सैनी बोले- कोई गरीब बिना इलाज नहीं रहेगा",
+   "d": "स्वास्थ्य मंत्री आरती सिंह राव ने चेताया कि अस्पताल आयुष्मान और चिरायु के मरीज़ों को लौटा नहीं सकते। कांग्रेस ने दिन में तीसरी बार वॉकआउट किया।",
+   "b": [
+    "हरियाणा विधानसभा में बुधवार को फिर हंगामा हुआ। विपक्षी कांग्रेस ने शिकायत उठाई कि अस्पताल आयुष्मान भारत और राज्य की चिरायु योजना वाले मरीज़ों को लौटा रहे हैं। इस मुद्दे पर कांग्रेस ने दिन में तीसरी बार वॉकआउट किया।",
+    "यूएनआई के मुताबिक मुख्यमंत्री नायब सिंह सैनी ने सदन में कहा कि सरकार का मकसद है कि पैसों की कमी से कोई गरीब परिवार बिना इलाज न रहे। उन्होंने कहा कि सरकार ने इन योजनाओं का दायरा बढ़ाया है और इलाज से मना करने की हर शिकायत पर कार्रवाई होगी।",
+    "स्वास्थ्य मंत्री आरती सिंह राव ने योजनाओं से जुड़े निजी अस्पतालों को चेताया कि वे पात्र मरीज़ों को मना नहीं कर सकते। ऐसा करने वाले अस्पतालों को सूची से हटाने तक की कार्रवाई होगी। कांग्रेस विधायकों का आरोप था कि भुगतान अटकने की वजह से कई अस्पतालों ने कार्ड वाले मरीज़ों का इलाज बंद कर दिया है। सरकार ने इस आरोप को गलत बताया।",
+    "आयुष्मान भारत योजना में गरीब परिवारों को हर साल पांच लाख रुपये तक का मुफ्त इलाज मिलता है। हरियाणा की चिरायु योजना यही सुविधा उन परिवारों को भी देती है, जिनकी आमदनी केंद्र की योजना की सीमा से ज़्यादा है। इसे देश की बड़ी राज्य स्वास्थ्य बीमा योजनाओं में गिना जाता है।",
+    "उसी दिन सैनी ने गन्ना किसानों के लिए इस सीज़न में 5,001 रुपये प्रति एकड़ बोनस का ऐलान किया। सरकार ने कहा कि जो किसान पहले ही मिलों को गन्ना दे चुके हैं, उन्हें भी बोनस मिलेगा। किसान गन्ने का दाम 430 से बढ़ाकर 600 रुपये क्विंटल करने की मांग कर रहे हैं। कांग्रेस ने बोनस को नाकाफी बताया और काम रोको प्रस्ताव खारिज होने पर वॉकआउट किया।",
+    "सदन के बाहर सैनी ने कुरुक्षेत्र के ज्योतिसर में पांचजन्य-2026 सम्मेलन में अफ्रीकी मेहमानों का स्वागत किया। उन्होंने व्यापार और सप्लाई चेन में साथ काम करने के लिए हरियाणा को आगे रखा। उन्होंने भारत और अमेरिका के अंतरिम व्यापार समझौते को ऐतिहासिक बताते हुए इसकी तारीफ भी की।",
+    "हरियाणा विधानसभा का शीतकालीन सत्र शुक्रवार, 18 दिसंबर को खत्म होना है। विपक्ष ने कहा है कि वह आखिरी दिन तक किसानों और इलाज के मुद्दे उठाता रहेगा।"
+   ]
+  },
+  "st": "haryana",
+  "ph": [
+   "Haryana Chief Minister Nayab Singh Saini. File photo.",
+   "Ministry of Labour and Employment",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Nayab_Singh_Saini_calling_on_the_Minister_of_State_for_Labour_and_Employment_(IC),_Shri_Santosh_Kumar_Gangwar,_to_discuss_to_upgrade_ESIC_facilities_in_the_state,_in_New_Delhi_(1).jpg",
+   "56% 50%"
+  ]
+ },
+ {
+  "id": "bhajan-lal-sharma-tours-mewar-reviews-haldighati-memorial",
+  "cat": "Rajasthan",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bhajan Lal Sharma tours Mewar: reviews Haldighati memorial work, hears Delwara villagers on jobs, water and power",
+  "d": "The Rajasthan Chief Minister also met the family of the late Rahul Gayri in Udaipur, inspected a synthetic track, and joined a Hanuman Chalisa recital marking his government's three years.",
+  "b": [
+   "Rajasthan Chief Minister Bhajan Lal Sharma spent Wednesday in Udaipur and Rajsamand districts, reviewing work on the Haldighati memorial and holding a village meeting where residents raised complaints about jobs, irrigation, electricity and transport, according to reports of his engagements.",
+   "At Haldighati, the battlefield linked to Maharana Pratap's 1576 fight against the Mughal army, Sharma paid floral tribute at the Maharana's statue and at the samadhi of his horse Chetak, NationPress reported. He then reviewed the development work under way at the memorial site. His office did not give the cost, the scope of the work or a deadline for its completion.",
+   "In Delwara in Rajsamand district, the Chief Minister sat with villagers at a development meeting. Residents raised the lack of local jobs, irrigation water for their fields, irregular power supply and poor bus connections, according to the report. Sharma asked officials to look into the issues, though no specific new announcements were reported from the meeting.",
+   "In Udaipur, Sharma visited the home of the late Rahul Gayri, offered a floral tribute and met the family. He also inspected the synthetic athletics track at the city's sports village, where he met young athletes and spoke to their coaches about training facilities.",
+   "Back in Jaipur, the Chief Minister joined a collective recital of the Hanuman Chalisa at Mehta College Ground on Sikar Road, an event held to mark three years of his government. The BJP came to power in Rajasthan in December 2023, and Sharma was a first-time MLA when he was picked as Chief Minister.",
+   "Sharma has been touring districts as his government completes three years, combining religious and cultural events with reviews of development projects. The opposition Congress has accused the government of focusing on events instead of delivering on its promises on jobs and water, a charge the BJP rejects.",
+   "Most details of the Chief Minister's tour come from posts by his office carried by NationPress, and Newswalas could not find independent reports from other outlets on the day's meetings."
+  ],
+  "s": [
+   {
+    "n": "NationPress: Rajasthan CM Sharma reviews Haldighati memorial work",
+    "u": "https://nationpress.com/national/rajasthan-cm-reviews-haldighati-memorial-work"
+   },
+   {
+    "n": "NationPress: Rajasthan CM Sharma hears village concerns in Delwara",
+    "u": "https://www.nationpress.com/national/rajasthan-cm-hears-delwara-village-concerns"
+   },
+   {
+    "n": "NationPress: Rajasthan CM Sharma pays tribute to Rahul Gayri in Udaipur",
+    "u": "https://nationpress.com/national/rajasthan-cm-pays-tribute-in-udaipur"
+   },
+   {
+    "n": "NationPress: Rajasthan CM Sharma joins Hanuman Chalisa recital in Jaipur",
+    "u": "https://www.nationpress.com/national/rajasthan-cm-joins-jaipur-prayer"
+   }
+  ],
+  "hi": {
+   "h": "भजनलाल शर्मा का मेवाड़ दौरा: हल्दीघाटी स्मारक का काम देखा, देलवाड़ा में ग्रामीणों की सुनी",
+   "d": "मुख्यमंत्री ने उदयपुर में दिवंगत राहुल गायरी के परिवार से मुलाकात की, सिंथेटिक ट्रैक देखा और सरकार के तीन साल पर हनुमान चालीसा पाठ में शामिल हुए।",
+   "b": [
+    "राजस्थान के मुख्यमंत्री भजनलाल शर्मा ने बुधवार को उदयपुर और राजसमंद ज़िलों का दौरा किया। उन्होंने हल्दीघाटी स्मारक पर चल रहे काम का जायज़ा लिया। एक गांव की बैठक में लोगों ने उनसे रोज़गार, सिंचाई, बिजली और आने-जाने की दिक्कतों की शिकायत की।",
+    "हल्दीघाटी वही जगह है, जहां 1576 में महाराणा प्रताप ने मुगल सेना से लड़ाई लड़ी थी। नेशन प्रेस के मुताबिक शर्मा ने महाराणा की प्रतिमा और उनके घोड़े चेतक की समाधि पर फूल चढ़ाए। फिर स्मारक पर चल रहे विकास कामों की समीक्षा की। उनके दफ्तर ने यह नहीं बताया कि काम पर कितना खर्च होगा और यह कब तक पूरा होगा।",
+    "राजसमंद ज़िले के देलवाड़ा में मुख्यमंत्री ग्रामीणों के साथ बैठे। लोगों ने बताया कि गांव में नौकरी नहीं है, खेतों के लिए पानी नहीं मिलता, बिजली बार-बार जाती है और बसें भी कम हैं। शर्मा ने अफसरों से इन मुद्दों को देखने को कहा। हालांकि बैठक से किसी नए ऐलान की खबर नहीं है।",
+    "उदयपुर में शर्मा दिवंगत राहुल गायरी के घर गए, श्रद्धांजलि दी और परिवार से मिले। उन्होंने शहर के खेल गांव में सिंथेटिक ट्रैक भी देखा। वहां युवा खिलाड़ियों से मिले और कोच से ट्रेनिंग की सुविधाओं पर बात की।",
+    "जयपुर में मुख्यमंत्री सीकर रोड के मेहता कॉलेज ग्राउंड पर सामूहिक हनुमान चालीसा पाठ में शामिल हुए। यह कार्यक्रम उनकी सरकार के तीन साल पूरे होने पर हुआ। राजस्थान में भाजपा दिसंबर 2023 में सत्ता में आई थी। शर्मा पहली बार विधायक बने थे, तभी उन्हें मुख्यमंत्री चुना गया था।",
+    "सरकार के तीन साल पूरे होने पर शर्मा ज़िलों के दौरे कर रहे हैं। इनमें धार्मिक और सांस्कृतिक कार्यक्रमों के साथ विकास कामों की समीक्षा भी हो रही है। विपक्षी कांग्रेस का आरोप है कि सरकार नौकरी और पानी के वादे पूरे करने के बजाय कार्यक्रमों में लगी है। भाजपा इस आरोप को खारिज करती है।",
+    "मुख्यमंत्री के दौरे की ज़्यादातर जानकारी उनके दफ्तर की पोस्ट से आई है, जिसे नेशन प्रेस ने छापा है। Newswalas को इन बैठकों पर दूसरे संस्थानों की अलग रिपोर्ट नहीं मिली।"
+   ]
+  },
+  "st": "rajasthan",
+  "ph": [
+   "Tombs in Haldighati Valley in Rajsamand District Rajasthan (2021). File photo.",
+   "True Rajasthan",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Haldighati_in_Udaipur.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "delhi-to-host-the-world-robot-olympiad-international-final",
+  "cat": "Students",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Delhi to host the World Robot Olympiad international final in November 2027, announces Rekha Gupta",
+  "d": "The global robotics contest for school and college students will be held from November 4 to 6, 2027; the Chief Minister also spoke at a spirituality summit and welcomed J&K Assembly nominations.",
+  "b": [
+   "Delhi will host the international final of the World Robot Olympiad in 2027, Chief Minister Rekha Gupta announced on Wednesday, bringing one of the world's biggest robotics competitions for young people to the capital.",
+   "In a post on social media, Gupta said the final would be held from November 4 to 6, 2027, according to NationPress. She did not give a venue or say which organisation would run the event in Delhi, and did not name the students whose performance at this year's final helped secure the hosting rights.",
+   "The World Robot Olympiad is an annual competition in which teams of school and college students design, build and program robots to solve set challenges. Its international final usually brings together teams from dozens of countries, along with their coaches and families. Indian teams take part through national rounds held each year.",
+   "For Delhi, the event is a chance to promote science and technology education in schools. The Delhi government has been pushing skill and innovation programmes, and robotics labs have been set up in a number of government schools in recent years. Educators say a global final in the city could encourage more students, especially girls, to take up robotics and coding.",
+   "Gupta was busy on several fronts on Wednesday. At the World Spirituality Summit in New Delhi she urged compassion and said India could act as an 'ambassador of peace'. She also referred to the Delhi government's mental health and wellbeing policy, Ehsaas 2026, introduced amid concerns about stress among students.",
+   "She welcomed the nomination of five members to the Jammu and Kashmir Assembly by Lieutenant Governor Manoj Sinha, saying the representation of Kashmiri Pandits held special significance. She also shared Prime Minister Narendra Modi's message on the signing of the India-EU trade agreement.",
+   "On Tuesday, the Chief Minister had launched six health schemes at the Delhi Secretariat, including free screening for newborn babies. She also attended the Delhi Star Awards 2026, where she honoured people for their work in social service.",
+   "Details of the 2027 robotics final, including registration for Indian teams, are expected to be shared closer to the event."
+  ],
+  "s": [
+   {
+    "n": "NationPress: Delhi CM Rekha Gupta announces 2027 Robot Olympiad final",
+    "u": "https://www.nationpress.com/national/delhi-cm-announces-robot-olympiad-final"
+   },
+   {
+    "n": "NationPress: Rekha Gupta calls India an ambassador of peace at summit",
+    "u": "https://www.nationpress.com/all/rekha-guptas-call-for-global-peace"
+   },
+   {
+    "n": "Asianet Newsable: Rekha Gupta welcomes five nominations to J&K Legislative Assembly",
+    "u": "https://newsable.asianetnews.com/india/rekha-gupta-welcomes-five-nominations-to-j-k-legislative-assembly-articleshow-alom2pg"
+   },
+   {
+    "n": "The Logical Indian: Delhi CM launches 6 health schemes, offers free newborn screening",
+    "u": "https://thelogicalindian.com/delhi-cm-rekha-gupta-health-schemes-137417/"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "दिल्ली में नवंबर 2027 में होगा वर्ल्ड रोबोट ओलंपियाड का फाइनल, रेखा गुप्ता का ऐलान",
+   "d": "स्कूल और कॉलेज के छात्रों का यह ग्लोबल रोबोटिक्स मुकाबला 4 से 6 नवंबर 2027 तक होगा। मुख्यमंत्री ने आध्यात्मिक सम्मेलन में भी हिस्सा लिया।",
+   "b": [
+    "दिल्ली 2027 में वर्ल्ड रोबोट ओलंपियाड के इंटरनेशनल फाइनल की मेज़बानी करेगी। मुख्यमंत्री रेखा गुप्ता ने बुधवार को यह ऐलान किया। यह युवाओं के लिए दुनिया के सबसे बड़े रोबोटिक्स मुकाबलों में से एक है।",
+    "नेशन प्रेस के मुताबिक सोशल मीडिया पोस्ट में गुप्ता ने बताया कि फाइनल 4 से 6 नवंबर 2027 तक होगा। उन्होंने यह नहीं बताया कि आयोजन कहां होगा और दिल्ली में इसे कौन सी संस्था कराएगी। उन्होंने उन छात्रों के नाम भी नहीं बताए, जिनके प्रदर्शन से यह मेज़बानी मिली।",
+    "वर्ल्ड रोबोट ओलंपियाड हर साल होता है। इसमें स्कूल और कॉलेज के छात्रों की टीमें रोबोट डिज़ाइन करती हैं, बनाती हैं और उन्हें प्रोग्राम करके तय चुनौतियां पूरी करती हैं। फाइनल में आमतौर पर दर्जनों देशों की टीमें, उनके कोच और परिवार आते हैं। भारतीय टीमें हर साल नेशनल राउंड के ज़रिए इसमें पहुंचती हैं।",
+    "दिल्ली के लिए यह स्कूलों में साइंस और टेक्नोलॉजी की पढ़ाई को बढ़ावा देने का मौका है। दिल्ली सरकार स्किल और इनोवेशन कार्यक्रमों पर ज़ोर दे रही है। पिछले कुछ सालों में कई सरकारी स्कूलों में रोबोटिक्स लैब भी बनी हैं। शिक्षकों का कहना है कि शहर में ग्लोबल फाइनल होने से ज़्यादा छात्र, खासकर लड़कियां, रोबोटिक्स और कोडिंग की ओर आएंगी।",
+    "बुधवार को गुप्ता कई कार्यक्रमों में रहीं। नई दिल्ली में वर्ल्ड स्पिरिचुअलिटी समिट में उन्होंने करुणा की बात की और कहा कि भारत 'शांति का दूत' बन सकता है। उन्होंने दिल्ली सरकार की मानसिक सेहत नीति 'एहसास 2026' का भी ज़िक्र किया, जो छात्रों में तनाव की चिंता के बीच लाई गई है।",
+    "उन्होंने उपराज्यपाल मनोज सिन्हा की ओर से जम्मू-कश्मीर विधानसभा में पांच सदस्यों को मनोनीत करने का स्वागत किया। कहा कि वहां कश्मीरी पंडितों की मौजूदगी खास मायने रखती है। उन्होंने भारत-ईयू व्यापार समझौते पर प्रधानमंत्री नरेंद्र मोदी का संदेश भी साझा किया।",
+    "मंगलवार को मुख्यमंत्री ने दिल्ली सचिवालय में छह स्वास्थ्य योजनाएं शुरू की थीं। इनमें नवजात बच्चों की मुफ्त जांच भी शामिल है। उन्होंने दिल्ली स्टार अवॉर्ड्स 2026 में समाज सेवा करने वालों को सम्मानित भी किया।",
+    "रोबोटिक्स फाइनल की बाकी जानकारी, जैसे भारतीय टीमों का रजिस्ट्रेशन, आयोजन के करीब आने पर दी जाएगी।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "India Gate, New Delhi. File photo.",
+   "Yann",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "India_Gate,_New_Delhi.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "himachal-spends-rs-1-000-crore-a-year-on-treatment-outside",
+  "cat": "Healthcare",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Himachal spends Rs 1,000 crore a year on treatment outside the state, says Sukhu at Tanda; radiology at IGMC and Tanda to get AIIMS-level upgrade",
+  "d": "The Chief Minister said reforms aim to end dependence on hospitals elsewhere, and asked striking doctors and health staff to talk rather than walk out.",
+  "b": [
+   "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu says people in the state spend roughly Rs 1,000 crore a year on medical treatment outside Himachal, and that his government's health reforms are meant to bring that money and those patients back home.",
+   "Speaking at Dr Rajendra Prasad Government Medical College in Tanda, Kangra district, on Wednesday, Sukhu said the government was strengthening its medical colleges so that patients would no longer need to travel to Chandigarh, Delhi or other cities for serious care, according to The Tribune.",
+   "He said the radiology departments of Indira Gandhi Medical College in Shimla and the Tanda medical college were being upgraded to the level of facilities at the All India Institutes of Medical Sciences, ANI reported. Modern scanning machines are a long-standing gap in the hill state, where patients often wait weeks for an MRI or CT scan or travel long distances for one.",
+   "Sukhu also addressed the recent unrest among doctors and health workers, some of whom have held pen-down strikes and walkouts over their demands. He urged them to settle their concerns through dialogue, saying strikes hurt patients most, according to NationPress.",
+   "The remarks came a day after the government's fourth-anniversary rally at Sujanpur, where Sukhu announced a new health cover of Rs 10 lakh for families, set to start on January 1, 2027, along with free electricity for poor families.",
+   "In the same round of speeches, the Chief Minister accused the previous BJP government of wasting state resources and leaving behind a heavy debt. He said Himachal had reached an agreement on the Kishau dam on its own terms and had won its case over arrears from the Bhakra Beas Management Board. The BJP has rejected his charges in the past and blamed the Congress government for the state's finances.",
+   "Sukhu is also locked in a dispute with the High Court, which questioned the use of 1,220 HRTC buses for the Sujanpur rally. He has called it judicial overreach and said he will raise the matter with the Chief Justice of India and the Union Law Minister.",
+   "Health experts say the success of the reforms will depend on filling vacant posts of doctors and technicians, which remains a challenge across the state's hospitals."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: Government taking healthcare reforms to end dependence on hospitals outside state, says Sukhu",
+    "u": "https://tribuneindia.com/news/himachal/government-taking-healthcare-reforms-to-end-dependence-on-hospitals-outside-state-sukhu"
+   },
+   {
+    "n": "Daily Prabhat: Reforms in healthcare being undertaken with focus on common people, says Sukhu",
+    "u": "https://www.dailyprabhat.com/reforms-in-healthcare-sector-being-undertaken-with-focus-on-needs-of-common-people-himachal-cm-sukhu/"
+   },
+   {
+    "n": "NationPress: CM Sukhu urges dialogue over strikes by health staff",
+    "u": "https://www.nationpress.com/national/cm-sukhu-urges-dialogue-over-strikes"
+   },
+   {
+    "n": "The Chenab Times: Himachal CM accuses BJP of squandering state resources",
+    "u": "https://thechenabtimes.com/2026/12/16/himachal-pradesh-cm-accuses-bjp-of-squandering-state-resources/"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "हिमाचल के लोग इलाज पर बाहर सालाना 1,000 करोड़ खर्च करते हैं: टांडा में बोले सुक्खू",
+   "d": "मुख्यमंत्री ने कहा कि आईजीएमसी शिमला और टांडा मेडिकल कॉलेज के रेडियोलॉजी विभाग एम्स जैसे बनेंगे। हड़ताली डॉक्टरों से बातचीत का रास्ता अपनाने को कहा।",
+   "b": [
+    "हिमाचल प्रदेश के मुख्यमंत्री सुखविंदर सिंह सुक्खू का कहना है कि राज्य के लोग हर साल करीब 1,000 करोड़ रुपये इलाज पर हिमाचल से बाहर खर्च करते हैं। उन्होंने कहा कि सरकार के स्वास्थ्य सुधारों का मकसद यही है कि मरीज़ों को इलाज के लिए बाहर न जाना पड़े।",
+    "द ट्रिब्यून के मुताबिक बुधवार को कांगड़ा ज़िले के टांडा मेडिकल कॉलेज में सुक्खू ने कहा कि सरकार मेडिकल कॉलेजों को मज़बूत कर रही है। इससे गंभीर बीमारी में मरीज़ों को चंडीगढ़, दिल्ली या दूसरे शहरों के चक्कर नहीं लगाने पड़ेंगे।",
+    "एएनआई के मुताबिक उन्होंने बताया कि शिमला के इंदिरा गांधी मेडिकल कॉलेज और टांडा मेडिकल कॉलेज के रेडियोलॉजी विभाग को एम्स के स्तर का बनाया जा रहा है। पहाड़ी राज्य में आधुनिक जांच मशीनों की कमी पुरानी समस्या है। मरीज़ों को एमआरआई या सीटी स्कैन के लिए हफ्तों इंतज़ार करना पड़ता है या दूर जाना पड़ता है।",
+    "सुक्खू ने डॉक्टरों और स्वास्थ्य कर्मचारियों की नाराज़गी पर भी बात की। इनमें से कुछ अपनी मांगों को लेकर पेन डाउन हड़ताल और वॉकआउट कर चुके हैं। नेशन प्रेस के मुताबिक उन्होंने कहा कि हड़ताल से सबसे ज़्यादा नुकसान मरीज़ों का होता है, इसलिए बातचीत से हल निकालें।",
+    "यह बयान सरकार के चार साल पूरे होने पर सुजानपुर रैली के एक दिन बाद आया है। रैली में सुक्खू ने परिवारों के लिए 10 लाख रुपये के नए हेल्थ कवर का ऐलान किया था, जो 1 जनवरी 2027 से शुरू होगा। गरीब परिवारों को मुफ्त बिजली का ऐलान भी हुआ था।",
+    "इन्हीं भाषणों में मुख्यमंत्री ने पिछली भाजपा सरकार पर राज्य के संसाधन बर्बाद करने और भारी कर्ज़ छोड़ने का आरोप लगाया। उन्होंने कहा कि हिमाचल ने किशाऊ बांध पर अपनी शर्तों पर समझौता किया है और बीबीएमबी के बकाये का केस भी जीता है। भाजपा पहले भी ऐसे आरोपों को खारिज कर चुकी है और राज्य की माली हालत के लिए कांग्रेस सरकार को ज़िम्मेदार बताती रही है।",
+    "सुक्खू का हाईकोर्ट से भी टकराव चल रहा है। हाईकोर्ट ने सुजानपुर रैली में एचआरटीसी की 1,220 बसें लगाने पर सवाल उठाए थे। सुक्खू ने इसे न्यायपालिका का दखल बताया है और कहा है कि वे यह मामला चीफ जस्टिस और केंद्रीय कानून मंत्री के सामने उठाएंगे।",
+    "जानकारों का कहना है कि इन सुधारों की कामयाबी इस पर टिकी है कि डॉक्टरों और टेक्नीशियनों के खाली पद कितनी जल्दी भरे जाते हैं।"
+   ]
+  },
+  "st": "himachal-pradesh",
+  "ph": [
+   "Himachal Pradesh Chief Minister Sukhvinder Singh Sukhu. File photo.",
+   "Chris7861",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Sukhvinder_Singh_Sukhu_visits_Mata_Baglamukhi_Bankhandi_Temple_Kangra.jpg",
+   "50% 22%"
+  ]
+ },
+ {
+  "id": "j-k-lg-manoj-sinha-nominates-five-members-to-the-assembly",
+  "cat": "Jammu and Kashmir",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "J&K LG Manoj Sinha nominates five members to the Assembly, including kin of slain Kashmiri Pandits; Omar Abdullah's camp objects",
+  "d": "The House grows from 90 to 95 members as the nominations are made under the 2019 Reorganisation Act, while a PIL on the LG's power is pending in the High Court.",
+  "b": [
+   "Jammu and Kashmir Lieutenant Governor Manoj Sinha has nominated five members to the Union Territory's Legislative Assembly, a move that raises the strength of the House from 90 to 95 and has set off a fresh dispute with the elected government of Chief Minister Omar Abdullah.",
+   "The nominees named in reports are Neelam Devi, Chitra Rekha Katoch, Rechta Tikku, Rajinder Kaul Premi and Sham Lal Choudhary. Daily Excelsior and PTI-based reports said four of them are children of people killed in terror attacks, from Kashmiri Pandit families, while one report put the number of Kashmiri Pandits at two. Sham Lal Choudhary, a resident of Jammu, was nominated to represent people displaced from Pakistan-occupied Jammu and Kashmir.",
+   "The nominations were made through separate notifications under Sections 15, 15A and 15B of the Jammu and Kashmir Reorganisation Act, 2019. Section 15A provides for nominating Kashmiri migrants, and Section 15B covers displaced persons from PoJK.",
+   "Opposition parties and the Chief Minister's side questioned whether the Lieutenant Governor can make such nominations without consulting the elected government. The Congress called the move unconstitutional. The Union Home Ministry has maintained that the LG acts on his own in this matter and not on the aid and advice of the Council of Ministers.",
+   "A public interest petition challenging the LG's power to nominate members is pending before the Jammu and Kashmir High Court. The hearing has been adjourned to December 30 at the request of the Solicitor General, reports said. Questions have also been raised about what powers the nominated MLAs will have, including whether they can vote on bills and no-confidence motions.",
+   "Supporters of the decision welcomed it as giving a voice to communities that have suffered most from militancy. Delhi Chief Minister Rekha Gupta said the representation of Kashmiri Pandits in the Assembly held special significance and gave a voice to terror victims and displaced families.",
+   "The National Conference holds a majority in the Assembly with its allies, so the five nominations do not change who governs. But they add to the long-running tussle between the elected government and the Raj Bhavan over powers in the Union Territory, which is still waiting for the restoration of statehood."
+  ],
+  "s": [
+   {
+    "n": "Daily Excelsior: LG nominates 5 members to J-K Assembly",
+    "u": "https://www.dailyexcelsior.com/lg-manoj-sinha-has-nominated-5-persons-as-members-of-the-jammu-and-kashmir-legislative-assembly-through-separate-notifications-issued-by-the-department-of-law-justice-and-parliamentary-affairs/"
+   },
+   {
+    "n": "The Statesman: J&K LG nominates 5 members to assembly; move triggers political row",
+    "u": "https://www.thestatesman.com/india/from-terror-victims-families-to-pojk-refugees-j-move-triggers-political-row-1503674985.html"
+   },
+   {
+    "n": "The Federal: LG picks kin of Pandit terror victims for Assembly amid legal challenge",
+    "u": "https://thefederal.com/category/states/north/jammu-and-kashmir/j-k-lg-picks-kin-of-pandit-terror-victims-for-assembly-amid-legal-challenge-266318"
+   },
+   {
+    "n": "ANI: Delhi CM Rekha Gupta welcomes nomination of five members",
+    "u": "https://www.aninews.in/news/national/politics/representation-of-kashmiri-pandits-in-j-k-assembly-holds-special-significance-delhi-cm-rekha-gupta-welcomes-nomination-of-five-members20261216211421/"
+   }
+  ],
+  "hi": {
+   "h": "जम्मू-कश्मीर: एलजी ने विधानसभा में पांच सदस्य मनोनीत किए, कश्मीरी पंडित पीड़ित परिवार भी शामिल",
+   "d": "विधानसभा में सदस्य 90 से बढ़कर 95 हो गए। उमर अब्दुल्ला खेमे और कांग्रेस ने आपत्ति जताई है, जबकि एलजी के अधिकार पर हाईकोर्ट में याचिका लंबित है।",
+   "b": [
+    "जम्मू-कश्मीर के उपराज्यपाल मनोज सिन्हा ने विधानसभा में पांच सदस्य मनोनीत किए हैं। इससे सदन में सदस्यों की संख्या 90 से बढ़कर 95 हो गई है। इस फैसले पर मुख्यमंत्री उमर अब्दुल्ला की चुनी हुई सरकार के साथ नया टकराव शुरू हो गया है।",
+    "रिपोर्टों में मनोनीत सदस्यों के नाम नीलम देवी, चित्र रेखा कटोच, रचिता टिक्कू, राजिंदर कौल प्रेमी और शाम लाल चौधरी बताए गए हैं। डेली एक्सेलसियर और पीटीआई पर आधारित रिपोर्टों के मुताबिक इनमें चार ऐसे कश्मीरी पंडित परिवारों से हैं, जिनके परिजन आतंकी हमलों में मारे गए थे। एक रिपोर्ट में कश्मीरी पंडितों की संख्या दो बताई गई है। जम्मू के रहने वाले शाम लाल चौधरी को पाक अधिकृत कश्मीर से विस्थापित लोगों की ओर से मनोनीत किया गया है।",
+    "ये नियुक्तियां जम्मू-कश्मीर पुनर्गठन कानून 2019 की धारा 15, 15ए और 15बी के तहत अलग-अलग अधिसूचनाओं से की गईं। धारा 15ए में कश्मीरी प्रवासियों को और 15बी में पीओके से विस्थापित लोगों को मनोनीत करने का नियम है।",
+    "विपक्षी दलों और मुख्यमंत्री खेमे ने सवाल उठाया है कि क्या उपराज्यपाल चुनी हुई सरकार से पूछे बिना ऐसा कर सकते हैं। कांग्रेस ने इसे असंवैधानिक बताया है। केंद्रीय गृह मंत्रालय का कहना रहा है कि इस मामले में एलजी अपनी मर्ज़ी से फैसला करते हैं, मंत्रिपरिषद की सलाह पर नहीं।",
+    "एलजी के इस अधिकार को चुनौती देने वाली एक जनहित याचिका जम्मू-कश्मीर हाईकोर्ट में लंबित है। रिपोर्टों के मुताबिक सॉलिसिटर जनरल के कहने पर सुनवाई 30 दिसंबर तक टाल दी गई है। यह सवाल भी उठ रहा है कि मनोनीत विधायकों के पास क्या अधिकार होंगे, जैसे क्या वे बिल और अविश्वास प्रस्ताव पर वोट डाल सकेंगे।",
+    "फैसले के समर्थकों ने कहा कि इससे आतंकवाद की सबसे ज़्यादा मार झेलने वाले समाज को आवाज़ मिलेगी। दिल्ली की मुख्यमंत्री रेखा गुप्ता ने कहा कि विधानसभा में कश्मीरी पंडितों की मौजूदगी खास मायने रखती है और इससे आतंक पीड़ितों और विस्थापित परिवारों को आवाज़ मिली है।",
+    "विधानसभा में नेशनल कॉन्फ्रेंस के पास सहयोगियों के साथ बहुमत है, इसलिए इन पांच सदस्यों से सरकार पर कोई असर नहीं पड़ेगा। लेकिन इससे चुनी हुई सरकार और राजभवन के बीच अधिकारों की पुरानी खींचतान और बढ़ गई है। राज्य का दर्जा लौटने का इंतज़ार अभी जारी है।"
+   ]
+  },
+  "st": "jammu-kashmir",
+  "tr": {
+   "h": "جموں و کشمیر: ایل جی نے اسمبلی میں پانچ ارکان نامزد کیے، مارے گئے کشمیری پنڈتوں کے لواحقین بھی شامل",
+   "d": "ایوان کے ارکان کی تعداد 90 سے بڑھ کر 95 ہو گئی۔ عمر عبداللہ کے خیمے اور کانگریس نے اعتراض کیا ہے، جبکہ ایل جی کے اختیار پر ہائی کورٹ میں درخواست زیر سماعت ہے۔",
+   "b": [
+    "جموں و کشمیر کے لیفٹیننٹ گورنر منوج سنہا نے اسمبلی میں پانچ ارکان نامزد کیے ہیں۔ اس سے ایوان کے ارکان کی تعداد 90 سے بڑھ کر 95 ہو گئی ہے۔ اس فیصلے پر وزیر اعلیٰ عمر عبداللہ کی منتخب حکومت کے ساتھ نیا تنازع شروع ہو گیا ہے۔",
+    "رپورٹوں میں نامزد ارکان کے نام نیلم دیوی، چترا ریکھا کٹوچ، رچتا ٹکو، راجندر کول پریمی اور شام لال چودھری بتائے گئے ہیں۔ بعض رپورٹوں کے مطابق ان میں سے چار ایسے کشمیری پنڈت خاندانوں سے ہیں جن کے افراد دہشت گرد حملوں میں مارے گئے تھے۔ جموں کے رہنے والے شام لال چودھری کو پاکستان کے زیر قبضہ کشمیر سے بے گھر ہونے والوں کی نمائندگی کے لیے نامزد کیا گیا ہے۔",
+    "یہ نامزدگیاں جموں و کشمیر تنظیم نو قانون 2019 کی دفعات 15، 15 اے اور 15 بی کے تحت کی گئیں۔",
+    "اپوزیشن جماعتوں اور وزیر اعلیٰ کے خیمے نے سوال اٹھایا ہے کہ کیا لیفٹیننٹ گورنر منتخب حکومت سے مشورے کے بغیر ایسا کر سکتے ہیں۔ کانگریس نے اسے غیر آئینی قرار دیا ہے۔ مرکزی وزارت داخلہ کا کہنا ہے کہ اس معاملے میں ایل جی اپنے طور پر فیصلہ کرتے ہیں۔",
+    "ایل جی کے اس اختیار کو چیلنج کرنے والی ایک عوامی مفاد کی درخواست جموں و کشمیر ہائی کورٹ میں زیر سماعت ہے، جس کی سماعت 30 دسمبر تک ملتوی کر دی گئی ہے۔",
+    "فیصلے کے حامیوں نے کہا کہ اس سے دہشت گردی سے سب سے زیادہ متاثر ہونے والوں کو آواز ملے گی۔ دہلی کی وزیر اعلیٰ ریکھا گپتا نے اس کا خیر مقدم کیا۔",
+    "اسمبلی میں نیشنل کانفرنس کو اپنے اتحادیوں کے ساتھ اکثریت حاصل ہے، اس لیے ان نامزدگیوں سے حکومت پر کوئی اثر نہیں پڑے گا، لیکن منتخب حکومت اور راج بھون کے درمیان اختیارات کی کشمکش مزید بڑھ گئی ہے۔"
+   ]
+  },
+  "ph": [
+   "J&K Lieutenant Governor Manoj Sinha. File photo.",
+   "Ministry of Railways",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Suresh_Prabhakar_Prabhu,_the_Minister_of_State_for_Railways,_Shri_Manoj_Sinha,_the_Chairman,_Railway_Board,_Shri_A.K._Mital.jpg",
+   "52% 50%"
+  ]
+ },
+ {
+  "id": "kamal-kishore-sharma-murder-chandigarh-police-identify-two",
+  "cat": "Punjab",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Kamal Kishore Sharma murder: Chandigarh Police identify two suspects and their Alto, say shooters fled towards Himachal",
+  "d": "No arrests yet; the Congress says police knew the Mohali district chief was being followed for days but gave him no protection.",
+  "b": [
+   "Chandigarh Police say they have identified the two men suspected of shooting dead Mohali District Congress president Kamal Kishore Sharma outside the Punjab Congress Bhawan, and the car they used, but no arrests had been announced by Wednesday night.",
+   "Inspector General Pushpendra Kumar said preliminary inquiries and CCTV footage had helped police identify the two suspected assailants and their vehicle, a white Alto with a Punjab registration number, according to reports. The Tribune reported that the shooters were believed to have fled towards Himachal Pradesh, and police teams were following the trail. Investigators recovered spent cartridges and broken car parts at the scene in Sector 15.",
+   "Sharma was shot in the abdomen in broad daylight on Wednesday and was taken to PGIMER, where he died. Chandigarh SSP Kanwardeep Kaur said the attackers would be arrested soon. Police have not yet given a motive, and no group had been linked to the killing in the early reports.",
+   "The killing has turned into a political row over security. Congress leaders said police had warned Sharma's family a few days earlier that men in an Alto and on a motorcycle were following him, and still provided no protection. Police are reportedly examining whether Sharma had any security cover and whether Mohali Police had shared any information about a threat with their Chandigarh counterparts.",
+   "The BJP and the Shiromani Akali Dal have demanded Chief Minister Bhagwant Mann's resignation. BJP state chief Sunil Jakhar said Mohali Police neither gave Sharma security nor told Chandigarh Police about the threat. Leader of the Opposition Partap Singh Bajwa accused the AAP government of letting gangsters grow in the state.",
+   "The Aam Aadmi Party has pushed back, pointing out that Chandigarh's police is controlled by the Union government through the Union Territory administration, not by the Punjab government.",
+   "The case is likely to dominate Punjab politics in the coming days, a year before the state's 2027 Assembly election, with the opposition already making law and order a central issue against the Mann government.",
+   "Congress workers gathered at the party office on Wednesday evening, and senior leaders are expected to meet the family."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: Chandigarh Police identify suspects; shooters flee towards Himachal",
+    "u": "https://www.tribuneindia.com/news/chandigarh/congress-leader-kamal-kishore-murder-chandigarh-police-identify-suspects-shooters-flee-towards-himachal/"
+   },
+   {
+    "n": "ThePrint: BJP, SAD demand CM Mann's resignation; AAP says Chandigarh under central govt control",
+    "u": "https://theprint.in/india/punjab-cong-leaders-murder-bjp-sad-demand-cm-manns-resignation-aap-says-chandigarh-under-central-govt-control/3128650/"
+   },
+   {
+    "n": "The Hans India: Punjab Congress leader shot dead outside party office in Chandigarh",
+    "u": "https://www.thehansindia.com/news/national/punjab-congress-leader-kamal-kishore-sharma-shot-dead-outside-party-office-in-chandigarh-1152266"
+   },
+   {
+    "n": "Sunday Guardian: CCTV of suspected getaway car emerges",
+    "u": "https://sundayguardianlive.com/india/kamal-kishore-sharma-shot-dead-in-chandigarh-mohali-congress-president-killed-in-firing-near-congress-bhawan-cctv-of-suspected-getaway-car-emerges-337030/"
+   }
+  ],
+  "hi": {
+   "h": "कमल किशोर शर्मा हत्याकांड: पुलिस ने दो संदिग्ध और ऑल्टो कार पहचानी, शूटर हिमाचल की ओर भागे",
+   "d": "अभी कोई गिरफ्तारी नहीं हुई है। कांग्रेस का आरोप है कि पुलिस को पता था कि मोहाली ज़िला अध्यक्ष का पीछा हो रहा है, फिर भी सुरक्षा नहीं दी।",
+   "b": [
+    "चंडीगढ़ पुलिस का कहना है कि उसने मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा की हत्या के दो संदिग्धों और उनकी कार की पहचान कर ली है। शर्मा को पंजाब कांग्रेस भवन के बाहर गोली मारी गई थी। बुधवार रात तक किसी की गिरफ्तारी की खबर नहीं थी।",
+    "रिपोर्टों के मुताबिक आईजी पुष्पेंद्र कुमार ने बताया कि शुरुआती जांच और सीसीटीवी फुटेज से दोनों हमलावरों और उनकी गाड़ी की पहचान हुई है। यह पंजाब नंबर की सफेद ऑल्टो कार है। द ट्रिब्यून के मुताबिक माना जा रहा है कि शूटर हिमाचल प्रदेश की ओर भागे हैं और पुलिस टीमें उनका पीछा कर रही हैं। सेक्टर 15 में मौके से खाली कारतूस और कार के टूटे हिस्से मिले हैं।",
+    "बुधवार को दिनदहाड़े शर्मा के पेट में गोली लगी। उन्हें पीजीआई ले जाया गया, जहां उनकी मौत हो गई। चंडीगढ़ की एसएसपी कंवरदीप कौर ने कहा कि हमलावर जल्द पकड़े जाएंगे। पुलिस ने अभी हत्या की वजह नहीं बताई है। शुरुआती रिपोर्टों में किसी गिरोह का नाम भी सामने नहीं आया है।",
+    "यह हत्या अब सुरक्षा को लेकर सियासी विवाद बन गई है। कांग्रेस नेताओं का कहना है कि कुछ दिन पहले पुलिस ने शर्मा के परिवार को बताया था कि ऑल्टो कार और मोटरसाइकिल पर कुछ लोग उनका पीछा कर रहे हैं। फिर भी उन्हें सुरक्षा नहीं दी गई। खबरों के मुताबिक पुलिस यह भी देख रही है कि शर्मा को कोई सुरक्षा मिली थी या नहीं, और मोहाली पुलिस ने खतरे की जानकारी चंडीगढ़ पुलिस को दी थी या नहीं।",
+    "भाजपा और शिरोमणि अकाली दल ने मुख्यमंत्री भगवंत मान से इस्तीफा मांगा है। भाजपा प्रदेश अध्यक्ष सुनील जाखड़ ने कहा कि मोहाली पुलिस ने न शर्मा को सुरक्षा दी और न चंडीगढ़ पुलिस को खतरे के बारे में बताया। नेता प्रतिपक्ष प्रताप सिंह बाजवा ने आरोप लगाया कि आप सरकार के राज में पंजाब में गैंगस्टर पनपे हैं।",
+    "आम आदमी पार्टी ने पलटवार किया है। पार्टी का कहना है कि चंडीगढ़ की पुलिस केंद्र सरकार के हाथ में है, पंजाब सरकार के नहीं।",
+    "2027 के विधानसभा चुनाव से एक साल पहले यह मामला आने वाले दिनों में पंजाब की सियासत पर छाया रह सकता है। विपक्ष पहले ही कानून-व्यवस्था को मान सरकार के खिलाफ बड़ा मुद्दा बना चुका है।",
+    "बुधवार शाम कांग्रेस कार्यकर्ता पार्टी दफ्तर पर जुटे। पार्टी के बड़े नेता परिवार से मिलने जा सकते हैं।"
+   ]
+  },
+  "st": "punjab",
+  "tr": {
+   "h": "ਕਮਲ ਕਿਸ਼ੋਰ ਸ਼ਰਮਾ ਕਤਲ: ਪੁਲਿਸ ਨੇ ਦੋ ਸ਼ੱਕੀ ਅਤੇ ਆਲਟੋ ਕਾਰ ਪਛਾਣੀ, ਸ਼ੂਟਰ ਹਿਮਾਚਲ ਵੱਲ ਭੱਜੇ",
+   "d": "ਅਜੇ ਕੋਈ ਗ੍ਰਿਫ਼ਤਾਰੀ ਨਹੀਂ ਹੋਈ। ਕਾਂਗਰਸ ਦਾ ਦੋਸ਼ ਹੈ ਕਿ ਪੁਲਿਸ ਨੂੰ ਪਤਾ ਸੀ ਕਿ ਮੋਹਾਲੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰਧਾਨ ਦਾ ਪਿੱਛਾ ਹੋ ਰਿਹਾ ਹੈ, ਫਿਰ ਵੀ ਸੁਰੱਖਿਆ ਨਹੀਂ ਦਿੱਤੀ ਗਈ।",
+   "b": [
+    "ਚੰਡੀਗੜ੍ਹ ਪੁਲਿਸ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ ਉਸ ਨੇ ਮੋਹਾਲੀ ਜ਼ਿਲ੍ਹਾ ਕਾਂਗਰਸ ਪ੍ਰਧਾਨ ਕਮਲ ਕਿਸ਼ੋਰ ਸ਼ਰਮਾ ਦੇ ਕਤਲ ਦੇ ਦੋ ਸ਼ੱਕੀਆਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਕਾਰ ਦੀ ਪਛਾਣ ਕਰ ਲਈ ਹੈ। ਸ਼ਰਮਾ ਨੂੰ ਪੰਜਾਬ ਕਾਂਗਰਸ ਭਵਨ ਦੇ ਬਾਹਰ ਗੋਲੀ ਮਾਰੀ ਗਈ ਸੀ। ਬੁੱਧਵਾਰ ਰਾਤ ਤੱਕ ਕੋਈ ਗ੍ਰਿਫ਼ਤਾਰੀ ਨਹੀਂ ਹੋਈ ਸੀ।",
+    "ਰਿਪੋਰਟਾਂ ਮੁਤਾਬਕ ਆਈਜੀ ਪੁਸ਼ਪੇਂਦਰ ਕੁਮਾਰ ਨੇ ਦੱਸਿਆ ਕਿ ਸ਼ੁਰੂਆਤੀ ਜਾਂਚ ਅਤੇ ਸੀਸੀਟੀਵੀ ਫੁਟੇਜ ਨਾਲ ਦੋਵਾਂ ਹਮਲਾਵਰਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਗੱਡੀ ਦੀ ਪਛਾਣ ਹੋਈ ਹੈ। ਇਹ ਪੰਜਾਬ ਨੰਬਰ ਵਾਲੀ ਚਿੱਟੀ ਆਲਟੋ ਕਾਰ ਹੈ। ਦ ਟ੍ਰਿਬਿਊਨ ਮੁਤਾਬਕ ਮੰਨਿਆ ਜਾ ਰਿਹਾ ਹੈ ਕਿ ਸ਼ੂਟਰ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵੱਲ ਭੱਜੇ ਹਨ ਅਤੇ ਪੁਲਿਸ ਟੀਮਾਂ ਪਿੱਛਾ ਕਰ ਰਹੀਆਂ ਹਨ। ਸੈਕਟਰ 15 ਵਿੱਚ ਮੌਕੇ ਤੋਂ ਖਾਲੀ ਕਾਰਤੂਸ ਅਤੇ ਕਾਰ ਦੇ ਟੁੱਟੇ ਹਿੱਸੇ ਮਿਲੇ ਹਨ।",
+    "ਬੁੱਧਵਾਰ ਨੂੰ ਦਿਨ-ਦਿਹਾੜੇ ਸ਼ਰਮਾ ਦੇ ਪੇਟ ਵਿੱਚ ਗੋਲੀ ਲੱਗੀ। ਉਨ੍ਹਾਂ ਨੂੰ ਪੀਜੀਆਈ ਲਿਜਾਇਆ ਗਿਆ, ਜਿੱਥੇ ਉਨ੍ਹਾਂ ਦੀ ਮੌਤ ਹੋ ਗਈ। ਚੰਡੀਗੜ੍ਹ ਦੀ ਐਸਐਸਪੀ ਕੰਵਰਦੀਪ ਕੌਰ ਨੇ ਕਿਹਾ ਕਿ ਹਮਲਾਵਰ ਜਲਦੀ ਫੜੇ ਜਾਣਗੇ। ਪੁਲਿਸ ਨੇ ਅਜੇ ਕਤਲ ਦਾ ਕਾਰਨ ਨਹੀਂ ਦੱਸਿਆ।",
+    "ਕਾਂਗਰਸ ਆਗੂਆਂ ਦਾ ਕਹਿਣਾ ਹੈ ਕਿ ਕੁਝ ਦਿਨ ਪਹਿਲਾਂ ਪੁਲਿਸ ਨੇ ਸ਼ਰਮਾ ਦੇ ਪਰਿਵਾਰ ਨੂੰ ਦੱਸਿਆ ਸੀ ਕਿ ਆਲਟੋ ਕਾਰ ਅਤੇ ਮੋਟਰਸਾਈਕਲ 'ਤੇ ਕੁਝ ਲੋਕ ਉਨ੍ਹਾਂ ਦਾ ਪਿੱਛਾ ਕਰ ਰਹੇ ਹਨ, ਫਿਰ ਵੀ ਸੁਰੱਖਿਆ ਨਹੀਂ ਦਿੱਤੀ ਗਈ। ਪੁਲਿਸ ਇਹ ਵੀ ਦੇਖ ਰਹੀ ਹੈ ਕਿ ਮੋਹਾਲੀ ਪੁਲਿਸ ਨੇ ਖ਼ਤਰੇ ਦੀ ਜਾਣਕਾਰੀ ਚੰਡੀਗੜ੍ਹ ਪੁਲਿਸ ਨੂੰ ਦਿੱਤੀ ਸੀ ਜਾਂ ਨਹੀਂ।",
+    "ਭਾਜਪਾ ਅਤੇ ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ ਨੇ ਮੁੱਖ ਮੰਤਰੀ ਭਗਵੰਤ ਮਾਨ ਦਾ ਅਸਤੀਫ਼ਾ ਮੰਗਿਆ ਹੈ। ਭਾਜਪਾ ਪ੍ਰਧਾਨ ਸੁਨੀਲ ਜਾਖੜ ਨੇ ਕਿਹਾ ਕਿ ਮੋਹਾਲੀ ਪੁਲਿਸ ਨੇ ਨਾ ਸ਼ਰਮਾ ਨੂੰ ਸੁਰੱਖਿਆ ਦਿੱਤੀ ਅਤੇ ਨਾ ਚੰਡੀਗੜ੍ਹ ਪੁਲਿਸ ਨੂੰ ਦੱਸਿਆ। ਵਿਰੋਧੀ ਧਿਰ ਦੇ ਆਗੂ ਪ੍ਰਤਾਪ ਸਿੰਘ ਬਾਜਵਾ ਨੇ ਦੋਸ਼ ਲਾਇਆ ਕਿ 'ਆਪ' ਸਰਕਾਰ ਵਿੱਚ ਗੈਂਗਸਟਰ ਵਧੇ ਹਨ।",
+    "ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਨੇ ਜਵਾਬ ਦਿੱਤਾ ਕਿ ਚੰਡੀਗੜ੍ਹ ਦੀ ਪੁਲਿਸ ਕੇਂਦਰ ਸਰਕਾਰ ਦੇ ਹੱਥ ਵਿੱਚ ਹੈ, ਪੰਜਾਬ ਸਰਕਾਰ ਦੇ ਨਹੀਂ।",
+    "2027 ਦੀਆਂ ਵਿਧਾਨ ਸਭਾ ਚੋਣਾਂ ਤੋਂ ਇੱਕ ਸਾਲ ਪਹਿਲਾਂ ਇਹ ਮਾਮਲਾ ਪੰਜਾਬ ਦੀ ਸਿਆਸਤ 'ਤੇ ਛਾਇਆ ਰਹਿ ਸਕਦਾ ਹੈ। ਬੁੱਧਵਾਰ ਸ਼ਾਮ ਕਾਂਗਰਸ ਵਰਕਰ ਪਾਰਟੀ ਦਫ਼ਤਰ 'ਤੇ ਇਕੱਠੇ ਹੋਏ।"
+   ]
+  },
+  "ph": [
+   "Sector 15, Chandigarh. File photo.",
+   "SpeakingArch",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Circular_discs,_Indus_Valley,_recovered_from_excavations_at_Chandigarh_1954,_Le_Corbusier_Centre_Sector_19_Chandigarh.jpg",
+   "50% 58%"
+  ]
+ },
+ {
+  "id": "chhattisgarh-assembly-vandalism-intelligence-chief-raipur",
+  "cat": "Chhattisgarh",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Chhattisgarh Assembly vandalism: intelligence chief, Raipur Collector and Rural SP removed as Sai orders arrests and a security review",
+  "d": "The Chief Minister wants damage costs recovered from rioters and says collectors and SPs will answer for future lapses; a report says collectors have been given NSA powers for three months.",
+  "b": [
+   "The Chhattisgarh government has removed three senior officers over the security failure that allowed protesters to storm and damage the state Legislative Assembly in Raipur on Monday, as Chief Minister Vishnu Deo Sai ordered the swift arrest of those involved.",
+   "According to reports from ANI and other outlets, the officers moved out are state intelligence chief Amit Kumar, Raipur Collector Gaurav Kumar Singh and Raipur Rural Superintendent of Police Shweta Srivastava Sinha. The decision followed a high-level meeting at the Chief Minister's residence on Wednesday attended by the Chief Secretary, the Additional Chief Secretary for Home, the Director General of Police and the Additional DGP for intelligence.",
+   "Sai directed officials to identify and arrest everyone involved in the vandalism, to recover the cost of the damage from them, and to act against officers responsible for the lapse. He ordered a full review of security at the Assembly and said district collectors and SPs would be held directly accountable for any similar failure in future.",
+   "One report said the state has also given all 33 district collectors powers under the National Security Act for three months. Newswalas could find only one report of this, so it has not been independently confirmed.",
+   "Writing on X, the Chief Minister said there is a place for dialogue in a democracy but not for violence, and that the plans of what he called 'dimagi Naxals', or Naxals of the mind, would never succeed.",
+   "The protest was linked to tribal demands. One protester told reporters that the reservation quota for the tribal community had been cut from 32 per cent to 20 per cent. Police have already registered two FIRs and are using mobile tower data to identify rioters, while Sarva Adivasi Samaj leaders have said anti-social elements got into their protest.",
+   "The Congress has criticised both the violence and the government. Former Deputy Chief Minister TS Singhdeo said the community's legitimate constitutional concerns should be settled through talks, even though he did not support violent protest. He also said the Uniform Civil Code should not be implemented and that this was not the time for it.",
+   "Governor Ramen Deka has been briefed on the incident, and the Congress has announced statewide protests against the government's handling of the crisis."
+  ],
+  "s": [
+   {
+    "n": "ANI: Chhattisgarh CM orders strict action over Assembly vandalism",
+    "u": "https://www.aninews.in/news/national/general-news/chhattisgarh-cm-orders-strict-action-over-assembly-vandalism-directs-immediate-arrest-of-those-involved20261216202214/"
+   },
+   {
+    "n": "Asianet Newsable: Chhattisgarh grants NSA powers to collectors after Assembly unrest",
+    "u": "https://newsable.asianetnews.com/india/chhattisgarh-grants-nsa-powers-to-collectors-after-assembly-unrest-articleshow-wrkrgnv"
+   },
+   {
+    "n": "Public TV English: 'Dimagi Naxals will never succeed', says Chhattisgarh CM",
+    "u": "https://english.publictv.in/dimagi-naxals-will-never-succeed-chhattisgarh-cm-vishnu-deo-sai-after-tribal-protests-rock-state/"
+   },
+   {
+    "n": "NewsBytes: Vishnu Deo Sai orders arrests after Assembly protest damage",
+    "u": "https://www.newsbytesapp.com/news/india/vishnu-deo-sai-orders-arrests-after-chhattisgarh-assembly-protest-damage/tldr"
+   }
+  ],
+  "hi": {
+   "h": "विधानसभा तोड़फोड़: छत्तीसगढ़ में खुफिया प्रमुख, रायपुर कलेक्टर और ग्रामीण एसपी हटाए गए",
+   "d": "मुख्यमंत्री साय ने उपद्रवियों से नुकसान की वसूली और तुरंत गिरफ्तारी के निर्देश दिए। आगे चूक हुई तो कलेक्टर और एसपी सीधे ज़िम्मेदार होंगे।",
+   "b": [
+    "छत्तीसगढ़ सरकार ने रायपुर में सोमवार को विधानसभा में घुसकर हुई तोड़फोड़ के मामले में तीन बड़े अफसरों को हटा दिया है। मुख्यमंत्री विष्णुदेव साय ने इसमें शामिल लोगों को जल्द गिरफ्तार करने का आदेश दिया है।",
+    "एएनआई और दूसरी रिपोर्टों के मुताबिक हटाए गए अफसरों में राज्य के खुफिया प्रमुख अमित कुमार, रायपुर कलेक्टर गौरव कुमार सिंह और रायपुर ग्रामीण एसपी श्वेता श्रीवास्तव सिन्हा शामिल हैं। यह फैसला बुधवार को मुख्यमंत्री निवास पर हुई हाई लेवल बैठक के बाद हुआ। बैठक में मुख्य सचिव, गृह विभाग के अपर मुख्य सचिव, डीजीपी और खुफिया एडीजी मौजूद थे।",
+    "साय ने कहा कि तोड़फोड़ में शामिल हर व्यक्ति की पहचान कर उसे गिरफ्तार किया जाए। नुकसान का पैसा उन्हीं से वसूला जाए और चूक के ज़िम्मेदार अफसरों पर कार्रवाई हो। उन्होंने विधानसभा की सुरक्षा की पूरी समीक्षा का आदेश दिया। साथ ही कहा कि आगे ऐसी चूक हुई तो ज़िले के कलेक्टर और एसपी सीधे जवाबदेह होंगे।",
+    "एक रिपोर्ट के मुताबिक सरकार ने सभी 33 ज़िलों के कलेक्टरों को तीन महीने के लिए एनएसए यानी राष्ट्रीय सुरक्षा कानून के तहत अधिकार भी दे दिए हैं। Newswalas को इसकी सिर्फ एक ही रिपोर्ट मिली, इसलिए इसकी अलग से पुष्टि नहीं हो पाई है।",
+    "मुख्यमंत्री ने एक्स पर लिखा कि लोकतंत्र में बातचीत की जगह है, हिंसा की नहीं। उन्होंने कहा कि 'दिमागी नक्सलियों' के मंसूबे कभी कामयाब नहीं होंगे।",
+    "यह प्रदर्शन आदिवासी समाज की मांगों से जुड़ा था। एक प्रदर्शनकारी ने कहा कि आदिवासियों का आरक्षण 32 फीसदी से घटाकर 20 फीसदी कर दिया गया है। पुलिस दो एफआईआर दर्ज कर चुकी है और उपद्रवियों की पहचान के लिए मोबाइल टावर का डेटा खंगाल रही है। सर्व आदिवासी समाज के नेताओं ने कहा है कि उनके प्रदर्शन में असामाजिक तत्व घुस आए थे।",
+    "कांग्रेस ने हिंसा और सरकार, दोनों पर सवाल उठाए हैं। पूर्व उपमुख्यमंत्री टीएस सिंहदेव ने कहा कि वे हिंसक प्रदर्शन के पक्ष में नहीं हैं, लेकिन आदिवासियों की जायज़ संवैधानिक चिंताओं को बातचीत से सुलझाना चाहिए। उन्होंने यह भी कहा कि समान नागरिक संहिता लागू नहीं होनी चाहिए और अभी इसका वक्त नहीं है।",
+    "राज्यपाल रमेन डेका को घटना की जानकारी दी जा चुकी है। कांग्रेस ने सरकार के रवैये के खिलाफ पूरे प्रदेश में प्रदर्शन का ऐलान किया है।"
+   ]
+  },
+  "st": "chhattisgarh",
+  "ph": [
+   "Madku dweep is a small island found surrounded by the Shivnath river of Chhattisgarh state (2019). File photo.",
+   "Ms Sarah Welch",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Madku_island_Mandukya_rishi_memorial,_Chhattisgarh_-_1.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "amit-shah-meets-5-506-shakti-kendra-workers-in-varanasi-sets",
+  "cat": "Uttar Pradesh",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Amit Shah meets 5,506 Shakti Kendra workers in Varanasi, sets BJP a third straight win in UP in 2027",
+  "d": "At Babatpur, the Home Minister accused the SP, BSP and Congress of family and caste politics, and later called booth workers the foundation of the party's victories.",
+  "b": [
+   "Union Home Minister Amit Shah has begun putting the BJP's organisation in Uttar Pradesh on an election footing, holding a long meeting with booth-level workers in Varanasi and asking them to deliver the party a third consecutive win in the 2027 Assembly election.",
+   "According to UNI and other reports, Shah addressed 5,506 Shakti Kendra coordinators, along with divisional presidents and district office-bearers from 16 organisational districts, at a conference in Babatpur near Varanasi on Tuesday. A Shakti Kendra is a cluster of polling booths, and its coordinator is the link between the party's district units and its booth committees.",
+   "The visit had first been planned for December 11 but was moved to December 15 because of a special session of the state Assembly, one report said. In Varanasi, Prime Minister Narendra Modi's own constituency, Shah also held separate meetings with party officials and elected representatives.",
+   "Shah targeted the opposition in sharp terms. Reports quoted him as saying the game of the Samajwadi Party and the BSP was over in Uttar Pradesh, and that the state had moved from dynastic politics to the politics of performance. He accused the SP, Congress and BSP of running family-based and caste-driven parties and asked workers to take the government's record on law and order and development to every household.",
+   "On Wednesday, Shah wrote on X about the workers he had met in Kanpur and Varanasi over two days, calling them the foundation of the organisation's strength and of its victories.",
+   "The meetings come as the BJP sharpens its preparations. The party has named a 15-member state election committee under state president Pankaj Chaudhary, which includes Chief Minister Yogi Adityanath and both deputy chief ministers. The Election Commission has also announced polls to 12 Legislative Council seats for January 7.",
+   "The opposition has its own plans. The Samajwadi Party and Congress are discussing seat sharing, and SP chief Akhilesh Yadav has been attacking the government over jobs and prices. The BJP's ally Sanjay Nishad, meanwhile, has kept up pressure over reservation for his community, though he has said his party remains in the NDA.",
+   "Party leaders said Shah is expected to return to the state for more regional meetings in the coming weeks."
+  ],
+  "s": [
+   {
+    "n": "UNI: Amit Shah interacts with 5,506 Shakti Kendra coordinators",
+    "u": "https://www.uniindia.com/north-india/politics-up-shah-shakti-kendra/278019"
+   },
+   {
+    "n": "Amar Ujala: Amit Shah says game over for SP and BSP in Varanasi",
+    "u": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-amit-shah-says-game-over-for-sp-and-bsp-no-more-dynastic-politics-in-up-2026-12-16"
+   },
+   {
+    "n": "NationPress: Home Minister Amit Shah holds BJP poll meeting in Varanasi",
+    "u": "https://www.nationpress.com/national/amit-shah-holds-varanasi-poll-meeting"
+   },
+   {
+    "n": "NationPress: Home Minister Amit Shah meets BJP workers in UP",
+    "u": "https://www.nationpress.com/national/amit-shah-meets-bjp-workers-in-up"
+   }
+  ],
+  "hi": {
+   "h": "वाराणसी में अमित शाह ने 5,506 शक्ति केंद्र प्रभारियों से कहा, 2027 में लगातार तीसरी जीत चाहिए",
+   "d": "बाबतपुर में गृह मंत्री ने सपा, बसपा और कांग्रेस पर परिवारवाद और जातिवाद का आरोप लगाया। बाद में कार्यकर्ताओं को जीत की नींव बताया।",
+   "b": [
+    "केंद्रीय गृह मंत्री अमित शाह ने उत्तर प्रदेश में भाजपा संगठन को चुनावी मोड में लाना शुरू कर दिया है। वाराणसी में उन्होंने बूथ स्तर के कार्यकर्ताओं के साथ लंबी बैठक की। उन्होंने कहा कि 2027 के विधानसभा चुनाव में पार्टी को लगातार तीसरी जीत दिलानी है।",
+    "यूएनआई और दूसरी रिपोर्टों के मुताबिक मंगलवार को वाराणसी के पास बाबतपुर में हुए सम्मेलन में शाह ने 5,506 शक्ति केंद्र प्रभारियों से बात की। इसमें 16 संगठनात्मक ज़िलों के मंडल अध्यक्ष और ज़िला पदाधिकारी भी थे। शक्ति केंद्र कुछ पोलिंग बूथों का समूह होता है। इसका प्रभारी ज़िला इकाई और बूथ कमेटियों के बीच की कड़ी होता है।",
+    "एक रिपोर्ट के मुताबिक यह दौरा पहले 11 दिसंबर को होना था। विधानसभा के विशेष सत्र की वजह से इसे 15 दिसंबर कर दिया गया। प्रधानमंत्री नरेंद्र मोदी के संसदीय क्षेत्र वाराणसी में शाह ने पार्टी पदाधिकारियों और जनप्रतिनिधियों के साथ अलग बैठकें भी कीं।",
+    "शाह ने विपक्ष पर तीखा हमला बोला। रिपोर्टों के मुताबिक उन्होंने कहा कि यूपी में सपा और बसपा का खेल खत्म हो चुका है। अब राज्य में परिवारवाद नहीं, काम की राजनीति चलती है। उन्होंने सपा, कांग्रेस और बसपा पर परिवार और जाति के भरोसे पार्टी चलाने का आरोप लगाया। कार्यकर्ताओं से कहा कि कानून-व्यवस्था और विकास का हिसाब हर घर तक पहुंचाएं।",
+    "बुधवार को शाह ने एक्स पर लिखा कि दो दिन में कानपुर और वाराणसी में जिन कार्यकर्ताओं से वे मिले, वही संगठन की ताकत और जीत की नींव हैं।",
+    "ये बैठकें ऐसे वक्त हो रही हैं, जब भाजपा अपनी तैयारी तेज़ कर रही है। पार्टी ने प्रदेश अध्यक्ष पंकज चौधरी की अगुवाई में 15 सदस्यों की चुनाव समिति बनाई है। इसमें मुख्यमंत्री योगी आदित्यनाथ और दोनों उपमुख्यमंत्री शामिल हैं। चुनाव आयोग ने विधान परिषद की 12 सीटों के लिए 7 जनवरी को चुनाव का ऐलान भी कर दिया है।",
+    "विपक्ष भी अपनी तैयारी में है। सपा और कांग्रेस के बीच सीटों के बंटवारे पर बात चल रही है। सपा प्रमुख अखिलेश यादव नौकरी और महंगाई पर सरकार को घेर रहे हैं। उधर भाजपा के सहयोगी संजय निषाद अपने समाज के आरक्षण पर दबाव बनाए हुए हैं, हालांकि वे कह चुके हैं कि उनकी पार्टी एनडीए में ही है।",
+    "पार्टी नेताओं के मुताबिक आने वाले हफ्तों में शाह क्षेत्रीय बैठकों के लिए फिर यूपी आ सकते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "India Gate, New Delhi. File photo.",
+   "Subeesh Balan സുഭീഷ് ബാലൻ",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "India_Gate_1_(New_Delhi).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "election-commission-sets-january-7-poll-for-12-up",
+  "cat": "Elections",
+  "t": "17 Dec, 6:00 AM",
+  "ts": "2026-12-17T06:00:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Election Commission sets January 7 poll for 12 UP Legislative Council seats; nominations open December 21",
+  "d": "The seats are elected by MLAs, so the BJP-led NDA is expected to take most of them; the Samajwadi Party's strength in the Assembly will be tested for the rest.",
+  "b": [
+   "The Election Commission of India on Wednesday announced elections to 12 seats in the Uttar Pradesh Legislative Council, the state's upper House, with polling fixed for January 7, 2027. The members are elected by the state's MLAs, and the terms of the 12 sitting members end on January 30, according to the schedule reported by several outlets.",
+   "Under the timetable, the notification will be issued on December 21 and nominations can be filed until December 28. Papers will be scrutinised on December 29, and candidates can withdraw until December 31. If a contest is needed, voting will run from 9 am to 4 pm on January 7, and counting will start at 5 pm the same day. The Commission said the whole process must be completed by January 9.",
+   "Reports listing the members whose terms are ending include Dara Singh Chauhan, Swatantra Dev Singh, Arvind Kumar Sharma, Ashwini Tyagi and Salil Vishnoi. Several of them are senior BJP figures who hold or have held ministerial posts in the Yogi Adityanath government, so the party's choice of candidates will be read closely just months before the 2027 Assembly election.",
+   "Because Council members in this category are chosen by MLAs through a system of proportional representation, the result largely follows party strength in the 403-member Assembly. An ETV Bharat report expects the BJP-led NDA to win about ten of the 12 seats, with the Samajwadi Party facing a real test to secure the remaining two. Any cross-voting or abstention by smaller allies could change that arithmetic.",
+   "The timing adds to the political temperature in Lucknow. The BJP has just named a 15-member state election committee headed by state president Pankaj Chaudhary for 2027, and NDA ally Sanjay Nishad has been pressing his community's reservation demand. The Samajwadi Party and Congress are also in talks over seat sharing for next year's polls.",
+   "If the number of candidates equals the number of seats, they will be declared elected unopposed after the withdrawal deadline, as has often happened in past Council polls in the state. The Council currently has 100 members, and the ruling alliance already holds a clear majority there.",
+   "The parties are expected to announce their candidates in the coming days. Newswalas will report the names and any contest as the nomination window opens."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: EC announces Jan 7 poll for 12 Uttar Pradesh Legislative Council seats",
+    "u": "https://www.business-standard.com/politics/ec-announces-jan-7-poll-for-12-uttar-pradesh-legislative-council-seats-126121600262_1.html"
+   },
+   {
+    "n": "India TV: Election Commission announces schedule for 12 UP Legislative Council seats",
+    "u": "https://www.indiatvnews.com/uttar-pradesh/election-commission-announces-schedule-for-12-up-legislative-council-seats-check-key-dates-2026-12-16-1061995"
+   },
+   {
+    "n": "ETV Bharat: ECI announces polls for 12 Uttar Pradesh Legislative Council seats",
+    "u": "https://www.etvbharat.com/en/bharat/ec-announces-january-7-poll-for-12-uttar-pradesh-legislative-council-seats-enn26121601901"
+   },
+   {
+    "n": "Millennium Post: EC announces January 7 poll for 12 UP Legislative Council seats",
+    "u": "https://www.millenniumpost.in/nation/ec-announces-january-7-poll-for-12-uttar-pradesh-legislative-council-seats-687136"
+   }
+  ],
+  "hi": {
+   "h": "यूपी विधान परिषद की 12 सीटों पर 7 जनवरी को चुनाव, 21 दिसंबर से नामांकन",
+   "d": "इन सीटों पर विधायक वोट डालते हैं, इसलिए ज़्यादातर सीटें भाजपा गठबंधन के खाते में जाने की उम्मीद है। बाकी सीटों पर सपा की ताकत की परीक्षा होगी।",
+   "b": [
+    "चुनाव आयोग ने बुधवार को उत्तर प्रदेश विधान परिषद की 12 सीटों के लिए चुनाव का ऐलान कर दिया। वोटिंग 7 जनवरी 2027 को होगी। इन सीटों के सदस्यों को राज्य के विधायक चुनते हैं। मौजूदा 12 सदस्यों का कार्यकाल 30 जनवरी को खत्म हो रहा है।",
+    "कार्यक्रम के मुताबिक 21 दिसंबर को अधिसूचना जारी होगी और 28 दिसंबर तक नामांकन भरे जा सकेंगे। 29 दिसंबर को पर्चों की जांच होगी और 31 दिसंबर तक नाम वापस लिए जा सकेंगे। मुकाबला हुआ तो 7 जनवरी को सुबह 9 से शाम 4 बजे तक वोट पड़ेंगे और शाम 5 बजे गिनती शुरू होगी। आयोग ने कहा है कि पूरी प्रक्रिया 9 जनवरी तक पूरी करनी होगी।",
+    "जिन सदस्यों का कार्यकाल खत्म हो रहा है, उनमें दारा सिंह चौहान, स्वतंत्र देव सिंह, अरविंद कुमार शर्मा, अश्विनी त्यागी और सलिल विश्नोई के नाम बताए गए हैं। इनमें कई भाजपा के बड़े चेहरे हैं, जो योगी सरकार में मंत्री हैं या रह चुके हैं। 2027 के विधानसभा चुनाव से कुछ महीने पहले पार्टी किसे टिकट देती है, इस पर सबकी नज़र रहेगी।",
+    "इन सीटों पर विधायक वोट डालते हैं, इसलिए नतीजा काफी हद तक 403 सदस्यों वाली विधानसभा में पार्टियों की ताकत पर टिका होता है। ईटीवी भारत की रिपोर्ट के मुताबिक भाजपा गठबंधन करीब दस सीटें जीत सकता है। बाकी दो सीटों के लिए समाजवादी पार्टी की असली परीक्षा होगी। छोटे सहयोगी दलों की क्रॉस वोटिंग या गैरहाज़िरी यह हिसाब बदल भी सकती है।",
+    "यह चुनाव ऐसे वक्त आया है, जब लखनऊ में सियासी पारा पहले से चढ़ा है। भाजपा ने 2027 के लिए प्रदेश अध्यक्ष पंकज चौधरी की अगुवाई में 15 सदस्यों की चुनाव समिति बनाई है। एनडीए सहयोगी संजय निषाद अपने समाज के आरक्षण की मांग पर दबाव बना रहे हैं। उधर सपा और कांग्रेस के बीच अगले साल के चुनाव के लिए सीटों के बंटवारे पर बातचीत चल रही है।",
+    "अगर उम्मीदवारों की संख्या सीटों के बराबर रही, तो नाम वापसी की आखिरी तारीख के बाद सभी निर्विरोध चुन लिए जाएंगे। राज्य में पहले भी परिषद के कई चुनाव ऐसे ही हुए हैं। परिषद में अभी 100 सदस्य हैं और सत्ताधारी गठबंधन के पास वहां साफ बहुमत है।",
+    "पार्टियां आने वाले दिनों में अपने उम्मीदवारों के नाम तय करेंगी। नामांकन शुरू होने पर Newswalas उम्मीदवारों और मुकाबले की पूरी जानकारी देगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The tableau of Election commission of India passes through the Rajpath during the full dress rehearsal for the Republic Day Parade-2012, in New Delhi on January 23, 2012. File photo.",
+   "Election Commission of India",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_tableau_of_Election_commission_of_India_passes_through_the_Rajpath_during_the_full_dress_rehearsal_for_the_Republic_Day_Parade-2012,_in_New_Delhi_on_January_23,_2012.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "yogi-hands-out-free-tablets-to-over-50-000-students-from",
+  "cat": "Students",
+  "t": "17 Dec, 12:01 AM",
+  "ts": "2026-12-17T00:01:33+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi hands out free tablets to over 50,000 students from four Rohilkhand districts in Bareilly, promises scooters for meritorious girls",
+  "d": "Students and trainees from Bareilly, Budaun, Pilibhit and Shahjahanpur got devices under the Swami Vivekananda Yuva Sashaktikaran Yojana; the CM took selfies with beneficiaries.",
+  "b": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath distributed free tablets to students and trainees from four districts of the Bareilly division at an event in Bareilly on Wednesday, according to the Chief Minister's Office as reported by Nation Press and Millennium Post. The programme covered more than 50,000 young people from Bareilly, Budaun, Pilibhit and Shahjahanpur, Prabhat Khabar reported.",
+   "The devices were given under the Swami Vivekananda Yuva Sashaktikaran Yojana, the state's scheme for giving tablets and smartphones to college students and those in skill training. The government says the devices help students take online courses and mock tests and find career information. Ahead of the event, the district administration had arranged around 1,300 buses to bring students in from the four districts.",
+   "Yogi took selfies with beneficiaries on stage, Millennium Post reported. His office said he also inaugurated and laid foundation stones for development projects during the visit and promised that the government would soon return with a scheme to give scooters to meritorious girl students.",
+   "In his speech, the Chief Minister contrasted the present with the years before 2017, recalling riots and curfews in Bareilly and saying the city is now known as 'Nath Nagri' after its old Shiva temples, Prabhat Khabar reported. He told students that the state now offers jobs and opportunities on merit.",
+   "The Bareilly event was the third stop on a busy day. Earlier, in Lucknow, Yogi and Defence Minister Rajnath Singh had handed appointment letters to 41,424 newly recruited home guards, and he had addressed a farmers' rally in Lakhimpur Kheri.",
+   "The tablet scheme has been running since late 2021 and has been rolled out division by division. About two weeks ago, tablets were distributed to around 53,000 students in the Saharanpur division. The opposition Samajwadi Party has called the distributions an election exercise ahead of the 2027 Assembly polls, a charge the government rejects, saying the scheme is about digital education.",
+   "Students who have not yet received devices can check eligibility through their college or the scheme's official portal. Newswalas will report on the next round of distributions."
+  ],
+  "s": [
+   {
+    "n": "Millennium Post: Tablets bring smiles to young faces, CM Yogi takes selfies with students",
+    "u": "https://www.millenniumpost.in/nation/tablets-bring-smiles-to-young-faces-cm-yogi-takes-selfies-with-students-685263"
+   },
+   {
+    "n": "Nation Press: CM Yogi attends tablet distribution for 50,000-plus youth",
+    "u": "https://www.nationpress.com/national/cm-yogi-joins-up-tablet-distribution"
+   },
+   {
+    "n": "Prabhat Khabar: Over 50,000 students of Bareilly division get digital gift",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-tablet-distribution-2026-cm-yogi-bareilly-50000-students-free-tablets"
+   },
+   {
+    "n": "Prabhat Khabar: CM Yogi's Bareilly speech",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/cm-yogi-adityanath-bareilly-speech-viral-video-bareilly-ivri-programme-up-politics-2026-latest-news"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "बरेली में योगी ने 50 हज़ार से ज़्यादा छात्रों को बांटे मुफ़्त टैबलेट",
+   "d": "बरेली, बदायूं, पीलीभीत और शाहजहांपुर के छात्रों को स्वामी विवेकानंद युवा सशक्तिकरण योजना के तहत टैबलेट; होनहार छात्राओं को स्कूटी का वादा।",
+   "b": [
+    "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने बुधवार को बरेली में बरेली मंडल के चार ज़िलों के छात्रों और ट्रेनिंग ले रहे युवाओं को मुफ़्त टैबलेट बांटे। नेशन प्रेस और मिलेनियम पोस्ट ने मुख्यमंत्री कार्यालय के हवाले से यह जानकारी दी। प्रभात ख़बर के मुताबिक़ बरेली, बदायूं, पीलीभीत और शाहजहांपुर के 50,000 से ज़्यादा युवाओं को इसका फ़ायदा मिला।",
+    "ये टैबलेट स्वामी विवेकानंद युवा सशक्तिकरण योजना के तहत दिए गए। इस योजना में कॉलेज के छात्रों और हुनर की ट्रेनिंग ले रहे युवाओं को टैबलेट और स्मार्टफ़ोन मिलते हैं। सरकार का कहना है कि इनसे छात्र ऑनलाइन कोर्स कर सकते हैं, मॉक टेस्ट दे सकते हैं और करियर की जानकारी पा सकते हैं। कार्यक्रम से पहले ज़िला प्रशासन ने चारों ज़िलों से छात्रों को लाने के लिए क़रीब 1,300 बसें लगाई थीं।",
+    "मिलेनियम पोस्ट के मुताबिक़ योगी ने मंच पर छात्रों के साथ सेल्फ़ी भी लीं। उनके दफ़्तर ने बताया कि उन्होंने विकास परियोजनाओं का उद्घाटन और शिलान्यास किया और वादा किया कि सरकार जल्द ही होनहार छात्राओं को स्कूटी देने की योजना लेकर आएगी।",
+    "प्रभात ख़बर के मुताबिक़ अपने भाषण में मुख्यमंत्री ने 2017 से पहले के बरेली के दंगों और कर्फ़्यू की याद दिलाई। उन्होंने कहा कि अब बरेली अपने पुराने शिव मंदिरों की वजह से 'नाथ नगरी' के नाम से जाना जाता है। उन्होंने छात्रों से कहा कि अब राज्य में मेरिट पर नौकरी और मौक़े मिलते हैं।",
+    "बरेली का कार्यक्रम मुख्यमंत्री के व्यस्त दिन का तीसरा पड़ाव था। इससे पहले लखनऊ में योगी और रक्षा मंत्री राजनाथ सिंह ने 41,424 नए होमगार्ड को नियुक्ति पत्र दिए थे। इसके बाद उन्होंने लखीमपुर खीरी में किसानों की रैली को संबोधित किया।",
+    "टैबलेट योजना 2021 के आख़िर से चल रही है और मंडल-दर-मंडल लागू की जा रही है। क़रीब दो हफ़्ते पहले सहारनपुर मंडल में क़रीब 53,000 छात्रों को टैबलेट दिए गए थे। विपक्षी समाजवादी पार्टी इसे 2027 चुनाव से पहले की चुनावी क़वायद बताती है, जबकि सरकार का कहना है कि योजना डिजिटल पढ़ाई के लिए है।",
+    "जिन छात्रों को अभी टैबलेट नहीं मिला है, वे अपने कॉलेज या योजना के आधिकारिक पोर्टल से अपनी पात्रता जांच सकते हैं। अगले दौर के वितरण की जानकारी Newswalas देगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Indian Veterinary Research Institute campus at Izatnagar, Bareilly. File photo.",
+   "Abhimanyu7793",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "IVRI_Izatnagar.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "balakrishna-s-dada-trailer-launched-at-a-packed-kadapa-event",
+  "cat": "Films",
+  "t": "17 Dec, 12:01 AM",
+  "ts": "2026-12-17T00:01:33+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Balakrishna's 'Dada' trailer launched at a packed Kadapa event; Gopichand Malineni's action drama will clash with King on December 24",
+  "d": "Manchu Manoj plays the villain and Kajal Aggarwal has a key role; the same day, Shah Rukh Khan's King trailer came out in Tamil and Telugu after 70 million views for the Hindi version.",
+  "b": [
+   "The trailer of Nandamuri Balakrishna's action drama 'Dada' was released on Wednesday evening at a large fan event at Putha Estate in Kadapa, Andhra Pradesh, according to 123Telugu, OTTweek and TrackTollywood. Celebrations started at 5 pm and the trailer was unveiled at 7:22 pm, reports said.",
+   "The film is directed by Gopichand Malineni, reuniting him with Balakrishna after their 2023 hit 'Veera Simha Reddy'. Manchu Manoj plays the villain, Kajal Aggarwal has an important role, and Nargis Fakhri appears in a dance number titled 'Dada Dhamaka', according to the reports. Thaman has composed the music. The film is produced by Vruddhi Cinemas with Venkata Satish Kilaru.",
+   "Early reactions focused on Balakrishna's screen presence and punchy dialogues. 123Telugu called the trailer a 'mass punch', while another review described it as pure fan service from the director and the composer. TrackTollywood wrote that the actor shows his trademark swagger and the film needs a big opening.",
+   "Dada releases worldwide on December 24. That puts it in a direct clash with Shah Rukh Khan's 'King', which also opens on December 24 in Hindi, Tamil and Telugu. On Wednesday, the makers of King released the Tamil and Telugu versions of its trailer, India TV reported. The Hindi trailer, released a day earlier, crossed 70 million views within a day, according to the report.",
+   "The Christmas week is shaping up to be crowded at the box office. Marvel's 'Avengers: Doomsday' opens in India on Thursday, a day ahead of the United States, with strong advance bookings. Trade trackers expect screens in the Telugu states to be split between Dada and King in the second half of the week, while the Hindi belt is likely to favour King.",
+   "Balakrishna has had a strong run in recent years with mass entertainers, and his films usually open big in Andhra Pradesh and Telangana. Choosing Kadapa, in the Rayalaseema region where his fan base is strong, for the trailer launch was seen as a signal of the film's target audience.",
+   "Newswalas will carry the opening-day box office figures for the Christmas releases."
+  ],
+  "s": [
+   {
+    "n": "123Telugu: Dada trailer, Balakrishna packs a mass punch",
+    "u": "https://www.123telugu.com/mnews/dada-trailer-balakrishna-packs-a-mass-punch-hk.html"
+   },
+   {
+    "n": "OTTweek: Dada trailer launch in Kadapa on December 16",
+    "u": "https://ottweek.com/news/dada-trailer-launch-december-16-kadapa-balakrishna-gopichand-malineni"
+   },
+   {
+    "n": "TrackTollywood: Balakrishna shows his swag in Dada trailer",
+    "u": "https://tracktollywood.com/balakrishna-shows-his-swag-and-solid-screen-presence-in-dada-trailer"
+   },
+   {
+    "n": "India TV: King trailer releases in Tamil and Telugu; Hindi version clocks 70 million views",
+    "u": "https://www.indiatvnews.com/entertainment/news/shah-rukh-khan-king-trailer-releases-in-tamil-and-telugu-hindi-version-clocks-70-million-views-in-one-day-2026-12-16-1062010"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "बालकृष्ण की 'दादा' का ट्रेलर कडप्पा में लॉन्च, 24 दिसंबर को शाहरुख़ की 'किंग' से टक्कर",
+   "d": "मांचू मनोज विलेन, काजल अग्रवाल अहम रोल में; इसी दिन 'किंग' का ट्रेलर तमिल और तेलुगु में भी आया, हिंदी ट्रेलर को एक दिन में 7 करोड़ व्यूज़।",
+   "b": [
+    "नंदमुरी बालकृष्ण की एक्शन फ़िल्म 'दादा' का ट्रेलर बुधवार शाम आंध्र प्रदेश के कडप्पा में पुथा एस्टेट में फ़ैंस के बड़े कार्यक्रम में रिलीज़ हुआ। 123तेलुगु, OTTweek और ट्रैकटॉलीवुड के मुताबिक़ जश्न शाम 5 बजे शुरू हुआ और ट्रेलर 7:22 बजे जारी किया गया।",
+    "फ़िल्म के डायरेक्टर गोपीचंद मलिनेनी हैं। 2023 की हिट 'वीरा सिम्हा रेड्डी' के बाद वे फिर बालकृष्ण के साथ आए हैं। रिपोर्टों के मुताबिक़ मांचू मनोज विलेन बने हैं, काजल अग्रवाल का अहम रोल है और नरगिस फ़ाख़री 'दादा धमाका' नाम के डांस नंबर में दिखेंगी। संगीत थमन का है। फ़िल्म वृद्धि सिनेमाज़ के बैनर तले वेंकट सतीश किलारू बना रहे हैं।",
+    "शुरुआती प्रतिक्रियाओं में बालकृष्ण के अंदाज़ और दमदार डायलॉग्स की चर्चा रही। 123तेलुगु ने ट्रेलर को 'मास पंच' बताया, जबकि एक और समीक्षा में इसे डायरेक्टर और संगीतकार की तरफ़ से फ़ैंस के लिए पूरा तोहफ़ा कहा गया। ट्रैकटॉलीवुड ने लिखा कि बालकृष्ण अपने चिर-परिचित स्वैग में हैं और फ़िल्म को बड़ी ओपनिंग की ज़रूरत है।",
+    "दादा 24 दिसंबर को दुनियाभर में रिलीज़ होगी। उसी दिन शाहरुख़ ख़ान की 'किंग' भी हिंदी, तमिल और तेलुगु में आ रही है, यानी सीधी टक्कर होगी। इंडिया टीवी के मुताबिक़ बुधवार को 'किंग' के मेकर्स ने ट्रेलर के तमिल और तेलुगु वर्शन जारी किए। एक दिन पहले आए हिंदी ट्रेलर को 24 घंटे में 7 करोड़ से ज़्यादा व्यूज़ मिल गए।",
+    "क्रिसमस वाला हफ़्ता बॉक्स ऑफ़िस पर भीड़ भरा रहने वाला है। मार्वल की 'एवेंजर्स: डूम्सडे' गुरुवार को भारत में रिलीज़ हो रही है, अमेरिका से एक दिन पहले, और इसकी एडवांस बुकिंग ज़ोरदार है। ट्रेड जानकारों का मानना है कि हफ़्ते के आख़िर में तेलुगु राज्यों में स्क्रीन दादा और किंग के बीच बंटेंगी, जबकि हिंदी पट्टी में किंग का पलड़ा भारी रह सकता है।",
+    "पिछले कुछ सालों में बालकृष्ण की मसाला फ़िल्में अच्छा कारोबार करती रही हैं और आंध्र प्रदेश व तेलंगाना में उनकी फ़िल्में बड़ी ओपनिंग लेती हैं। ट्रेलर लॉन्च के लिए रायलसीमा इलाक़े का कडप्पा चुनना, जहां उनके फ़ैंस बहुत हैं, फ़िल्म के दर्शकों की तरफ़ इशारा माना जा रहा है।",
+    "क्रिसमस रिलीज़ के पहले दिन की कमाई के आंकड़े Newswalas पर मिलेंगे।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Actor Nandamuri Balakrishna. File photo.",
+   "President's Secretariat",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "President_of_Bharat,_Smt._Droupadi_Murmu_presents_the_Padma_Bhushan_Award_to_Shri_Nandamuri_Balakrishna_at_the_Rashtrapati_Bhavan.jpg",
+   "50% 11%"
+  ]
+ },
+ {
+  "id": "spicejet-extends-flight-cancellations-to-december-31-as",
+  "cat": "Aviation",
+  "t": "17 Dec, 12:01 AM",
+  "ts": "2026-12-17T00:01:33+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "SpiceJet extends flight cancellations to December 31 as tribunal rejects its appeal against BSE trading ban; 4.5 lakh shareholders stuck",
+  "d": "The cash-strapped airline has not flown scheduled services since early December; it had asked SAT for time until December 31 to clear regulatory filings and fines.",
+  "b": [
+   "SpiceJet has extended the cancellation of all its scheduled flights until December 31, and the Securities Appellate Tribunal has dismissed its appeal against the suspension of trading in its shares on the Bombay Stock Exchange, according to the Daily Excelsior, Storyboard18 and Kotak Neo, citing Reuters and tribunal proceedings on Tuesday.",
+   "The airline had earlier said flights would resume after December 17. The fresh extension, its second, means passengers holding SpiceJet tickets for the Christmas and New Year rush will have to rebook with other carriers. Reports differ on when the shutdown began, with some saying December 4 and others December 5.",
+   "On the stock market side, SpiceJet had asked the tribunal for time until December 31 to meet its pending regulatory requirements. SAT turned that down. BSE has said trading will stay suspended until the company completes its filings and pays the fines due. After 15 days of suspension, limited trading may be allowed in the restricted Z group on a trade-for-trade basis, Kotak Neo reported. Gujarat Samachar put the number of shareholders whose money is stuck at about 4.5 lakh.",
+   "The tribunal's full order and reasons were not immediately available. SpiceJet can challenge the order in the Supreme Court.",
+   "The airline's troubles have been building for months. It reported a loss of Rs 1,843 crore for 2025-26, according to Newsband, and aviation regulator DGCA issued it a show-cause notice on November 17 over repeated cancellations, operational disruptions and compliance concerns. An aviation expert told ANI the crisis was 'very serious'.",
+   "For flyers, the key question is refunds. Under DGCA rules, passengers whose flights are cancelled by the airline are entitled to a full refund or an alternative flight. Travel agents say many SpiceJet customers are still waiting for money from earlier cancellations, and fares on popular routes have risen as capacity has shrunk ahead of the holiday season.",
+   "SpiceJet has not given a clear date for restarting operations beyond the new deadline. Newswalas will report any update on the airline's revival plan or fresh funding."
+  ],
+  "s": [
+   {
+    "n": "Daily Excelsior: SAT rejects SpiceJet appeal; flight cancellations extended till December 31",
+    "u": "https://www.dailyexcelsior.com/sat-rejects-spicejet-appeal-flight-cancellations-extended-till-december-31/"
+   },
+   {
+    "n": "Storyboard18: SAT rejects SpiceJet's BSE appeal, extends trading suspension",
+    "u": "https://www.storyboard18.com/brand-marketing/sat-dismisses-spicejet-appeal-against-bse-trading-suspension-ws-l-116808.htm"
+   },
+   {
+    "n": "Kotak Neo: SpiceJet share trading suspension continues as SAT rejects appeal",
+    "u": "https://www.kotakneo.com/news/stocks/spicejet-share-trading-suspension-continues-as-sat-rejects-airlines-appeal-what-happens-to-shareholders/"
+   },
+   {
+    "n": "Gujarat Samachar: SpiceJet loses SAT appeal, 4.5 lakh shareholders stuck",
+    "u": "https://english.gujaratsamachar.com/news/business/spicejet-loses-sat-appeal-trading-ban-on-shares-stays-45-lakh-shareholders-stuck-27838152863"
+   },
+   {
+    "n": "Newsband: SpiceJet extends flight suspension amid mounting losses",
+    "u": "https://www.newsband.in/article_detail/spicejet-crisis-flight-suspension-december-17-loss-explained"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "स्पाइसजेट की उड़ानें 31 दिसंबर तक बंद, शेयर ट्रेडिंग पर रोक के ख़िलाफ़ अपील भी ख़ारिज",
+   "d": "दिसंबर की शुरुआत से एयरलाइन की कोई नियमित उड़ान नहीं; SAT ने 31 दिसंबर तक की मोहलत नहीं दी, क़रीब 4.5 लाख शेयरधारकों का पैसा फंसा।",
+   "b": [
+    "स्पाइसजेट ने अपनी सभी नियमित उड़ानें 31 दिसंबर तक रद्द कर दी हैं। साथ ही सिक्योरिटीज़ अपीलेट ट्रिब्यूनल (SAT) ने बॉम्बे स्टॉक एक्सचेंज में कंपनी के शेयरों की ट्रेडिंग पर रोक के ख़िलाफ़ उसकी अपील ख़ारिज कर दी। डेली एक्सेल्सियर, स्टोरीबोर्ड18 और कोटक नियो ने रॉयटर्स और मंगलवार की ट्रिब्यूनल कार्यवाही के हवाले से यह जानकारी दी।",
+    "एयरलाइन ने पहले कहा था कि 17 दिसंबर के बाद उड़ानें फिर शुरू होंगी। यह दूसरी बार है जब तारीख़ आगे बढ़ाई गई है। इसका मतलब है कि क्रिसमस और नए साल की भीड़ में जिन यात्रियों के पास स्पाइसजेट के टिकट हैं, उन्हें दूसरी एयरलाइन में बुकिंग करानी होगी। उड़ानें बंद कब हुईं, इस पर रिपोर्टें अलग हैं, कुछ 4 दिसंबर तो कुछ 5 दिसंबर बताती हैं।",
+    "शेयर बाज़ार के मोर्चे पर स्पाइसजेट ने ट्रिब्यूनल से 31 दिसंबर तक की मोहलत मांगी थी, ताकि वह बाक़ी नियामकीय ज़रूरतें पूरी कर सके। SAT ने यह मांग नहीं मानी। BSE का कहना है कि जब तक कंपनी ज़रूरी काग़ज़ जमा नहीं करती और जुर्माना नहीं भरती, ट्रेडिंग बंद रहेगी। कोटक नियो के मुताबिक़ 15 दिन की रोक के बाद Z ग्रुप में सीमित ट्रेडिंग की इजाज़त मिल सकती है। गुजरात समाचार के मुताबिक़ क़रीब 4.5 लाख शेयरधारकों का पैसा फंसा है।",
+    "ट्रिब्यूनल का पूरा आदेश और उसकी वजहें तुरंत सामने नहीं आईं। स्पाइसजेट इस आदेश को सुप्रीम कोर्ट में चुनौती दे सकती है।",
+    "एयरलाइन की मुश्किलें महीनों से बढ़ रही हैं। न्यूज़बैंड के मुताबिक़ 2025-26 में उसे 1,843 करोड़ रुपये का घाटा हुआ। विमानन नियामक DGCA ने 17 नवंबर को बार-बार उड़ानें रद्द होने, कामकाज में गड़बड़ी और नियमों के पालन को लेकर उसे कारण बताओ नोटिस दिया था। एक विमानन विशेषज्ञ ने ANI से कहा कि यह संकट 'बहुत गंभीर' है।",
+    "यात्रियों के लिए सबसे बड़ा सवाल रिफ़ंड का है। DGCA के नियमों के मुताबिक़ एयरलाइन की तरफ़ से उड़ान रद्द होने पर यात्री को पूरा पैसा वापस या दूसरी उड़ान मिलनी चाहिए। ट्रैवल एजेंटों का कहना है कि कई ग्राहक अब भी पहले रद्द हुई उड़ानों के पैसे का इंतज़ार कर रहे हैं। छुट्टियों से पहले सीटें कम होने से कई रूट पर किराए भी बढ़ गए हैं।",
+    "स्पाइसजेट ने नई तारीख़ के बाद उड़ानें दोबारा शुरू करने की कोई पक्की तारीख़ नहीं बताई है। एयरलाइन को फिर से खड़ा करने की योजना या नए निवेश पर कोई ख़बर आने पर Newswalas जानकारी देगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "A SpiceJet Boeing 737 aircraft. File photo.",
+   "Oleg Yunakov",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "SpiceJet_Boeing_737-8AS_VT-SLF.jpg",
+   ""
+  ]
  }
 ]
