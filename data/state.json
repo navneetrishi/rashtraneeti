@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:18:46+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "on-fourth-anniversary-dhami-launches-74-schemes-worth-rs-401",
-    "sai-gives-gariaband-76-works-worth-rs-603-46-crore-and"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:19:48+00:00",
    "mode": "manual",
@@ -2125,6 +2114,13 @@
   },
   {
    "at": "2026-12-20T21:41:10+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T23:22:40+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
