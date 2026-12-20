@@ -1,29 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:04:06+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "from-gwalior-mohan-yadav-pays-34th-ladli-behna-instalment-of"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T20:09:11+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "yogi-adityanath-launches-114-projects-worth-rs-392-crore-in"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:11:55+00:00",
    "mode": "manual",
@@ -2130,6 +2110,37 @@
   },
   {
    "at": "2026-12-20T19:58:18+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T21:29:29+00:00",
+   "mode": "manual",
+   "written": [
+    "bjp-s-exit-is-certain-in-2027-and-akhilesh-will-be-chief",
+    "imd-puts-uttar-pradesh-on-red-alert-for-monday-as-meerut",
+    "dhirendra-shastri-s-five-day-hanumant-katha-opens-in-lucknow",
+    "yogi-woos-indian-americans-in-seattle-on-ai-chips-and",
+    "cm-kamal-scheme-crosses-2-2-crore-registrations-in-under-a",
+    "two-robbers-held-after-an-encounter-in-ghaziabad-police-say",
+    "noida-man-was-strangled-in-a-moving-car-by-his-son-and-son",
+    "rahul-gandhi-is-the-biggest-hurdle-to-india-s-progress-amit",
+    "tamil-nadu-won-t-let-karnataka-lay-even-a-single-brick-at",
+    "mohan-yadav-s-cabinet-meets-in-chitrakoot-today-its-tenth",
+    "avengers-doomsday-earns-about-rs-82-5-crore-on-sunday-its",
+    "holiday-short-week-ahead-crude-foreign-flows-and-us-data-to",
+    "nikhat-zareen-edges-preeti-pawar-3-2-to-win-national-54kg",
+    "nabard-to-hire-158-grade-a-assistant-managers-up-from-91",
+    "delhi-s-air-turns-very-poor-again-with-cpcb-reading-of-395"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T21:30:25+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

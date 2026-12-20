@@ -1,5 +1,882 @@
 [
  {
+  "id": "delhi-s-air-turns-very-poor-again-with-cpcb-reading-of-395",
+  "cat": "Pollution",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Delhi's air turns 'very poor' again with CPCB reading of 395 at Punjabi Bagh as cold and fog trap pollution; city records 12 degrees",
+  "d": "Readings differed sharply on Sunday: the Delhi government's environment department put the city average at 287, 'poor'; doctors ask the elderly and children to stay indoors in the mornings.",
+  "b": [
+   "Delhi's air quality slipped into the 'very poor' category on Sunday as cold, still air and morning fog trapped pollution close to the ground. According to ANI, citing the Central Pollution Control Board, the Air Quality Index reached 395 in the morning, with Punjabi Bagh the worst station. The city also shivered, with the temperature recorded at about 12 degrees Celsius in the morning.",
+   "Readings from different agencies did not match. The Delhi government's Department of Environment put the citywide AQI at 287, in the 'poor' band, though several stations were in the 'very poor' range, The Hawk reported. Private monitoring sites that use the stricter US scale showed values of 225 to over 300 at various times of the day. The CPCB and Delhi government figures use India's own scale, so the numbers are not directly comparable.",
+   "On the Indian scale, an AQI between 301 and 400 is 'very poor' and can cause breathing problems for people exposed for long periods, while anything above 400 is 'severe'. Earlier in the week, the city's AQI stood at 322, with two stations in the severe zone, before a slight improvement.",
+   "Weather scientists say the winter pattern makes Delhi's pollution worse. Cold air near the ground and low wind speeds stop smoke and dust from spreading, and fog holds pollutants in the air. The IMD has warned of dense fog and cold days across north India until about December 25, so little relief is expected in the coming days unless winds pick up or the western disturbances bring rain.",
+   "Doctors have advised elderly people, children and those with asthma, heart disease or other breathing problems to avoid early morning walks and outdoor exercise, keep windows closed during peak hours and wear N95 masks when going out. Hospitals have reported more patients with coughs, wheezing and chest infections this month.",
+   "Restrictions under the Graded Response Action Plan, which can include curbs on construction and on older diesel vehicles, are applied by the Commission for Air Quality Management depending on the AQI trend. Environmental groups have asked the government to act earlier on the main sources, including vehicle exhaust, road dust and burning of waste, rather than waiting for emergency levels."
+  ],
+  "s": [
+   {
+    "n": "ANI: Delhi shivers amid chilly weather, records 12°C; air quality deteriorates to 'very poor'",
+    "u": "https://aninews.in/news/national/general-news/delhi-shivers-amid-chilly-weather-records-12176c-air-quality-deteriorates-to-very-poor20261220083619"
+   },
+   {
+    "n": "The Hawk: Delhi's AQI remains in 'poor' category, chilly weather persists",
+    "u": "https://www.thehawk.in/news/states-and-uts/delhi/delhis-aqi-remains-in-poor-category-chilly-weather-persists"
+   },
+   {
+    "n": "AQI.in: New Delhi real-time air quality",
+    "u": "https://www.aqi.in/in/dashboard/india/delhi/new-delhi"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "दिल्ली की हवा फिर 'बहुत ख़राब', पंजाबी बाग़ में AQI 395 पहुंचा",
+   "d": "रविवार को अलग-अलग एजेंसियों के आंकड़े मेल नहीं खाए। दिल्ली सरकार ने शहर का औसत 287 बताया। डॉक्टरों ने बुज़ुर्गों और बच्चों को सुबह घर में रहने की सलाह दी।",
+   "b": [
+    "ठंडी, ठहरी हवा और सुबह के कोहरे ने प्रदूषण को ज़मीन के पास रोक लिया, जिससे रविवार को दिल्ली की हवा 'बहुत ख़राब' श्रेणी में पहुंच गई। एएनआई ने केंद्रीय प्रदूषण नियंत्रण बोर्ड के हवाले से बताया कि सुबह AQI 395 तक पहुंचा, और पंजाबी बाग़ सबसे ख़राब रहा। शहर में ठिठुरन भी रही और सुबह तापमान करीब 12 डिग्री दर्ज हुआ।",
+    "अलग-अलग एजेंसियों के आंकड़े मेल नहीं खाए। द हॉक के मुताबिक, दिल्ली सरकार के पर्यावरण विभाग ने शहर का औसत AQI 287 बताया, जो 'ख़राब' श्रेणी में है, हालांकि कई स्टेशन 'बहुत ख़राब' दायरे में थे। अमेरिकी पैमाने का इस्तेमाल करने वाली निजी वेबसाइटों पर दिन में अलग-अलग समय 225 से 300 से ज़्यादा तक के आंकड़े दिखे। सीपीसीबी और दिल्ली सरकार भारत का अपना पैमाना इस्तेमाल करते हैं, इसलिए इन आंकड़ों की सीधी तुलना नहीं हो सकती।",
+    "भारतीय पैमाने पर 301 से 400 तक का AQI 'बहुत ख़राब' माना जाता है। इसमें लंबे समय तक रहने वालों को सांस की दिक़्क़त हो सकती है। 400 से ऊपर 'गंभीर' श्रेणी है। इसी हफ़्ते की शुरुआत में शहर का AQI 322 था और दो स्टेशन 'गंभीर' दायरे में थे। इसके बाद थोड़ा सुधार हुआ था।",
+    "मौसम वैज्ञानिकों का कहना है कि सर्दियों का मौसम दिल्ली के प्रदूषण को और बढ़ा देता है। ज़मीन के पास ठंडी हवा और धीमी हवा धुएं और धूल को फैलने नहीं देती, और कोहरा प्रदूषण को हवा में रोके रखता है। मौसम विभाग ने करीब 25 दिसंबर तक उत्तर भारत में घने कोहरे और ठंडे दिन की चेतावनी दी है। ऐसे में अगर तेज़ हवा न चले या पश्चिमी विक्षोभ से बारिश न हो, तो जल्दी राहत की उम्मीद कम है।",
+    "डॉक्टरों ने बुज़ुर्गों, बच्चों और अस्थमा, दिल या सांस की बीमारी वाले लोगों को सुबह की सैर और बाहर कसरत से बचने की सलाह दी है। प्रदूषण ज़्यादा होने के समय खिड़कियां बंद रखें और बाहर निकलें तो N95 मास्क पहनें। अस्पतालों में इस महीने खांसी, सांस फूलने और सीने के इन्फ़ेक्शन वाले मरीज़ बढ़े हैं।",
+    "ग्रैप यानी ग्रेडेड रिस्पॉन्स एक्शन प्लान के तहत पाबंदियां वायु गुणवत्ता प्रबंधन आयोग AQI के रुख़ को देखकर लगाता है। इनमें निर्माण और पुरानी डीज़ल गाड़ियों पर रोक शामिल हो सकती है। पर्यावरण संगठनों ने सरकार से कहा है कि इमरजेंसी स्तर का इंतज़ार करने की बजाय गाड़ियों के धुएं, सड़क की धूल और कूड़ा जलाने जैसे मुख्य कारणों पर पहले से कार्रवाई हो।"
+   ]
+  },
+  "st": "delhi",
+  "ph": [
+   "Smog over Delhi. File photo.",
+   "Saurabh Kumar",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Smog_as_visible_in_the_Gurgaon_area_near_Delhi_on_Nov_2016.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "nabard-to-hire-158-grade-a-assistant-managers-up-from-91",
+  "cat": "Jobs",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "NABARD to hire 158 Grade A Assistant Managers, up from 91 last year; applications open December 23 and close January 11",
+  "d": "The short notice lists 150 posts in Rural Development Banking Service and four each in Rajbhasha and Protocol and Security; the detailed notification with exam dates is still awaited.",
+  "b": [
+   "The National Bank for Agriculture and Rural Development (NABARD) has announced 158 vacancies for Assistant Manager (Grade A) posts, according to a short notice dated December 20 reported by several exam and career portals. Online registration will open on December 23, 2026 and close on January 11, 2027.",
+   "Of the 158 posts, 150 are in the Rural Development Banking Service, which covers general and specialist disciplines such as agriculture, finance, economics and information technology. Four posts are in the Rajbhasha (official language) Service and four in the Protocol and Security Service. The number is a big jump from the 91 vacancies NABARD advertised in 2025, which will cheer the thousands of graduates who prepare for the exam every year.",
+   "NABARD Grade A is one of the most sought-after jobs among banking and agriculture graduates because of its pay, rural development work and postings across the country. Assistant Managers work on refinance for rural banks, watershed and irrigation projects, farmers' producer organisations and financial inclusion schemes.",
+   "The detailed notification, which will give the exam dates, the number of posts in each discipline, age limits and educational qualifications, has not yet been released, most portals said. Candidates have been advised to wait for it and to check the details on NABARD's official website, nabard.org, before applying. One aggregator claimed a full PDF was already available, but others did not support that.",
+   "In past years, the selection has been in three stages: an online preliminary exam with objective questions on reasoning, English, computer knowledge, quantitative aptitude, general awareness and economic and social issues; a main exam with descriptive papers; and an interview. The past pattern is expected to continue, but candidates should confirm it in the detailed notice.",
+   "The notice comes in a busy season for government job seekers. India Post Payments Bank has advertised 285 Junior Associate and Assistant Manager posts with applications opening on December 21, and UPSC's Combined Defence Services I exam for 2027 has 451 vacancies. Coaching institutes say the higher NABARD intake is likely to draw more candidates than last year as well."
+  ],
+  "s": [
+   {
+    "n": "Testbook: NABARD Grade A notification 2026-27 out, 158 vacancies",
+    "u": "https://testbook.com/news/nabard-grade-a-notification-2026-27-out/"
+   },
+   {
+    "n": "Career Power: NABARD Grade A recruitment notification 2026-27, apply from 23 Dec",
+    "u": "https://www.careerpower.in/nabard-grade-a.html"
+   },
+   {
+    "n": "Adda247: NABARD Grade A notification 2026 out for 158 vacancies",
+    "u": "https://www.adda247.com/exams/agriculture/nabard-grade-a/"
+   },
+   {
+    "n": "Adda247: IPPB recruitment 2026 notification for 285 posts",
+    "u": "https://www.adda247.com/exams/bank/ippb-recruitment-2027/"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "नाबार्ड में 158 ग्रेड A असिस्टेंट मैनेजर की भर्ती, 23 दिसंबर से आवेदन",
+   "d": "पिछले साल सिर्फ़ 91 पद थे। 150 पद ग्रामीण विकास बैंकिंग सेवा में और चार-चार राजभाषा व प्रोटोकॉल एंड सिक्योरिटी में। परीक्षा की तारीख़ वाला पूरा नोटिफ़िकेशन अभी आना है।",
+   "b": [
+    "नेशनल बैंक फ़ॉर एग्रीकल्चर एंड रूरल डेवलपमेंट यानी नाबार्ड ने असिस्टेंट मैनेजर (ग्रेड A) के 158 पदों पर भर्ती का ऐलान किया है। कई एग्ज़ाम और करियर पोर्टल्स के मुताबिक, यह जानकारी 20 दिसंबर के एक छोटे नोटिस में दी गई है। ऑनलाइन रजिस्ट्रेशन 23 दिसंबर 2026 से शुरू होकर 11 जनवरी 2027 तक चलेगा।",
+    "158 में से 150 पद ग्रामीण विकास बैंकिंग सेवा में हैं, जिसमें जनरल के साथ खेती, फ़ाइनेंस, अर्थशास्त्र और आईटी जैसे विषयों के पद आते हैं। चार पद राजभाषा सेवा में और चार प्रोटोकॉल एंड सिक्योरिटी सेवा में हैं। 2025 में नाबार्ड ने सिर्फ़ 91 पद निकाले थे, इसलिए हर साल इसकी तैयारी करने वाले हज़ारों ग्रेजुएट्स के लिए यह अच्छी ख़बर है।",
+    "बैंकिंग और खेती की पढ़ाई करने वाले युवाओं में नाबार्ड ग्रेड A की नौकरी बहुत पसंद की जाती है। इसकी वजह अच्छी तनख़्वाह, गांवों के विकास का काम और देश भर में पोस्टिंग है। असिस्टेंट मैनेजर ग्रामीण बैंकों को दोबारा कर्ज़, वाटरशेड और सिंचाई प्रोजेक्ट, किसान उत्पादक संगठन और वित्तीय समावेशन की योजनाओं पर काम करते हैं।",
+    "ज़्यादातर पोर्टल्स का कहना है कि पूरा नोटिफ़िकेशन अभी जारी नहीं हुआ है। इसमें परीक्षा की तारीख़, हर विषय में पदों की संख्या, उम्र सीमा और पढ़ाई की योग्यता बताई जाएगी। उम्मीदवारों को सलाह दी गई है कि आवेदन से पहले नाबार्ड की वेबसाइट nabard.org पर पूरी जानकारी देख लें। एक वेबसाइट ने पूरी पीडीएफ़ आने का दावा किया, पर दूसरी जगहों से इसकी पुष्टि नहीं हुई।",
+    "पिछले सालों में चयन तीन चरण में हुआ है। पहले ऑनलाइन प्रीलिम्स, जिसमें रीज़निंग, अंग्रेज़ी, कंप्यूटर, गणित, सामान्य ज्ञान और आर्थिक-सामाजिक मुद्दों पर सवाल होते हैं। फिर लिखित जवाब वाली मेन्स परीक्षा और आख़िर में इंटरव्यू। इस बार भी यही पैटर्न रहने की उम्मीद है, पर उम्मीदवार पूरे नोटिस में इसकी पुष्टि कर लें।",
+    "यह नोटिस सरकारी नौकरी की तैयारी करने वालों के लिए व्यस्त समय में आया है। इंडिया पोस्ट पेमेंट्स बैंक ने जूनियर एसोसिएट और असिस्टेंट मैनेजर के 285 पद निकाले हैं, जिनके लिए 21 दिसंबर से आवेदन शुरू हैं। यूपीएससी की 2027 की सीडीएस-I परीक्षा में 451 पद हैं। कोचिंग संस्थानों का कहना है कि नाबार्ड में ज़्यादा पद होने से इस बार उम्मीदवार भी ज़्यादा होंगे।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Photographer: Ron Bennett--HUD Photo Creation Date: 10/7/2010. File photo.",
+   "Department of Housing and Urban Development. Office of the Chief Human Capital Office. Office of Broadcasting Operations",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Policy_Development_and_Research_%28PDR%29_Managers_Retreat%2C_%28led_by_Secretary_Shaun_Donovan_and_Assistant_Secretary_for_PDR%2C_Raphael_Bostic%29_-_DPLA_-_a8f990ae7f261cf82f9d52e9aa73c4c9.jpg",
+   "Policy_Development_and_Research_(PDR)_Managers_Retreat,_(led_by_Secretary_Shaun_Donovan_and_Assistant_Secretary_for_PDR,_Raphael_Bostic)_-_DPLA_-_a8f990ae7f261cf82f9d52e9aa73c4c9.jpg",
+   "50% 12%"
+  ]
+ },
+ {
+  "id": "nikhat-zareen-edges-preeti-pawar-3-2-to-win-national-54kg",
+  "cat": "Boxing",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Nikhat Zareen edges Preeti Pawar 3-2 to win national 54kg title on her return, seals a place at the 2027 World Championships",
+  "d": "The two-time world champion moved up from 51kg; Minakshi Hooda, Jaismine Lamboria and Pooja Rani also won titles at the Elite Women's Nationals in Chhatrapati Sambhajinagar.",
+  "b": [
+   "Two-time world champion Nikhat Zareen won the 54kg gold at the 10th Elite Women's National Boxing Championships on Sunday, beating Preeti Pawar 3-2 in a tight final in Chhatrapati Sambhajinagar, Maharashtra, according to reports by Telangana Today, Deccan Chronicle and myKhel.",
+   "The win marks a strong return for Zareen, who has moved up from the 51kg division where she won her world titles. It also earns her a place in India's team for the World Championships in April 2027, the first event that offers Olympic qualification places for the Los Angeles 2028 Games.",
+   "Preeti Pawar made it a hard fight. The Haryana boxer is a Commonwealth Games champion from Glasgow and a bronze medallist from the Hangzhou Asian Games, and some reports describe her as the reigning Asian champion in the weight. The judges split their decision, with three scoring the bout for Zareen and two for Pawar.",
+   "For Zareen, who represents Telangana, the result settles a selection battle in a crowded weight class. The 54kg category is one of the Olympic weights, and India's coaches have several strong candidates in it. A national title gives her first claim to the spot as the new Olympic cycle begins.",
+   "Other champions were also crowned on the final day. Minakshi Hooda edged Sakshi in her final, Jaismine Lamboria won her weight class, and Pooja Rani beat Jagruti Both 5-0 in the 80+kg final, myKhel reported. Like Zareen, the national champions in Olympic weights secure their places for the World Championships.",
+   "Zareen won world titles in 2022 and 2023 and a Commonwealth Games gold in Birmingham, but has struggled with injury and form since the Paris 2024 Olympics, where she lost in the round of 16. Her Sunday win, and the move to a heavier weight, are being seen as a fresh start before Los Angeles.",
+   "Elsewhere on Sunday, Odisha FC and Kerala Blasters played out a goalless draw in the Indian Super League in Bhubaneswar. The point stretched Kerala's unbeaten run to seven matches and lifted them to sixth place, while it ended a four-match losing streak for Odisha under new coach Bibiano Fernandes."
+  ],
+  "s": [
+   {
+    "n": "Telangana Today: Nikhat Zareen wins 54kg gold at Women's Boxing Nationals",
+    "u": "https://telanganatoday.com/telangana-boxer-nikhat-zareen-wins-54kg-gold-at-womens-boxing-nationals"
+   },
+   {
+    "n": "Deccan Chronicle: Nikhat Zareen marks India comeback with 54kg gold",
+    "u": "https://www.deccanchronicle.com/sports/nikhat-zareen-marks-india-comeback-with-54kg-gold-at-national-championships-2015775"
+   },
+   {
+    "n": "myKhel: Women's National Boxing Championship 2026-27 results",
+    "u": "https://www.mykhel.com/more-sports/womens-national-boxing-championship-2026-27-nikhat-zareen-beats-preeti-minakshi-edges-sakshi-462537.html"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "निकहत ज़रीन ने प्रीति पवार को 3-2 से हराकर जीता नेशनल 54 किलो ख़िताब",
+   "d": "दो बार की वर्ल्ड चैंपियन 51 किलो से ऊपर के वज़न में आईं और 2027 वर्ल्ड चैंपियनशिप का टिकट पक्का किया। मीनाक्षी हुड्डा, जैस्मिन लंबोरिया और पूजा रानी भी चैंपियन बनीं।",
+   "b": [
+    "दो बार की वर्ल्ड चैंपियन निकहत ज़रीन ने रविवार को 10वीं एलीट महिला नेशनल बॉक्सिंग चैंपियनशिप में 54 किलो का गोल्ड जीत लिया। तेलंगाना टुडे, डेक्कन क्रॉनिकल और माईखेल की रिपोर्टों के मुताबिक, महाराष्ट्र के छत्रपति संभाजीनगर में हुए कड़े फ़ाइनल में उन्होंने प्रीति पवार को 3-2 से हराया।",
+    "यह जीत ज़रीन की ज़ोरदार वापसी है। वे 51 किलो से ऊपर के वज़न में आई हैं, जिसमें उन्होंने वर्ल्ड ख़िताब जीते थे। इस जीत से उन्हें अप्रैल 2027 की वर्ल्ड चैंपियनशिप के लिए भारतीय टीम में जगह मिल गई है। यही पहला टूर्नामेंट है, जिससे लॉस एंजेलिस 2028 ओलंपिक का कोटा मिल सकता है।",
+    "प्रीति पवार ने कड़ी टक्कर दी। हरियाणा की यह मुक्केबाज़ ग्लासगो कॉमनवेल्थ गेम्स की चैंपियन और हांगझोउ एशियन गेम्स की ब्रॉन्ज़ मेडलिस्ट हैं। कुछ रिपोर्टें उन्हें इस वज़न की मौजूदा एशियन चैंपियन भी बताती हैं। जजों की राय बंटी रही। तीन ने मुक़ाबला ज़रीन के पक्ष में दिया और दो ने पवार के।",
+    "तेलंगाना की ओर से खेलने वाली ज़रीन के लिए इस नतीजे से एक मुश्किल वज़न में चयन की लड़ाई सुलझ गई है। 54 किलो ओलंपिक वज़न है और इसमें भारत के पास कई मज़बूत दावेदार हैं। नया ओलंपिक चक्र शुरू होते वक़्त नेशनल ख़िताब से इस जगह पर पहला दावा उनका हो गया है।",
+    "आख़िरी दिन दूसरे चैंपियन भी बने। माईखेल के मुताबिक, मीनाक्षी हुड्डा ने फ़ाइनल में साक्षी को क़रीबी मुक़ाबले में हराया, जैस्मिन लंबोरिया ने अपना वज़न जीता और पूजा रानी ने 80+ किलो फ़ाइनल में जागृति बोथ को 5-0 से हराया। ज़रीन की तरह ओलंपिक वज़न के नेशनल चैंपियन भी वर्ल्ड चैंपियनशिप में अपनी जगह पक्की कर रहे हैं।",
+    "ज़रीन ने 2022 और 2023 में वर्ल्ड ख़िताब और बर्मिंघम में कॉमनवेल्थ गेम्स का गोल्ड जीता था। लेकिन पेरिस 2024 ओलंपिक में राउंड ऑफ़ 16 में हारने के बाद से वे चोट और फ़ॉर्म से जूझ रही थीं। रविवार की जीत और भारी वज़न में जाना, लॉस एंजेलिस से पहले नई शुरुआत माना जा रहा है।",
+    "रविवार को ही इंडियन सुपर लीग में भुवनेश्वर में ओडिशा एफ़सी और केरला ब्लास्टर्स का मैच 0-0 से ड्रॉ रहा। इससे केरला का अजेय सिलसिला सात मैच तक पहुंचा और टीम छठे नंबर पर आ गई। नए कोच बिबियानो फ़र्नांडिस की ओडिशा की लगातार चार हार का सिलसिला टूटा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Boxer Nikhat Zareen. File photo.",
+   "Batthini Vinay Kumar Goud",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Nikhat_Zareen_With_Telangana_Sports_Minister_V_Srinivas_Goud.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "holiday-short-week-ahead-crude-foreign-flows-and-us-data-to",
+  "cat": "Markets",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Holiday-short week ahead: crude, foreign flows and US data to steer markets as Nifty eyes 25,800 after a losing week",
+  "d": "Nifty ended at 25,728.55 and Sensex at 83,654 on Friday; FIIs bought a net Rs 10,393 crore in the cash market last week, and Parliament's Winter Session opens Monday.",
+  "b": [
+   "Indian shares head into a holiday-shortened week with crude oil prices, foreign investor flows and US economic data expected to set the tone, market analysts said over the weekend. Markets will be shut on Friday, December 25, for Christmas, leaving four trading sessions.",
+   "Last week the benchmark indices snapped a two-week winning run. The Nifty 50 fell about 0.75 per cent to close at 25,728.55 on Friday, while the Sensex lost about 1.1 per cent to end at 83,654, according to Upstox. The Nifty again failed to take back the 26,000 mark, which has acted as a ceiling for several weeks.",
+   "Analysts said the 25,800 level is the first test on the upside. One market chief executive said the Nifty's ability to reclaim and hold above 25,800 would be key to improving the near-term outlook. On the downside, chart watchers see support around 25,450 and then 25,100. Siddhartha Khemka of Motilal Oswal said Indian shares were likely to stay in a consolidation phase because of mixed global and local signals.",
+   "Foreign institutional investors have been steady buyers this month. They bought a net Rs 10,393 crore of Indian shares in the cash market between December 14 and 18, data cited by analysts showed, helping to limit the fall even as global markets turned cautious after the US Federal Reserve's recent rate rise.",
+   "Crude oil remains the biggest worry. The war involving Iran and attacks on ships in the Strait of Hormuz have kept oil prices high and volatile, which hurts India because it imports most of its oil. The rupee has been under pressure near 92 to the dollar. In the US, inflation readings, GDP figures and the PCE price index this week will shape expectations about further rate increases in 2027.",
+   "At home, the Winter Session of Parliament opens on Monday and runs until December 30, and traders will watch for any economic bills or policy signals. The SEBI board also meets on Tuesday, with proposals on foreign investor relief and smaller SME IPO ticket sizes on the agenda. Weekly Nifty options expiry falls in the same week, which could add to swings."
+  ],
+  "s": [
+   {
+    "n": "Upstox: Week ahead, US inflation, crude oil, Nifty weekly expiry and FII activity",
+    "u": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
+   },
+   {
+    "n": "OrissaPOST: Oil, FII trading activity, US GDP, inflation data key stock market drivers next week",
+    "u": "https://www.orissapost.com/oil-fii-trading-activity-us-gdp-inflation-data-key-stock-market-drivers-next-week-analysts/"
+   },
+   {
+    "n": "Nation Press: Sensex, Nifty outlook, Fed hike, crude, US PCE data in focus",
+    "u": "https://www.nationpress.com/business/fed-crude-pce-data-to-steer-markets-next-week"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "छुट्टियों वाले हफ़्ते में कच्चा तेल, विदेशी निवेश और अमेरिकी आंकड़े तय करेंगे बाज़ार",
+   "d": "शुक्रवार को निफ़्टी 25,728.55 और सेंसेक्स 83,654 पर बंद हुआ। पिछले हफ़्ते विदेशी निवेशकों ने 10,393 करोड़ के शेयर ख़रीदे, सोमवार से संसद सत्र शुरू।",
+   "b": [
+    "इस हफ़्ते शेयर बाज़ार की चाल कच्चे तेल के दाम, विदेशी निवेशकों के पैसे और अमेरिका के आर्थिक आंकड़ों से तय होगी। बाज़ार जानकारों ने वीकेंड पर यह बात कही। शुक्रवार, 25 दिसंबर को क्रिसमस की छुट्टी है, इसलिए सिर्फ़ चार दिन कारोबार होगा।",
+    "पिछले हफ़्ते दो हफ़्ते की लगातार बढ़त टूट गई। अपस्टॉक्स के मुताबिक, शुक्रवार को निफ़्टी 50 करीब 0.75 फ़ीसदी गिरकर 25,728.55 पर बंद हुआ, जबकि सेंसेक्स करीब 1.1 फ़ीसदी टूटकर 83,654 पर रहा। निफ़्टी फिर 26,000 के स्तर को पार नहीं कर सका, जो कई हफ़्तों से छत बना हुआ है।",
+    "जानकारों के मुताबिक, ऊपर की तरफ़ 25,800 पहली बड़ी परीक्षा है। एक ब्रोकरेज प्रमुख ने कहा कि अगर निफ़्टी 25,800 के ऊपर टिकता है, तभी आगे का रुख़ सुधरेगा। नीचे की तरफ़ 25,450 और फिर 25,100 पर सपोर्ट माना जा रहा है। मोतीलाल ओसवाल के सिद्धार्थ खेमका का कहना है कि दुनिया और देश से मिले-जुले संकेतों की वजह से बाज़ार कुछ समय एक दायरे में घूम सकता है।",
+    "इस महीने विदेशी संस्थागत निवेशक लगातार ख़रीदारी कर रहे हैं। जानकारों के बताए आंकड़ों के मुताबिक, 14 से 18 दिसंबर के बीच उन्होंने कैश मार्केट में कुल 10,393 करोड़ रुपये के शेयर ख़रीदे। अमेरिकी फ़ेडरल रिज़र्व के ब्याज दर बढ़ाने के बाद दुनिया के बाज़ार सतर्क हैं, फिर भी इस ख़रीदारी से गिरावट सीमित रही।",
+    "सबसे बड़ी चिंता कच्चा तेल है। ईरान से जुड़े युद्ध और होर्मुज़ में जहाज़ों पर हमलों से तेल महंगा है और दाम ऊपर-नीचे हो रहे हैं। भारत अपना ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए इसका सीधा असर पड़ता है। रुपया डॉलर के मुक़ाबले 92 के पास दबाव में है। इस हफ़्ते अमेरिका में महंगाई, जीडीपी और पीसीई के आंकड़े आएंगे, जिनसे 2027 में ब्याज दरें और बढ़ने का अंदाज़ा लगेगा।",
+    "देश में सोमवार से संसद का शीतकालीन सत्र शुरू हो रहा है, जो 30 दिसंबर तक चलेगा। कारोबारी आर्थिक बिलों और नीति से जुड़े संकेतों पर नज़र रखेंगे। मंगलवार को सेबी बोर्ड की बैठक भी है, जिसमें विदेशी निवेशकों को राहत और एसएमई आईपीओ में छोटी रकम जैसे प्रस्ताव हैं। इसी हफ़्ते निफ़्टी की साप्ताहिक एक्सपायरी भी है, जिससे उतार-चढ़ाव बढ़ सकता है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Parliament building in New Delhi. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "avengers-doomsday-earns-about-rs-82-5-crore-on-sunday-its",
+  "cat": "Box office",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Avengers: Doomsday earns about Rs 82.5 crore on Sunday, its biggest day since opening; India total crosses Rs 358 crore in four days",
+  "d": "Trade trackers say English shows brought Rs 45 crore and Hindi Rs 30 crore of the Sunday haul despite mixed reviews; Shah Rukh Khan's King arrives on Thursday.",
+  "b": [
+   "Marvel's Avengers: Doomsday collected about Rs 82.5 crore net in India on Sunday, its fourth day in cinemas, according to trade estimates from Sacnilk and ScreenStat. That takes the film's India net total to roughly Rs 358.6 crore in four days, making it one of the fastest Hollywood films ever to cross Rs 350 crore in the country.",
+   "The Sunday figure was a small jump over Saturday's collection of about Rs 79 crore and the best day since the film's opening, when it earned between Rs 125 crore and Rs 126.5 crore net depending on the tracker. Sacnilk said the English version brought in about Rs 45 crore on Sunday and the Hindi dubbed version about Rs 30 crore, with the rest coming from Tamil, Telugu and other languages.",
+   "The numbers are notable because the film has drawn mixed to negative reviews from many critics. ScreenStat said the bad reviews were already in circulation by the weekend, yet audiences kept filling halls, especially in big cities and premium formats such as IMAX and 4DX. Early partial counts on Sunday afternoon had shown about Rs 55 crore by 4 pm, before evening shows pushed the day's total higher.",
+   "The trackers' figures differ slightly. Sacnilk's live tracker listed an opening weekend total that does not match its own daily numbers, and the producers have not released official India figures. The estimates should therefore be read as approximate.",
+   "The real test begins on Monday, when weekday collections usually fall sharply. The film also faces its first big Indian rival this week: Shah Rukh Khan's King releases on Thursday, December 24, and its advance bookings had crossed Rs 15 crore four days before release. Theatre owners expect screens to be split between the two films over the Christmas weekend.",
+   "Avengers: Doomsday brings back Robert Downey Jr to the Marvel universe as the villain Doctor Doom, and is directed by Anthony and Joe Russo. Its India run has already beaten the full lifetime totals of most Hollywood releases in the country, and how well it holds in its second week will decide how close it gets to the all-time records for a Hollywood film in India."
+  ],
+  "s": [
+   {
+    "n": "Sacnilk: Avengers Doomsday box office collection day 4",
+    "u": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_4"
+   },
+   {
+    "n": "ScreenStat: Avengers Doomsday India total hits Rs 358.63 crore in four days",
+    "u": "https://screenstat.in/avengers-doomsday-india-box-office-358-crore/"
+   },
+   {
+    "n": "Koimoi: Avengers Doomsday India box office opening records",
+    "u": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-opening-records-all-10-massive-day-1-milestones-hit-by-robert-downey-jrs-4th-100-crore-film/"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "एवेंजर्स: डूम्सडे ने रविवार को कमाए करीब 82.5 करोड़, चार दिन में 358 करोड़ पार",
+   "d": "ट्रेड ट्रैकर्स के मुताबिक रविवार की कमाई में अंग्रेज़ी शो से 45 करोड़ और हिंदी से 30 करोड़ आए। गुरुवार को शाहरुख़ ख़ान की 'किंग' रिलीज़ हो रही है।",
+   "b": [
+    "मार्वल की फ़िल्म एवेंजर्स: डूम्सडे ने रिलीज़ के चौथे दिन रविवार को भारत में करीब 82.5 करोड़ रुपये नेट कमाए। सैकनिल्क और स्क्रीनस्टैट के अनुमानों के मुताबिक, चार दिन में फ़िल्म की भारत में कुल नेट कमाई करीब 358.6 करोड़ रुपये हो गई है। देश में 350 करोड़ पार करने वाली यह सबसे तेज़ हॉलीवुड फ़िल्मों में से एक बन गई है।",
+    "रविवार की कमाई शनिवार के करीब 79 करोड़ से थोड़ी ज़्यादा रही और ओपनिंग डे के बाद यह सबसे बड़ा दिन रहा। पहले दिन ट्रैकर के हिसाब से फ़िल्म ने 125 से 126.5 करोड़ रुपये नेट कमाए थे। सैकनिल्क के मुताबिक, रविवार को अंग्रेज़ी वर्ज़न से करीब 45 करोड़ और हिंदी डब से करीब 30 करोड़ आए। बाक़ी कमाई तमिल, तेलुगु और दूसरी भाषाओं से हुई।",
+    "ये आंकड़े इसलिए ख़ास हैं, क्योंकि कई समीक्षकों ने फ़िल्म को मिले-जुले या ख़राब रिव्यू दिए हैं। स्क्रीनस्टैट का कहना है कि वीकेंड तक ख़राब रिव्यू फैल चुके थे, फिर भी दर्शक थिएटर भरते रहे, ख़ासकर बड़े शहरों और आईमैक्स, 4DX जैसे प्रीमियम फ़ॉर्मैट में। रविवार दोपहर 4 बजे तक करीब 55 करोड़ ही आए थे, फिर शाम के शो ने आंकड़ा ऊपर पहुंचाया।",
+    "ट्रैकर्स के आंकड़ों में थोड़ा फ़र्क़ है। सैकनिल्क के लाइव ट्रैकर में ओपनिंग वीकेंड का जो आंकड़ा है, वह उसके अपने रोज़ के आंकड़ों से मेल नहीं खाता। प्रोड्यूसर्स ने भारत के आधिकारिक आंकड़े जारी नहीं किए हैं, इसलिए इन्हें अनुमान ही मानना चाहिए।",
+    "असली परीक्षा सोमवार से शुरू होगी, जब आम तौर पर कमाई तेज़ी से गिरती है। इस हफ़्ते फ़िल्म के सामने पहली बड़ी भारतीय टक्कर भी है। शाहरुख़ ख़ान की 'किंग' गुरुवार, 24 दिसंबर को रिलीज़ हो रही है, और रिलीज़ से चार दिन पहले ही इसकी एडवांस बुकिंग 15 करोड़ पार कर चुकी थी। थिएटर मालिकों को उम्मीद है कि क्रिसमस वीकेंड पर स्क्रीनें दोनों फ़िल्मों में बंटेंगी।",
+    "एवेंजर्स: डूम्सडे में रॉबर्ट डाउनी जूनियर मार्वल की दुनिया में विलेन डॉक्टर डूम बनकर लौटे हैं। फ़िल्म के निर्देशक एंथनी और जो रूसो हैं। भारत में यह पहले ही ज़्यादातर हॉलीवुड फ़िल्मों की पूरी कमाई पीछे छोड़ चुकी है। दूसरे हफ़्ते में फ़िल्म कितना टिकती है, इसी से तय होगा कि यह भारत में हॉलीवुड फ़िल्मों के रिकॉर्ड के कितने क़रीब पहुंचेगी।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Robert Downey Jr, who plays Doctor Doom in Avengers: Doomsday. File photo.",
+   "Gage Skidmore",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "Robert_Downey_Jr_2014_Comic_Con_(cropped).jpg",
+   "50% 44%"
+  ]
+ },
+ {
+  "id": "mohan-yadav-s-cabinet-meets-in-chitrakoot-today-its-tenth",
+  "cat": "Madhya Pradesh",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Mohan Yadav's cabinet meets in Chitrakoot today, its tenth 'destination cabinet', with Vindhya's development and Ram's exile land in focus",
+  "d": "The Chief Minister flew in straight from the BJP National Executive in Delhi; a two-day Seva Chintan Shivir for ministers follows, with BJP president Nitin Nabin expected.",
+  "b": [
+   "Madhya Pradesh Chief Minister Mohan Yadav will chair a cabinet meeting in Chitrakoot on Monday, December 21, the tenth time his government is holding a 'destination cabinet' away from the state capital Bhopal. Yadav has called the meeting a significant step for the development of the Vindhya region, according to reports in The Hans India and other outlets.",
+   "Chitrakoot, in Satna district on the border with Uttar Pradesh, is revered as the place where Lord Ram spent a large part of his exile. The government has been developing the Ram Van Gaman Path, a route tracing places linked to Ram's journey, and officials expect the cabinet to take decisions on religious tourism, roads and other projects for the Vindhya area, which includes Rewa, Satna, Sidhi, Singrauli and nearby districts.",
+   "Yadav was due to travel straight to Chitrakoot from New Delhi on Sunday evening after the BJP's National Executive meeting ended, Free Press Journal reported. ETV Bharat said the cabinet would be followed by a two-day Seva Chintan Shivir, a brainstorming camp for ministers, on December 21 and 22, and that BJP national president Nitin Nabin is expected to attend. Reports said the Chief Minister also planned to review the testing of Narmada water during the visit.",
+   "The 'destination cabinet' idea, in which the council of ministers meets at places of religious, historical or regional importance, has become a signature of Yadav's government. Earlier meetings have been held at places such as Maheshwar, Pachmarhi and Indore. Officials say meeting in different regions helps ministers see local needs and sends a message that development is not limited to Bhopal.",
+   "The Vindhya region has often complained of being left behind compared with Malwa and central Madhya Pradesh, and the BJP sees it as important ground ahead of future elections.",
+   "The Seva Chintan Shivir is meant to let ministers review the work of their departments, discuss the government's plans for the next two years and hear from party leaders on how to take schemes to people. Similar camps have been held by BJP governments in other states.",
+   "Decisions from the Chitrakoot cabinet are expected to be announced by the government after the meeting on Monday."
+  ],
+  "s": [
+   {
+    "n": "The Hans India: Chitrakoot destination cabinet a key step for Vindhya region development, says CM Yadav",
+    "u": "https://www.thehansindia.com/news/national/chitrakoot-destination-cabinet-a-key-step-for-vindhya-region-development-says-cm-yadav-1153834"
+   },
+   {
+    "n": "Free Press Journal: MP CM to reach Chitrakoot directly from BJP National Executive meet",
+    "u": "https://www.freepressjournal.in/indore/mp-cm-mohan-yadav-to-reach-chitrakoot-directly-from-bjp-national-executive-meet-for-governments-chintan-baithak"
+   },
+   {
+    "n": "ETV Bharat: Mohan Yadav cabinet in Chitrakoot on December 21, BJP chintan shivir next day",
+    "u": "https://www.etvbharat.com/hi/state/satna-mohan-yadav-cabinet-meeting-chitrakoot-narmada-water-poojan-bjp-chintan-shivir-mps26121904558"
+   },
+   {
+    "n": "Indian Masterminds: MP to hold destination cabinet meeting in Chitrakoot",
+    "u": "https://indianmasterminds.com/news/mp-destination-cabinet-meeting-chitrakoot-mohan-yadav-254759/"
+   }
+  ],
+  "hi": {
+   "h": "चित्रकूट में आज मोहन यादव कैबिनेट, विंध्य के विकास पर रहेगा ज़ोर",
+   "d": "यह सरकार की दसवीं 'डेस्टिनेशन कैबिनेट' है। मुख्यमंत्री दिल्ली में भाजपा कार्यकारिणी से सीधे चित्रकूट पहुंचे। इसके बाद मंत्रियों का दो दिन का सेवा चिंतन शिविर होगा।",
+   "b": [
+    "मध्य प्रदेश के मुख्यमंत्री मोहन यादव सोमवार, 21 दिसंबर को चित्रकूट में कैबिनेट बैठक करेंगे। राजधानी भोपाल से बाहर यह सरकार की दसवीं 'डेस्टिनेशन कैबिनेट' है। द हंस इंडिया और दूसरी रिपोर्टों के मुताबिक, यादव ने इसे विंध्य इलाक़े के विकास के लिए अहम क़दम बताया है।",
+    "उत्तर प्रदेश की सीमा से लगे सतना ज़िले का चित्रकूट वह जगह मानी जाती है, जहां भगवान राम ने वनवास का बड़ा हिस्सा बिताया। सरकार राम वन गमन पथ बना रही है, जो राम की यात्रा से जुड़ी जगहों को जोड़ता है। अफ़सरों को उम्मीद है कि कैबिनेट धार्मिक पर्यटन, सड़कों और विंध्य के दूसरे प्रोजेक्टों पर फ़ैसले लेगी। इस इलाक़े में रीवा, सतना, सीधी, सिंगरौली और आसपास के ज़िले आते हैं।",
+    "फ़्री प्रेस जर्नल के मुताबिक, रविवार शाम दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी ख़त्म होने के बाद यादव सीधे चित्रकूट जाने वाले थे। ईटीवी भारत के मुताबिक, कैबिनेट के बाद 21 और 22 दिसंबर को मंत्रियों का दो दिन का सेवा चिंतन शिविर होगा, जिसमें भाजपा अध्यक्ष नितिन नबीन के आने की उम्मीद है। रिपोर्टों के मुताबिक, मुख्यमंत्री इस दौरे में नर्मदा जल की जांच की समीक्षा भी करेंगे।",
+    "धार्मिक, ऐतिहासिक या इलाक़ाई महत्व की जगहों पर मंत्रिपरिषद की बैठक करना यादव सरकार की पहचान बन गई है। इससे पहले महेश्वर, पचमढ़ी और इंदौर जैसी जगहों पर बैठकें हो चुकी हैं। अफ़सरों का कहना है कि अलग-अलग इलाक़ों में बैठक से मंत्री वहां की ज़रूरतें समझते हैं और यह संदेश जाता है कि विकास सिर्फ़ भोपाल तक सीमित नहीं है।",
+    "विंध्य के लोग अक्सर शिकायत करते रहे हैं कि मालवा और मध्य इलाक़े के मुक़ाबले वे पीछे छूट गए। भाजपा आगे के चुनावों के लिए इस इलाक़े को अहम मानती है।",
+    "सेवा चिंतन शिविर में मंत्री अपने विभागों के काम की समीक्षा करेंगे, अगले दो साल की योजनाओं पर बात करेंगे और पार्टी नेताओं से सुनेंगे कि योजनाओं को लोगों तक कैसे पहुंचाया जाए। दूसरे राज्यों में भी भाजपा सरकारें ऐसे शिविर करती रही हैं।",
+    "चित्रकूट कैबिनेट के फ़ैसलों की जानकारी सरकार सोमवार को बैठक के बाद देगी।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "Ramghat on the Mandakini river in Chitrakoot. File photo.",
+   "vaticanus",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "Chitrakoot_(4750024971).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "tamil-nadu-won-t-let-karnataka-lay-even-a-single-brick-at",
+  "cat": "Tamil Nadu",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Tamil Nadu won't let Karnataka lay 'even a single brick' at Mekedatu, says minister Anand, promising a legal fight over the Cauvery dam",
+  "d": "Speaking in Nagapattinam after reports that Karnataka got permission for a site survey, the Water Resources Minister told delta farmers not to worry; Karnataka has sent a revised project report to the Central Water Commission.",
+  "b": [
+   "Tamil Nadu will not allow Karnataka to build a dam across the Cauvery at Mekedatu, the state's Water Resources Minister N Anand said on Sunday, promising to fight the project in the courts. 'At no point will the Tamil Nadu government allow them to lay even a single brick,' he told reporters in Nagapattinam, according to PTI reports carried by Deccan Herald and ThePrint.",
+   "Anand was responding to reports that Karnataka had received permission to carry out a survey at the proposed dam site near the Tamil Nadu border. He said the state would face the move legally and asked farmers in the Cauvery delta not to worry, adding that the government would protect their share of water.",
+   "Karnataka wants to build a balancing reservoir and drinking water project at Mekedatu, in Ramanagara district, to supply Bengaluru and generate power. It says the dam would not affect the water it must release to Tamil Nadu under the Supreme Court's 2018 verdict. Tamil Nadu argues that any new storage upstream would cut the flow reaching the delta, especially in lean years, and that no project should be cleared without its consent.",
+   "According to a December 17 report, Karnataka has submitted a revised detailed project report to the Central Water Commission and urged the Centre to approve it quickly. Tamil Nadu sent officials, not its minister, to the Delhi meeting where the issue came up. The consolidated report is expected to reach the Centre by the end of January, after which a central team may visit the affected areas.",
+   "The dispute has a long legal trail. In November, Anand met Union Jal Shakti Minister C R Patil and urged him not to clear the project. Tamil Nadu filed a case before the National Green Tribunal on May 27 this year, and the state Assembly passed a resolution on June 19 opposing any approval. The state has also gone to the Supreme Court in the matter.",
+   "Mekedatu is one of the few issues on which Tamil Nadu's parties speak with one voice, and the new government led by Chief Minister Vijay is keen to show it will be as firm as its predecessors. In Karnataka, Congress and BJP leaders alike back the dam, so neither side is likely to step back before the Centre decides on the report."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: Tamil Nadu won't allow single brick for Mekedatu dam, says minister Anand",
+    "u": "https://www.deccanherald.com/india/tamil-nadu-wont-allow-single-brick-for-mekedatu-dam-state-minister-anand-4261423"
+   },
+   {
+    "n": "ThePrint: TN won't allow single brick for Mekedatu, says minister Anand",
+    "u": "https://theprint.in/india/tn-wont-allow-single-brick-for-mekedatu-says-minister-anand/3131910/"
+   },
+   {
+    "n": "Siasat: Tamil Nadu won't allow Mekedatu project",
+    "u": "https://www.siasat.com/tamil-nadu-wont-allow-mekedatu-project-says-minister-anand-3604997/"
+   },
+   {
+    "n": "WebIndia123: Tamil Nadu urges Centre not to grant approval for Mekedatu",
+    "u": "https://news.webindia123.com/news/Articles/India/20261118/4521483.html"
+   }
+  ],
+  "hi": {
+   "h": "मेकेदातु पर तमिलनाडु का ऐलान- कर्नाटक को एक ईंट भी नहीं रखने देंगे",
+   "d": "नागपट्टिनम में जल संसाधन मंत्री आनंद ने कहा कि राज्य क़ानूनी लड़ाई लड़ेगा। कर्नाटक ने केंद्रीय जल आयोग को बांध की नई रिपोर्ट भेजी है।",
+   "b": [
+    "तमिलनाडु के जल संसाधन मंत्री एन आनंद ने रविवार को कहा कि राज्य कर्नाटक को मेकेदातु में कावेरी पर बांध नहीं बनाने देगा और इसके ख़िलाफ़ कोर्ट में लड़ेगा। डेक्कन हेराल्ड और द प्रिंट में छपी पीटीआई की रिपोर्ट के मुताबिक, नागपट्टिनम में उन्होंने कहा, 'तमिलनाडु सरकार किसी भी हाल में उन्हें एक ईंट भी नहीं रखने देगी।'",
+    "आनंद उन ख़बरों पर बोल रहे थे, जिनमें कहा गया कि कर्नाटक को तमिलनाडु सीमा के पास बांध वाली जगह का सर्वे करने की इजाज़त मिल गई है। उन्होंने कहा कि राज्य क़ानूनी तरीक़े से इसका सामना करेगा। उन्होंने कावेरी डेल्टा के किसानों से कहा कि वे चिंता न करें, सरकार उनके हिस्से का पानी बचाएगी।",
+    "कर्नाटक रामनगर ज़िले के मेकेदातु में एक बैलेंसिंग जलाशय और पेयजल प्रोजेक्ट बनाना चाहता है, ताकि बेंगलुरु को पानी मिले और बिजली बने। उसका कहना है कि 2018 के सुप्रीम कोर्ट फ़ैसले के तहत तमिलनाडु को जो पानी देना है, उस पर इसका असर नहीं होगा। तमिलनाडु का कहना है कि ऊपर नया भंडारण बनने से डेल्टा तक कम पानी पहुंचेगा, ख़ासकर कम बारिश वाले सालों में, और उसकी सहमति के बिना कोई प्रोजेक्ट मंज़ूर नहीं होना चाहिए।",
+    "17 दिसंबर की एक रिपोर्ट के मुताबिक, कर्नाटक ने केंद्रीय जल आयोग को बांध की नई विस्तृत प्रोजेक्ट रिपोर्ट सौंपी है और केंद्र से जल्दी मंज़ूरी मांगी है। दिल्ली की जिस बैठक में यह मुद्दा उठा, उसमें तमिलनाडु ने मंत्री की जगह अफ़सर भेजे। पूरी रिपोर्ट जनवरी के आख़िर तक केंद्र को मिलने की उम्मीद है। इसके बाद केंद्र की टीम प्रभावित इलाक़ों का दौरा कर सकती है।",
+    "यह झगड़ा लंबे समय से अदालतों में है। नवंबर में आनंद ने केंद्रीय जल शक्ति मंत्री सी आर पाटिल से मिलकर प्रोजेक्ट को मंज़ूरी न देने की मांग की थी। तमिलनाडु ने इस साल 27 मई को नेशनल ग्रीन ट्रिब्यूनल में मामला दायर किया और 19 जून को विधानसभा ने मंज़ूरी के विरोध में प्रस्ताव पास किया। राज्य सुप्रीम कोर्ट भी जा चुका है।",
+    "मेकेदातु उन गिने-चुने मुद्दों में है, जिन पर तमिलनाडु की सभी पार्टियां एक सुर में बोलती हैं। मुख्यमंत्री विजय की नई सरकार दिखाना चाहती है कि वह पिछली सरकारों जितनी ही सख़्त है। कर्नाटक में कांग्रेस और भाजपा दोनों बांध के पक्ष में हैं। इसलिए केंद्र के फ़ैसले से पहले कोई भी पक्ष पीछे हटता नहीं दिखता।"
+   ]
+  },
+  "st": "tamil-nadu",
+  "tr": {
+   "h": "மேகதாதுவில் கர்நாடகா ஒரு செங்கல் கூட வைக்க விடமாட்டோம்: அமைச்சர் ஆனந்த்",
+   "d": "நாகப்பட்டினத்தில் பேசிய நீர்வளத்துறை அமைச்சர், சட்டப்படி போராடுவோம் என்றும் டெல்டா விவசாயிகள் கவலைப்பட வேண்டாம் என்றும் கூறினார். கர்நாடகா திருத்திய திட்ட அறிக்கையை மத்திய நீர் ஆணையத்திடம் சமர்ப்பித்துள்ளது.",
+   "b": [
+    "மேகதாதுவில் காவிரியின் குறுக்கே கர்நாடகா அணை கட்ட தமிழ்நாடு அனுமதிக்காது என்று மாநில நீர்வளத்துறை அமைச்சர் என் ஆனந்த் ஞாயிற்றுக்கிழமை தெரிவித்தார். இதை நீதிமன்றத்தில் எதிர்த்துப் போராடுவோம் என்றும் அவர் கூறினார். டெக்கான் ஹெரால்டு மற்றும் தி பிரிண்ட் வெளியிட்ட பிடிஐ செய்தியின்படி, நாகப்பட்டினத்தில் அவர், 'எந்த நிலையிலும் ஒரு செங்கல் கூட வைக்க தமிழ்நாடு அரசு அனுமதிக்காது' என்றார்.",
+    "தமிழ்நாடு எல்லைக்கு அருகே உள்ள அணைத் தளத்தில் ஆய்வு நடத்த கர்நாடகாவுக்கு அனுமதி கிடைத்ததாக வந்த செய்திகளுக்கு அவர் பதிலளித்தார். இதைச் சட்டப்படி எதிர்கொள்வோம் என்றும், டெல்டா விவசாயிகள் கவலைப்பட வேண்டாம், அவர்களின் தண்ணீர்ப் பங்கை அரசு பாதுகாக்கும் என்றும் அவர் கூறினார்.",
+    "பெங்களூருக்குக் குடிநீர் வழங்கவும் மின்சாரம் தயாரிக்கவும் ராமநகரா மாவட்டத்தில் உள்ள மேகதாதுவில் சமநிலை நீர்த்தேக்கம் கட்ட கர்நாடகா விரும்புகிறது. 2018 உச்ச நீதிமன்றத் தீர்ப்பின்படி தமிழ்நாட்டுக்கு வழங்க வேண்டிய தண்ணீரை இது பாதிக்காது என்று அது கூறுகிறது. ஆனால் மேலே புதிய சேமிப்பு வந்தால், குறிப்பாக மழை குறைந்த ஆண்டுகளில், டெல்டாவுக்கு வரும் நீர் குறையும் என்றும், தனது ஒப்புதல் இல்லாமல் எந்தத் திட்டத்துக்கும் அனுமதி தரக்கூடாது என்றும் தமிழ்நாடு வாதிடுகிறது.",
+    "டிசம்பர் 17 செய்தி ஒன்றின்படி, கர்நாடகா திருத்திய விரிவான திட்ட அறிக்கையை மத்திய நீர் ஆணையத்திடம் சமர்ப்பித்து, விரைவில் ஒப்புதல் தருமாறு மத்திய அரசை வலியுறுத்தியுள்ளது. இந்த விவகாரம் எழுந்த டெல்லி கூட்டத்துக்கு தமிழ்நாடு அமைச்சருக்குப் பதிலாக அதிகாரிகளை அனுப்பியது. ஒருங்கிணைந்த அறிக்கை ஜனவரி இறுதிக்குள் மத்திய அரசுக்குச் செல்லும் என்றும், அதன் பின் மத்தியக் குழு பாதிக்கப்படும் பகுதிகளைப் பார்வையிடலாம் என்றும் எதிர்பார்க்கப்படுகிறது.",
+    "இந்தச் சர்ச்சை நீண்ட காலமாக நீதிமன்றங்களில் உள்ளது. நவம்பரில் ஆனந்த், மத்திய ஜல் சக்தி அமைச்சர் சி ஆர் பாட்டீலைச் சந்தித்து திட்டத்துக்கு ஒப்புதல் தர வேண்டாம் என்று கேட்டுக்கொண்டார். இந்த ஆண்டு மே 27 அன்று தமிழ்நாடு தேசிய பசுமைத் தீர்ப்பாயத்தில் வழக்குத் தொடர்ந்தது. ஜூன் 19 அன்று சட்டப்பேரவை எந்த ஒப்புதலையும் எதிர்த்துத் தீர்மானம் நிறைவேற்றியது. மாநில அரசு உச்ச நீதிமன்றத்தையும் அணுகியுள்ளது.",
+    "தமிழ்நாட்டின் எல்லாக் கட்சிகளும் ஒரே குரலில் பேசும் சில விவகாரங்களில் மேகதாதுவும் ஒன்று. முதல்வர் விஜய் தலைமையிலான புதிய அரசு, முந்தைய அரசுகளைப் போலவே உறுதியாக இருப்பதைக் காட்ட விரும்புகிறது. கர்நாடகாவில் காங்கிரஸ், பாஜக இரண்டுமே அணையை ஆதரிக்கின்றன. எனவே அறிக்கை மீது மத்திய அரசு முடிவெடுக்கும் முன் எந்தத் தரப்பும் பின்வாங்க வாய்ப்பில்லை."
+   ]
+  },
+  "ph": [
+   "The Cauvery river at Mekedatu. File photo.",
+   "Rayabhari",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "Mekedatu_in_summer_2012.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "rahul-gandhi-is-the-biggest-hurdle-to-india-s-progress-amit",
+  "cat": "Parties",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Rahul Gandhi is the biggest hurdle to India's progress, Amit Shah tells BJP National Executive; warns allies like Akhilesh of the same fate",
+  "d": "Shah called the opposition 'incompetent' and said Congress failed the test of political understanding on the women's reservation law, on the eve of a short Winter Session.",
+  "b": [
+   "Union Home Minister Amit Shah on Sunday called Leader of Opposition Rahul Gandhi the biggest obstacle to India's progress, telling the BJP's National Executive meeting in New Delhi that the main hurdle the country had faced over the last 12 years was an opposition he described as incompetent, according to reports by PTI and other outlets.",
+   "Shah said no opposition leader in India's democratic history had been as ineffective as Gandhi, and that the Congress leader had built an 'imaginary paradise' for himself, the Daily Pioneer reported. He said the Congress had been tested on its political understanding when Parliament passed the Nari Shakti Vandan Adhiniyam and the related constitutional amendment, and had failed that test.",
+   "According to Varthabharati, Shah also said that anyone who joined hands with Gandhi met the same political fate, and he named Samajwadi Party chief Akhilesh Yadav in that warning. The remark is significant because the SP and the Congress are expected to fight the 2027 Uttar Pradesh Assembly election together, and BJP leaders have been trying to paint the alliance as weak.",
+   "The two-day National Executive, the BJP's first under president Nitin Nabin, ended on Sunday with Prime Minister Narendra Modi telling leaders that service to the poor must define the party alongside nationalism. The meeting adopted a 10-point resolution on welfare for the poor, women and youth.",
+   "Shah's attack came a day before the Winter Session of Parliament opens on Monday. The session is scheduled to run until December 30 with only seven sittings, and opposition parties listed more than 50 issues they want debated at Sunday's all-party meeting. Parliamentary Affairs Minister Kiren Rijiju appealed to the opposition on Sunday to let both Houses function.",
+   "The Congress has not formally responded to Shah's remarks. Its leaders have earlier accused the BJP of using personal attacks to avoid questions on jobs, prices and the US tariff deal, and said Gandhi would raise these issues in Parliament. Earlier this month, Shah told Gandhi in the Rajya Sabha that 'Delhi is still far' for him, during the debate on the delimitation bills."
+  ],
+  "s": [
+   {
+    "n": "Daily Pioneer: Amit Shah calls Rahul Gandhi 'biggest hurdle' to India's progress",
+    "u": "https://dailypioneer.com/india/amit-shah-rahul-gandhi-biggest-hurdle-india-progress-opposition"
+   },
+   {
+    "n": "Siasat: Amit Shah calls Rahul Gandhi biggest hurdle to India's progress",
+    "u": "https://www.siasat.com/amit-shah-calls-rahul-gandhi-biggest-hurdle-to-indias-progress-3605087/"
+   },
+   {
+    "n": "Varthabharati: Amit Shah at BJP national executive meet",
+    "u": "https://english.varthabharati.in/india/amit-shah-calls-rahul-gandhi-biggest-hurdle-to-indias-progress-at-bjp-national-executive-meet-2300183"
+   }
+  ],
+  "hi": {
+   "h": "अमित शाह बोले- देश की तरक़्क़ी में राहुल गांधी सबसे बड़ी रुकावट",
+   "d": "भाजपा की राष्ट्रीय कार्यकारिणी में शाह ने विपक्ष को 'नाकाबिल' कहा और अखिलेश जैसे साथियों को भी वही हश्र होने की चेतावनी दी।",
+   "b": [
+    "केंद्रीय गृह मंत्री अमित शाह ने रविवार को नेता प्रतिपक्ष राहुल गांधी को देश की तरक़्क़ी में सबसे बड़ी रुकावट बताया। पीटीआई और दूसरी रिपोर्टों के मुताबिक, नई दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी की बैठक में उन्होंने कहा कि पिछले 12 साल में देश के सामने सबसे बड़ी अड़चन एक 'नाकाबिल' विपक्ष रहा है।",
+    "डेली पायनियर के मुताबिक, शाह ने कहा कि भारत के लोकतंत्र के इतिहास में राहुल जितना कमज़ोर विपक्षी नेता कोई नहीं हुआ। उन्होंने कहा कि राहुल ने अपने लिए एक 'काल्पनिक जन्नत' बना रखी है। शाह ने कहा कि संसद में नारी शक्ति वंदन अधिनियम और उससे जुड़ा संविधान संशोधन पास होते वक़्त कांग्रेस की सियासी समझ की परीक्षा हुई थी, और वह उसमें फ़ेल हो गई।",
+    "वार्ताभारती के मुताबिक, शाह ने यह भी कहा कि जो भी राहुल से हाथ मिलाता है, उसका सियासी हश्र भी वैसा ही होता है। इस चेतावनी में उन्होंने सपा प्रमुख अखिलेश यादव का नाम लिया। यह बात अहम है, क्योंकि 2027 का यूपी विधानसभा चुनाव सपा और कांग्रेस के साथ लड़ने की उम्मीद है, और भाजपा नेता इस गठबंधन को कमज़ोर दिखाने में लगे हैं।",
+    "भाजपा की दो दिन की राष्ट्रीय कार्यकारिणी रविवार को ख़त्म हुई। पार्टी अध्यक्ष नितिन नबीन के कार्यकाल में यह पहली ऐसी बैठक थी। आख़िर में प्रधानमंत्री नरेंद्र मोदी ने कहा कि राष्ट्रवाद के साथ ग़रीबों की सेवा भी भाजपा की पहचान होनी चाहिए। बैठक में ग़रीब, महिलाओं और युवाओं की भलाई पर 10 बिंदुओं का प्रस्ताव पास हुआ।",
+    "शाह का यह हमला सोमवार से शुरू हो रहे संसद के शीतकालीन सत्र से एक दिन पहले आया है। सत्र 30 दिसंबर तक चलेगा और इसमें सिर्फ़ सात बैठकें होंगी। रविवार की सर्वदलीय बैठक में विपक्ष ने 50 से ज़्यादा मुद्दों पर बहस मांगी। संसदीय कार्य मंत्री किरेन रिजिजू ने रविवार को विपक्ष से दोनों सदन चलने देने की अपील की।",
+    "कांग्रेस ने शाह के बयान पर अभी औपचारिक जवाब नहीं दिया है। उसके नेता पहले भी आरोप लगाते रहे हैं कि भाजपा नौकरी, महंगाई और अमेरिकी टैरिफ़ डील जैसे सवालों से बचने के लिए निजी हमले करती है, और राहुल ये मुद्दे संसद में उठाएंगे। इसी महीने परिसीमन बिलों पर राज्यसभा की बहस में शाह ने राहुल से कहा था कि 'दिल्ली अभी दूर है'।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Rahul Gandhi, Leader of the Opposition in Lok Sabha (2018). File photo.",
+   "Sidheeq",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Rahul_Gandhi_in_Shillong_(cropped).jpg",
+   "50% 6%"
+  ],
+  "lead": 1
+ },
+ {
+  "id": "noida-man-was-strangled-in-a-moving-car-by-his-son-and-son",
+  "cat": "Crime",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Noida man was strangled in a moving car by his son and son-in-law over an ancestral plot, police say; both arrested two weeks after charred body found",
+  "d": "Lalit Bansal, 60, of Barauli village was taken out on the pretext of buying building material; his body was found burnt near railway tracks in Ghaziabad's Bhojpur on December 7.",
+  "b": [
+   "Police in Ghaziabad say they have solved the murder of a 60-year-old Noida man whose charred body was found near railway tracks earlier this month, and have arrested his son and son-in-law, the Millennium Post reported on Sunday.",
+   "The victim was identified as Lalit Bansal of Barauli village in the Bisrakh police station area of Gautam Buddh Nagar. His body, badly burnt, was found near the railway tracks in Kilhaura village under Bhojpur police station in Ghaziabad district on December 7. It took police several days to identify him.",
+   "According to police, Lalit's son Keshav and son-in-law Shubham planned the killing in advance. They allegedly took him along in a car on the pretext of arranging construction material and drove towards Bhojpur. On the way, police said, they strangled him with a rope inside the moving car, left the body near the tracks, poured petrol over it and set it on fire to hide his identity.",
+   "Investigators said the motive was a dispute over an ancestral plot. The two accused were arrested on Sunday, and police said they confessed during questioning. The car used in the crime and other evidence are being recovered. Officials said the accused would be produced in court and sent to judicial custody.",
+   "Police also found that Lalit himself had been arrested in 2024 for allegedly shooting his wife dead, and had been out on bail since May 2025. Officers said they were checking whether the earlier case and the family's anger over it played a part in the killing, along with the property dispute.",
+   "The case is the latest in a series of killings within families over land in western Uttar Pradesh and the National Capital Region, where land prices have risen sharply with new expressways, the Jewar airport and industrial projects. Police officials say many such disputes over inherited plots turn violent, and have urged families to settle them through courts and revenue officers.",
+   "The account of the crime comes from the police as reported by one outlet, and other details may change as the investigation goes on."
+  ],
+  "s": [
+   {
+    "n": "Millennium Post: Son, son-in-law kill father, torch body to conceal identity",
+    "u": "https://www.millenniumpost.in/delhi/gzb-son-son-in-law-kill-father-torch-body-to-conceal-identity-687660"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "नोएडा: पुश्तैनी ज़मीन के लिए बेटे और दामाद ने चलती कार में पिता का गला घोंटा",
+   "d": "पुलिस के मुताबिक बरौली गांव के 60 साल के ललित बंसल को निर्माण सामग्री दिलाने के बहाने ले जाया गया। 7 दिसंबर को ग़ाज़ियाबाद के भोजपुर में रेल पटरी के पास उनकी जली लाश मिली थी।",
+   "b": [
+    "ग़ाज़ियाबाद पुलिस का कहना है कि उसने नोएडा के 60 साल के एक व्यक्ति की हत्या का मामला सुलझा लिया है। उनकी जली हुई लाश इस महीने की शुरुआत में रेल पटरी के पास मिली थी। मिलेनियम पोस्ट की रविवार की रिपोर्ट के मुताबिक, पुलिस ने उनके बेटे और दामाद को गिरफ़्तार किया है।",
+    "मृतक की पहचान गौतम बुद्ध नगर के बिसरख थाना इलाक़े के बरौली गांव के ललित बंसल के रूप में हुई। 7 दिसंबर को ग़ाज़ियाबाद के भोजपुर थाना इलाक़े के किल्हौड़ा गांव में रेल पटरी के पास उनकी बुरी तरह जली लाश मिली थी। पहचान में पुलिस को कई दिन लगे।",
+    "पुलिस के मुताबिक, ललित के बेटे केशव और दामाद शुभम ने पहले से हत्या की योजना बनाई थी। वे निर्माण सामग्री दिलाने के बहाने उन्हें कार में भोजपुर की ओर ले गए। पुलिस का कहना है कि रास्ते में चलती कार में रस्सी से उनका गला घोंट दिया गया। फिर लाश को पटरी के पास फेंककर पेट्रोल डाला और आग लगा दी, ताकि पहचान न हो सके।",
+    "जांच करने वालों के मुताबिक, झगड़ा पुश्तैनी प्लॉट को लेकर था। दोनों आरोपियों को रविवार को गिरफ़्तार किया गया। पुलिस का कहना है कि पूछताछ में उन्होंने जुर्म क़बूल कर लिया है। वारदात में इस्तेमाल कार और दूसरे सबूत जुटाए जा रहे हैं। आरोपियों को कोर्ट में पेश कर जेल भेजा जाएगा।",
+    "पुलिस को यह भी पता चला कि 2024 में ललित ख़ुद अपनी पत्नी को गोली मारकर हत्या करने के आरोप में गिरफ़्तार हुए थे। मई 2025 से वे ज़मानत पर बाहर थे। अफ़सरों का कहना है कि वे देख रहे हैं कि ज़मीन के झगड़े के साथ-साथ उस पुराने मामले को लेकर परिवार की नाराज़गी भी हत्या की वजह तो नहीं बनी।",
+    "पश्चिमी यूपी और एनसीआर में ज़मीन को लेकर परिवारों के अंदर हत्याओं की यह एक और घटना है। नए एक्सप्रेसवे, जेवर एयरपोर्ट और उद्योगों की वजह से यहां ज़मीन के दाम तेज़ी से बढ़े हैं। पुलिस अफ़सरों का कहना है कि पुश्तैनी प्लॉट के ऐसे कई झगड़े हिंसा तक पहुंच जाते हैं, इसलिए परिवारों को ये मामले कोर्ट और राजस्व अफ़सरों के ज़रिए सुलझाने चाहिए।",
+    "वारदात की यह जानकारी पुलिस के हवाले से एक अख़बार में छपी है। जांच आगे बढ़ने के साथ कुछ बातें बदल भी सकती हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "This pic is taken from top of the building (2017). File photo.",
+   "SWAPNA SOURAV",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Noida,_Uttar_Pradesh_(2017).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "two-robbers-held-after-an-encounter-in-ghaziabad-police-say",
+  "cat": "Crime",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Two robbers held after an encounter in Ghaziabad; police say they snatched phones and stole vehicles across Delhi-NCR",
+  "d": "Tausif was shot in the leg when the pair allegedly fired at a joint Crime Branch-SWAT and local police team; his accomplice Sameer was hurt falling off their scooter.",
+  "b": [
+   "Two men wanted for snatching and vehicle theft were arrested after an exchange of fire with police in Ghaziabad, officials said on Sunday. One of them was hit in the leg by a police bullet, and the other was injured when he fell from their scooter during the chase, according to an IANS report.",
+   "Police identified the two as Tausif and Sameer. The encounter took place in the Sihani Gate police station area, where a joint team of the Crime Branch, the SWAT team and local police had set up a check on a tip-off that the pair would pass through the area on a two-wheeler.",
+   "According to police, the two men tried to turn back when they saw the checking point and fired at the team when officers chased them. In retaliatory firing, Tausif was hit in the leg. Sameer lost control of the scooter and fell, suffering injuries. Both were taken to a district hospital for treatment and are in police custody.",
+   "Officials said a country-made pistol, cartridges and the scooter were recovered from them. During questioning, police said, the pair admitted to a string of snatchings and vehicle thefts in Ghaziabad, Noida and parts of Delhi. Police are now checking their criminal records and trying to trace the people to whom they allegedly sold stolen phones and vehicles.",
+   "Police encounters, in which suspects are shot in the leg while allegedly trying to escape or firing at officers, have become routine in Uttar Pradesh under the Yogi Adityanath government. The police describe them as a deterrent against organised crime, and the government often cites the numbers as proof of better law and order. Human rights groups and opposition parties have questioned how many of these accounts are genuine and have asked for independent inquiries, especially where suspects are killed.",
+   "Earlier this month, police in Muzaffarnagar arrested a man with eight to nine cases against him after a similar shootout near Budhana Mod, and the police in Hathras and Bahraich held four suspects in separate encounters. The accounts in these cases come from the police and have not been independently verified.",
+   "Ghaziabad police said the arrests would help solve several pending snatching cases in the district, and that a chargesheet would be filed after the investigation."
+  ],
+  "s": [
+   {
+    "n": "The Hans India (IANS): Two robbers arrested after encounter with police in Ghaziabad",
+    "u": "https://www.thehansindia.com/news/national/up-two-robbers-arrested-after-encounter-with-police-in-ghaziabad-1153677"
+   },
+   {
+    "n": "Nation Press: Ghaziabad encounter, two robbers shot, held by SWAT team",
+    "u": "https://www.nationpress.com/national/two-robbers-shot-held-in-ghaziabad-encounter"
+   },
+   {
+    "n": "Nation Press: Muzaffarnagar encounter, accused held, pistol seized",
+    "u": "https://www.nationpress.com/national/muzaffarnagar-encounter-accused-held-pistol-seized"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "ग़ाज़ियाबाद में मुठभेड़ के बाद दो लुटेरे पकड़े, एक के पैर में गोली",
+   "d": "पुलिस के मुताबिक तौसीफ़ और समीर दिल्ली-एनसीआर में मोबाइल झपटने और गाड़ियां चुराने में शामिल थे। पीछा करने पर उन्होंने टीम पर गोली चलाई।",
+   "b": [
+    "ग़ाज़ियाबाद में पुलिस से मुठभेड़ के बाद झपटमारी और वाहन चोरी में शामिल दो लोगों को गिरफ़्तार किया गया है। अफ़सरों ने रविवार को यह जानकारी दी। आईएएनएस की रिपोर्ट के मुताबिक, एक आरोपी के पैर में पुलिस की गोली लगी, जबकि दूसरा भागते वक़्त स्कूटी से गिरकर घायल हो गया।",
+    "पुलिस ने दोनों की पहचान तौसीफ़ और समीर के रूप में की है। मुठभेड़ सिहानी गेट थाना इलाक़े में हुई। क्राइम ब्रांच, स्वाट टीम और लोकल पुलिस ने मिलकर यहां चेकिंग लगाई थी, क्योंकि ख़बर मिली थी कि दोनों दोपहिया पर इधर से गुज़रेंगे।",
+    "पुलिस के मुताबिक, चेकिंग देखकर दोनों ने मुड़कर भागने की कोशिश की और पीछा करने पर टीम पर गोली चला दी। जवाबी फ़ायरिंग में तौसीफ़ के पैर में गोली लगी। समीर का स्कूटी से संतुलन बिगड़ा और वह गिरकर घायल हो गया। दोनों को ज़िला अस्पताल में भर्ती कराया गया है और वे पुलिस हिरासत में हैं।",
+    "अफ़सरों ने बताया कि इनके पास से एक तमंचा, कारतूस और स्कूटी बरामद हुई। पुलिस के मुताबिक, पूछताछ में दोनों ने ग़ाज़ियाबाद, नोएडा और दिल्ली के कई इलाक़ों में झपटमारी और वाहन चोरी की बात मानी है। अब पुलिस इनका आपराधिक रिकॉर्ड खंगाल रही है और उन लोगों को ढूंढ रही है, जिन्हें ये चोरी के फ़ोन और गाड़ियां बेचते थे।",
+    "योगी सरकार में यूपी में ऐसी मुठभेड़ें आम हो गई हैं, जिनमें भागने या फ़ायरिंग करने के आरोप में बदमाशों के पैर में गोली लगती है। पुलिस इन्हें संगठित अपराध पर लगाम का तरीक़ा बताती है और सरकार इन आंकड़ों को बेहतर क़ानून-व्यवस्था का सबूत मानती है। मानवाधिकार संगठन और विपक्षी दल इनमें से कई कहानियों पर सवाल उठाते रहे हैं और ख़ासकर मौत वाले मामलों में स्वतंत्र जांच मांगते हैं।",
+    "इस महीने मुज़फ़्फ़रनगर में बुढ़ाना मोड़ के पास ऐसी ही मुठभेड़ में आठ-नौ मुक़दमों वाले एक आरोपी को पकड़ा गया था। हाथरस और बहराइच में भी अलग-अलग मुठभेड़ों में चार लोग पकड़े गए। इन सभी मामलों में जानकारी पुलिस की ओर से दी गई है, जिसकी अलग से पुष्टि नहीं हुई है।",
+    "ग़ाज़ियाबाद पुलिस का कहना है कि इन गिरफ़्तारियों से ज़िले के कई पुराने झपटमारी के मामले सुलझेंगे। जांच पूरी होने के बाद चार्जशीट दाख़िल की जाएगी।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Ghaziabad Junction station, Uttar Pradesh, India (2022). File photo.",
+   "Ravi Dwivedi",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Ghaziabad_Junction_station,_Uttar_Pradesh,_India.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "cm-kamal-scheme-crosses-2-2-crore-registrations-in-under-a",
+  "cat": "Uttar Pradesh",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "CM Kamal scheme crosses 2.2 crore registrations in under a week, about three-quarters of the first-phase target of 3 crore women",
+  "d": "Officials say 2.23 crore women have signed up since registration opened on December 15 for the Rs 20,000 grant, paid in two instalments; the scheme is a centrepiece of the government's pitch before 2027.",
+  "b": [
+   "Registrations for Uttar Pradesh's CM Kamal scheme for women have crossed 2.2 crore in less than a week, according to official data released in Lucknow on Sunday. Nation Press, citing the figures, put the count at 2.23 crore, which it said was 75.25 per cent of the government's first-phase target of three crore women. IANS quoted an official as saying the tally had gone past 2.25 crore.",
+   "The scheme was announced on December 11, its website was launched on December 14 and registrations began on December 15. Under it, eligible women will get a grant of Rs 20,000, paid in two instalments, to help them start or grow small businesses. Chief Minister Yogi Adityanath has described it as a step towards making women self-reliant, and the scheme also offers interest-free loans of up to Rs 10 lakh for setting up enterprises, according to earlier government statements.",
+   "Women can register online on the official portal, cmkamal.up.gov.in, or at village secretariats, Common Service Centres and urban local body offices. Officials said the largest numbers had come in through the rural centres, where staff are helping women fill in forms and upload documents.",
+   "The pace of sign-ups has itself become a political issue. Last week, Adityanath accused what he called an SP-Congress 'ecosystem' of trying to hack the scheme's portal when it slowed down on the first days, a charge the Congress rejected as a cover-up for technical failures. At that time, the government had put registrations at about 22 lakh; later the Chief Minister said one crore women had signed up.",
+   "The government has not yet said how applications will be checked or when the first instalment will be paid. Officials have said the money will go directly into bank accounts after verification, and that the details of eligibility, including age and income limits, are set out on the portal.",
+   "Opposition parties have called the scheme a pre-election promise timed for the 2027 Assembly polls and have asked how the state will pay for it over the long run. The BJP says the scheme will be fully funded and that the huge response shows women trust the government."
+  ],
+  "s": [
+   {
+    "n": "Nation Press: UP's CM Kamal scheme for women crosses 2.25 crore registrations",
+    "u": "https://www.nationpress.com/national/cm-kamal-scheme-crosses-225-crore-sign-ups"
+   },
+   {
+    "n": "The Hawk (IANS): UP 'CM Kamal' scheme receives 2.25 crore applications",
+    "u": "https://www.thehawk.in/news/states-and-uts/uttar-pradesh/up-cm-kamal-scheme-for-self-reliance-of-women-receives-225-crore-applications"
+   },
+   {
+    "n": "Deccan Herald: One crore women registered for CM Kamal scheme so far, says Yogi",
+    "u": "https://www.deccanherald.com/india/uttar-pradesh/one-crore-women-registered-for-cm-kamal-scheme-so-far-yogi-adityanath-4260414"
+   }
+  ],
+  "hi": {
+   "h": "सीएम कमल योजना में एक हफ़्ते में 2.2 करोड़ से ज़्यादा रजिस्ट्रेशन",
+   "d": "अफ़सरों के मुताबिक 15 दिसंबर से अब तक 2.23 करोड़ महिलाओं ने 20,000 रुपये की मदद के लिए आवेदन किया है। यह पहले चरण के 3 करोड़ के लक्ष्य का करीब तीन-चौथाई है।",
+   "b": [
+    "उत्तर प्रदेश की सीएम कमल योजना में एक हफ़्ते से भी कम समय में 2.2 करोड़ से ज़्यादा महिलाओं ने रजिस्ट्रेशन करा लिया है। यह जानकारी रविवार को लखनऊ में जारी सरकारी आंकड़ों से मिली। नेशन प्रेस के मुताबिक, संख्या 2.23 करोड़ है, जो पहले चरण के तीन करोड़ महिलाओं के लक्ष्य का 75.25 फ़ीसदी है। आईएएनएस ने एक अफ़सर के हवाले से कहा कि आंकड़ा 2.25 करोड़ पार कर गया है।",
+    "योजना का ऐलान 11 दिसंबर को हुआ था। 14 दिसंबर को इसकी वेबसाइट शुरू हुई और 15 दिसंबर से रजिस्ट्रेशन खुले। इसमें पात्र महिलाओं को छोटा कारोबार शुरू करने या बढ़ाने के लिए दो किस्तों में 20,000 रुपये मिलेंगे। मुख्यमंत्री योगी आदित्यनाथ इसे महिलाओं को आत्मनिर्भर बनाने वाला क़दम बताते हैं। सरकार के पहले के बयानों के मुताबिक, कारोबार लगाने के लिए 10 लाख रुपये तक का बिना ब्याज का लोन भी मिलेगा।",
+    "महिलाएं cmkamal.up.gov.in पोर्टल पर ऑनलाइन या ग्राम सचिवालय, जन सेवा केंद्र और नगर निकाय दफ़्तरों में आवेदन कर सकती हैं। अफ़सरों का कहना है कि सबसे ज़्यादा आवेदन गांवों के केंद्रों से आए हैं, जहां कर्मचारी फ़ॉर्म भरने और कागज़ अपलोड करने में मदद कर रहे हैं।",
+    "रजिस्ट्रेशन की रफ़्तार ख़ुद एक सियासी मुद्दा बन गई है। पिछले हफ़्ते शुरुआती दिनों में पोर्टल धीमा पड़ा, तो योगी ने आरोप लगाया कि सपा-कांग्रेस के 'इकोसिस्टम' ने इसे हैक करने की कोशिश की। कांग्रेस ने इसे तकनीकी ख़ामी छिपाने की कोशिश बताया। तब सरकार ने करीब 22 लाख रजिस्ट्रेशन बताए थे। बाद में मुख्यमंत्री ने एक करोड़ का आंकड़ा दिया।",
+    "सरकार ने अभी यह नहीं बताया है कि आवेदनों की जांच कैसे होगी और पहली किस्त कब आएगी। अफ़सरों का कहना है कि जांच के बाद पैसा सीधे बैंक खाते में जाएगा। उम्र और आमदनी की सीमा जैसी पात्रता की शर्तें पोर्टल पर दी गई हैं।",
+    "विपक्षी दल इसे 2027 के विधानसभा चुनाव को देखकर किया गया वादा बता रहे हैं और पूछ रहे हैं कि सरकार लंबे समय तक इसका ख़र्च कैसे उठाएगी। भाजपा का कहना है कि योजना के लिए पूरा पैसा है, और इतना बड़ा रिस्पॉन्स दिखाता है कि महिलाओं को सरकार पर भरोसा है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Lucknow. File photo.",
+   "Slyronit",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Bara_Imambara,_Lucknow_4.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "yogi-woos-indian-americans-in-seattle-on-ai-chips-and",
+  "cat": "Investment",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi woos Indian-Americans in Seattle on AI, chips and defence manufacturing, says UP's economy has tripled in a decade",
+  "d": "In a video message to an Uttar Pradesh Diwas event at the Indian consulate, the Chief Minister asked the diaspora for expertise, investment and global links; no projects or sums were named.",
+  "b": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath has asked Indian-Americans in the US Pacific Northwest to put their skills, money and global contacts into the state's growth, pointing to artificial intelligence, semiconductors, robotics, defence manufacturing and data centres as the sectors where they could help. He made the pitch in a video message played at an Uttar Pradesh Diwas celebration organised by the Consulate General of India in Seattle, reports published on Sunday said.",
+   "The event was held at the consulate on December 18, with the Uttar Pradesh Pariwar of Seattle as co-organiser. Adityanath's message opened the programme. He said the state's economy had roughly tripled over the past ten years and its exports had grown about two and a half times, and linked the rise to better roads and airports, new infrastructure and industrial expansion, according to a consulate statement quoted by Telangana Today and other outlets.",
+   "He asked the diaspora to stay connected to their roots and to support the government's goal of a developed India by 2047. Seattle is home to large technology companies, and many engineers and executives of Indian origin work in software, cloud computing and chip design in the region, which is why the state chose these sectors for its pitch.",
+   "The rest of the evening showcased Uttar Pradesh's crafts, food and dance. Stalls displayed products under the One District One Product scheme, and the state's newer One District One Cuisine idea was presented through regional dishes, South Asian Herald reported.",
+   "Some observers noted that the message named sectors but gave no projects, investment figures or timelines, and described it as outreach rather than a deal-making trip. The state government has been courting investors at home and abroad ahead of the 2027 election, and has held ground-breaking ceremonies for projects it says are worth several lakh crore rupees.",
+   "Uttar Pradesh has been trying to build a semiconductor and electronics base around Noida and the Yamuna Expressway, where an HCL-Foxconn chip assembly unit and several data centre parks are planned or under way. The state's officials have said that diaspora engineers could help with skills and partnerships as these projects grow."
+  ],
+  "s": [
+   {
+    "n": "Telangana Today: CM Yogi pitches AI, chips to Indians in Seattle",
+    "u": "https://telanganatoday.com/cm-yogi-pitches-ai-chips-to-indians-in-seattle"
+   },
+   {
+    "n": "South Asian Herald: CGI Seattle marks Uttar Pradesh Diwas",
+    "u": "https://southasianherald.com/cgi-seattle-marks-uttar-pradesh-diwas-with-crafts-cuisine-and-dance/"
+   },
+   {
+    "n": "Indica News: Yogi Adityanath urges Indian diaspora in US to support UP's development",
+    "u": "https://indicanews.com/yogi-adityanath-urges-indian-diaspora-in-u-s-to-support-uttar-pradeshs-development/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "सिएटल के प्रवासी भारतीयों से योगी बोले- AI और चिप में यूपी का साथ दें",
+   "d": "भारतीय दूतावास के यूपी दिवस कार्यक्रम में वीडियो संदेश में मुख्यमंत्री ने कहा कि दस साल में प्रदेश की अर्थव्यवस्था तीन गुना हुई। किसी प्रोजेक्ट या रकम का ज़िक्र नहीं हुआ।",
+   "b": [
+    "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने अमेरिका के पैसिफ़िक नॉर्थवेस्ट इलाक़े में बसे भारतीयों से प्रदेश के विकास में हाथ बंटाने को कहा है। उन्होंने आर्टिफ़िशियल इंटेलिजेंस, सेमीकंडक्टर, रोबोटिक्स, रक्षा उत्पादन और डेटा सेंटर जैसे क्षेत्रों का नाम लिया। रविवार को आई रिपोर्टों के मुताबिक, यह संदेश सिएटल में भारत के कॉन्सुलेट जनरल के यूपी दिवस कार्यक्रम में वीडियो के ज़रिए सुनाया गया।",
+    "कार्यक्रम 18 दिसंबर को कॉन्सुलेट में हुआ, जिसमें 'उत्तर प्रदेश परिवार ऑफ़ सिएटल' सह-आयोजक था। शुरुआत योगी के संदेश से हुई। तेलंगाना टुडे और दूसरी जगहों पर छपे कॉन्सुलेट के बयान के मुताबिक, उन्होंने कहा कि पिछले दस साल में प्रदेश की अर्थव्यवस्था करीब तीन गुना हुई है और निर्यात ढाई गुना बढ़ा है। उन्होंने इसका श्रेय बेहतर सड़कों, एयरपोर्ट, नए इंफ्रास्ट्रक्चर और उद्योगों के फैलाव को दिया।",
+    "उन्होंने प्रवासी भारतीयों से अपनी जड़ों से जुड़े रहने और 2047 तक विकसित भारत के लक्ष्य में साथ देने को कहा। सिएटल में बड़ी टेक कंपनियां हैं, और वहां भारतीय मूल के बहुत से इंजीनियर और अफ़सर सॉफ़्टवेयर, क्लाउड और चिप डिज़ाइन में काम करते हैं। इसीलिए प्रदेश ने इन्हीं क्षेत्रों पर ज़ोर दिया।",
+    "शाम के बाक़ी कार्यक्रम में यूपी की कला, खाना और नृत्य दिखाए गए। साउथ एशियन हेराल्ड के मुताबिक, 'एक ज़िला एक उत्पाद' योजना के सामान की स्टॉल लगीं और 'एक ज़िला एक व्यंजन' की नई पहल के तहत अलग-अलग इलाक़ों के पकवान परोसे गए।",
+    "कुछ जानकारों ने ध्यान दिलाया कि संदेश में क्षेत्रों के नाम तो थे, पर न कोई प्रोजेक्ट था, न निवेश की रकम और न कोई समय-सीमा। उन्होंने इसे सौदे की बजाय रिश्ते बनाने की कोशिश बताया। 2027 के चुनाव से पहले प्रदेश सरकार देश-विदेश में निवेशकों को लुभा रही है और लाखों करोड़ रुपये के प्रोजेक्टों के शिलान्यास कर चुकी है।",
+    "उत्तर प्रदेश नोएडा और यमुना एक्सप्रेसवे के आसपास सेमीकंडक्टर और इलेक्ट्रॉनिक्स का हब बनाने में लगा है। यहां एचसीएल-फ़ॉक्सकॉन की चिप असेंबली यूनिट और कई डेटा सेंटर पार्क या तो बन रहे हैं या प्रस्तावित हैं। अफ़सरों का कहना है कि इन प्रोजेक्टों के बढ़ने पर प्रवासी इंजीनियर हुनर और साझेदारी में मदद कर सकते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Lucknow. File photo.",
+   "Slyronit",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Bara_Imambara,_Lucknow_3.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "dhirendra-shastri-s-five-day-hanumant-katha-opens-in-lucknow",
+  "cat": "Religion",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Dhirendra Shastri's five-day Hanumant Katha opens in Lucknow today; Yogi to inaugurate, traffic diverted around Vrindavan Yojana for five days",
+  "d": "Organisers expect about one lakh people a day at the Defence Expo Ground from December 21 to 25; a kalash yatra was held on Sunday.",
+  "b": [
+   "Bageshwar Dham head Dhirendra Krishna Shastri begins a five-day Hanumant Katha in Lucknow on Monday, December 21, at the Defence Expo Ground in the Vrindavan Yojana area of the city. Chief Minister Yogi Adityanath is expected to inaugurate the event, according to reports, and the katha will run until December 25.",
+   "Organisers have said they expect about one lakh people to attend each day. The bhoomi pujan for the venue was held on Thursday, and a kalash yatra was taken out on Sunday, December 20, with women carrying pots of water through nearby colonies to mark the start of the event.",
+   "Lucknow traffic police have announced diversions in and around Vrindavan Yojana for five days from Monday, Prabhat Khabar reported. Heavy vehicles will be kept away from the area during katha hours, and several roads leading to the ground will be closed to general traffic or opened only for devotees' vehicles heading to marked parking lots. Commuters using the Shaheed Path and the roads towards Telibagh and Sector 9 have been told to expect delays and use other routes where they can.",
+   "Police and district officials have been preparing for big crowds in severe cold. The IMD has put Uttar Pradesh on red alert for dense fog on Monday, and officials have said there will be bonfires, drinking water, toilets, medical camps and ambulances at the venue. CCTV cameras and drones are being used to watch the crowd, and separate entry and exit gates have been set up.",
+   "Shastri, 30, heads the Bageshwar Dham in Chhatarpur district of Madhya Pradesh and draws huge crowds across north India. He is also a controversial figure: rationalist groups have accused him of promoting blind faith through his 'divya darbar', while his followers see him as a popular preacher of Hanuman bhakti. In January 2023, Nagpur Police gave him a clean chit on a complaint that he was spreading superstition.",
+   "His visits to Uttar Pradesh have drawn large political attention in the past too, and the Lucknow katha comes weeks before the 2027 Assembly election season gets fully under way. Opposition parties have not yet commented on the Chief Minister's presence at the event."
+  ],
+  "s": [
+   {
+    "n": "Mediasaheb: Dhirendra Shastri's Hanumant Katha in Lucknow from December 21, CM Yogi to inaugurate",
+    "u": "https://mediasaheb.com/dhirendra-shastris-hanuman-katha-will-be-held-in-lucknow-from-december-21st-with-chief-minister-yogi-adityanath-inaugurating-it/"
+   },
+   {
+    "n": "Gigantum: Dhirendra Shastri's five-day Hanumant Katha in Lucknow from Dec 21",
+    "u": "https://gigantum.net/article/news/world/5855ffaa620c6b"
+   },
+   {
+    "n": "Prabhat Khabar: UP traffic alert, Vrindavan area traffic to change for five days",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "लखनऊ में आज से धीरेंद्र शास्त्री की हनुमंत कथा, योगी करेंगे शुरुआत",
+   "d": "21 से 25 दिसंबर तक डिफ़ेंस एक्सपो ग्राउंड में रोज़ करीब एक लाख लोगों के आने का अनुमान। वृंदावन योजना इलाक़े में पांच दिन ट्रैफ़िक बदला रहेगा।",
+   "b": [
+    "बागेश्वर धाम के पीठाधीश्वर धीरेंद्र कृष्ण शास्त्री सोमवार, 21 दिसंबर से लखनऊ में पांच दिन की हनुमंत कथा शुरू कर रहे हैं। कथा वृंदावन योजना के डिफ़ेंस एक्सपो ग्राउंड में होगी। रिपोर्टों के मुताबिक, मुख्यमंत्री योगी आदित्यनाथ इसकी शुरुआत करेंगे। कथा 25 दिसंबर तक चलेगी।",
+    "आयोजकों का कहना है कि रोज़ करीब एक लाख लोग पहुंच सकते हैं। गुरुवार को मैदान का भूमि पूजन हुआ था। रविवार, 20 दिसंबर को कलश यात्रा निकाली गई, जिसमें महिलाएं सिर पर कलश लेकर आसपास की कॉलोनियों से गुज़रीं।",
+    "प्रभात ख़बर के मुताबिक, लखनऊ ट्रैफ़िक पुलिस ने सोमवार से पांच दिन तक वृंदावन योजना और आसपास रूट डायवर्ज़न लागू किया है। कथा के समय भारी वाहन इस इलाक़े में नहीं आ सकेंगे। मैदान की ओर जाने वाली कई सड़कें आम ट्रैफ़िक के लिए बंद रहेंगी या सिर्फ़ पार्किंग जाने वाले श्रद्धालुओं के वाहनों के लिए खुलेंगी। शहीद पथ, तेलीबाग़ और सेक्टर 9 की ओर जाने वालों से कहा गया है कि देरी के लिए तैयार रहें और हो सके तो दूसरा रास्ता लें।",
+    "कड़ाके की ठंड में भारी भीड़ को देखते हुए पुलिस और प्रशासन तैयारी में जुटे हैं। मौसम विभाग ने सोमवार को यूपी में घने कोहरे का रेड अलर्ट दिया है। अधिकारियों के मुताबिक, कथा स्थल पर अलाव, पीने का पानी, शौचालय, मेडिकल कैंप और एंबुलेंस रहेंगी। भीड़ पर नज़र रखने के लिए सीसीटीवी और ड्रोन लगाए गए हैं, और आने-जाने के लिए अलग-अलग गेट बनाए गए हैं।",
+    "30 साल के शास्त्री मध्य प्रदेश के छतरपुर ज़िले में बागेश्वर धाम के प्रमुख हैं। उत्तर भारत में उनकी कथाओं में भारी भीड़ जुटती है। वे विवादों में भी रहते हैं। तर्कवादी संगठन उन पर 'दिव्य दरबार' के ज़रिए अंधविश्वास फैलाने का आरोप लगाते रहे हैं, जबकि उनके भक्त उन्हें हनुमान भक्ति के लोकप्रिय कथावाचक मानते हैं। जनवरी 2023 में नागपुर पुलिस ने अंधविश्वास फैलाने की शिकायत पर उन्हें क्लीन चिट दी थी।",
+    "उनके उत्तर प्रदेश दौरों पर पहले भी राजनीति की नज़र रही है। लखनऊ की यह कथा ऐसे समय हो रही है, जब 2027 के विधानसभा चुनाव का माहौल बनने लगा है। विपक्षी दलों ने कथा में मुख्यमंत्री के शामिल होने पर अभी कुछ नहीं कहा है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Bageshwar Dham head Dhirendra Krishna Shastri. File photo.",
+   "Dsrprj",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Dhirendra_Krishna_Shastri.jpg",
+   "50% 32%"
+  ]
+ },
+ {
+  "id": "imd-puts-uttar-pradesh-on-red-alert-for-monday-as-meerut",
+  "cat": "Weather",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "IMD puts Uttar Pradesh on red alert for Monday as Meerut drops to 4.7 degrees; more than 75 trains run late in thick fog",
+  "d": "Over 50 cities including Lucknow, Kanpur, Prayagraj and Varanasi were wrapped in fog on Sunday; warnings for extremely dense fog now cover more than 25 districts till December 23.",
+  "b": [
+   "The India Meteorological Department has issued a red alert for Uttar Pradesh for Monday, December 21, warning of extremely dense fog and cold day conditions across large parts of the state, according to reports on Sunday. The warning for very dense fog has been extended to more than 25 districts until December 23.",
+   "Meerut was the coldest place in the state, with the minimum temperature falling to 4.7 degrees Celsius, The Week reported. The Met department said cold to very cold conditions were likely to continue until at least December 22, with little sunshine during the day in western and central districts.",
+   "On Sunday morning, more than 50 cities, including Lucknow, Kanpur, Prayagraj, Varanasi, Ayodhya, Mathura, Meerut and Bareilly, were covered in thick fog. Visibility dropped close to zero on several highways and expressways in the early hours. More than 75 trains were delayed at major stations, including Lucknow and Kanpur, according to UNI, and passengers waited for hours on cold platforms.",
+   "A red alert is the IMD's highest warning level and asks local authorities to be ready to act. District administrations have been told to keep night shelters open, light bonfires at bus stands, railway stations and hospitals, and make sure blankets reach homeless people. Traffic police have asked drivers to use fog lights, keep their speed low and avoid overtaking on the Agra-Lucknow and Yamuna expressways, where several pile-ups have been reported in past winters.",
+   "Doctors in Lucknow and Kanpur have advised elderly people, small children and those with heart or breathing problems to stay indoors in the early morning and late evening. Cold waves also raise the risk of heart attacks and brain strokes, and hospitals have reported more such cases in recent days.",
+   "The cold spell is part of a wider pattern across north India. The IMD has warned of dense fog and cold days over Punjab, Haryana, Delhi, Bihar and Rajasthan until about December 25. Earlier this week, Hardoi recorded 2.6 degrees, its coldest December night since 2019.",
+   "Schools in some districts have already changed timings, and district magistrates can order closures for younger classes if the cold worsens. Railways have said they are tracking fog on the busiest routes and will update passengers through the NTES app and station announcements."
+  ],
+  "s": [
+   {
+    "n": "The Week: IMD issues red alert for UP as dense fog, chilly weather disrupts movement",
+    "u": "https://www.theweek.in/news/india/2026/12/20/imd-issued-red-alert-for-up-as-dense-fog-chilly-weather-disrupts-movement-across-state.html"
+   },
+   {
+    "n": "UNI: Severe cold wave persists in UP, 75 trains delayed",
+    "u": "https://www.uniindia.com/north-india/weather-up-cold-20dr9/283261"
+   },
+   {
+    "n": "Prabhat Khabar: UP news, Meerut at 4.7 degrees, fog alert in 25 districts",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "यूपी में सोमवार को रेड अलर्ट, मेरठ में पारा 4.7 डिग्री, 75 से ज़्यादा ट्रेनें लेट",
+   "d": "रविवार को लखनऊ, कानपुर, प्रयागराज, वाराणसी समेत 50 से ज़्यादा शहर कोहरे में डूबे रहे। 25 से ज़्यादा ज़िलों में 23 दिसंबर तक बहुत घने कोहरे की चेतावनी है।",
+   "b": [
+    "मौसम विभाग ने सोमवार, 21 दिसंबर के लिए उत्तर प्रदेश में रेड अलर्ट जारी किया है। रविवार की रिपोर्टों के मुताबिक, प्रदेश के बड़े हिस्से में बहुत घना कोहरा और ठिठुरन भरा दिन रहने की चेतावनी है। 25 से ज़्यादा ज़िलों में बहुत घने कोहरे की चेतावनी 23 दिसंबर तक बढ़ा दी गई है।",
+    "द वीक की रिपोर्ट के अनुसार, मेरठ प्रदेश में सबसे ठंडा रहा, जहां न्यूनतम तापमान 4.7 डिग्री सेल्सियस तक गिर गया। मौसम विभाग का कहना है कि कम से कम 22 दिसंबर तक कड़ाके की ठंड बनी रहेगी। पश्चिमी और मध्य ज़िलों में दिन में भी धूप कम निकलेगी।",
+    "रविवार सुबह लखनऊ, कानपुर, प्रयागराज, वाराणसी, अयोध्या, मथुरा, मेरठ और बरेली समेत 50 से ज़्यादा शहर घने कोहरे में लिपटे रहे। तड़के कई हाईवे और एक्सप्रेसवे पर कुछ भी दिखाई नहीं दे रहा था। यूएनआई के मुताबिक, लखनऊ और कानपुर समेत बड़े स्टेशनों पर 75 से ज़्यादा ट्रेनें देरी से पहुंचीं। यात्रियों को ठंडे प्लेटफ़ॉर्म पर घंटों इंतज़ार करना पड़ा।",
+    "रेड अलर्ट मौसम विभाग की सबसे बड़ी चेतावनी है। इसमें प्रशासन को पूरी तैयारी रखने को कहा जाता है। ज़िलों को रैन बसेरे खुले रखने, बस अड्डों, स्टेशनों और अस्पतालों पर अलाव जलवाने और बेघर लोगों तक कंबल पहुंचाने को कहा गया है। ट्रैफ़िक पुलिस ने ड्राइवरों से फ़ॉग लाइट जलाने, धीमे चलने और आगरा-लखनऊ व यमुना एक्सप्रेसवे पर ओवरटेक न करने की अपील की है। पिछली सर्दियों में यहां कई गाड़ियां आपस में टकरा चुकी हैं।",
+    "लखनऊ और कानपुर के डॉक्टरों ने बुज़ुर्गों, छोटे बच्चों और दिल या सांस के मरीज़ों को सुबह-शाम घर में रहने की सलाह दी है। ठंड में हार्ट अटैक और ब्रेन स्ट्रोक का ख़तरा भी बढ़ता है। अस्पतालों में पिछले कुछ दिनों में ऐसे मामले बढ़े हैं।",
+    "यह ठंड पूरे उत्तर भारत में फैली है। मौसम विभाग ने पंजाब, हरियाणा, दिल्ली, बिहार और राजस्थान में भी करीब 25 दिसंबर तक घने कोहरे और ठंडे दिन की चेतावनी दी है। इसी हफ़्ते हरदोई में पारा 2.6 डिग्री तक गिरा था, जो 2019 के बाद दिसंबर की सबसे ठंडी रात थी।",
+    "कुछ ज़िलों में स्कूलों का समय पहले ही बदल दिया गया है। ठंड और बढ़ी तो डीएम छोटी क्लास के स्कूल बंद करने का आदेश दे सकते हैं। रेलवे का कहना है कि व्यस्त रूटों पर कोहरे पर नज़र रखी जा रही है और यात्रियों को NTES ऐप और स्टेशन पर घोषणाओं से जानकारी दी जाएगी।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Lucknow. File photo.",
+   "Himesh23",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Lucknow_Husinabad_Street.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "bjp-s-exit-is-certain-in-2027-and-akhilesh-will-be-chief",
+  "cat": "Uttar Pradesh",
+  "t": "21 Dec, 2:59 AM",
+  "ts": "2026-12-21T02:59:29+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "BJP's exit is certain in 2027 and Akhilesh will be Chief Minister, says Shivpal Yadav in Etah, hitting back at Amit Shah",
+  "d": "The SP general secretary says BJP leaders are anxious as the Assembly election nears; the remark answers Shah's Agra jibe that Akhilesh would 'lose again in 2027'.",
+  "b": [
+   "Samajwadi Party national general secretary Shivpal Singh Yadav on Sunday predicted that the Bharatiya Janata Party would be voted out of power in Uttar Pradesh in 2027 and that his nephew, party president Akhilesh Yadav, would return as Chief Minister. Speaking to party workers and reporters in Etah, he said the BJP's farewell was now certain, according to a report in Amar Ujala.",
+   "Shivpal said people inside the BJP were themselves feeling anxious about the coming Assembly election, which is expected in February and March 2027. He said voters across the state were troubled by rising prices, unemployment and what he called the government's failure on farmers' issues, and that the anger would show at the ballot box. He also spoke about the opposition alliance, saying the SP would work with its partners to make sure the vote against the BJP did not split.",
+   "The remarks are the latest round in a war of words that began when Union Home Minister Amit Shah addressed a BJP Vijay Sankalp Sammelan in Agra on December 14. Shah listed the Samajwadi Party's defeats in 2014, 2017, 2019 and 2022 and told Akhilesh he would lose again in 2027. He also asked BJP workers in the Braj region to win more than 60 seats this time and leave only one or two for the SP.",
+   "Akhilesh hit back the next day, saying the 'double engine' government had failed on inflation, corruption and jobs. Shivpal has repeated the same line at several meetings since, and told workers in Etah that the SP's booth committees must be ready well before the election dates are announced.",
+   "Etah and the neighbouring districts of Mainpuri, Etawah and Firozabad have long been seen as the Yadav family's political home. Shivpal, who once ran his own Pragatisheel Samajwadi Party (Lohia) before merging it back into the SP in 2022, is now one of the party's main organisers in the region.",
+   "The BJP has dismissed such claims as daydreaming. State BJP leaders have said the party's welfare schemes, law and order record and the new CM Kamal scheme for women will carry it to a third straight term. With the Winter Session of Parliament opening on Monday and the state Assembly session just over, the 2027 contest is already shaping daily political talk across Uttar Pradesh."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: Shivpal Yadav says BJP's exit is certain, Akhilesh will be CM in 2027",
+    "u": "https://amarujala.com/uttar-pradesh/etah/sp-leader-shivpal-singh-yadav-says-akhilesh-will-become-chief-minister-in-2027-2026-12-20"
+   },
+   {
+    "n": "ETV Bharat: Shah sounds bugle for 2027 UP polls in Agra",
+    "u": "https://www.etvbharat.com/en/bharat/union-home-minister-amit-shah-speaking-at-the-bjp-vijay-sankalp-sammelan-in-agra-enn26121405671"
+   },
+   {
+    "n": "UNI: 'Akhilesh Babu, you will definitely lose in 2027'",
+    "u": "https://www.uniindia.com/north-india/politics-up-agra-amit-shah/276992"
+   }
+  ],
+  "hi": {
+   "h": "शिवपाल बोले- 2027 में भाजपा की विदाई तय, अखिलेश बनेंगे मुख्यमंत्री",
+   "d": "एटा में सपा महासचिव ने कहा कि चुनाव पास आते ही भाजपा नेता घबराए हुए हैं। यह अमित शाह के आगरा वाले बयान का जवाब है।",
+   "b": [
+    "समाजवादी पार्टी के राष्ट्रीय महासचिव शिवपाल सिंह यादव ने रविवार को कहा कि 2027 में उत्तर प्रदेश से भाजपा की सरकार जाएगी। उनके मुताबिक, सपा अध्यक्ष अखिलेश यादव फिर से मुख्यमंत्री बनेंगे। अमर उजाला की रिपोर्ट के अनुसार, एटा में कार्यकर्ताओं और पत्रकारों से बात करते हुए उन्होंने कहा कि भाजपा की विदाई अब तय है।",
+    "शिवपाल ने कहा कि अगले विधानसभा चुनाव को लेकर भाजपा के अंदर ही बेचैनी है। चुनाव फरवरी-मार्च 2027 में होने की उम्मीद है। उन्होंने कहा कि महंगाई, बेरोज़गारी और किसानों की परेशानियों से लोग नाराज़ हैं, और यह नाराज़गी वोट में दिखेगी। गठबंधन पर उन्होंने कहा कि सपा अपने साथियों के साथ मिलकर काम करेगी, ताकि भाजपा के ख़िलाफ़ पड़ने वाला वोट न बंटे।",
+    "यह बयानबाज़ी 14 दिसंबर को शुरू हुई, जब गृह मंत्री अमित शाह ने आगरा में भाजपा के विजय संकल्प सम्मेलन में भाषण दिया। शाह ने 2014, 2017, 2019 और 2022 में सपा की हार गिनाई और अखिलेश से कहा कि 2027 में भी वे हारेंगे। उन्होंने ब्रज क्षेत्र के कार्यकर्ताओं से इस बार 60 से ज़्यादा सीटें जीतने और सपा के लिए एक-दो सीटें ही छोड़ने को कहा।",
+    "अगले ही दिन अखिलेश ने पलटवार किया। उन्होंने कहा कि 'डबल इंजन' सरकार महंगाई, भ्रष्टाचार और नौकरी के मोर्चे पर नाकाम रही है। शिवपाल तब से कई सभाओं में यही बात दोहरा रहे हैं। एटा में उन्होंने कार्यकर्ताओं से कहा कि चुनाव की तारीख़ आने से पहले ही बूथ कमेटियां तैयार हो जानी चाहिए।",
+    "एटा और इसके पास के मैनपुरी, इटावा और फ़िरोज़ाबाद ज़िले लंबे समय से यादव परिवार का राजनीतिक गढ़ माने जाते हैं। शिवपाल ने कभी अपनी अलग प्रगतिशील समाजवादी पार्टी (लोहिया) बनाई थी, जिसे 2022 में उन्होंने फिर सपा में मिला दिया। अब वे इस इलाक़े में पार्टी के बड़े संगठनकर्ताओं में गिने जाते हैं।",
+    "भाजपा ऐसे दावों को दिन में सपने देखना बताती रही है। प्रदेश भाजपा नेताओं का कहना है कि कल्याण योजनाएं, क़ानून-व्यवस्था और महिलाओं के लिए नई सीएम कमल योजना पार्टी को लगातार तीसरी बार जिताएगी। सोमवार से संसद का शीतकालीन सत्र शुरू हो रहा है और विधानसभा सत्र अभी ख़त्म हुआ है। ऐसे में 2027 की लड़ाई अभी से पूरे प्रदेश की राजनीति में छाई हुई है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Lucknow. File photo.",
+   "Slyronit",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Chhota_Imambara,_Lucknow_2.jpg",
+   ""
+  ]
+ },
+ {
   "id": "jharkhand-issued-12-52-lakh-traffic-e-challans-this-year-but",
   "cat": "Traffic",
   "t": "20 Dec, 6:02 PM",
@@ -760,8 +1637,7 @@
    "https://commons.wikimedia.org/wiki/File:India-Pakistan_Border_at_Night.jpg",
    "India-Pakistan_Border_at_Night.jpg",
    ""
-  ],
-  "lead": 1
+  ]
  },
  {
   "id": "minister-deepak-birua-cremated-with-state-honours-in-his",
@@ -11588,917 +12464,6 @@
    "GODL-India",
    "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
    "INS_Trishul_escorting_merchant_vessels_in_the_Gulf_of_Aden.jpg",
-   ""
-  ]
- },
- {
-  "id": "srinagar-and-the-kashmir-plains-get-the-season-s-first",
-  "cat": "Weather",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Srinagar and the Kashmir plains get the season's first snowfall; Gulmarg dips to minus 8.5 degrees as Mughal Road and Sinthan Top close",
-  "d": "Another spell of snow is forecast for the weekend, just before the 40-day Chilla-e-Kalan, the harshest part of Kashmir's winter, begins on December 21.",
-  "b": [
-   "Srinagar and large parts of the Kashmir valley received the season's first snowfall in the plains this week, turning roads white and bringing a sharp drop in temperatures, according to Rising Kashmir, Kashmir Reader and Kashmir Observer. Fresh snow was also reported from the plains of Baramulla, Bandipora, Kupwara, Kulgam and Pulwama districts.",
-   "Gulmarg, the ski resort in north Kashmir, received fresh snow that made roads slippery and slowed traffic. The overnight low in Gulmarg fell to minus 8.5 degrees Celsius, while Srinagar recorded minus 2.7 degrees Celsius, the reports said. Pahalgam and other higher reaches were also well below freezing.",
-   "The snow closed several mountain roads. The Mughal Road, which links the Poonch and Rajouri districts of Jammu with the Kashmir valley, was shut to traffic, along with the Margan Top and Sinthan Top routes in south Kashmir. Officials asked drivers to avoid travel on high passes until the roads are cleared and to check advisories before setting out.",
-   "The Meteorological Department has said two relatively dry days will be followed by another spell of rain and snow towards the weekend. The India Meteorological Department had earlier forecast a fresh western disturbance from Friday that would bring snow to Jammu and Kashmir and Himachal Pradesh, while north Indian plains stay under dense fog and cold-day warnings.",
-   "The snow comes just days before Chilla-e-Kalan, the 40-day period of the harshest winter cold in Kashmir, which begins on December 21 and runs until the end of January. During this period, night temperatures often stay well below zero, water pipes freeze and the Dal Lake sometimes ices over at the edges. People rely on kangris, the traditional fire pots, and on electric heaters, which puts extra pressure on the power supply.",
-   "For the tourism trade the snow is welcome news. Hoteliers in Gulmarg and Pahalgam usually see bookings rise once the first snow falls, with visitors arriving for the Christmas and New Year holidays and for skiing. Farmers and orchard owners also welcome a good snow cover, which feeds streams and springs in the spring months."
-  ],
-  "s": [
-   {
-    "n": "Rising Kashmir: Kashmir plains receive season's first snowfall",
-    "u": "https://risingkashmir.com/top-stories/kashmir-plains-receive-seasons-first-snowfall-12916573"
-   },
-   {
-    "n": "Kashmir Reader: Fresh snowfall in Kashmir; Srinagar sees season's first snow",
-    "u": "https://kashmirreader.com/2026/12/17/fresh-snowfall-in-kashmir-sgr-sees-seasons-first-snow/"
-   },
-   {
-    "n": "Kashmir Observer: Season's first snowfall in Kashmir plains, more expected this weekend",
-    "u": "https://kashmirobserver.net/2026/12/16/seasons-first-snowfall-blankets-kashmir-plains-higher-reaches/"
-   },
-   {
-    "n": "Dynamite News: Fresh snowfall blankets Gulmarg as Kashmir braces for winter chill",
-    "u": "https://www.dynamitenews.com/national/gulmarg-snowfall-kashmir-weather-alert-minus-9-degrees-december-2026"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "श्रीनगर और कश्मीर के मैदानों में सीज़न की पहली बर्फ़, गुलमर्ग माइनस 8.5 डिग्री",
-   "d": "वीकेंड पर फिर बर्फ़बारी का अनुमान है। 21 दिसंबर से कश्मीर की सबसे कड़ी ठंड के 40 दिन, चिल्ला-ए-कलां, शुरू हो रहे हैं।",
-   "b": [
-    "राइज़िंग कश्मीर, कश्मीर रीडर और कश्मीर ऑब्ज़र्वर के मुताबिक़ इस हफ़्ते श्रीनगर और कश्मीर घाटी के बड़े हिस्से में मैदानी इलाक़ों में सीज़न की पहली बर्फ़ गिरी। सड़कें सफ़ेद हो गईं और पारा तेज़ी से नीचे आया। बारामूला, बांदीपोरा, कुपवाड़ा, कुलगाम और पुलवामा ज़िलों के मैदानी इलाक़ों से भी ताज़ा बर्फ़बारी की ख़बर है।",
-    "उत्तर कश्मीर के स्की रिसॉर्ट गुलमर्ग में ताज़ा बर्फ़ से सड़कें फिसलन भरी हो गईं और ट्रैफ़िक धीमा पड़ा। रिपोर्टों के मुताबिक़ गुलमर्ग में रात का पारा माइनस 8.5 डिग्री सेल्सियस तक गिरा, जबकि श्रीनगर में माइनस 2.7 डिग्री रहा। पहलगाम और दूसरे ऊंचे इलाक़ों में भी पारा शून्य से काफ़ी नीचे रहा।",
-    "बर्फ़ से पहाड़ के कई रास्ते बंद हो गए। जम्मू के पुंछ और राजौरी ज़िलों को कश्मीर घाटी से जोड़ने वाली मुग़ल रोड बंद कर दी गई। दक्षिण कश्मीर में मरगन टॉप और सिंथन टॉप के रास्ते भी बंद हैं। अफ़सरों ने ड्राइवरों से कहा कि सड़कें साफ़ होने तक ऊंचे दर्रों पर न जाएं और निकलने से पहले एडवाइज़री देख लें।",
-    "मौसम विभाग ने कहा है कि दो दिन मौसम कुछ सूखा रहेगा, फिर वीकेंड के आसपास बारिश और बर्फ़ का एक और दौर आएगा। भारतीय मौसम विभाग ने पहले ही शुक्रवार से नए पश्चिमी विक्षोभ का अनुमान दिया था, जिससे जम्मू-कश्मीर और हिमाचल में बर्फ़ गिरेगी, जबकि उत्तर भारत के मैदानों में घने कोहरे और कड़ाके की ठंड की चेतावनी है।",
-    "यह बर्फ़ चिल्ला-ए-कलां से कुछ ही दिन पहले आई है। यह कश्मीर में सबसे कड़ी ठंड के 40 दिन होते हैं, जो 21 दिसंबर से जनवरी के आख़िर तक चलते हैं। इस दौरान रात का पारा अक्सर शून्य से काफ़ी नीचे रहता है, पानी की पाइपें जम जाती हैं और कभी-कभी डल झील के किनारे बर्फ़ जम जाती है। लोग कांगड़ी (आग की पारंपरिक अंगीठी) और बिजली के हीटर पर निर्भर रहते हैं, जिससे बिजली सप्लाई पर दबाव बढ़ता है।",
-    "पर्यटन कारोबार के लिए बर्फ़ अच्छी ख़बर है। पहली बर्फ़ गिरते ही गुलमर्ग और पहलगाम के होटलों में बुकिंग बढ़ने लगती है, क्योंकि लोग क्रिसमस, नए साल और स्कीइंग के लिए आते हैं। किसान और बाग़ मालिक भी अच्छी बर्फ़ चाहते हैं, जिससे बसंत में नदी-नालों और चश्मों में पानी रहता है।"
-   ]
-  },
-  "st": "jammu-kashmir",
-  "tr": {
-   "h": "سری نگر اور کشمیر کے میدانی علاقوں میں سیزن کی پہلی برف باری، گلمرگ میں پارہ منفی 8.5 ڈگری",
-   "d": "ہفتے کے آخر میں ایک اور برف باری کی پیش گوئی ہے، جبکہ 21 دسمبر سے کشمیر کی سخت ترین سردی کے 40 دن، چلہ کلان، شروع ہو رہے ہیں۔",
-   "b": [
-    "رائزنگ کشمیر، کشمیر ریڈر اور کشمیر آبزرور کے مطابق اس ہفتے سری نگر اور وادی کشمیر کے بڑے حصے میں میدانی علاقوں میں سیزن کی پہلی برف باری ہوئی۔ سڑکیں سفید ہو گئیں اور درجہ حرارت تیزی سے گرا۔ بارہمولہ، بانڈی پورہ، کپواڑہ، کولگام اور پلوامہ اضلاع کے میدانی علاقوں سے بھی تازہ برف باری کی خبر ہے۔",
-    "شمالی کشمیر کے اسکی ریزارٹ گلمرگ میں تازہ برف سے سڑکیں پھسلن والی ہو گئیں اور ٹریفک سست پڑ گیا۔ رپورٹوں کے مطابق گلمرگ میں رات کا درجہ حرارت منفی 8.5 ڈگری سیلسیس تک گرا، جبکہ سری نگر میں منفی 2.7 ڈگری ریکارڈ کیا گیا۔ پہلگام اور دوسرے بلند علاقوں میں بھی پارہ نقطہ انجماد سے کافی نیچے رہا۔",
-    "برف باری سے کئی پہاڑی راستے بند ہو گئے۔ جموں کے پونچھ اور راجوری اضلاع کو وادی کشمیر سے جوڑنے والی مغل روڈ ٹریفک کے لیے بند کر دی گئی، جبکہ جنوبی کشمیر میں مرگن ٹاپ اور سنتھن ٹاپ کے راستے بھی بند ہیں۔ حکام نے ڈرائیوروں سے کہا ہے کہ سڑکیں صاف ہونے تک اونچے دروں پر سفر نہ کریں اور نکلنے سے پہلے ایڈوائزری دیکھ لیں۔",
-    "محکمہ موسمیات نے کہا ہے کہ دو نسبتاً خشک دنوں کے بعد ہفتے کے آخر میں بارش اور برف کا ایک اور دور آئے گا۔ انڈیا میٹرولوجیکل ڈپارٹمنٹ نے پہلے ہی جمعہ سے ایک نئے مغربی ڈسٹربنس کی پیش گوئی کی تھی، جس سے جموں و کشمیر اور ہماچل پردیش میں برف باری ہوگی، جبکہ شمالی ہند کے میدانوں میں گھنے کہرے اور سخت سردی کی وارننگ ہے۔",
-    "یہ برف باری چلہ کلان سے چند دن پہلے ہوئی ہے۔ یہ کشمیر میں سخت ترین سردی کے 40 دن ہوتے ہیں جو 21 دسمبر سے جنوری کے آخر تک چلتے ہیں۔ اس دوران رات کا پارہ اکثر صفر سے کافی نیچے رہتا ہے، پانی کے پائپ جم جاتے ہیں اور کبھی کبھی ڈل جھیل کے کنارے برف جم جاتی ہے۔ لوگ کانگڑی اور بجلی کے ہیٹروں پر انحصار کرتے ہیں، جس سے بجلی کی سپلائی پر دباؤ بڑھتا ہے۔",
-    "سیاحت کے کاروبار کے لیے برف خوش خبری ہے۔ پہلی برف گرتے ہی گلمرگ اور پہلگام کے ہوٹلوں میں بکنگ بڑھنے لگتی ہے، کیونکہ لوگ کرسمس، نئے سال اور اسکیئنگ کے لیے آتے ہیں۔ کسان اور باغ مالکان بھی اچھی برف باری چاہتے ہیں، جس سے موسم بہار میں ندی نالوں اور چشموں میں پانی رہتا ہے۔"
-   ]
-  },
-  "ph": [
-   "Snow in Gulmarg. File photo.",
-   "Zahoor Bhat",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Snow_Clad_Hut_in_Gulmarg,_Jammu_&_Kashmir.jpg",
-   ""
-  ]
- },
- {
-  "id": "asansol-mine-blast-33-bodies-recovered-as-rescue-enters-most",
-  "cat": "Disaster",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Asansol mine blast: 33 bodies recovered as rescue enters 'most dangerous' last 720 metres; Kishan Reddy says work is 70% done",
-  "d": "Union Coal Minister G Kishan Reddy and Chief Minister Suvendu Adhikari met families of the dead and promised compensation and jobs; five rescuers fainted in gas-filled tunnels, delaying work.",
-  "b": [
-   "Rescue work at the Chinakuri No. 3 coal mine in Asansol, where an explosion on December 13 trapped dozens of miners, has entered its final and most hazardous phase, Union Coal and Mines Minister G Kishan Reddy said on Thursday. About 70 per cent of the work is complete and 33 bodies have been recovered so far, according to ANI and Deccan Chronicle.",
-   "Reddy and West Bengal Chief Minister Suvendu Adhikari visited Asansol earlier in the day and met families of the miners who were killed, promising compensation and job support. Reddy said the Centre was working closely with the state government and Union Home Minister Amit Shah, and that teams were 'proceeding with utmost caution' because of the conditions underground.",
-   "According to Adhikari, rescuers still have to clear about 720 metres of tunnel filled with gas before they reach the remaining trapped workers. Officials described this stretch as the most dangerous and vulnerable part of the mine. The work suffered a delay of two to four hours after five rescue personnel lost consciousness while trying to reach the deepest level, Adhikari said. Reports differ on how many workers are still underground, with one report saying over 50 were trapped at the start.",
-   "Reddy said about 17 Coal India rescue teams with 100 experts are working round the clock, including teams from Western Coalfields in Nagpur, which were flown in with equipment on an Indian Air Force aircraft, and teams from Bharat Coking Coal in Dhanbad. About 170 NDRF personnel are also on site, and 85 Army personnel have joined to speed up the operation, according to Asianet Newsable. Australian tunnelling expert Arnold Dix, known for the Silkyara tunnel rescue, joined the effort earlier this week.",
-   "The disaster has raised hard questions about safety in old underground mines in the Raniganj coalfield, where methane build-up and fires in abandoned workings are long-standing risks. The cause of the blast has not been officially stated, and once the rescue ends, attention is expected to turn to whether gas monitoring and ventilation at the mine were working as required.",
-   "For the families waiting at the pithead in the cold, the pace of the work has been agonising. Officials have said that safety of the rescuers must come first, but every hour of delay also reduces hope for those still below ground."
-  ],
-  "s": [
-   {
-    "n": "ANI: 'Approximately 70% complete, proceeding with utmost caution', G Kishan Reddy on final phase of Asansol coal mine rescue",
-    "u": "https://aninews.in/news/national/politics/approximately-70-complete-proceeding-with-utmost-caution-g-kishan-reddy-on-final-phase-of-asansol-coal-mine-rescue-efforts20261217175929"
-   },
-   {
-    "n": "Deccan Chronicle: Bengal mine blast, Kishan Reddy says rescue nears final phase",
-    "u": "https://www.deccanchronicle.com/nation/current-affairs/bengal-mine-blast-kishan-reddy-says-rescue-nears-final-phase-2014903"
-   },
-   {
-    "n": "Asianet Newsable: 85 Army personnel join ongoing rescue operation in Asansol coal mine",
-    "u": "https://newsable.asianetnews.com/india/85-army-personnel-join-ongoing-rescue-operation-in-asansol-coal-mine-articleshow-rvkzpk4"
-   },
-   {
-    "n": "The News Mill: 17 Coal India teams, 170 NDRF personnel deployed in Asansol mine rescue",
-    "u": "https://thenewsmill.com/2026/12/17-coal-india-teams-170-ndrf-personnel-at-asansol-mine-rescue/"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "आसनसोल खदान हादसा: 33 शव निकाले गए, बचाव आख़िरी और सबसे ख़तरनाक 720 मीटर में",
-   "d": "केंद्रीय कोयला मंत्री जी किशन रेड्डी और मुख्यमंत्री शुभेंदु अधिकारी ने मृतकों के परिवारों से मिलकर मुआवज़े और नौकरी का भरोसा दिया। गैस भरी सुरंग में पांच बचावकर्मी बेहोश हुए, जिससे काम रुका।",
-   "b": [
-    "आसनसोल की चिनाकुरी नंबर 3 कोयला खदान में 13 दिसंबर को हुए धमाके के बाद दर्जनों मज़दूर फंस गए थे। केंद्रीय कोयला और खान मंत्री जी किशन रेड्डी ने गुरुवार को कहा कि बचाव का काम अब आख़िरी और सबसे ख़तरनाक दौर में है। एएनआई और डेक्कन क्रॉनिकल के मुताबिक़ क़रीब 70 फ़ीसदी काम पूरा हो चुका है और अब तक 33 शव निकाले गए हैं।",
-    "रेड्डी और पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी गुरुवार को आसनसोल पहुंचे और मारे गए मज़दूरों के परिवारों से मिले। उन्होंने मुआवज़े और नौकरी में मदद का भरोसा दिया। रेड्डी ने कहा कि केंद्र, राज्य सरकार और केंद्रीय गृह मंत्री अमित शाह के साथ मिलकर काम कर रहा है। ज़मीन के नीचे हालात की वजह से टीमें 'पूरी सावधानी से' आगे बढ़ रही हैं।",
-    "अधिकारी के मुताबिक़ बाक़ी फंसे मज़दूरों तक पहुंचने के लिए बचाव दल को गैस से भरी क़रीब 720 मीटर सुरंग साफ़ करनी है। अफ़सरों ने इस हिस्से को खदान का सबसे ख़तरनाक और नाज़ुक हिस्सा बताया। अधिकारी ने बताया कि सबसे गहरे स्तर तक पहुंचने की कोशिश में पांच बचावकर्मी बेहोश हो गए, जिससे काम दो से चार घंटे रुका रहा। अब भी कितने मज़दूर अंदर हैं, इस पर रिपोर्टें अलग-अलग हैं। एक रिपोर्ट के मुताबिक़ शुरू में 50 से ज़्यादा लोग फंसे थे।",
-    "रेड्डी ने बताया कि कोल इंडिया की क़रीब 17 बचाव टीमें और 100 विशेषज्ञ दिन-रात काम कर रहे हैं। इनमें नागपुर की वेस्टर्न कोलफ़ील्ड्स की टीमें हैं, जिन्हें वायुसेना के विमान से सामान के साथ लाया गया, और धनबाद की भारत कोकिंग कोल की टीमें हैं। एशियानेट न्यूज़ेबल के मुताबिक़ क़रीब 170 एनडीआरएफ़ जवान मौक़े पर हैं और काम तेज़ करने के लिए सेना के 85 जवान भी जुड़े हैं। सिलक्यारा सुरंग बचाव से मशहूर ऑस्ट्रेलियाई विशेषज्ञ आर्नल्ड डिक्स भी इसी हफ़्ते यहां पहुंचे थे।",
-    "इस हादसे ने रानीगंज कोयला क्षेत्र की पुरानी भूमिगत खदानों की सुरक्षा पर गंभीर सवाल खड़े किए हैं। यहां मीथेन गैस जमा होना और बंद पड़ी खदानों में आग लंबे समय से ख़तरा रहे हैं। धमाके की वजह अभी आधिकारिक तौर पर नहीं बताई गई है। बचाव ख़त्म होने के बाद सवाल उठेगा कि खदान में गैस की निगरानी और हवा का इंतज़ाम ठीक से काम कर रहा था या नहीं।",
-    "कड़ाके की ठंड में खदान के मुहाने पर इंतज़ार कर रहे परिवारों के लिए हर घंटा भारी है। अफ़सरों का कहना है कि बचावकर्मियों की सुरक्षा पहले है, लेकिन हर घंटे की देरी नीचे फंसे लोगों के बचने की उम्मीद भी कम करती है।"
-   ]
-  },
-  "st": "west-bengal",
-  "tr": {
-   "h": "আসানসোল খনি বিস্ফোরণ: ৩৩টি দেহ উদ্ধার, উদ্ধারকাজ এখন সবচেয়ে বিপজ্জনক শেষ ৭২০ মিটারে",
-   "d": "কেন্দ্রীয় কয়লামন্ত্রী জি কিষাণ রেড্ডি ও মুখ্যমন্ত্রী শুভেন্দু অধিকারী নিহতদের পরিবারের সঙ্গে দেখা করে ক্ষতিপূরণ ও চাকরির আশ্বাস দিলেন; গ্যাসভরা সুড়ঙ্গে পাঁচ উদ্ধারকর্মী অজ্ঞান হয়ে পড়ায় কাজ পিছিয়ে যায়।",
-   "b": [
-    "আসানসোলের চিনাকুড়ি ৩ নম্বর কয়লাখনিতে ১৩ ডিসেম্বরের বিস্ফোরণে কয়েক ডজন খনিশ্রমিক আটকে পড়েছিলেন। কেন্দ্রীয় কয়লা ও খনিমন্ত্রী জি কিষাণ রেড্ডি বৃহস্পতিবার জানান, উদ্ধারকাজ এখন শেষ এবং সবচেয়ে বিপজ্জনক পর্যায়ে। এএনআই ও ডেকান ক্রনিকলের খবর অনুযায়ী প্রায় ৭০ শতাংশ কাজ শেষ হয়েছে এবং এখনও পর্যন্ত ৩৩টি দেহ উদ্ধার হয়েছে।",
-    "রেড্ডি ও পশ্চিমবঙ্গের মুখ্যমন্ত্রী শুভেন্দু অধিকারী বৃহস্পতিবার আসানসোলে গিয়ে নিহত শ্রমিকদের পরিবারের সঙ্গে দেখা করেন এবং ক্ষতিপূরণ ও চাকরিতে সাহায্যের আশ্বাস দেন। রেড্ডি বলেন, কেন্দ্র রাজ্য সরকার ও কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহের সঙ্গে ঘনিষ্ঠভাবে কাজ করছে, এবং মাটির নীচের পরিস্থিতির জন্য দলগুলি 'সর্বোচ্চ সতর্কতা' নিয়ে এগোচ্ছে।",
-    "অধিকারীর কথায়, বাকি আটকে পড়া শ্রমিকদের কাছে পৌঁছতে উদ্ধারকারীদের এখনও গ্যাসে ভরা প্রায় ৭২০ মিটার সুড়ঙ্গ পরিষ্কার করতে হবে। আধিকারিকেরা এই অংশকে খনির সবচেয়ে বিপজ্জনক ও নাজুক জায়গা বলেছেন। সবচেয়ে গভীর স্তরে পৌঁছনোর চেষ্টায় পাঁচ উদ্ধারকর্মী জ্ঞান হারানোয় কাজ দুই থেকে চার ঘণ্টা পিছিয়ে যায়, জানান অধিকারী। এখনও কতজন নীচে রয়েছেন, তা নিয়ে বিভিন্ন খবরে বিভিন্ন সংখ্যা; একটি খবর অনুযায়ী শুরুতে ৫০-এর বেশি শ্রমিক আটকে ছিলেন।",
-    "রেড্ডি জানান, কোল ইন্ডিয়ার প্রায় ১৭টি উদ্ধারদল ও ১০০ জন বিশেষজ্ঞ দিনরাত কাজ করছেন। এর মধ্যে নাগপুরের ওয়েস্টার্ন কোলফিল্ডসের দল রয়েছে, যাদের ভারতীয় বায়ুসেনার বিমানে সরঞ্জাম-সহ আনা হয়েছে, এবং ধানবাদের ভারত কোকিং কোলের দলও রয়েছে। এশিয়ানেট নিউজেবলের খবর, প্রায় ১৭০ জন এনডিআরএফ কর্মী ঘটনাস্থলে আছেন এবং কাজে গতি আনতে সেনাবাহিনীর ৮৫ জন জওয়ানও যোগ দিয়েছেন। সিল্কিয়ারা সুড়ঙ্গ উদ্ধারের জন্য পরিচিত অস্ট্রেলীয় বিশেষজ্ঞ আর্নল্ড ডিক্সও এই সপ্তাহে উদ্ধারকাজে যোগ দিয়েছেন।",
-    "এই দুর্ঘটনা রানিগঞ্জ কয়লাক্ষেত্রের পুরনো ভূগর্ভস্থ খনিগুলির নিরাপত্তা নিয়ে কঠিন প্রশ্ন তুলেছে। এখানে মিথেন গ্যাস জমা ও পরিত্যক্ত খনিতে আগুন দীর্ঘদিনের ঝুঁকি। বিস্ফোরণের কারণ এখনও সরকারিভাবে জানানো হয়নি। উদ্ধারকাজ শেষ হলে প্রশ্ন উঠবে, খনিতে গ্যাস নজরদারি ও বায়ু চলাচলের ব্যবস্থা ঠিকমতো কাজ করছিল কি না।",
-    "প্রবল ঠান্ডায় খনির মুখে অপেক্ষারত পরিবারগুলির কাছে প্রতিটি ঘণ্টাই যন্ত্রণার। আধিকারিকেরা বলছেন উদ্ধারকারীদের নিরাপত্তা আগে, কিন্তু প্রতিটি ঘণ্টার দেরিতে নীচে আটকে থাকা মানুষদের বাঁচার আশাও কমছে।"
-   ]
-  },
-  "ph": [
-   "The Union Minister of Coal and Mines, Shri G. Kishan Reddy attends the release meeting of the guidelines for the rejuvenation of traditional water bodies in coal and… (2024). File photo.",
-   "Ministry of Coal",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "The_Union_Minister_of_Coal_and_Mines,_Shri_G._Kishan_Reddy_attends_the_release_meeting_of_the_guidelines_for_the_rejuvenation_of_traditional_water_bodies_in_coal_and_lignite_mining_regions.jpg",
-   "50% 1%"
-  ]
- },
- {
-  "id": "construction-bans-cannot-be-a-permanent-fix-for-delhi-s",
-  "cat": "Environment",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Construction bans cannot be a permanent fix for Delhi's pollution, says Rekha Gupta; asks architects and builders to adopt green building practices",
-  "d": "Opening the ACETECH Delhi 2026 expo at Bharat Mandapam, the Chief Minister linked new building technologies to her government's Green Budget and the proposed Delhi Industrial Policy 2026.",
-  "b": [
-   "Delhi Chief Minister Rekha Gupta on Thursday told architects, developers and builders that stopping construction every winter could not be a permanent answer to the capital's pollution, and asked them to adopt green building practices so that new buildings cause less dust and use less energy, according to reports in Dainik Jagran English and The Statesman.",
-   "Gupta was speaking after opening ET ACETECH Delhi 2026, an exhibition of architecture, building materials and construction technology, at Bharat Mandapam. She linked the technologies on display to her government's plans for the city's urban development, and said the industry had a role in making Delhi cleaner, the reports said.",
-   "Every winter, when air quality slips into the 'very poor' and 'severe' categories, Delhi's Graded Response Action Plan (GRAP) brings in bans on construction and demolition work. These bans are aimed at dust, one of the main local sources of particulate pollution, but they also stop work for weeks, cost workers their daily wages and delay housing and infrastructure projects. Builders have long asked for a system that rewards sites which control dust rather than closing all of them together.",
-   "According to the reports, Gupta pointed to her government's Green Budget for 2026-27 and the proposed Delhi Industrial Policy 2026 as part of the push to make the city greener and more attractive to investors. She urged developers to use better materials, cover and wet their sites, recycle construction waste and design buildings that need less air conditioning.",
-   "The remarks came as Delhi's air quality has again turned 'poor' after a short break, with an AQI of 263 recorded on Wednesday and Punjabi Bagh among the worst spots. Dense fog has also delayed flights and trains this week. Experts have long pointed out that while dust control matters, vehicle exhaust, industrial emissions and burning of waste and biomass in the wider region must also be tackled for any lasting improvement.",
-   "Gupta also met BJP national general secretary Tarun Chugh during the day, NationPress reported, though no details of the meeting were given. The government is expected to set out more of its winter pollution measures in the coming weeks, as the coldest part of the season, when pollution usually peaks, is still ahead."
-  ],
-  "s": [
-   {
-    "n": "Dainik Jagran English: Delhi CM Rekha Gupta calls for green building practices, says construction bans not a permanent solution",
-    "u": "https://english.dainikjagranmpcg.com/states/delhi/delhi-cm-rekha-gupta-pushes-green-building-to-fight-pollution/article-52130"
-   },
-   {
-    "n": "The Statesman: Delhi CM urges architects, developers to ensure environment-friendly buildings",
-    "u": "https://www.thestatesman.com/cities/delhi/delhi-cm-urges-architects-developers-to-ensure-environment-friendly-buildings-in-future-1503675699.html"
-   },
-   {
-    "n": "NationPress: Delhi CM Rekha Gupta inaugurates ACETECH expo",
-    "u": "https://www.nationpress.com/national/delhi-cm-inaugurates-acetech-expo"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "निर्माण पर रोक प्रदूषण का पक्का इलाज नहीं: रेखा गुप्ता ने बिल्डरों से ग्रीन बिल्डिंग अपनाने को कहा",
-   "d": "भारत मंडपम में एसीटेक दिल्ली 2026 प्रदर्शनी का उद्घाटन करते हुए मुख्यमंत्री ने नई तकनीक को अपनी सरकार के ग्रीन बजट और प्रस्तावित दिल्ली इंडस्ट्रियल पॉलिसी 2026 से जोड़ा।",
-   "b": [
-    "दिल्ली की मुख्यमंत्री रेखा गुप्ता ने गुरुवार को आर्किटेक्ट, डेवलपर और बिल्डरों से कहा कि हर सर्दी में निर्माण रोक देना राजधानी के प्रदूषण का पक्का इलाज नहीं हो सकता। दैनिक जागरण इंग्लिश और द स्टेट्समैन के मुताबिक़ उन्होंने ग्रीन बिल्डिंग के तरीक़े अपनाने को कहा, ताकि नई इमारतें कम धूल फैलाएं और कम बिजली खाएं।",
-    "गुप्ता भारत मंडपम में ईटी एसीटेक दिल्ली 2026 का उद्घाटन करने के बाद बोल रही थीं। यह आर्किटेक्चर, बिल्डिंग मटीरियल और निर्माण तकनीक की प्रदर्शनी है। रिपोर्टों के मुताबिक़ उन्होंने प्रदर्शनी में दिखाई गई तकनीकों को शहर के विकास की सरकारी योजनाओं से जोड़ा और कहा कि दिल्ली को साफ़ बनाने में इस उद्योग की भी भूमिका है।",
-    "हर सर्दी में जब हवा 'बहुत ख़राब' और 'गंभीर' श्रेणी में पहुंचती है, तो दिल्ली में ग्रैप (ग्रेडेड रिस्पॉन्स एक्शन प्लान) के तहत निर्माण और तोड़फोड़ पर रोक लग जाती है। इसका मक़सद धूल रोकना है, जो प्रदूषण के बड़े स्थानीय कारणों में है। लेकिन इससे हफ़्तों काम रुकता है, मज़दूरों की दिहाड़ी जाती है और मकान व इंफ्रास्ट्रक्चर प्रोजेक्ट लटकते हैं। बिल्डर लंबे समय से मांग करते रहे हैं कि सब साइटें एक साथ बंद करने के बजाय धूल पर क़ाबू रखने वाली साइटों को छूट मिले।",
-    "रिपोर्टों के मुताबिक़ गुप्ता ने अपनी सरकार के 2026-27 के ग्रीन बजट और प्रस्तावित दिल्ली इंडस्ट्रियल पॉलिसी 2026 का ज़िक्र किया। उन्होंने कहा कि ये शहर को हरा-भरा और निवेश के लिए बेहतर बनाने की कोशिश का हिस्सा हैं। उन्होंने डेवलपरों से बेहतर मटीरियल इस्तेमाल करने, साइट को ढकने और पानी छिड़कने, निर्माण का मलबा रीसायकल करने और ऐसी इमारतें बनाने को कहा, जिनमें एसी की कम ज़रूरत पड़े।",
-    "यह बात ऐसे समय आई है जब थोड़ी राहत के बाद दिल्ली की हवा फिर 'ख़राब' हो गई है। बुधवार को एक्यूआई 263 रहा और पंजाबी बाग़ सबसे ख़राब जगहों में था। इस हफ़्ते घने कोहरे से उड़ानें और ट्रेनें भी देर से चल रही हैं। विशेषज्ञ लंबे समय से कहते आए हैं कि धूल पर क़ाबू ज़रूरी है, लेकिन लंबे समय तक सुधार के लिए गाड़ियों का धुआं, फ़ैक्टरियों का प्रदूषण और आसपास के इलाक़े में कचरा व पराली जलाना भी रोकना होगा।",
-    "नेशनप्रेस के मुताबिक़ गुप्ता ने दिन में बीजेपी के राष्ट्रीय महासचिव तरुण चुघ से भी मुलाक़ात की, हालांकि बातचीत का ब्योरा नहीं दिया गया। सरकार आने वाले हफ़्तों में सर्दी के प्रदूषण से निपटने के और क़दम बता सकती है, क्योंकि सबसे ठंडा दौर, जब प्रदूषण आम तौर पर सबसे ज़्यादा होता है, अभी बाक़ी है।"
-   ]
-  },
-  "st": "delhi",
-  "ph": [
-   "India Gate, New Delhi. File photo.",
-   "Vinitsharma98",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "India_Gate_Sunset.jpg",
-   ""
-  ]
- },
- {
-  "id": "modi-heads-home-after-eight-day-four-nation-tour-india-and",
-  "cat": "Foreign policy",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Modi heads home after eight-day, four-nation tour; India and Belgium raise ties to a Strategic Partnership in Brussels",
-  "d": "The Brussels leg, which included the signing of the India-EU free trade agreement and talks with King Philippe and Prime Minister Bart De Wever, closed a tour that also took in the Czech Republic, Canada and the G20 in Miami.",
-  "b": [
-   "Prime Minister Narendra Modi left Brussels for New Delhi on Thursday, ending a four-nation tour from December 10 to 17 that took him to the Czech Republic, Canada, the United States and Belgium, according to ANI and the Prime Minister's Office. The final stop produced two results: the signing of the India-EU free trade agreement and a decision to raise India's relations with Belgium to a Strategic Partnership.",
-   "Modi held delegation-level talks with Belgian Prime Minister Bart De Wever in Brussels on Wednesday, and the two leaders agreed to upgrade ties across trade, investment, technology, defence and security, the reports said. Modi described the decision as a new chapter in India-Belgium relations. He also met King Philippe at the Royal Palace, according to DD News.",
-   "Belgium is one of India's important trading partners in Europe, with the diamond trade between Antwerp and Surat and Mumbai at the centre of the relationship for decades. In recent years the two countries have also discussed cooperation in ports, pharmaceuticals, green hydrogen and semiconductors. A strategic partnership is a label India gives to its closer relationships, usually followed by regular high-level dialogues and working groups.",
-   "The bigger event of the Brussels visit was the signing of the India-EU free trade agreement after nearly two decades of on-and-off talks. The deal still needs to be ratified before tariff cuts take effect, a process that could take months on the European side. Indian exporters of textiles, leather, engineering goods and processed food stand to gain the most, while European companies want better access for cars, wine and machinery.",
-   "Earlier in the tour, Modi attended the G20 summit in Miami, which ended with a declaration that left out Ukraine and climate change and that Brazil refused to sign. He also held talks in Prague and in Canada, where the relationship had been strained in recent years and both sides have been working to restore it.",
-   "At home, the India-US trade deal remains a target for the opposition. Congress leaders Rahul Gandhi and Priyanka Gandhi Vadra attacked the government over the US trade deal at a rally in Saharanpur on Wednesday. The government is expected to present the EU agreement as a major economic win when the Prime Minister returns."
-  ],
-  "s": [
-   {
-    "n": "ANI: PM Modi departs for India after landmark India-EU FTA in Belgium",
-    "u": "https://aninews.in/news/world/europe/pm-modi-departs-for-india-after-landmark-india-eu-fta-in-belgium20261217191839"
-   },
-   {
-    "n": "ANI: PM Modi holds delegation-level talks with Belgian PM Bart De Wever in Brussels",
-    "u": "https://www.aninews.in/news/world/europe/pm-modi-holds-delegation-level-talks-with-belgian-caretaker-pm-bart-de-wever-in-brussels20261216194801/"
-   },
-   {
-    "n": "DD News: PM Modi, Belgian King Philippe hold talks at Royal Palace in Brussels",
-    "u": "https://ddnews.gov.in/en/pm-modi-belgian-king-philippe-hold-talks-at-royal-palace-in-brussels/"
-   },
-   {
-    "n": "PMIndia: Visit of PM to the Czech Republic, Canada, USA and Belgium (10-17 December 2026)",
-    "u": "https://www.pmindia.gov.in/en/news_updates/visit-of-pm-to-the-czech-republic-canada-the-united-states-of-america-and-belgium-10-17-december-2026/"
-   }
-  ],
-  "hi": {
-   "h": "चार देशों का दौरा पूरा कर लौटे मोदी, भारत-बेल्जियम अब रणनीतिक साझेदार",
-   "d": "ब्रसेल्स में भारत-ईयू मुक्त व्यापार समझौते पर दस्तख़त हुए और किंग फ़िलिप व प्रधानमंत्री बार्ट डी वेवर से बात हुई। दौरे में चेक गणराज्य, कनाडा और मियामी का जी20 भी शामिल था।",
-   "b": [
-    "प्रधानमंत्री नरेंद्र मोदी गुरुवार को ब्रसेल्स से नई दिल्ली के लिए रवाना हो गए। एएनआई और प्रधानमंत्री कार्यालय के मुताबिक़ इसके साथ 10 से 17 दिसंबर तक का उनका चार देशों का दौरा पूरा हुआ। इसमें वे चेक गणराज्य, कनाडा, अमेरिका और बेल्जियम गए। आख़िरी पड़ाव पर दो बड़े नतीजे निकले: भारत-ईयू मुक्त व्यापार समझौते पर दस्तख़त, और बेल्जियम के साथ रिश्तों को रणनीतिक साझेदारी का दर्जा।",
-    "रिपोर्टों के मुताबिक़ मोदी ने बुधवार को ब्रसेल्स में बेल्जियम के प्रधानमंत्री बार्ट डी वेवर के साथ प्रतिनिधिमंडल स्तर की बातचीत की। दोनों नेताओं ने व्यापार, निवेश, टेक्नोलॉजी, रक्षा और सुरक्षा में रिश्ते आगे बढ़ाने पर सहमति जताई। मोदी ने इसे भारत-बेल्जियम रिश्तों का नया अध्याय बताया। डीडी न्यूज़ के मुताबिक़ उन्होंने रॉयल पैलेस में किंग फ़िलिप से भी मुलाक़ात की।",
-    "बेल्जियम यूरोप में भारत के अहम कारोबारी साझेदारों में है। दशकों से एंटवर्प और सूरत-मुंबई के बीच हीरे का कारोबार इस रिश्ते के केंद्र में रहा है। हाल के सालों में दोनों देशों ने बंदरगाह, दवा, ग्रीन हाइड्रोजन और सेमीकंडक्टर में सहयोग पर भी बात की है। रणनीतिक साझेदारी का दर्जा भारत अपने ज़्यादा क़रीबी रिश्तों को देता है। इसके बाद आम तौर पर नियमित उच्च स्तरीय बातचीत और वर्किंग ग्रुप बनते हैं।",
-    "ब्रसेल्स दौरे की सबसे बड़ी बात क़रीब दो दशक की रुक-रुककर चली बातचीत के बाद भारत-ईयू मुक्त व्यापार समझौते पर दस्तख़त रही। टैक्स में कटौती लागू होने से पहले इसे मंज़ूरी मिलनी बाक़ी है, जिसमें यूरोप की तरफ़ से कई महीने लग सकते हैं। कपड़ा, चमड़ा, इंजीनियरिंग सामान और प्रोसेस्ड फ़ूड बेचने वाले भारतीय निर्यातकों को सबसे ज़्यादा फ़ायदा होगा। यूरोपीय कंपनियां कार, वाइन और मशीनरी के लिए भारत का बाज़ार और खुला चाहती हैं।",
-    "दौरे की शुरुआत में मोदी मियामी में जी20 शिखर सम्मेलन में गए थे। वहां का घोषणापत्र यूक्रेन और जलवायु परिवर्तन पर चुप रहा और ब्राज़ील ने उस पर दस्तख़त नहीं किए। उन्होंने प्राग में और कनाडा में भी बातचीत की। कनाडा के साथ पिछले कुछ सालों में रिश्ते बिगड़े थे और दोनों देश उन्हें सुधारने में लगे हैं।",
-    "देश में भारत-अमेरिका व्यापार समझौता विपक्ष के निशाने पर है। कांग्रेस नेता राहुल गांधी और प्रियंका गांधी वाड्रा ने बुधवार को सहारनपुर की रैली में अमेरिका के साथ व्यापार समझौते पर सरकार को घेरा। प्रधानमंत्री के लौटने पर सरकार ईयू समझौते को बड़ी आर्थिक कामयाबी के तौर पर पेश करेगी।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Prime Minister Narendra Modi in Brussels. File photo.",
-   "Prime Minister's Office",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "The_Prime_Minister,_Shri_Narendra_Modi_addressing_the_community_reception,_in_Brussels,_Belgium_on_March_30,_2016.jpg",
-   "50% 0%"
-  ]
- },
- {
-  "id": "rajasthan-tourism-conclave-in-jaipur-bhajan-lal-sharma",
-  "cat": "Tourism",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Rajasthan Tourism Conclave in Jaipur: Bhajan Lal Sharma pitches heritage, wellness and religious tourism to investors; Diya Kumari says summit MoUs are reaching the ground",
-  "d": "The Chief Minister pointed to the Rajasthan Tourism Unit Policy as the base for hotel investment, while the conclave held sessions on wedding, wildlife, rural, film and MICE tourism.",
-  "b": [
-   "Chief Minister Bhajan Lal Sharma on Thursday asked investors to look at Rajasthan as a year-round tourism destination, telling the Rajasthan Tourism Conclave 2026 in Jaipur that the state's heritage, folk arts and natural variety gave it room to grow well beyond its best-known forts and palaces, according to reports in ETV Bharat, Punjab Kesari and NationPress.",
-   "Addressing the conclave at the Rajasthan International Centre, Sharma said there was immense potential in religious, spiritual, wellness and health tourism, and that every corner of the state was rich in nature and culture. He said the Rajasthan Tourism Unit Policy had created a good environment for investment in tourism and hospitality, and that the government wanted the state to become tourists' first choice in India.",
-   "Deputy Chief Minister Diya Kumari, who holds the tourism portfolio, said the sector had made significant progress over the past three years. She said the memorandums of understanding signed for tourism projects at the Rising Rajasthan Global Investment Summit were now being turned into projects on the ground at a fast pace. No new agreements signed at the conclave itself were reported.",
-   "The programme, according to Udaipur Times and other pre-event coverage, included separate discussions on heritage, wildlife, rural, religious, wedding, luxury, film and MICE (meetings, incentives, conferences and exhibitions) tourism. A Jaipur city site reported that one focus was to sell the state as a wedding destination through the whole year, not only in the winter season.",
-   "Tourism is one of Rajasthan's biggest employers, from hotel staff and guides in Jaipur, Udaipur and Jaisalmer to camel operators, folk artists and handicraft workers in small towns. The state government has been trying to spread visitors beyond the main circuits to places such as Shekhawati, Bundi and the Mewar countryside, which need better roads, hotels and promotion.",
-   "The conclave follows the Chief Minister's pitch this week, at a forum in Udaipur, to make the state a global hub for stone, part of a wider pitch for private investment ahead of the government's fourth year. Opposition leaders have often asked how many of the summit agreements have actually turned into jobs, and the government is expected to face that question again in the coming budget session."
-  ],
-  "s": [
-   {
-    "n": "ETV Bharat Hindi: Rajasthan Tourism Conclave, CM Bhajanlal Sharma and Deputy CM Diya Kumari",
-    "u": "https://www.etvbharat.com/hi/state/rajasthan-tourism-conclave-2026-cm-bhajanlal-sharma-and-deputy-cm-diya-kumari-arrive-rjs26121706553"
-   },
-   {
-    "n": "Punjab Kesari English: Immense potential in religious, spiritual, wellness and health tourism, says Rajasthan CM",
-    "u": "https://english.punjabkesari.com/india/immense-potential-in-religious-spiritual-wellness-and-health-tourism-says-chief-minister-bhajanlal-sharma"
-   },
-   {
-    "n": "Udaipur Times: Tourism Conclave 2026 will give new direction to tourism investment",
-    "u": "https://udaipurtimes.com/news/rajasthan-tourism-conclave%E2%80%932026-will-give-a-new-direction/cid19729416.htm"
-   },
-   {
-    "n": "NationPress: Rajasthan CM Sharma pitches tourism investment at conclave",
-    "u": "https://www.nationpress.com/national/rajasthan-cm-pitches-tourism-investment"
-   }
-  ],
-  "sec": "business",
-  "hi": {
-   "h": "जयपुर टूरिज़्म कॉन्क्लेव: भजनलाल शर्मा ने निवेशकों को धार्मिक और वेलनेस पर्यटन में बुलाया",
-   "d": "मुख्यमंत्री ने राजस्थान टूरिज़्म यूनिट पॉलिसी को होटल निवेश का आधार बताया। उपमुख्यमंत्री दीया कुमारी ने कहा कि समिट के समझौते ज़मीन पर उतर रहे हैं।",
-   "b": [
-    "मुख्यमंत्री भजनलाल शर्मा ने गुरुवार को निवेशकों से कहा कि वे राजस्थान को साल भर घूमने की जगह के तौर पर देखें। ईटीवी भारत, पंजाब केसरी और नेशनप्रेस के मुताबिक़ जयपुर में राजस्थान टूरिज़्म कॉन्क्लेव 2026 में उन्होंने कहा कि राज्य की विरासत, लोक कलाएं और क़ुदरती विविधता इसे मशहूर क़िलों और महलों से आगे बढ़ने का मौक़ा देती हैं।",
-    "राजस्थान इंटरनेशनल सेंटर में कॉन्क्लेव को संबोधित करते हुए शर्मा ने कहा कि धार्मिक, आध्यात्मिक, वेलनेस और हेल्थ टूरिज़्म में बहुत संभावनाएं हैं और राज्य का हर कोना प्रकृति और संस्कृति से भरा है। उन्होंने कहा कि राजस्थान टूरिज़्म यूनिट पॉलिसी से पर्यटन और होटल कारोबार में निवेश का अच्छा माहौल बना है। सरकार चाहती है कि राजस्थान देश में पर्यटकों की पहली पसंद बने।",
-    "पर्यटन विभाग संभाल रहीं उपमुख्यमंत्री दीया कुमारी ने कहा कि पिछले तीन साल में इस क्षेत्र में काफ़ी तरक़्क़ी हुई है। उन्होंने कहा कि राइज़िंग राजस्थान ग्लोबल इन्वेस्टमेंट समिट में पर्यटन प्रोजेक्टों के लिए जो समझौते (एमओयू) हुए थे, वे अब तेज़ी से ज़मीन पर उतर रहे हैं। कॉन्क्लेव में किसी नए समझौते की ख़बर नहीं आई।",
-    "उदयपुर टाइम्स और कार्यक्रम से पहले की ख़बरों के मुताबिक़ कॉन्क्लेव में विरासत, वन्यजीव, ग्रामीण, धार्मिक, वेडिंग, लग्ज़री, फ़िल्म और माइस (बैठकें, सम्मेलन और प्रदर्शनियां) पर्यटन पर अलग-अलग चर्चा रखी गई थी। जयपुर की एक वेबसाइट के मुताबिक़ एक बड़ा मक़सद राजस्थान को सिर्फ़ सर्दियों में नहीं, पूरे साल शादियों की जगह के तौर पर पेश करना था।",
-    "पर्यटन राजस्थान में सबसे ज़्यादा रोज़गार देने वाले क्षेत्रों में है। जयपुर, उदयपुर और जैसलमेर के होटल कर्मचारी और गाइड से लेकर छोटे क़स्बों के ऊंट वाले, लोक कलाकार और हस्तशिल्पी तक इससे जुड़े हैं। सरकार पर्यटकों को मुख्य रूट से आगे शेखावाटी, बूंदी और मेवाड़ के गांवों तक ले जाना चाहती है, जहां बेहतर सड़क, होटल और प्रचार की ज़रूरत है।",
-    "इसी हफ़्ते मुख्यमंत्री ने उदयपुर के एक फ़ोरम में राजस्थान को पत्थर उद्योग का ग्लोबल हब बनाने की बात कही थी। यह सरकार के चौथे साल से पहले निजी निवेश लाने की बड़ी कोशिश का हिस्सा है। विपक्ष अक्सर पूछता रहा है कि समिट के कितने समझौते सच में नौकरियों में बदले, और आने वाले बजट सत्र में सरकार से यह सवाल फिर पूछा जाएगा।"
-   ]
-  },
-  "st": "rajasthan",
-  "ph": [
-   "The Chief Minister of Rajasthan, Shri Bhajan Lal Sharma, Deputy Chief Ministers, Ms. Diya Kumari and Dr. Prem Chand Bairwa call on the Vice President, Shri Jagdeep… (2023). File photo.",
-   "Vice President's Secretariat",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "The_Chief_Minister_of_Rajasthan,_Shri_Bhajan_Lal_Sharma_and_deputies_meet_VP_of_India.jpg",
-   "50% 0%"
-  ]
- },
- {
-  "id": "over-8-lakh-tonnes-of-paddy-bought-in-madhya-pradesh-so-far",
-  "cat": "Agriculture",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Over 8 lakh tonnes of paddy bought in Madhya Pradesh so far and Rs 610 crore paid to farmers, Mohan Yadav told at review meeting",
-  "d": "The Chief Minister also reviewed the Mukhyamantri Registry Yojana and asked officials to push for the full target of 50 lakh registries under the 2026 scheme.",
-  "b": [
-   "Madhya Pradesh has procured more than eight lakh metric tonnes of paddy from farmers in the current kharif marketing season, and Rs 610 crore has already been paid into farmers' accounts, Chief Minister Mohan Yadav was told at a review meeting of the Food, Civil Supplies and Consumer Protection Department on Thursday, according to reports in InKhabar.",
-   "Officials told the meeting that paddy has been registered for procurement on 13,91,847 hectares across the state this year. Procurement at the minimum support price runs through centres set up by the state agencies, and farmers who registered their land are called by text message to bring their crop on a set date.",
-   "The Chief Minister asked officials to make sure farmers did not have to wait long at procurement centres, that payments reached accounts on time, and that the grain was stored safely so that it was not damaged by rain or poor handling, the reports said. Delays in payment and shortages of gunny bags and storage space are the most common complaints from paddy farmers in districts such as Balaghat, Seoni, Jabalpur, Katni and Rewa, which grow most of the state's crop.",
-   "In a separate meeting, Yadav reviewed progress under the Mukhyamantri Registry Yojana 2026. He said steady efforts should be made to complete 50 lakh registries in the state under the scheme and asked officials to aim for the full target, according to InKhabar. The scheme is meant to give rural and urban families proper registered documents for the land and homes they live on, which helps them take bank loans and settle disputes.",
-   "Both meetings come in the week the Mohan Yadav government completed three years in office on December 13, and as the government tries to show quick delivery on farm and land issues. Paddy procurement is closely watched in central and eastern Madhya Pradesh, where a slow season can quickly turn into farmer protests.",
-   "The state's figures on paddy will be watched against the Centre's procurement targets for Madhya Pradesh, which has become one of the larger contributors of rice to the central pool in recent years. The procurement season usually runs into January, so the final numbers will be known only after that."
-  ],
-  "s": [
-   {
-    "n": "InKhabar: CM Mohan Yadav reviews paddy procurement, 8 lakh tonnes procured, farmers paid Rs 610 crore",
-    "u": "https://www.inkhabar.com/madhya-pradesh/cm-mohan-yadav-reviewed-paddy-procurement-operations-8-lakh-metric-tonnes-of-paddy-procured-in-mp-and-farmers-received-610-crore-rupees-312925/"
-   },
-   {
-    "n": "InKhabar: CM Mohan Yadav reviews progress of Mukhya Mantri Registry Yojana",
-    "u": "https://www.inkhabar.com/madhya-pradesh/cm-mohan-yadav-reviewed-progress-of-mukhya-mantri-registry-yojana-and-urged-efforts-to-achieve-100-percent-of-targets-312927/"
-   }
-  ],
-  "sec": "business",
-  "hi": {
-   "h": "मध्य प्रदेश में अब तक 8 लाख टन धान ख़रीदा गया, किसानों को 610 करोड़ मिले",
-   "d": "मुख्यमंत्री मोहन यादव ने मुख्यमंत्री रजिस्ट्री योजना की भी समीक्षा की और 2026 की योजना में 50 लाख रजिस्ट्री का पूरा लक्ष्य हासिल करने को कहा।",
-   "b": [
-    "मध्य प्रदेश में इस ख़रीफ़ सीज़न में अब तक किसानों से आठ लाख मीट्रिक टन से ज़्यादा धान ख़रीदा जा चुका है। किसानों के खातों में 610 करोड़ रुपये पहुंच चुके हैं। इनख़बर की रिपोर्ट के मुताबिक़ गुरुवार को खाद्य, नागरिक आपूर्ति और उपभोक्ता संरक्षण विभाग की समीक्षा बैठक में मुख्यमंत्री मोहन यादव को यह जानकारी दी गई।",
-    "अफ़सरों ने बैठक में बताया कि इस साल पूरे प्रदेश में 13,91,847 हेक्टेयर पर धान ख़रीदी के लिए पंजीयन हुआ है। न्यूनतम समर्थन मूल्य पर ख़रीद सरकारी एजेंसियों के केंद्रों पर होती है। जिन किसानों ने ज़मीन का पंजीयन कराया है, उन्हें एसएमएस भेजकर तय तारीख़ पर फ़सल लाने को कहा जाता है।",
-    "रिपोर्टों के मुताबिक़ मुख्यमंत्री ने अफ़सरों से कहा कि किसानों को ख़रीदी केंद्रों पर ज़्यादा इंतज़ार न करना पड़े, पैसा समय पर खाते में पहुंचे और अनाज सुरक्षित रखा जाए, ताकि बारिश या लापरवाही से ख़राब न हो। बालाघाट, सिवनी, जबलपुर, कटनी और रीवा जैसे ज़िलों में, जहां प्रदेश का ज़्यादातर धान होता है, किसानों की सबसे आम शिकायतें भुगतान में देरी और बोरी व भंडारण की कमी होती हैं।",
-    "एक अलग बैठक में मुख्यमंत्री ने मुख्यमंत्री रजिस्ट्री योजना 2026 की प्रगति देखी। इनख़बर के अनुसार उन्होंने कहा कि योजना में प्रदेश में 50 लाख रजिस्ट्री का काम पूरा करने के लिए लगातार कोशिश हो और अफ़सर पूरा लक्ष्य हासिल करें। इस योजना का मक़सद गांव और शहर के परिवारों को उनकी ज़मीन और घर के पक्के रजिस्टर्ड काग़ज़ देना है। इससे बैंक से क़र्ज़ लेने और झगड़े सुलझाने में मदद मिलती है।",
-    "ये दोनों बैठकें उसी हफ़्ते हुईं, जब 13 दिसंबर को मोहन यादव सरकार के तीन साल पूरे हुए। सरकार खेती और ज़मीन से जुड़े कामों में तेज़ी दिखाना चाहती है। मध्य और पूर्वी मध्य प्रदेश में धान ख़रीदी पर सबकी नज़र रहती है, जहां धीमा सीज़न जल्दी ही किसान आंदोलन में बदल सकता है।",
-    "धान के आंकड़ों को केंद्र के ख़रीदी लक्ष्य से मिलाकर देखा जाएगा। पिछले कुछ सालों में मध्य प्रदेश सेंट्रल पूल में चावल देने वाले बड़े राज्यों में शामिल हुआ है। ख़रीदी का सीज़न आम तौर पर जनवरी तक चलता है, इसलिए आख़िरी आंकड़े उसके बाद ही पता चलेंगे।"
-   ]
-  },
-  "st": "madhya-pradesh",
-  "ph": [
-   "A paddy field in Madhya Pradesh. File photo.",
-   "Yann (talk)",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Ploughing_paddy_field_with_oxen,_Umaria_district,_MP,_India.jpg",
-   ""
-  ]
- },
- {
-  "id": "bihar-daroga-recruitment-bpssc-chairman-says-viral-notice",
-  "cat": "Recruitment",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Bihar daroga recruitment: BPSSC chairman says viral notice cancelling the prelims for 1,799 posts is fake and made with AI",
-  "d": "About 7.26 lakh candidates took the sub-inspector preliminary exam in January; the commission says no cancellation order has been issued and the forged letter is being investigated.",
-  "b": [
-   "The Bihar Police Subordinate Services Commission (BPSSC) has said that reports of its sub-inspector (daroga) preliminary exam being cancelled are false, and that a notice spreading on social media announcing the cancellation is a fake made with artificial intelligence. Commission chairman Jitendra Singh Gangwar issued the clarification on Thursday, according to Times Now Hindi and Aaj Samaaj.",
-   "The recruitment, under advertisement number 05/2025, is for 1,799 posts of sub-inspector in the Bihar Police. The preliminary written exam was held on January 18 and 21, 2026, and about 7.26 lakh candidates appeared, the reports said. On Wednesday a letter began circulating online, made to look like an official commission notice, which claimed that both days of the preliminary exam had been cancelled.",
-   "The fake notice spread quickly in candidates' WhatsApp groups and on coaching channels, and many aspirants called the commission and posted anxious messages online. Gangwar said the commission had issued no such order and that the letter had been made using AI tools. He said the commission was looking into who created and shared it, and asked candidates to trust only notices posted on the official website, bpssc.bihar.gov.in.",
-   "One outlet, Aaj Samaaj, also reported that the main exam stage of this recruitment had been called off while the prelims stood. Other reports did not mention this, and the commission's own statement as carried by Times Now Hindi was only about the preliminary exam. Candidates should wait for a formal notice on the website before drawing any conclusion about the next stage.",
-   "Police recruitment exams are a sensitive subject in Bihar, where lakhs of young people compete for a few thousand government jobs and several past exams have been hit by paper leak complaints and cancellations. A fake notice of this kind can cause real harm: candidates may stop preparing, pay touts who promise inside information, or join protests based on false information.",
-   "The episode also shows a newer problem for recruitment bodies across the country. Forged letters with official logos, signatures and reference numbers are now easy to make with free AI tools and can reach lakhs of people within hours. Several commissions have started posting quick denials on social media, but the official website remains the only reliable place to check."
-  ],
-  "s": [
-   {
-    "n": "Times Now Hindi: Bihar daroga recruitment PT exam cancellation news fake, BPSSC chairman denies",
-    "u": "https://www.timesnowhindi.com/cities/bihar-daroga-recruitment-pt-exam-cancelled-news-fake-bpssc-chairman-js-gangwar-clarification-1799-posts-article-156686524"
-   },
-   {
-    "n": "Aaj Samaaj: Bihar SI exam cancel news fake, BPSSC chairman dismisses rumours",
-    "u": "https://www.aajsamaaj.com/national/bihar-si-exam-cancel-news-fake-bpssc-chairman-dismisses-rumours-of-prelims-cancellation/546995/"
-   },
-   {
-    "n": "Times Bull: Bihar Police SI exam not cancelled, fake AI notice circulating",
-    "u": "https://www.timesbull.com/bihar-police-si-exam-not-cancelled-fake-ai-notice-circulating-on-social-media/"
-   }
-  ],
-  "sec": "education",
-  "hi": {
-   "h": "बिहार दारोगा भर्ती: प्रारंभिक परीक्षा रद्द होने का नोटिस फ़र्ज़ी, एआई से बना",
-   "d": "जनवरी में क़रीब 7.26 लाख उम्मीदवारों ने दारोगा की प्रारंभिक परीक्षा दी थी। आयोग का कहना है कि रद्द करने का कोई आदेश नहीं निकला और फ़र्ज़ी लेटर की जांच हो रही है।",
-   "b": [
-    "बिहार पुलिस अवर सेवा आयोग (बीपीएसएससी) ने कहा है कि दारोगा भर्ती की प्रारंभिक परीक्षा रद्द होने की ख़बरें ग़लत हैं। सोशल मीडिया पर घूम रहा नोटिस फ़र्ज़ी है और आर्टिफ़िशियल इंटेलिजेंस (एआई) से बनाया गया है। टाइम्स नाउ हिंदी और आज समाज के मुताबिक़ आयोग के अध्यक्ष जितेंद्र सिंह गंगवार ने गुरुवार को यह सफ़ाई दी।",
-    "विज्ञापन संख्या 05/2025 के तहत यह भर्ती बिहार पुलिस में दारोगा के 1,799 पदों के लिए है। रिपोर्टों के मुताबिक़ प्रारंभिक लिखित परीक्षा 18 और 21 जनवरी 2026 को हुई थी और क़रीब 7.26 लाख उम्मीदवार बैठे थे। बुधवार को ऑनलाइन एक लेटर फैलने लगा, जिसे आयोग के असली नोटिस जैसा बनाया गया था। इसमें दावा था कि दोनों दिन की प्रारंभिक परीक्षा रद्द कर दी गई है।",
-    "यह फ़र्ज़ी नोटिस उम्मीदवारों के व्हाट्सऐप ग्रुप और कोचिंग चैनलों पर तेज़ी से फैला। बहुत से उम्मीदवारों ने आयोग को फ़ोन किए और ऑनलाइन परेशानी जताई। गंगवार ने कहा कि आयोग ने ऐसा कोई आदेश नहीं दिया है और लेटर एआई टूल से बनाया गया है। उन्होंने बताया कि आयोग पता लगा रहा है कि इसे किसने बनाया और फैलाया। उन्होंने उम्मीदवारों से कहा कि वे सिर्फ़ आधिकारिक वेबसाइट bpssc.bihar.gov.in पर डाले गए नोटिस पर भरोसा करें।",
-    "एक जगह, आज समाज ने यह भी लिखा कि इस भर्ती की मुख्य परीक्षा रद्द हुई है, जबकि प्रारंभिक परीक्षा बनी रहेगी। दूसरी रिपोर्टों में इसका ज़िक्र नहीं है, और टाइम्स नाउ हिंदी में छपा आयोग का बयान सिर्फ़ प्रारंभिक परीक्षा के बारे में है। अगले चरण के बारे में कोई नतीजा निकालने से पहले उम्मीदवार वेबसाइट पर औपचारिक नोटिस का इंतज़ार करें।",
-    "बिहार में पुलिस भर्ती परीक्षाएं बहुत संवेदनशील मुद्दा हैं। यहां कुछ हज़ार सरकारी नौकरियों के लिए लाखों युवा मुक़ाबला करते हैं, और पहले कई परीक्षाएं पेपर लीक की शिकायतों और रद्द होने से प्रभावित हुई हैं। ऐसा फ़र्ज़ी नोटिस सच में नुक़सान कर सकता है। उम्मीदवार तैयारी छोड़ सकते हैं, अंदर की जानकारी का वादा करने वाले दलालों को पैसे दे सकते हैं, या ग़लत जानकारी पर प्रदर्शन में शामिल हो सकते हैं।",
-    "यह मामला देशभर के भर्ती आयोगों के सामने खड़ी एक नई मुश्किल भी दिखाता है। सरकारी लोगो, दस्तख़त और रेफ़रेंस नंबर वाले नक़ली लेटर अब मुफ़्त एआई टूल से आसानी से बन जाते हैं और कुछ घंटों में लाखों लोगों तक पहुंच जाते हैं। कई आयोग अब सोशल मीडिया पर फ़ौरन खंडन करने लगे हैं, लेकिन जांचने की भरोसेमंद जगह आधिकारिक वेबसाइट ही है।"
-   ]
-  },
-  "st": "bihar",
-  "ph": [
-   "Golghar, Patna. File photo.",
-   "Kumartheharshit",
-   "CC BY-SA 3.0",
-   "https://creativecommons.org/licenses/by-sa/3.0",
-   "Golghar,_Patna,_Bihar.jpg",
-   ""
-  ]
- },
- {
-  "id": "congress-burns-bjp-effigies-across-chhattisgarh-over",
-  "cat": "Chhattisgarh",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Congress burns BJP effigies across Chhattisgarh over Assembly vandalism; BJP chief Kiran Singhdeo says Congress used tribal body as a proxy",
-  "d": "Protests in Raipur, Bilaspur and Surguja blamed the government for the security lapse, while the BJP reached out to the Sarva Adivasi Samaj and accused the opposition of inciting it.",
-  "b": [
-   "The political fight over Monday's storming of the Chhattisgarh Vidhan Sabha moved to the streets on Thursday, as Congress workers held protests across the state and burnt effigies of BJP leaders, while the ruling party accused the Congress of using a tribal organisation as a front for its own agenda.",
-   "According to IANS reports carried by The Hawk and other outlets, Congress workers protested in Raipur and Bilaspur, and Dainik Jagran reported demonstrations in Surguja as well, including one at Nehru Chowk in Bilaspur. The party said the BJP government had prior knowledge that the Sarva Adivasi Samaj planned to surround the Assembly on December 15 and still failed to arrange enough security. It also called the four FIRs that name Congress leaders and workers false and demanded that they be withdrawn.",
-   "On December 15, tribal protesters broke through barricades, entered the high-security Assembly complex and damaged glass windows, doors, furniture and television sets. Some entered the chamber, sat in members' seats and reached the offices of the Chief Minister and ministers. The government has since removed the state intelligence chief, the Raipur Collector and a senior police officer, and the police have made arrests, including a sarpanch from Chitrakot.",
-   "State BJP president Kiran Singhdeo, speaking at the party office in Raipur, said the Congress had 'used the Sarva Adivasi Samaj as a proxy' and incited people for its own ends, ETV Bharat reported. At the same time he struck a softer tone towards the tribal body itself, in what the report described as an attempt to placate it. The BJP cannot afford to be seen as hostile to tribal groups in a state where Scheduled Tribes make up about a third of the population.",
-   "Former Chief Minister Bhupesh Baghel has called the vandalism and the security failure a BJP conspiracy. Another senior Congress leader, TS Singhdeo, condemned the violence but backed the protesters' central demand of 32 per cent reservation for Scheduled Tribes in government jobs, which they say has been cut back in practice.",
-   "The reservation question is the real issue underneath the slogans. Both parties are trying to show tribal voters that they support their quota demand while blaming the other side for the chaos. With police still making arrests and the government planning to recover the cost of the damage from those involved, the dispute is likely to stay in the headlines for some days."
-  ],
-  "s": [
-   {
-    "n": "ETV Bharat: State BJP chief seeks to placate tribal body, accuses Congress of inciting unrest",
-    "u": "https://www.etvbharat.com/en/bharat/chhattisgarh-assembly-vandalism-state-bjp-chief-seeks-to-placate-tribal-body-accuses-congress-of-inciting-unrest-enn26121706055"
-   },
-   {
-    "n": "The Hawk: Congress protests across Chhattisgarh against Assembly vandalism",
-    "u": "https://www.thehawk.in/news/states-and-uts/chhattisgarh/congress-protests-across-chhattisgarh-against-assembly-vandalism-burns-effigies-of-bjp-leaders"
-   },
-   {
-    "n": "Dainik Jagran English: Chhattisgarh Congress protests over Assembly vandalism",
-    "u": "https://english.dainikjagranmpcg.com/states/chhattisgarh/congress-protests-across-chhattisgarh-over-assembly-vandalism/article-52081"
-   },
-   {
-    "n": "ANI: TS Singhdeo condemns Assembly protest, backs 32% tribal quota demand",
-    "u": "https://www.aninews.in/news/national/general-news/vandalism-not-appropriate-congress-ts-singhdeo-condemns-chhattisgarh-assembly-protest-backs-32-tribal-quota-demand20261216174014/"
-   }
-  ],
-  "hi": {
-   "h": "विधानसभा तोड़फोड़ पर कांग्रेस का प्रदेशभर में प्रदर्शन, बीजेपी बोली- आदिवासी समाज को मोहरा बनाया",
-   "d": "रायपुर, बिलासपुर और सरगुजा में प्रदर्शनकारियों ने सुरक्षा में चूक के लिए सरकार को घेरा। बीजेपी ने सर्व आदिवासी समाज से नरमी दिखाई और कांग्रेस पर भड़काने का आरोप लगाया।",
-   "b": [
-    "छत्तीसगढ़ विधानसभा में सोमवार को हुई तोड़फोड़ पर सियासी लड़ाई गुरुवार को सड़कों तक पहुंच गई। कांग्रेस कार्यकर्ताओं ने पूरे प्रदेश में प्रदर्शन किए और बीजेपी नेताओं के पुतले जलाए। उधर सत्ताधारी बीजेपी ने कांग्रेस पर आरोप लगाया कि उसने अपने एजेंडे के लिए एक आदिवासी संगठन को आगे कर दिया।",
-    "द हॉक समेत कई जगह छपी आईएएनएस की रिपोर्ट के मुताबिक़ कांग्रेस ने रायपुर और बिलासपुर में प्रदर्शन किया। दैनिक जागरण के अनुसार सरगुजा में भी प्रदर्शन हुए, और बिलासपुर के नेहरू चौक पर भी लोग जुटे। पार्टी का कहना है कि बीजेपी सरकार को पहले से पता था कि सर्व आदिवासी समाज 15 दिसंबर को विधानसभा घेरने वाला है, फिर भी पूरी सुरक्षा नहीं की गई। कांग्रेस ने अपने नेताओं और कार्यकर्ताओं के ख़िलाफ़ दर्ज चार एफ़आईआर को झूठा बताया और उन्हें वापस लेने की मांग की।",
-    "15 दिसंबर को आदिवासी प्रदर्शनकारी बैरिकेड तोड़कर कड़ी सुरक्षा वाले विधानसभा परिसर में घुस गए थे। उन्होंने कांच की खिड़कियां, दरवाज़े, फ़र्नीचर और टीवी तोड़ दिए। कुछ लोग सदन के अंदर पहुंचकर विधायकों की सीटों पर बैठ गए और मुख्यमंत्री व मंत्रियों के दफ़्तरों तक पहुंच गए। इसके बाद सरकार ने ख़ुफ़िया प्रमुख, रायपुर कलेक्टर और एक बड़े पुलिस अफ़सर को हटा दिया। पुलिस ने गिरफ़्तारियां भी की हैं, जिनमें चित्रकोट का एक सरपंच शामिल है।",
-    "ईटीवी भारत के मुताबिक़ प्रदेश बीजेपी अध्यक्ष किरण सिंहदेव ने रायपुर में पार्टी दफ़्तर में कहा कि कांग्रेस ने 'सर्व आदिवासी समाज को मोहरा बनाया' और लोगों को अपने फ़ायदे के लिए भड़काया। साथ ही उन्होंने आदिवासी संगठन के प्रति नरम रुख़ भी दिखाया। रिपोर्ट ने इसे संगठन को मनाने की कोशिश बताया। जिस राज्य में क़रीब एक तिहाई आबादी अनुसूचित जनजाति की है, वहां बीजेपी आदिवासी संगठनों के ख़िलाफ़ दिखना नहीं चाहती।",
-    "पूर्व मुख्यमंत्री भूपेश बघेल ने तोड़फोड़ और सुरक्षा में चूक को बीजेपी की साज़िश बताया है। कांग्रेस के एक और बड़े नेता टीएस सिंहदेव ने हिंसा की निंदा की, लेकिन प्रदर्शनकारियों की मुख्य मांग का समर्थन किया। यह मांग सरकारी नौकरियों में अनुसूचित जनजातियों को 32 फ़ीसदी आरक्षण देने की है, जो उनके मुताबिक़ असल में घटा दिया गया है।",
-    "नारों के पीछे असली मुद्दा आरक्षण ही है। दोनों पार्टियां आदिवासी वोटरों को दिखाना चाहती हैं कि वे उनकी मांग के साथ हैं, और हंगामे का दोष दूसरे पर डाल रही हैं। पुलिस अभी गिरफ़्तारियां कर रही है और सरकार नुक़सान की भरपाई दोषियों से करने की तैयारी में है, इसलिए यह मामला अभी कुछ दिन सुर्ख़ियों में रहेगा।"
-   ]
-  },
-  "st": "chhattisgarh",
-  "ph": [
-   "Raipur, Chhattisgarh. File photo.",
-   "President's Secretariat",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Pranab_Mukherjee_presenting_with_the_students_at_the_4th_Annual_Convocation_of_Indian_Institute_of_Management_(IIM)_Raipur,_at_Raipur,_Chhattisgarh._The_Governor_of_Chhattisgarh,_Shri_Balram_Das_Tandon.jpg",
-   "50% 0%"
-  ]
- },
- {
-  "id": "kamal-kishore-sharma-murder-bishnoi-gang-operatives-claim",
-  "cat": "Punjab",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Kamal Kishore Sharma murder: Bishnoi gang operatives claim the killing in social media post, police say the claim is still being verified",
-  "d": "The post says the Mohali Congress chief ignored two warnings; a second post from a Spain-based gangster alleges he backed rival gangs, and eight shots were fired at a Nayagaon house the same evening.",
-  "b": [
-   "Two days after Mohali district Congress chief Kamal Kishore Sharma was shot dead outside the party office in Chandigarh, a social media post in the name of Lawrence Bishnoi gang operatives has claimed responsibility for the killing. Police in Punjab and Chandigarh said they were examining the post and had not confirmed that the gang was behind the murder, according to The Tribune and other outlets.",
-   "The post, reported by NewsBytes, Oneindia and India.com, names Randeep Malik and Mandeep Rajpura, described as operatives of the Bishnoi network. It claims that Sharma had been interfering in the gang's work and troubling one of its associates, and that he had been warned twice before he was attacked. Some reports said the post also referred to the 1984 anti-Sikh riots, a line that has drawn sharp criticism from Congress leaders.",
-   "The Tribune reported a second claim, from a Spain-based gangster identified as Sachin Charewan, who alleged that Sharma was supporting rival gangs. Investigators are also looking at a house in Nayagaon, near Chandigarh, where eight rounds were fired on the same evening, to see whether the two incidents are linked. Sources quoted in the reports suggested that a member of Sharma's family, rather than the politician himself, may have been at the centre of the gang rivalry, but police have not said so on record.",
-   "Earlier on Wednesday, police had detained an aide of the shooters and said the two attackers had fled towards Himachal Pradesh in an Alto car. Congress leaders have alleged a serious security lapse, saying the Kharar police had warned Sharma that a white Alto and a motorcycle were following him, but did not give him extra protection.",
-   "The killing has become a political fight in a state that votes early in 2027. The BJP and the Shiromani Akali Dal have demanded Chief Minister Bhagwant Mann's resignation, saying gangsters are operating without fear. The AAP government says the police are close to the shooters and that every link, including any gang link, will be followed. Congress has said that claims on social media cannot replace a proper investigation.",
-   "Gang posts of this kind have appeared after several high-profile killings in Punjab and Haryana in recent years, and not all of them have held up. For now, the arrests of the two shooters are the key next step that could show who ordered the murder and why."
-  ],
-  "s": [
-   {
-    "n": "The Tribune: Kamal Kishore murder, gangwar angle emerges, Spain-based gangster claims responsibility",
-    "u": "https://tribuneindia.com/news/chandigarh/kamal-kishore-murder-gangwar-angle-emerges-spain-based-gangster-claims-responsibility-nayagaon-house-under-scanner"
-   },
-   {
-    "n": "The Tribune: Kamal Kishore Sharma murder, key developments and chronology",
-    "u": "https://www.tribuneindia.com/news/chandigarh/kamal-kishore-sharma-murder-key-developments-and-chronology-of-events/"
-   },
-   {
-    "n": "NewsBytes: Bishnoi gang claims responsibility for Mohali Congress chief's killing",
-    "u": "https://www.newsbytesapp.com/news/politics/bishnoi-gang-claims-responsibility-for-killing/story"
-   },
-   {
-    "n": "Oneindia: Lawrence Bishnoi gang claims responsibility for killing Congress leader Kamal Kishore",
-    "u": "https://www.oneindia.com/india/we-warned-him-twice-lawrence-bishnoi-gang-claims-responsibility-for-killing-mohali-congress-chief-k-8291933.html"
-   }
-  ],
-  "hi": {
-   "h": "कमल किशोर शर्मा हत्याकांड: बिश्नोई गैंग ने ली ज़िम्मेदारी, पुलिस कर रही जांच",
-   "d": "पोस्ट में दावा है कि मोहाली कांग्रेस अध्यक्ष ने दो चेतावनियां अनसुनी कीं। स्पेन में बैठे एक गैंगस्टर ने भी पोस्ट डाली, और उसी शाम नयागांव में एक घर पर आठ गोलियां चलीं।",
-   "b": [
-    "मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा की चंडीगढ़ में पार्टी दफ़्तर के बाहर गोली मारकर हत्या के दो दिन बाद, लॉरेंस बिश्नोई गैंग के गुर्गों के नाम से सोशल मीडिया पर एक पोस्ट आई है। इसमें हत्या की ज़िम्मेदारी ली गई है। द ट्रिब्यून और दूसरी जगहों के मुताबिक़ पंजाब और चंडीगढ़ पुलिस का कहना है कि पोस्ट की जांच हो रही है और अभी यह पक्का नहीं है कि हत्या के पीछे यही गैंग है।",
-    "न्यूज़बाइट्स, वनइंडिया और इंडिया डॉट कॉम के मुताबिक़ पोस्ट में रणदीप मलिक और मनदीप राजपुरा के नाम हैं, जिन्हें बिश्नोई नेटवर्क का गुर्गा बताया गया है। पोस्ट में दावा है कि शर्मा गैंग के काम में दख़ल दे रहे थे और उसके एक साथी को परेशान कर रहे थे। उन्हें हमले से पहले दो बार चेताया गया था। कुछ रिपोर्टों के मुताबिक़ पोस्ट में 1984 के सिख दंगों का ज़िक्र भी है, जिस पर कांग्रेस नेताओं ने कड़ा एतराज़ जताया है।",
-    "द ट्रिब्यून ने एक और दावे की ख़बर दी है। स्पेन में बैठे गैंगस्टर सचिन चरेवान ने आरोप लगाया है कि शर्मा विरोधी गैंगों की मदद कर रहे थे। जांच एजेंसियां चंडीगढ़ के पास नयागांव के एक घर को भी देख रही हैं, जिस पर उसी शाम आठ गोलियां चलाई गई थीं। पुलिस यह जानना चाहती है कि दोनों घटनाएं जुड़ी हैं या नहीं। रिपोर्टों में सूत्रों के हवाले से कहा गया है कि गैंगों की दुश्मनी के केंद्र में शायद शर्मा नहीं, उनके परिवार का कोई सदस्य था। पुलिस ने यह बात आधिकारिक तौर पर नहीं कही है।",
-    "बुधवार को पुलिस ने शूटरों के एक साथी को हिरासत में लिया था। पुलिस ने बताया था कि दोनों हमलावर एक ऑल्टो कार में हिमाचल की तरफ़ भागे। कांग्रेस नेताओं का आरोप है कि सुरक्षा में बड़ी चूक हुई। उनका कहना है कि खरड़ पुलिस ने शर्मा को बताया था कि एक सफ़ेद ऑल्टो और एक मोटरसाइकिल उनका पीछा कर रही हैं, फिर भी उन्हें अलग से सुरक्षा नहीं दी गई।",
-    "2027 की शुरुआत में चुनाव वाले पंजाब में यह हत्या बड़ा सियासी मुद्दा बन गई है। बीजेपी और शिरोमणि अकाली दल ने मुख्यमंत्री भगवंत मान का इस्तीफ़ा मांगा है। उनका कहना है कि गैंगस्टर बेख़ौफ़ घूम रहे हैं। आप सरकार का कहना है कि पुलिस शूटरों के क़रीब है और गैंग समेत हर कड़ी की जांच होगी। कांग्रेस ने कहा है कि सोशल मीडिया के दावे सही जांच की जगह नहीं ले सकते।",
-    "पिछले कुछ सालों में पंजाब और हरियाणा में कई बड़ी हत्याओं के बाद गैंग की ऐसी पोस्ट आई हैं, और उनमें से सभी सच नहीं निकलीं। फ़िलहाल दोनों शूटरों की गिरफ़्तारी ही अगला अहम क़दम है, जिससे पता चल सकता है कि हत्या किसने और क्यों करवाई।"
-   ]
-  },
-  "st": "punjab",
-  "ph": [
-   "The Palace of Assembly, Chandigarh. File photo.",
-   "Chiara",
-   "CC BY-SA 2.0",
-   "https://creativecommons.org/licenses/by-sa/2.0",
-   "Palace_of_Assembly_Chandigarh_2007.jpg",
-   ""
-  ]
- },
- {
-  "id": "supreme-court-refuses-to-stay-azam-khan-s-conviction-in-dual",
-  "cat": "Uttar Pradesh",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Supreme Court refuses to stay Azam Khan's conviction in dual PAN card case, asks Allahabad High Court to decide his plea by January",
-  "d": "Kapil Sibal argued the delay could cost the SP leader his chance to contest the 2027 election; the bench said the High Court should hear the revision plea quickly instead.",
-  "b": [
-   "The Supreme Court has declined to stay the conviction of Samajwadi Party leader Azam Khan in the dual PAN card case, a ruling that keeps him disqualified from contesting elections for now. A bench of Justices MM Sundresh and PB Varale refused to interfere with the Allahabad High Court's order and asked the High Court to decide his pending revision plea by the third week of January, according to Bar and Bench and ETV Bharat.",
-   "The case concerns two PAN cards allegedly obtained for Azam Khan's son, Abdullah Azam Khan, with different dates of birth. The prosecution's case was that a second card with a changed date of birth was used to make Abdullah old enough to contest the 2017 Assembly election from Suar in Rampur. A Rampur court convicted both father and son, and the High Court later suspended their sentence and granted them bail, but did not stay the conviction itself.",
-   "That distinction matters. Under the Representation of the People Act, a person sentenced to two years or more is disqualified from contesting elections, and only a stay on the conviction removes that bar. Suspending the sentence lets a person stay out of jail but does not restore the right to contest.",
-   "Appearing for Azam Khan, senior advocate Kapil Sibal told the bench that every month of delay hurt his client's electoral rights and that the Uttar Pradesh Assembly election was due in early 2027, the reports said. The bench did not accept the request for an immediate stay but asked the High Court to hear the matter quickly, which leaves a narrow window before the election schedule is announced.",
-   "Azam Khan, a former minister and one of the SP's best-known Muslim faces, has faced dozens of cases since 2019 and spent long periods in jail. He lost his Assembly membership from Rampur after an earlier conviction in a hate speech case, and the seat went to the BJP in the by-election that followed. His supporters describe the cases as political targeting, while the state government says the courts are only doing their job.",
-   "The Allahabad High Court's decision in January will now decide whether Azam Khan, and possibly his son, can be on the ballot in 2027. For the Samajwadi Party, which is in seat talks with the Congress, the outcome also affects how it plans its campaign in the Rampur belt."
-  ],
-  "s": [
-   {
-    "n": "Bar and Bench: Supreme Court refuses to stay Azam Khan's conviction in dual PAN card case",
-    "u": "https://www.barandbench.com/news/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case"
-   },
-   {
-    "n": "ETV Bharat: SC declines to stay Azam Khan's conviction in dual PAN card case",
-    "u": "https://www.etvbharat.com/en/bharat/sc-declines-to-stay-azam-khan-conviction-in-dual-pan-card-case-enn26121607146"
-   },
-   {
-    "n": "Clarion India: SC asks HC to decide Azam Khan plea by January",
-    "u": "https://clarionindia.net/sc-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case-asks-hc-to-decide-plea-by-january/"
-   }
-  ],
-  "hi": {
-   "h": "आज़म ख़ान को सुप्रीम कोर्ट से राहत नहीं, दो पैन कार्ड केस में सज़ा पर रोक से इनकार",
-   "d": "कपिल सिब्बल ने कहा कि देरी से सपा नेता 2027 का चुनाव लड़ने का मौक़ा खो सकते हैं। बेंच ने हाईकोर्ट से जनवरी तक फ़ैसला करने को कहा।",
-   "b": [
-    "सुप्रीम कोर्ट ने दो पैन कार्ड केस में समाजवादी पार्टी के नेता आज़म ख़ान की सज़ा (दोषसिद्धि) पर रोक लगाने से इनकार कर दिया है। इसका मतलब है कि फ़िलहाल वे चुनाव नहीं लड़ सकेंगे। बार एंड बेंच और ईटीवी भारत के मुताबिक़ जस्टिस एमएम सुंदरेश और जस्टिस पीबी वराले की बेंच ने इलाहाबाद हाईकोर्ट के आदेश में दख़ल नहीं दिया। बेंच ने हाईकोर्ट से कहा कि वह आज़म ख़ान की रिवीज़न याचिका पर जनवरी के तीसरे हफ़्ते तक फ़ैसला करे।",
-    "मामला आज़म ख़ान के बेटे अब्दुल्ला आज़म ख़ान के दो पैन कार्ड का है, जिनमें जन्म की तारीख़ अलग-अलग है। अभियोजन का कहना था कि बदली हुई जन्मतिथि वाला दूसरा कार्ड इसलिए बनवाया गया, ताकि अब्दुल्ला 2017 में रामपुर की स्वार सीट से चुनाव लड़ने लायक़ उम्र के दिखें। रामपुर की अदालत ने पिता और बेटे दोनों को दोषी ठहराया। बाद में हाईकोर्ट ने उनकी सज़ा निलंबित कर ज़मानत दे दी, लेकिन दोषसिद्धि पर रोक नहीं लगाई।",
-    "यही फ़र्क़ अहम है। जनप्रतिनिधित्व क़ानून के तहत दो साल या उससे ज़्यादा की सज़ा पाने वाला व्यक्ति चुनाव नहीं लड़ सकता। यह रोक तभी हटती है जब दोषसिद्धि पर स्टे मिले। सज़ा निलंबित होने से व्यक्ति जेल से बाहर रहता है, पर चुनाव लड़ने का हक़ वापस नहीं मिलता।",
-    "रिपोर्टों के मुताबिक़ आज़म ख़ान की ओर से वरिष्ठ वकील कपिल सिब्बल ने बेंच से कहा कि हर महीने की देरी उनके मुवक्किल के चुनावी हक़ को नुक़सान पहुंचा रही है, क्योंकि यूपी विधानसभा चुनाव 2027 की शुरुआत में होने हैं। बेंच ने तुरंत रोक की मांग नहीं मानी, लेकिन हाईकोर्ट से जल्दी सुनवाई करने को कहा। यानी चुनाव कार्यक्रम आने से पहले थोड़ा ही समय बचता है।",
-    "पूर्व मंत्री आज़म ख़ान सपा के सबसे जाने-पहचाने मुस्लिम चेहरों में हैं। 2019 के बाद से उन पर दर्जनों मुक़दमे दर्ज हुए और वे लंबे समय तक जेल में रहे। नफ़रती भाषण के एक मामले में पहले सज़ा होने पर उनकी रामपुर सीट की सदस्यता गई थी और उपचुनाव में यह सीट बीजेपी के पास चली गई। उनके समर्थक इन मुक़दमों को राजनीतिक बदले की कार्रवाई बताते हैं, जबकि राज्य सरकार का कहना है कि अदालतें अपना काम कर रही हैं।",
-    "अब जनवरी में इलाहाबाद हाईकोर्ट का फ़ैसला तय करेगा कि आज़म ख़ान, और शायद उनके बेटे भी, 2027 में चुनाव लड़ पाएंगे या नहीं। कांग्रेस के साथ सीटों पर बात कर रही सपा के लिए इससे रामपुर इलाक़े की चुनावी रणनीति भी तय होगी।"
-   ]
-  },
-  "st": "uttar-pradesh",
-  "ph": [
-   "Samajwadi Party leader Azam Khan. File photo.",
-   "Md Umar Khan",
-   "CC BY-SA 3.0",
-   "https://creativecommons.org/licenses/by-sa/3.0",
-   "Mohammad_Azam_Khan_1.jpg",
-   "50% 7%"
-  ]
- },
- {
-  "id": "sanjay-nishad-calls-off-assembly-gherao-after-yogi",
-  "cat": "Uttar Pradesh",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Sanjay Nishad calls off Assembly gherao after Yogi government agrees to set up a committee on SC status for the Nishad community",
-  "d": "A day after his workers were detained on the way to Vidhan Bhavan and he skipped a cabinet meeting, the minister and NDA ally says the government has heard the demand.",
-  "b": [
-   "Uttar Pradesh Fisheries Minister and Nishad Party chief Sanjay Nishad on Thursday withdrew his call to surround the state Assembly over the demand for Scheduled Caste reservation for the Nishad community, after the Yogi Adityanath government agreed to form a committee to examine the demand, according to Dainik Jagran and Prabhat Khabar.",
-   "The climbdown ends, for now, a public standoff between the BJP and one of its smaller allies that had built up over two days. On Wednesday, Nishad Party workers marching towards Vidhan Bhavan in Lucknow were stopped and detained by the police. Sanjay Nishad then skipped a cabinet meeting and told reporters that his supporters were 'not terrorists' and should not be treated like criminals for raising a demand in a democratic way.",
-   "The Nishad community, which includes boatmen and fishing castes such as Mallah, Kewat, Bind and Kashyap, is counted among the Other Backward Classes in Uttar Pradesh. Its leaders have long argued that several of these sub-castes should be treated as part of the Majhwar and Tura castes already on the Scheduled Caste list. Successive state governments have sent proposals to the Centre, but the change has never been made.",
-   "According to the reports, supporters had gathered in Lucknow on Thursday for the planned gherao when the minister announced that it was off. He said the government had assured him that a committee would study the reservation demand and that the community would wait for its findings. Details of who will sit on the committee and how long it will have were not made public.",
-   "For the BJP the deal removes an awkward scene, a minister of its own government leading a protest outside the Assembly, on the day the House was passing a large supplementary budget. The Nishad vote matters along rivers in eastern and central Uttar Pradesh, from Gorakhpur and Ballia to Prayagraj, and the ruling alliance will not want any part of it drifting before the 2027 election.",
-   "The Samajwadi Party has tried to use the moment. Akhilesh Yadav said on Wednesday that his party stood with the Nishad community and mocked the minister for what he called tears for show. Opposition leaders are likely to keep asking whether the committee will lead to a real change or only buy time until after the polls."
-  ],
-  "s": [
-   {
-    "n": "Dainik Jagran: UP government convinces Sanjay Nishad, Assembly gherao called off",
-    "u": "https://www.dainikjagranmpcg.com/state/uttar-pradesh/up-government-convinces-sanjay-nishad-to-call-off-assembly-gherao/article-77752"
-   },
-   {
-    "n": "Prabhat Khabar: Sanjay Nishad announces Assembly gherao, supporters gather in Lucknow",
-    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/sanjay-nishad-assembly-gherao-nishad-reservation-demand-lucknow"
-   }
-  ],
-  "hi": {
-   "h": "संजय निषाद ने विधानसभा घेराव वापस लिया, आरक्षण पर सरकार बनाएगी कमेटी",
-   "d": "एक दिन पहले उनके कार्यकर्ता विधान भवन जाते हुए हिरासत में लिए गए थे और वे कैबिनेट बैठक में नहीं गए थे। अब मंत्री का कहना है कि सरकार ने मांग सुन ली है।",
-   "b": [
-    "उत्तर प्रदेश के मत्स्य मंत्री और निषाद पार्टी के अध्यक्ष संजय निषाद ने गुरुवार को विधानसभा घेराव का ऐलान वापस ले लिया। वे निषाद समाज को अनुसूचित जाति (एससी) आरक्षण देने की मांग कर रहे थे। दैनिक जागरण और प्रभात ख़बर के मुताबिक़ योगी सरकार इस मांग की जांच के लिए एक कमेटी बनाने पर राज़ी हो गई है।",
-    "इससे बीजेपी और उसके एक छोटे सहयोगी दल के बीच दो दिन से चल रही खींचतान फ़िलहाल थम गई है। बुधवार को लखनऊ में विधान भवन की ओर बढ़ रहे निषाद पार्टी के कार्यकर्ताओं को पुलिस ने रोककर हिरासत में ले लिया था। इसके बाद संजय निषाद कैबिनेट बैठक में नहीं गए। उन्होंने कहा था कि उनके समर्थक 'आतंकवादी नहीं हैं' और लोकतांत्रिक तरीक़े से मांग रखने पर उनसे अपराधियों जैसा बर्ताव नहीं होना चाहिए।",
-    "निषाद समाज में मल्लाह, केवट, बिंद और कश्यप जैसी नाविक और मछुआरा जातियां आती हैं। यूपी में इन्हें पिछड़ा वर्ग (ओबीसी) में गिना जाता है। समाज के नेता लंबे समय से कहते आए हैं कि इनमें से कई उपजातियों को मझवार और तुरा जातियों का हिस्सा माना जाए, जो पहले से एससी सूची में हैं। कई सरकारों ने केंद्र को प्रस्ताव भेजे, लेकिन बदलाव कभी नहीं हुआ।",
-    "रिपोर्टों के मुताबिक़ गुरुवार को घेराव के लिए समर्थक लखनऊ में जुटे थे, तभी मंत्री ने इसे रद्द करने का ऐलान किया। उन्होंने कहा कि सरकार ने भरोसा दिया है कि कमेटी आरक्षण की मांग पर विचार करेगी और समाज उसकी रिपोर्ट का इंतज़ार करेगा। कमेटी में कौन होगा और उसे कितना समय मिलेगा, यह अभी नहीं बताया गया है।",
-    "बीजेपी के लिए यह समझौता एक असहज तस्वीर टाल देता है। जिस दिन सदन बड़ा अनुपूरक बजट पास कर रहा था, उसी दिन सरकार का अपना मंत्री विधानसभा के बाहर धरना देता, यह पार्टी नहीं चाहती थी। गोरखपुर और बलिया से लेकर प्रयागराज तक, पूर्वी और मध्य यूपी में नदियों के किनारे निषाद वोट अहम है। 2027 के चुनाव से पहले सत्ताधारी गठबंधन इसमें कोई सेंध नहीं चाहेगा।",
-    "समाजवादी पार्टी ने इस मौक़े को भुनाने की कोशिश की है। अखिलेश यादव ने बुधवार को कहा था कि सपा निषाद समाज के साथ है और उन्होंने मंत्री के 'दिखावे के आंसुओं' पर तंज़ कसा था। विपक्ष आगे भी यह सवाल उठाता रहेगा कि कमेटी से सच में कुछ बदलेगा या यह सिर्फ़ चुनाव तक समय निकालने का तरीक़ा है।"
-   ]
-  },
-  "st": "uttar-pradesh",
-  "ph": [
-   "Lucknow. File photo.",
-   "Slyronit",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Bara_Imambara,_Lucknow_2.jpg",
-   ""
-  ]
- },
- {
-  "id": "up-assembly-passes-rs-80-447-crore-supplementary-budget-on",
-  "cat": "Uttar Pradesh",
-  "t": "18 Dec, 12:01 AM",
-  "ts": "2026-12-18T00:01:20+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "UP Assembly passes Rs 80,447 crore supplementary budget on the same day and is adjourned sine die, ending the last winter session before 2027 polls",
-  "d": "The House cleared Suresh Khanna's demands within hours of their tabling; reports say the budget also funds free refined oil, gram and salt for about 15 crore people.",
-  "b": [
-   "The Uttar Pradesh Assembly on Thursday passed the Yogi Adityanath government's second supplementary budget for 2026-27, worth Rs 80,446.96 crore, on the same day it was tabled, and Speaker Satish Mahana then adjourned the House sine die. Earlier in the day the government had indicated that the debate and vote could run into Friday, but the House completed the legislative business on Thursday itself, according to reports in Prabhat Khabar and Ujjwal Pradesh.",
-   "The quick passage brings an early end to what is widely expected to be the last winter session of the present Assembly before the 2027 election. The session opened on December 11 and sat for only three working days. With the House adjourned sine die, the next sitting will be the budget session early next year, the final full budget before voters go to the polls.",
-   "The supplementary demands were presented by Finance Minister Suresh Khanna. The single biggest item, as reported earlier on Thursday, is about Rs 60,000 crore for the Mukhyamantri Kamal scheme for women. According to Amrit Vichar, the budget also provides for free refined oil, gram (chana) and salt to about 15 crore ration-card holders in the state, a scheme that would reach most households that already get free grain.",
-   "The speed of the vote left little room for a detailed debate on individual demands. Supplementary budgets are meant to cover spending that was not foreseen when the main budget was passed, and opposition parties have often objected when large new schemes are funded this way rather than in the regular budget, where each item is examined in more detail. With the election months away, the scale of this package is likely to become part of that argument.",
-   "The figure itself has been reported slightly differently. Most outlets, including Prabhat Khabar, give Rs 80,446.96 crore, while Ujjwal Pradesh puts it at Rs 80,496 crore. The difference is small and is likely to be settled when the Finance Department publishes the passed demands.",
-   "For the ruling BJP, the session ends with a large spending package in place and a campaign message ready: money for women through the Kamal scheme and free food items for poor families. The opposition will have the budget session to question how these schemes are paid for, and both sides are expected to carry the argument into the campaign that follows."
-  ],
-  "s": [
-   {
-    "n": "Prabhat Khabar: UP Assembly passes Rs 80,446 crore budget, winter session adjourned sine die",
-    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-assembly-yogi-government-supplementary-budget-2026-27-passed-winter-session-adjourned"
-   },
-   {
-    "n": "Ujjwal Pradesh: UP Assembly's last session adjourned sine die, supplementary budget passed",
-    "u": "https://www.ujjwalpradesh.com/final-session-of-the-up-legislative-assembly-adjourned-sine-die-supplementary-budget-of-%E2%82%B980496-crore-passed/"
-   },
-   {
-    "n": "Amrit Vichar: Supplementary budget tabled, free refined oil, gram and salt for 15 crore people",
-    "u": "https://www.amritvichar.com/uttar-pradesh/lucknow/up-vidhan-sabha-yogi-governments-box-will-open-in-the/article-602491"
-   }
-  ],
-  "hi": {
-   "h": "यूपी विधानसभा ने उसी दिन पास किया 80,447 करोड़ का अनुपूरक बजट, सत्र ख़त्म",
-   "d": "सुरेश खन्ना का बजट पेश होने के कुछ घंटों में पास हो गया। रिपोर्टों के मुताबिक़ इसमें क़रीब 15 करोड़ लोगों को मुफ़्त रिफ़ाइंड तेल, चना और नमक देने का पैसा भी है।",
-   "b": [
-    "उत्तर प्रदेश विधानसभा ने गुरुवार को योगी सरकार का 2026-27 का दूसरा अनुपूरक बजट पास कर दिया। यह बजट 80,446.96 करोड़ रुपये का है और उसी दिन सदन में रखा गया था। इसके बाद स्पीकर सतीश महाना ने सदन को अनिश्चितकाल के लिए स्थगित कर दिया। पहले लग रहा था कि बहस और वोटिंग शुक्रवार तक चलेगी, लेकिन प्रभात ख़बर और उज्ज्वल प्रदेश के मुताबिक़ सारा काम गुरुवार को ही पूरा हो गया।",
-    "इसके साथ ही 2027 के चुनाव से पहले मौजूदा विधानसभा का शायद आख़िरी शीतकालीन सत्र जल्दी ख़त्म हो गया। सत्र 11 दिसंबर को शुरू हुआ था और सिर्फ़ तीन दिन कामकाज हुआ। अब अगली बैठक अगले साल की शुरुआत में बजट सत्र में होगी। चुनाव से पहले यह आख़िरी पूरा बजट होगा।",
-    "अनुपूरक मांगें वित्त मंत्री सुरेश खन्ना ने रखीं। गुरुवार सुबह की ख़बरों के मुताबिक़ सबसे बड़ी रक़म, क़रीब 60 हज़ार करोड़ रुपये, महिलाओं की मुख्यमंत्री कमल योजना के लिए है। अमृत विचार के अनुसार बजट में राज्य के क़रीब 15 करोड़ राशन कार्ड धारकों को मुफ़्त रिफ़ाइंड तेल, चना और नमक देने का इंतज़ाम भी है। मुफ़्त अनाज पाने वाले ज़्यादातर परिवार इसके दायरे में आएंगे।",
-    "इतनी जल्दी वोटिंग होने से अलग-अलग मांगों पर विस्तार से बहस की गुंजाइश कम रही। अनुपूरक बजट उस ख़र्च के लिए होता है, जिसका अंदाज़ा मुख्य बजट के समय नहीं था। विपक्षी दल अक्सर इस पर एतराज़ करते हैं कि बड़ी नई योजनाओं का पैसा इस रास्ते से दिया जाए, न कि नियमित बजट से, जहां हर मद की बारीकी से जांच होती है। चुनाव कुछ ही महीने दूर हैं, इसलिए इस पैकेज का आकार भी इसी बहस का हिस्सा बनेगा।",
-    "बजट की रक़म अलग-अलग जगह थोड़ी अलग छपी है। प्रभात ख़बर समेत ज़्यादातर जगह 80,446.96 करोड़ रुपये लिखा है, जबकि उज्ज्वल प्रदेश ने 80,496 करोड़ बताया है। फ़र्क़ छोटा है और वित्त विभाग की ओर से पास मांगें जारी होने पर साफ़ हो जाएगा।",
-    "सत्ताधारी बीजेपी के लिए सत्र एक बड़े ख़र्च पैकेज और तैयार चुनावी संदेश के साथ ख़त्म हुआ है: कमल योजना से महिलाओं को पैसा और ग़रीब परिवारों को मुफ़्त राशन का सामान। विपक्ष बजट सत्र में पूछ सकेगा कि इन योजनाओं का पैसा कहां से आएगा। दोनों पक्ष यह बहस चुनाव प्रचार तक ले जाएंगे।"
-   ]
-  },
-  "st": "uttar-pradesh",
-  "ph": [
-   "Uttar Pradesh Assembly Speaker Satish Mahana. File photo.",
-   "President's Secretariat",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Satish_Mahana_(cropped).jpg",
-   "50% 35%"
-  ]
- },
- {
-  "id": "dense-fog-delays-119-flights-and-cancels-33-at-delhi-airport",
-  "cat": "Weather",
-  "t": "17 Dec, 6:03 PM",
-  "ts": "2026-12-17T18:03:01+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Dense fog delays 119 flights and cancels 33 at Delhi airport; over 40 trains run late as IMD extends fog alert in UP to December 21",
-  "d": "Cold-wave conditions grip the north with little change in night temperatures expected; snow has fallen in parts of Kashmir, Himachal and Uttarakhand.",
-  "b": [
-   "Thick fog covered large parts of north India on Thursday morning, disrupting air and rail travel and slowing traffic on highways. At Delhi's Indira Gandhi International Airport, 119 flights were delayed and 33 were cancelled as of 8 am, according to Flightradar24 data cited by Business Today. An earlier count at 7 am had put the figure at 103 delayed flights.",
-   "Trains were also hit. Around 42 trains were running behind schedule across the region, Business Today reported, while Dainik Jagran said more than 40 trains and 10 flights were delayed in Uttar Pradesh alone. DD News reported similar disruption across the Indo-Gangetic plains, where visibility dropped sharply in the early hours.",
-   "The India Meteorological Department has issued a five-day alert for dense fog in Delhi and Uttar Pradesh and has extended its dense fog warning for both East and West UP until December 21. It forecast dense fog in the morning hours over Punjab, Haryana, Chandigarh, Delhi, Uttarakhand and parts of Uttar Pradesh, according to Business Standard.",
-   "Night temperatures are not expected to rise much in the coming days. The IMD said there would be little change in minimum temperatures across north-west India until December 18. Delhi recorded a minimum of 6.7 degrees Celsius on Wednesday, Business Standard reported. In the hills, snow fell in parts of Kashmir, Himachal Pradesh and Uttarakhand, Dainik Jagran said, and a fresh western disturbance is expected to bring more snow from Friday.",
-   "The south is seeing a different kind of weather. Dynamite News reported that the IMD has warned of rain in parts of Tamil Nadu even as the north shivers.",
-   "Airlines and railways have advised passengers to check the status of their flights and trains before leaving home. Airports in the north switch to low-visibility procedures during heavy fog, and only pilots and aircraft certified for such landings can operate, which is why delays pile up through the morning.",
-   "Doctors also advise caution during foggy, cold mornings, especially for the elderly, young children and people with heart or lung problems, since cold air and trapped pollution can worsen breathing difficulties. Drivers are urged to use fog lights, keep a safe distance and slow down on expressways, where fog has caused several pile-ups in past winters."
-  ],
-  "s": [
-   {
-    "n": "Business Today: Dense fog disrupts flights and trains across North India; IMD issues 5-day alert",
-    "u": "https://www.businesstoday.in/india/story/dense-fog-disrupts-flights-trains-across-north-india-imd-issues-5-day-alert-across-delhi-up-573855-2026-12-17"
-   },
-   {
-    "n": "Business Standard: Dense fog, cold wave sweep Delhi-NCR",
-    "u": "https://www.business-standard.com/amp/india-news/dense-fog-cold-wave-sweep-delhi-ncr-as-winter-intensifies-in-north-india-126121700157_1.html"
-   },
-   {
-    "n": "DD News: Dense fog disrupts flights, trains across North India",
-    "u": "https://ddnews.gov.in/en/dense-fog-disrupts-flights-trains-across-north-india/"
-   },
-   {
-    "n": "Dainik Jagran (English): Dense fog disrupts North India, 40 trains, 10 flights delayed",
-    "u": "https://english.dainikjagranmpcg.com/states/delhi/weather-news-dense-fog-delays-40-trains-10-flights/article-52066"
-   },
-   {
-    "n": "Dynamite News: Cold wave in north, rain in south",
-    "u": "https://www.dynamitenews.com/national/weather-today-december-17-imd-forecast-delhi-up-bihar-tamil-nadu"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "घने कोहरे से दिल्ली एयरपोर्ट पर 119 उड़ानें लेट, 33 रद्द; 40 से ज़्यादा ट्रेनें देर से",
-   "d": "उत्तर भारत में शीतलहर है और रात का पारा ख़ास बढ़ने की उम्मीद नहीं। यूपी में कोहरे का अलर्ट 21 दिसंबर तक बढ़ा, पहाड़ों पर बर्फ़बारी।",
-   "b": [
-    "गुरुवार सुबह उत्तर भारत के बड़े हिस्से में घना कोहरा छाया रहा। इससे हवाई और रेल सफ़र बिगड़ा और हाईवे पर गाड़ियां रेंगती रहीं। बिज़नेस टुडे ने फ़्लाइटराडार24 के आंकड़ों के हवाले से बताया कि सुबह 8 बजे तक दिल्ली के इंदिरा गांधी अंतरराष्ट्रीय हवाई अड्डे पर 119 उड़ानें लेट थीं और 33 रद्द हो चुकी थीं। सुबह 7 बजे तक 103 उड़ानें लेट थीं।",
-    "ट्रेनों पर भी असर पड़ा। बिज़नेस टुडे के मुताबिक़ पूरे इलाक़े में क़रीब 42 ट्रेनें देर से चल रही थीं। दैनिक जागरण ने बताया कि अकेले उत्तर प्रदेश में 40 से ज़्यादा ट्रेनें और 10 उड़ानें लेट हुईं। डीडी न्यूज़ के मुताबिक़ गंगा के मैदानी इलाक़ों में तड़के दृश्यता बहुत कम हो गई और हर तरफ़ ऐसी ही दिक़्क़त रही।",
-    "मौसम विभाग (IMD) ने दिल्ली और उत्तर प्रदेश के लिए घने कोहरे का पांच दिन का अलर्ट जारी किया है। पूर्वी और पश्चिमी यूपी दोनों के लिए कोहरे की चेतावनी 21 दिसंबर तक बढ़ा दी गई है। बिज़नेस स्टैंडर्ड के मुताबिक़ पंजाब, हरियाणा, चंडीगढ़, दिल्ली, उत्तराखंड और यूपी के कुछ हिस्सों में सुबह घना कोहरा रहने का अनुमान है।",
-    "आने वाले दिनों में रात का तापमान ज़्यादा बढ़ने की उम्मीद नहीं है। IMD के मुताबिक़ 18 दिसंबर तक उत्तर-पश्चिम भारत में न्यूनतम तापमान में ख़ास बदलाव नहीं होगा। बिज़नेस स्टैंडर्ड के अनुसार बुधवार को दिल्ली का न्यूनतम तापमान 6.7 डिग्री सेल्सियस रहा। दैनिक जागरण के मुताबिक़ पहाड़ों में कश्मीर, हिमाचल और उत्तराखंड के कुछ हिस्सों में बर्फ़ गिरी है। शुक्रवार से एक नया पश्चिमी विक्षोभ और बर्फ़बारी ला सकता है।",
-    "दक्षिण में मौसम का मिज़ाज अलग है। डायनामाइट न्यूज़ के मुताबिक़ उत्तर में ठिठुरन के बीच IMD ने तमिलनाडु के कुछ हिस्सों में बारिश की चेतावनी दी है।",
-    "एयरलाइंस और रेलवे ने यात्रियों से कहा है कि घर से निकलने से पहले अपनी फ़्लाइट और ट्रेन का स्टेटस देख लें। घने कोहरे में उत्तर भारत के हवाई अड्डे कम दृश्यता वाले नियमों पर चलते हैं। ऐसे में सिर्फ़ वही पायलट और विमान उतर सकते हैं जिनके पास इसकी ख़ास ट्रेनिंग और मंज़ूरी है, इसलिए सुबह भर देरी बढ़ती जाती है।",
-    "डॉक्टर भी कोहरे और ठंड वाली सुबहों में सावधानी की सलाह देते हैं, ख़ासकर बुज़ुर्गों, छोटे बच्चों और दिल या फेफड़ों के मरीज़ों के लिए। ठंडी हवा और उसमें फंसा प्रदूषण सांस की तकलीफ़ बढ़ा सकता है। गाड़ी चलाने वालों से कहा गया है कि फ़ॉग लाइट जलाएं, दूरी बनाए रखें और एक्सप्रेसवे पर रफ़्तार कम रखें। पिछली सर्दियों में कोहरे की वजह से कई गाड़ियों के आपस में टकराने के हादसे हो चुके हैं।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Dense fog over the Indian subcontinent on 23 December 2012. File photo.",
-   "NASA Earth Data - LANCE Web Mapping Service, MODIS Rapid Response System",
-   "Public domain",
-   "https://commons.wikimedia.org/wiki/File:Dense_fog_over_Indian_Subcontinent.jpg",
-   "Dense_fog_over_Indian_Subcontinent.jpg",
-   ""
-  ]
- },
- {
-  "id": "does-practice-in-high-courts-and-the-supreme-court-count-for",
-  "cat": "Jobs",
-  "t": "17 Dec, 6:03 PM",
-  "ts": "2026-12-17T18:03:01+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Does practice in High Courts and the Supreme Court count for civil judge exams? Supreme Court reserves order on the one-year rule",
-  "d": "The court cut the practice requirement for junior civil judges from three years to one earlier this year; a High Court has asked it to clarify which courts count.",
-  "b": [
-   "The Supreme Court on Thursday reserved its order on whether time spent practising in the High Courts and the Supreme Court counts towards the one year of practice that lawyers now need before they can sit for the civil judge (junior division) examination, according to Verdictum, ThePrint and LiveLaw.",
-   "The question was raised by a High Court, which asked the court to clarify its own earlier judgment. A bench led by Chief Justice Surya Kant, with Justices Joymalya Bagchi and V Mohana, heard the application. 'We will clarify,' the Chief Justice said before reserving the order.",
-   "The background matters for thousands of young lawyers. In May 2025 the Supreme Court had brought back a rule requiring at least three years of practice before a lawyer could become a junior civil judge, the entry level of the district judiciary. On review, in a ruling reported by ANI in August 2026 and known as the Bhumika Trust judgment, the court reduced that requirement to one year. For recruitment notifications issued on or after April 1, 2027, every candidate must have at least one year of actual practice.",
-   "The trouble is that the Bhumika Trust direction speaks of practice in the district courts. It did not expressly remove the earlier references to practice in the Supreme Court and the High Courts, leaving recruiters unsure whether lawyers who started their careers in the higher courts qualify.",
-   "During the hearing, the Chief Justice suggested that the focus on district courts had been deliberate, saying that practice in the Supreme Court would not help someone working as a judge at the taluka level, LiveLaw reported. But he also noted the other side of the argument: if High Court and Supreme Court practice were excluded, young law graduates who join those bars would be shut out of judicial service unless the position was clarified.",
-   "Reports differ on some details of the earlier judgment, including the make-up of the bench and whether a training period was also required, so candidates should read the court's final order once it is published.",
-   "For students preparing for judicial service exams, the order will decide whether they need to start practice in a district court to be eligible. State public service commissions and High Courts are expected to follow the clarification when they issue notifications for 2027."
-  ],
-  "s": [
-   {
-    "n": "Verdictum: Supreme Court reserves order on whether HC and SC practice counts towards one-year eligibility",
-    "u": "https://www.verdictum.in/supreme-court/order-reserved-whether-hc-sc-practice-counts-towards-one-year-eligibility-civil-judge-exams-1627962"
-   },
-   {
-    "n": "ThePrint: SC reserves order on whether HC, SC practice qualifies for civil judge exam eligibility",
-    "u": "https://theprint.in/india/sc-reserves-order-on-whether-hc-sc-practice-qualifies-for-civil-judge-exam-eligibility/3129393/"
-   },
-   {
-    "n": "LiveLaw: Civil judge exam, Supreme Court to clarify if practice in SC and HCs will qualify",
-    "u": "https://www.livelaw.in/top-stories/civil-judge-exam-supreme-court-to-clarify-if-practice-in-sc-hcs-will-qualify-for-practice-rule-562982"
-   },
-   {
-    "n": "ANI: SC reduces 3-year practice requirement for lawyers to join judicial services to one",
-    "u": "https://aninews.in/news/national/general-news/sc-reduces-3-year-practice-requirement-for-lawyers-to-join-judicial-services-to-one20260821212354/"
-   }
-  ],
-  "sec": "education",
-  "hi": {
-   "h": "सिविल जज परीक्षा: हाईकोर्ट-सुप्रीम कोर्ट की वकालत गिनी जाएगी या नहीं, फ़ैसला सुरक्षित",
-   "d": "सुप्रीम कोर्ट ने इस साल जूनियर सिविल जज के लिए वकालत की शर्त तीन साल से घटाकर एक साल की थी। अब एक हाईकोर्ट ने पूछा है कि कौन-सी अदालत की प्रैक्टिस मानी जाएगी।",
-   "b": [
-    "सुप्रीम कोर्ट ने गुरुवार को इस सवाल पर अपना आदेश सुरक्षित रख लिया कि हाईकोर्ट और सुप्रीम कोर्ट में की गई वकालत, सिविल जज (जूनियर डिवीज़न) परीक्षा के लिए ज़रूरी एक साल की प्रैक्टिस में गिनी जाएगी या नहीं। वर्डिक्टम, द प्रिंट और लाइव लॉ ने यह जानकारी दी।",
-    "यह सवाल एक हाईकोर्ट ने उठाया था और सुप्रीम कोर्ट से उसके पुराने फ़ैसले पर सफ़ाई मांगी थी। चीफ़ जस्टिस सूर्यकांत, जस्टिस जॉयमाल्य बागची और जस्टिस वी मोहना की बेंच ने अर्ज़ी सुनी। आदेश सुरक्षित रखने से पहले चीफ़ जस्टिस ने कहा, 'हम साफ़ कर देंगे।'",
-    "यह मामला हज़ारों युवा वकीलों के लिए अहम है। मई 2025 में सुप्रीम कोर्ट ने नियम फिर लागू किया था कि जूनियर सिविल जज बनने से पहले कम से कम तीन साल की वकालत ज़रूरी है। यह ज़िला अदालतों में जज की पहली सीढ़ी है। बाद में पुनर्विचार पर भूमिका ट्रस्ट फ़ैसले में, जिसकी ख़बर एएनआई ने अगस्त 2026 में दी, कोर्ट ने यह शर्त घटाकर एक साल कर दी। 1 अप्रैल 2027 या उसके बाद निकलने वाली भर्तियों में हर उम्मीदवार के पास कम से कम एक साल की असली प्रैक्टिस होनी चाहिए।",
-    "दिक़्क़त यह है कि भूमिका ट्रस्ट फ़ैसले में ज़िला अदालतों में प्रैक्टिस की बात है। उसमें सुप्रीम कोर्ट और हाईकोर्ट में प्रैक्टिस वाली पुरानी बातों को साफ़ तौर पर हटाया नहीं गया। इसलिए भर्ती करने वाली संस्थाएं तय नहीं कर पा रहीं कि ऊपरी अदालतों से करियर शुरू करने वाले वकील योग्य हैं या नहीं।",
-    "लाइव लॉ के मुताबिक़ सुनवाई में चीफ़ जस्टिस ने इशारा किया कि ज़िला अदालतों पर ज़ोर जानबूझकर दिया गया था। उन्होंने कहा कि सुप्रीम कोर्ट की प्रैक्टिस तालुका स्तर पर जज का काम करने में मदद नहीं करेगी। लेकिन उन्होंने दूसरा पहलू भी माना। अगर हाईकोर्ट और सुप्रीम कोर्ट की प्रैक्टिस नहीं गिनी गई, तो वहां वकालत शुरू करने वाले युवा लॉ ग्रेजुएट न्यायिक सेवा से बाहर हो जाएंगे, जब तक स्थिति साफ़ न हो।",
-    "पुराने फ़ैसले की कुछ बातों पर रिपोर्टों में फ़र्क़ है, जैसे बेंच में कौन-कौन था और क्या ट्रेनिंग की अवधि भी ज़रूरी थी। इसलिए उम्मीदवार कोर्ट का आख़िरी आदेश आने पर उसे ख़ुद पढ़ें।",
-    "न्यायिक सेवा परीक्षा की तैयारी कर रहे छात्रों के लिए यह आदेश तय करेगा कि योग्य होने के लिए उन्हें ज़िला अदालत में प्रैक्टिस शुरू करनी होगी या नहीं। राज्यों के लोक सेवा आयोग और हाईकोर्ट 2027 की भर्तियां निकालते समय इसी सफ़ाई को मानेंगे।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "The Supreme Court of India, New Delhi. File photo.",
-   "Pinakpani",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Building_of_The_Supreme_Court_of_India.jpg",
-   ""
-  ]
- },
- {
-  "id": "ailet-2027-results-out-nlu-delhi-releases-scorecards-and",
-  "cat": "Exams",
-  "t": "17 Dec, 6:03 PM",
-  "ts": "2026-12-17T18:03:01+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "AILET 2027 results out: NLU Delhi releases scorecards and final answer key; coaching institutes name Karnataka's Shridulla Amarnath as rank 1",
-  "d": "About 26,000 candidates took the law entrance for BA LLB and LLM; NLU Delhi will notify shortlisted candidates for online counselling, while the CLAT result is still awaited.",
-  "b": [
-   "National Law University Delhi on Thursday declared the results of the All India Law Entrance Test (AILET) 2027, along with the final answer key, on its website nationallawuniversitydelhi.in, according to Shiksha and Collegedunia. AILET is the entrance exam for NLU Delhi's five-year BA LLB (Hons) and its LLM programmes, and is separate from CLAT, which is used by most other national law universities.",
-   "Candidates can download their scorecards by logging in with the email address and password they used to register. Collegedunia reported that 26,242 candidates appeared for the BA LLB and LLM papers this year.",
-   "Several coaching institutes and education websites have named Shridulla Amarnath from Karnataka as the All India Rank 1 holder, with 126.5 marks out of 149, and Careers360 listed another candidate at rank 6. However, Shiksha's live coverage pointed out that NLU Delhi does not officially publish a list of toppers, and that the top rank had not been confirmed by the university. Students should rely on their own scorecards rather than lists circulated online.",
-   "NLU Delhi will now notify candidates shortlisted for online counselling through its website. Seats are allotted on the basis of rank, category and preferences, and candidates who are offered a seat must pay a fee within a fixed time to confirm it, according to previous years' rules. Students should check the counselling schedule regularly, since missing a deadline can mean losing a seat.",
-   "NLU Delhi is among the most sought-after law schools in the country, and its undergraduate programme has only a small number of seats, which makes AILET one of the most competitive entrance tests for students after Class 12.",
-   "Many AILET candidates also took CLAT 2027, conducted by the Consortium of National Law Universities. Live blogs on Shiksha and Careers360 said the CLAT result was expected soon, but the consortium had not officially announced a date by Thursday. Results will be published on consortiumofnlus.ac.in.",
-   "For students who do not get a seat at NLU Delhi or the other national law universities, private law schools and state universities run their own admissions and accept CLAT or their own test scores, so the coming weeks will be busy for law aspirants."
-  ],
-  "s": [
-   {
-    "n": "Shiksha: AILET 2027 result live updates",
-    "u": "https://www.shiksha.com/news/law-ailet-2027-result-live-final-answer-key-cutoff-updates-blogId-249490"
-   },
-   {
-    "n": "Collegedunia: AILET 2027 result out; 26,242 candidates appeared",
-    "u": "https://collegedunia.com/news/ailet-2027-result-out-26242-candidates-appeared-for-ba-llb-and-llm-alertid-191433"
-   },
-   {
-    "n": "Careers360: AILET 2027 AIR 1",
-    "u": "https://law.careers360.com/articles/ailet-2027-air-1"
-   },
-   {
-    "n": "Careers360: CLAT 2027 result date live",
-    "u": "https://news.careers360.com/clat-2027-result-out-live-download-nlus-scorecard-link-consortiumofnlus-ac-in-toppers-name-cut-off-marks-latest-updates"
-   }
-  ],
-  "sec": "education",
-  "hi": {
-   "h": "AILET 2027 का रिज़ल्ट जारी, NLU दिल्ली ने स्कोरकार्ड और फ़ाइनल आंसर की जारी की",
-   "d": "BA LLB और LLM के लिए क़रीब 26 हज़ार छात्रों ने परीक्षा दी थी। अब ऑनलाइन काउंसलिंग होगी। CLAT के नतीजे का इंतज़ार जारी है।",
-   "b": [
-    "नेशनल लॉ यूनिवर्सिटी दिल्ली ने गुरुवार को ऑल इंडिया लॉ एंट्रेंस टेस्ट (AILET) 2027 का रिज़ल्ट और फ़ाइनल आंसर की अपनी वेबसाइट nationallawuniversitydelhi.in पर जारी कर दी। शिक्षा डॉट कॉम और कॉलेजदुनिया के मुताबिक़ यह परीक्षा NLU दिल्ली के पांच साल के BA LLB (ऑनर्स) और LLM कोर्स में दाख़िले के लिए होती है। ज़्यादातर दूसरी नेशनल लॉ यूनिवर्सिटी CLAT से दाख़िला देती हैं, AILET उससे अलग है।",
-    "छात्र रजिस्ट्रेशन के समय इस्तेमाल किए गए ईमेल और पासवर्ड से लॉग-इन करके अपना स्कोरकार्ड डाउनलोड कर सकते हैं। कॉलेजदुनिया के मुताबिक़ इस साल BA LLB और LLM की परीक्षा में 26,242 छात्र बैठे थे।",
-    "कई कोचिंग संस्थानों और एजुकेशन वेबसाइटों ने कर्नाटक की श्रीदुल्ला अमरनाथ को ऑल इंडिया रैंक 1 बताया है, जिनके 149 में से 126.5 नंबर बताए गए हैं। करियर्स360 ने रैंक 6 पर भी एक छात्रा का नाम दिया है। लेकिन शिक्षा डॉट कॉम की लाइव कवरेज में बताया गया कि NLU दिल्ली टॉपर्स की कोई आधिकारिक सूची जारी नहीं करती और यूनिवर्सिटी ने पहली रैंक की पुष्टि नहीं की है। छात्रों को इंटरनेट पर घूम रही सूचियों की जगह अपने स्कोरकार्ड पर भरोसा करना चाहिए।",
-    "अब NLU दिल्ली ऑनलाइन काउंसलिंग के लिए चुने गए छात्रों की सूचना अपनी वेबसाइट पर देगी। पिछले सालों के नियमों के मुताबिक़ सीटें रैंक, कैटेगरी और पसंद के आधार पर मिलती हैं। जिसे सीट मिलती है, उसे तय समय में फ़ीस भरकर सीट पक्की करनी होती है। छात्र काउंसलिंग का शेड्यूल लगातार देखते रहें, क्योंकि आख़िरी तारीख़ छूटने पर सीट भी जा सकती है।",
-    "NLU दिल्ली देश के सबसे पसंदीदा लॉ स्कूलों में है। इसके अंडरग्रेजुएट कोर्स में सीटें बहुत कम हैं, इसलिए 12वीं के बाद की सबसे कड़ी प्रवेश परीक्षाओं में AILET गिनी जाती है।",
-    "AILET देने वाले कई छात्रों ने CLAT 2027 भी दिया है, जो कंसोर्टियम ऑफ़ नेशनल लॉ यूनिवर्सिटीज़ कराता है। शिक्षा डॉट कॉम और करियर्स360 के लाइव ब्लॉग के मुताबिक़ CLAT का नतीजा जल्द आ सकता है, लेकिन गुरुवार तक कंसोर्टियम ने कोई तारीख़ घोषित नहीं की थी। नतीजा consortiumofnlus.ac.in पर आएगा।",
-    "जिन छात्रों को NLU दिल्ली या दूसरी नेशनल लॉ यूनिवर्सिटी में सीट नहीं मिलती, उनके लिए निजी लॉ कॉलेज और राज्य यूनिवर्सिटी अपने दाख़िले करती हैं। ये CLAT या अपनी परीक्षा के अंक मानती हैं। यानी आने वाले हफ़्ते लॉ की तैयारी करने वालों के लिए काफ़ी व्यस्त रहेंगे।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Entrance gate of National Law University, Dwarka (Delhi). File photo.",
-   "ArmouredCyborg",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "NLU_Entrance.jpg",
    ""
   ]
  }
