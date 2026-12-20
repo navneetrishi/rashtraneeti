@@ -1,20 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:00:51+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "up-launches-rs-2-741-crore-clean-air-management-project-with",
-    "on-world-environment-day-yogi-adityanath-launches-75"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:03:04+00:00",
    "mode": "manual",
@@ -2138,6 +2127,13 @@
   },
   {
    "at": "2026-12-20T12:38:57+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-20T16:03:59+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
