@@ -1,6 +1,6 @@
-# Scheduled news refresh (every 6 hours)
+# Scheduled news refresh (six times a day)
 
-A scheduled Claude task runs this playbook every 6 hours (5:47, 11:47, 17:47, 23:47 IST) on Navneet's Claude plan (no API key).
+A scheduled Claude task runs this playbook six times a day (2:47 AM, then 7:47 AM, 10:47 AM, 1:47 PM, 4:47 PM and 7:47 PM IST, so stories land around 3 AM, 8 AM, 11 AM, 2 PM, 5 PM and 8 PM) on Navneet's Claude plan (no API key).
 Each run publishes **15-20 new stories** plus a fresh "In brief" list. Follow it exactly; do not ask questions,
 nobody is watching the run.
 
@@ -15,7 +15,7 @@ nobody is watching the run.
   section. Search Hindi-belt states by name in Hindi or by Chief Minister's name ("<state> news <today's date>"
   works better than English state names).
 - **Check dates.** Search often returns items that are weeks or months old. Only use events from the last ~24
-  hours, preferably since the previous run (6 hours ago).
+  hours, preferably since the previous run (3 hours ago in the daytime, 7 hours before the 3 AM run, 5 hours before the 8 AM run).
 - WebFetch can't reach most Indian news sites from the cloud; search result snippets from several outlets are enough.
 
 ## 3. The mix for 15-20 stories
@@ -24,6 +24,9 @@ nobody is watching the run.
   genuinely nothing new.
 - Strong focus on the Hindi belt (`config.PRIORITY_STATES`): UP, Bihar, MP, Chhattisgarh, Delhi, Himachal,
   Uttarakhand, Punjab, Rajasthan, Haryana, Jharkhand. Aim for at least 5 state stories per run, plus 1-2 from other states.
+- **Uttar Pradesh: at least 30-40% of every run** (Navneet, 20 Dec): 5-6 of 15 stories, 6-8 of 20, with `"region": "uttar-pradesh"`.
+  Search UP in Hindi and by district, city, CM Yogi Adityanath, ministers, Assembly, police and courts to find enough fresh items.
+  UP stories count toward the politics third and the other sections too (UP business, crime, education, health...).
 - Give each story an honest `importance` 1-5.
 
 ## 4. Write the drafts
