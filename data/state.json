@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-12T08:01:35+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-12T08:09:00+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-12T08:15:33+00:00",
    "headlines": 260,
@@ -2113,6 +2099,37 @@
   },
   {
    "at": "2026-12-21T05:48:21+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T08:33:57+00:00",
+   "mode": "manual",
+   "written": [
+    "twice-the-jobs-sp-and-bsp-gave-in-seven-governments-says",
+    "first-round-of-sp-congress-seat-talks-positive-say-akhilesh",
+    "what-a-shame-akhilesh-says-a-up-minister-was-humiliated-in",
+    "two-killed-as-truck-rams-sand-laden-trailer-in-dense-fog-on",
+    "noida-police-shoot-robber-with-58-cases-in-the-leg-near-dlf",
+    "up-tgt-exam-for-about-17-735-teacher-posts-stays-on-december",
+    "both-houses-adjourned-till-2-pm-on-day-one-as-opposition",
+    "modi-calls-the-session-a-celebration-of-new-hope-and-jabs-at",
+    "hrtc-buses-stall-across-mandi-as-drivers-protest-suspension",
+    "mohan-yadav-does-a-headstand-in-jabalpur-on-world-meditation",
+    "sagar-defence-s-rs-3-409-crore-ipo-opens-tomorrow-at-rs-93",
+    "eight-killed-in-bangladesh-as-hasina-loyalists-clash-with",
+    "chilla-i-kalan-begins-with-heavy-snow-forecast-in-kashmir",
+    "late-night-fire-near-patna-s-rajendra-ghat-burns",
+    "dune-part-three-takes-about-rs-24-crore-net-in-india-in-its"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T08:34:53+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
