@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-12T08:31:51+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-12T10:28:01+00:00",
-   "mode": "manual",
-   "written": [
-    "yogi-announces-cm-kamal-rs-20-000-each-for-up-to-3-crore",
-    "jinnah-ji-ko-naman-row-congress-calls-rajendra-pal-gautam-s",
-    "no-more-witnesses-at-property-registry-in-up-yogi-cabinet",
-    "amit-shah-lays-foundation-of-rayam-and-sakri-sugar-mills",
-    "uniform-civil-code-will-come-into-force-in-madhya-pradesh",
-    "congress-plans-kharge-rally-in-roorkee-on-december-19-and",
-    "delhi-pledges-to-end-child-begging-as-centre-sets-target-of",
-    "relief-for-haryana-all-19-sirsa-samples-test-negative-for",
-    "cow-is-god-shivakumar-defends-karnataka-s-new-cattle-law-as",
-    "atomberg-s-rs-1-330-crore-ipo-draws-strong-retail-interest",
-    "drone-maker-raphe-mphibr-becomes-india-s-first-defence-tech",
-    "neet-ug-2027-will-be-glitch-free-says-pralhad-joshi-decision",
-    "putin-agrees-to-two-holiday-ceasefires-in-ukraine-after",
-    "anthony-joshua-beats-tyson-fury-on-points-in-cardiff-to",
-    "maatrubhumi-earns-just-rs-80-lakh-on-day-8-as-eetha-crosses"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-12T10:28:11+00:00",
    "headlines": 260,
@@ -2109,6 +2078,37 @@
   },
   {
    "at": "2026-12-21T11:44:27+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T14:32:14+00:00",
+   "mode": "manual",
+   "written": [
+    "former-up-dgp-sulkhan-singh-to-contest-tindwari-in-2027-his",
+    "owaisi-calls-chandrashekhar-azad-led-samajik-parivartan",
+    "yogi-launches-rs-5-lakh-cashless-treatment-for-every",
+    "canal-embankment-breach-floods-six-villages-in-sultanpur",
+    "pickup-overturns-in-dense-fog-setting-off-a-pile-up-of-buses",
+    "trains-on-the-prayagraj-varanasi-line-to-run-at-130-kmph",
+    "six-killed-over-30-hurt-as-dtc-electric-bus-loses-control-on",
+    "woman-dies-after-falling-from-burning-high-rise-flat-in",
+    "we-did-not-choose-between-partners-jaishankar-defends-us-eu",
+    "police-use-water-cannons-on-congress-led-tribal-march-to-raj",
+    "rupee-gives-up-early-gains-to-close-4-paise-weaker-at-92-42",
+    "shah-rukh-khan-s-king-crosses-rs-21-crore-in-advance",
+    "isro-tests-the-float-system-that-will-keep-the-gaganyaan",
+    "chama-milind-s-unbeaten-century-and-four-wickets-take",
+    "protest-is-a-right-vandalism-is-not-says-vishnu-deo-sai-on"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T14:33:06+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
