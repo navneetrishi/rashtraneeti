@@ -1,31 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T20:19:48+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "supreme-court-grants-bail-to-former-ias-officer-anil-tuteja",
-    "missing-papers-do-not-prove-cattle-were-going-for-slaughter"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-10T20:21:24+00:00",
-   "mode": "manual",
-   "written": [],
-   "archive": [
-    "at-krishi-manthan-in-jabalpur-mohan-yadav-opens-atal-bihari",
-    "in-amroha-yogi-adityanath-launches-projects-worth-rs-207"
-   ],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-10T20:22:40+00:00",
    "mode": "manual",
@@ -2121,6 +2099,38 @@
   },
   {
    "at": "2026-12-20T23:22:40+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T02:33:26+00:00",
+   "mode": "manual",
+   "written": [
+    "yogi-to-hand-appointment-letters-to-2-911-recruits-in",
+    "new-sanatan-shakti-morcha-says-it-will-fight-all-403-up",
+    "amit-shah-in-ayodhya-on-wednesday-to-unveil-memorial-to-1990",
+    "farmer-rest-houses-in-up-s-sugar-mills-to-be-named-after",
+    "up-police-win-the-all-india-police-t20-title-beating-hosts",
+    "fake-cement-unit-busted-in-gonda-1-030-bags-packed-under",
+    "magh-mela-2027-prayagraj-races-to-finish-nine-pontoon",
+    "winter-session-opens-today-sitharaman-to-move-three-gst",
+    "india-s-under-19-women-refuse-to-take-the-asia-cup-trophy",
+    "two-indian-sailors-safe-after-drone-hits-tanker-oris-sofi-in",
+    "netanyahu-urges-supporters-to-keep-protesting-until-eisenkot",
+    "telangana-nipah-outbreak-who-confirms-seven-cases-and-five",
+    "mann-transfers-rs-160-crore-to-31-292-families-under",
+    "cold-wave-shuts-schools-up-to-class-8-in-patna-and-darbhanga",
+    "saini-to-open-a-tesla-supercharger-on-the-delhi-chandigarh",
+    "jharkhand-assembly-debates-delimitation-tomorrow-jmm-says"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T02:34:33+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
