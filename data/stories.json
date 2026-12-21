@@ -1,5 +1,918 @@
 [
  {
+  "id": "no-new-nipah-case-in-telangana-for-another-day-all-14",
+  "cat": "Nipah",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "No new Nipah case in Telangana for another day; all 14 samples negative, 425 people still isolated or quarantined",
+  "d": "Seven of 600 samples tested so far have been positive; the cluster in Jagtial and Karimnagar has been linked to raw palm sap",
+  "b": [
+   "Telangana reported no new Nipah virus case and no new death on Sunday, with all 14 samples tested during the day coming back negative, according to the state health department's bulletin reported by Telangana Today, ThePrint and Deccan Chronicle. It was another day without a fresh case, raising hopes that the outbreak is being brought under control.",
+   "So far, 600 samples have been tested across the state, of which seven have been positive and 593 negative, the bulletin said. A total of 177 people are under home quarantine and 248 are in hospital isolation as health teams continue to watch the contacts of known patients. ThePrint, quoting PTI, put the death toll at five.",
+   "The cluster, Telangana's first recorded Nipah outbreak, emerged in early December in Jagtial and Karimnagar districts. Health officials have linked it to the suspected drinking of raw palm sap, or toddy, which can be contaminated by fruit bats that carry the virus. The World Health Organization confirmed seven cases and five deaths over the weekend and said 579 contacts were being followed up.",
+   "Nipah spreads from bats to humans, and can also pass between people through close contact with an infected person's body fluids. It causes fever, headache and breathing trouble, and can lead to brain swelling. There is no approved vaccine or specific treatment, and the death rate in past outbreaks in Kerala and Bangladesh has been high.",
+   "Officials have asked people in the affected districts to avoid raw palm sap and fruit that may have been bitten by bats, and to report fever or breathing problems at once. Helpline numbers have been published for anyone with symptoms or questions.",
+   "Experts say that because the incubation period of the virus can be up to about two weeks, the state will need a longer run of days without new cases before it can declare the outbreak over. Some reports have differed on the exact count of positive cases, and health officials have asked people to rely on the official bulletin."
+  ],
+  "s": [
+   {
+    "n": "Telangana Today: Telangana reports no fresh Nipah cases as samples test negative",
+    "u": "https://telanganatoday.com/no-new-nipah-cases-on-friday"
+   },
+   {
+    "n": "ThePrint: No new Nipah case reported, Telangana govt",
+    "u": "https://theprint.in/india/no-new-nipah-case-reported-telangana-govt/3132074/"
+   },
+   {
+    "n": "Deccan Chronicle: No fresh Nipah cases in Telangana",
+    "u": "https://www.deccanchronicle.com/southern-states/telangana/no-fresh-nipah-cases-in-telangana-2015883"
+   },
+   {
+    "n": "BEACON: Nipah virus outbreak in Jagtial and Karimnagar, Telangana",
+    "u": "https://beaconbio.org/en/report/?reportid=9fef77c7-9f96-45ad-a123-73ed7ef6b655&filtersOpen=false"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "तेलंगाना में निपाह का एक और दिन बिना नया केस, सभी 14 सैंपल निगेटिव",
+   "d": "अब तक 600 सैंपल में सात पॉज़िटिव; जगतियाल और करीमनगर का संक्रमण ताड़ी से जुड़ा माना जा रहा है",
+   "b": [
+    "तेलंगाना में रविवार को निपाह वायरस का कोई नया केस नहीं आया और कोई नई मौत नहीं हुई। तेलंगाना टुडे, द प्रिंट और डेक्कन क्रॉनिकल में छपे स्वास्थ्य विभाग के बुलेटिन के मुताबिक दिन में जांचे गए सभी 14 सैंपल निगेटिव आए। एक और दिन बिना नए केस के गुज़रने से उम्मीद बढ़ी है कि संक्रमण पर क़ाबू पाया जा रहा है।",
+    "बुलेटिन के मुताबिक अब तक पूरे राज्य में 600 सैंपल जांचे गए हैं। इनमें सात पॉज़िटिव और 593 निगेटिव आए। 177 लोग घर पर क्वारंटीन हैं और 248 अस्पताल में आइसोलेशन में हैं। स्वास्थ्य टीमें मरीज़ों के संपर्क में आए लोगों पर नज़र रख रही हैं। PTI के हवाले से द प्रिंट ने मौतों की संख्या पांच बताई है।",
+    "यह तेलंगाना में निपाह का पहला दर्ज प्रकोप है, जो दिसंबर की शुरुआत में जगतियाल और करीमनगर ज़िलों में सामने आया। स्वास्थ्य अधिकारियों ने इसे कच्ची ताड़ी पीने से जोड़ा है, जो वायरस वाले चमगादड़ों से दूषित हो सकती है। हफ्ते के आख़िर में विश्व स्वास्थ्य संगठन ने सात केस और पांच मौतों की पुष्टि की थी और कहा था कि 579 संपर्कों पर नज़र रखी जा रही है।",
+    "निपाह चमगादड़ों से इंसानों में फैलता है। संक्रमित व्यक्ति के शरीर के तरल पदार्थों के क़रीबी संपर्क से यह एक इंसान से दूसरे में भी जा सकता है। इससे बुख़ार, सिरदर्द और सांस की तकलीफ़ होती है और दिमाग़ में सूजन भी आ सकती है। इसका न कोई मंज़ूर टीका है, न ख़ास इलाज। केरल और बांग्लादेश में पहले के प्रकोपों में मौत की दर काफ़ी ऊंची रही है।",
+    "अधिकारियों ने प्रभावित ज़िलों के लोगों से कच्ची ताड़ी और चमगादड़ों के कुतरे फलों से बचने और बुख़ार या सांस की दिक़्क़त होने पर फ़ौरन बताने को कहा है। लक्षण या सवाल होने पर संपर्क के लिए हेल्पलाइन नंबर जारी किए गए हैं।",
+    "जानकारों के मुताबिक वायरस का इन्क्यूबेशन पीरियड क़रीब दो हफ्ते तक हो सकता है, इसलिए प्रकोप ख़त्म घोषित करने से पहले राज्य को लंबे समय तक बिना नए केस के रहना होगा। कुछ खबरों में पॉज़िटिव केसों की गिनती अलग-अलग रही है, इसलिए अधिकारियों ने सरकारी बुलेटिन पर ही भरोसा करने को कहा है।"
+   ]
+  },
+  "st": "telangana",
+  "tr": {
+   "h": "తెలంగాణలో మరో రోజు కొత్త నిపా కేసు లేదు; 14 నమూనాలూ నెగటివ్",
+   "d": "ఇప్పటివరకు పరీక్షించిన 600 నమూనాల్లో ఏడు పాజిటివ్; జగిత్యాల, కరీంనగర్ కేసులు కల్లుతో ముడిపడి ఉన్నట్టు అనుమానం",
+   "b": [
+    "తెలంగాణలో ఆదివారం కొత్త నిపా వైరస్ కేసు గానీ, కొత్త మరణం గానీ నమోదు కాలేదు. తెలంగాణ టుడే, ది ప్రింట్, డెక్కన్ క్రానికల్ ప్రచురించిన ఆరోగ్య శాఖ బులెటిన్ ప్రకారం, ఆ రోజు పరీక్షించిన 14 నమూనాలూ నెగటివ్‌గా వచ్చాయి. మరో రోజు కొత్త కేసు లేకుండా గడవడంతో వ్యాప్తి అదుపులోకి వస్తోందన్న ఆశ పెరిగింది.",
+    "బులెటిన్ ప్రకారం ఇప్పటివరకు రాష్ట్రవ్యాప్తంగా 600 నమూనాలు పరీక్షించారు. వీటిలో ఏడు పాజిటివ్, 593 నెగటివ్. 177 మంది ఇంట్లో క్వారంటైన్‌లో, 248 మంది ఆసుపత్రి ఐసోలేషన్‌లో ఉన్నారు. రోగుల సంపర్కంలోకి వచ్చిన వారిని ఆరోగ్య బృందాలు గమనిస్తున్నాయి. పీటీఐని ఉటంకిస్తూ ది ప్రింట్ మరణాల సంఖ్యను ఐదుగా పేర్కొంది.",
+    "ఇది తెలంగాణలో నమోదైన తొలి నిపా వ్యాప్తి. డిసెంబర్ మొదట్లో జగిత్యాల, కరీంనగర్ జిల్లాల్లో ఇది బయటపడింది. వైరస్ మోసే గబ్బిలాల వల్ల కలుషితమయ్యే పచ్చి తాటి కల్లు తాగడంతో ఇది వచ్చి ఉండొచ్చని అధికారులు భావిస్తున్నారు. వారాంతంలో ప్రపంచ ఆరోగ్య సంస్థ ఏడు కేసులు, ఐదు మరణాలను ధృవీకరించింది. 579 మంది సంపర్కులను పర్యవేక్షిస్తున్నట్టు తెలిపింది.",
+    "నిపా గబ్బిలాల నుంచి మనుషులకు సోకుతుంది. వ్యాధి సోకిన వ్యక్తి శరీర ద్రవాలతో దగ్గరి సంపర్కం ద్వారా ఒకరి నుంచి మరొకరికి కూడా వ్యాపించవచ్చు. దీని వల్ల జ్వరం, తలనొప్పి, శ్వాస సమస్యలు వస్తాయి, మెదడు వాపు కూడా రావచ్చు. దీనికి ఆమోదం పొందిన టీకా గానీ, ప్రత్యేక చికిత్స గానీ లేదు. గతంలో కేరళ, బంగ్లాదేశ్‌లలో వ్యాప్తి సమయంలో మరణాల రేటు ఎక్కువగా ఉంది.",
+    "ప్రభావిత జిల్లాల ప్రజలు పచ్చి కల్లు, గబ్బిలాలు కొరికిన పండ్లకు దూరంగా ఉండాలని, జ్వరం లేదా శ్వాస సమస్య ఉంటే వెంటనే తెలియజేయాలని అధికారులు సూచించారు. లక్షణాలు లేదా సందేహాలు ఉన్నవారి కోసం హెల్ప్‌లైన్ నంబర్లు ప్రకటించారు.",
+    "వైరస్ ఇంక్యుబేషన్ కాలం దాదాపు రెండు వారాల వరకు ఉండొచ్చు కాబట్టి, వ్యాప్తి ముగిసిందని ప్రకటించే ముందు రాష్ట్రం ఎక్కువ రోజులు కొత్త కేసులు లేకుండా గడపాలని నిపుణులు అంటున్నారు. కొన్ని నివేదికల్లో పాజిటివ్ కేసుల సంఖ్య వేర్వేరుగా ఉంది, అందుకే అధికారిక బులెటిన్‌నే నమ్మాలని అధికారులు కోరారు."
+   ]
+  },
+  "ph": [
+   "The Nipah virus under an electron microscope. File photo.",
+   "NIH Image Gallery from Bethesda, Maryland, USA",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Nipah_Virus_%2847965850372%29.jpg",
+   "Nipah_Virus_(47965850372).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "rrb-ntpc-graduate-level-final-result-out-region-by-region",
+  "cat": "Jobs",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "RRB NTPC graduate-level final result out region by region; scorecards go live on Tuesday at 7 pm",
+  "d": "Results under CEN 06/2025 are being published by each Railway Recruitment Board; shortlisted candidates move to document checks and medical tests",
+  "b": [
+   "Candidates who sat the Railway Recruitment Boards' Non-Technical Popular Categories exam for graduate-level posts can check their final scorecards from Tuesday, December 22, at 7 pm, according to several exam-preparation portals including Testbook and Adda247. The final result under notice CEN 06/2025 was released on December 18.",
+   "The result is being published region by region on the websites of the individual Railway Recruitment Boards rather than in one national list. RRB Chennai was among the first to publish, shortlisting 186 candidates for document verification and medical examination, according to the portals, and other boards have been adding their lists since. Several sites report that the recruitment covers 5,810 vacancies, though this figure could not be checked against an official notice.",
+   "The graduate-level NTPC posts include jobs such as station master, goods train manager, chief commercial-cum-ticket supervisor, junior account assistant-cum-typist and senior clerk-cum-typist across Indian Railways' zones. Selection involves two stages of computer-based tests, a typing or aptitude test for some posts, then document verification and a medical examination.",
+   "Being on the list at this stage does not guarantee a job. Candidates must produce their original certificates and pass the medical standards set for each post, and the final appointment depends on these checks and on the preferences they gave for posts and zones.",
+   "To check the result, candidates are advised to visit the website of the regional board they applied to, open the CEN 06/2025 result notice and search for their roll number in the PDF list. The scorecard, due on Tuesday evening, will show each candidate's marks and the cut-off for their category, which many candidates use to judge how close they came and whether to try again.",
+   "Candidates have been warned by the Railway Recruitment Boards in the past to rely only on official websites ending in gov.in, and to ignore social media messages and agents promising jobs or changes in results for money.",
+   "Railway jobs remain among the most sought-after government posts in India, and past NTPC recruitments have drawn more than a crore applications."
+  ],
+  "s": [
+   {
+    "n": "Testbook: RRB NTPC Graduate Final Result 2026 out (CEN 06/2025)",
+    "u": "https://testbook.com/news/rrb-ntpc-final-result-cen-06-2025-26-out/"
+   },
+   {
+    "n": "Adda247: RRB NTPC Final Result 2026 out",
+    "u": "https://www.adda247.com/exams/railway/rrb-ntpc-graduate-final-result-2026-out/"
+   },
+   {
+    "n": "Utkarsh: RRB NTPC Graduate Final Result 2026",
+    "u": "https://utkarsh.com/exams/ntpc/ntpc-result/rrb-ntpc-graduate-final-result-2026"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "RRB NTPC ग्रेजुएट लेवल का फ़ाइनल रिज़ल्ट जारी, मंगलवार शाम 7 बजे से स्कोरकार्ड",
+   "d": "CEN 06/2025 के नतीजे हर रेलवे भर्ती बोर्ड अलग-अलग जारी कर रहा है; चुने गए उम्मीदवारों के दस्तावेज़ और मेडिकल जांच होगी",
+   "b": [
+    "रेलवे भर्ती बोर्ड की NTPC ग्रेजुएट लेवल परीक्षा देने वाले उम्मीदवार मंगलवार 22 दिसंबर को शाम 7 बजे से अपना फ़ाइनल स्कोरकार्ड देख सकेंगे। टेस्टबुक और Adda247 जैसे कई तैयारी पोर्टलों के मुताबिक CEN 06/2025 का फ़ाइनल रिज़ल्ट 18 दिसंबर को जारी हुआ।",
+    "नतीजे एक राष्ट्रीय लिस्ट के बजाय अलग-अलग रेलवे भर्ती बोर्ड की वेबसाइटों पर जारी हो रहे हैं। पोर्टलों के मुताबिक सबसे पहले नतीजे देने वालों में RRB चेन्नई था, जिसने दस्तावेज़ जांच और मेडिकल के लिए 186 उम्मीदवार चुने। बाक़ी बोर्ड भी अपनी लिस्ट जोड़ रहे हैं। कई साइटों के मुताबिक यह भर्ती 5,810 पदों के लिए है, हालांकि इस संख्या की पुष्टि किसी सरकारी नोटिस से नहीं हो सकी।",
+    "ग्रेजुएट लेवल NTPC में स्टेशन मास्टर, गुड्स ट्रेन मैनेजर, चीफ़ कमर्शियल-कम-टिकट सुपरवाइज़र, जूनियर अकाउंट असिस्टेंट-कम-टाइपिस्ट और सीनियर क्लर्क-कम-टाइपिस्ट जैसे पद आते हैं। चयन में दो चरण की कंप्यूटर आधारित परीक्षा, कुछ पदों के लिए टाइपिंग या एप्टीट्यूड टेस्ट, फिर दस्तावेज़ जांच और मेडिकल होता है।",
+    "इस लिस्ट में नाम आने से नौकरी पक्की नहीं हो जाती। उम्मीदवारों को अपने असली सर्टिफ़िकेट दिखाने होंगे और हर पद के लिए तय मेडिकल मानक पूरे करने होंगे। आख़िरी नियुक्ति इन जांचों और पद व ज़ोन की उनकी पसंद पर निर्भर करेगी।",
+    "रिज़ल्ट देखने के लिए उम्मीदवार उस क्षेत्रीय बोर्ड की वेबसाइट पर जाएं जहां उन्होंने आवेदन किया था, CEN 06/2025 का रिज़ल्ट नोटिस खोलें और PDF लिस्ट में अपना रोल नंबर खोजें। मंगलवार शाम आने वाले स्कोरकार्ड में हर उम्मीदवार के नंबर और उसकी कैटेगरी का कट-ऑफ़ होगा। इससे उम्मीदवार समझ पाते हैं कि वे कितने क़रीब पहुंचे और क्या उन्हें फिर कोशिश करनी चाहिए।",
+    "रेलवे भर्ती बोर्ड पहले भी उम्मीदवारों को चेतावनी दे चुके हैं कि वे सिर्फ़ gov.in वाली सरकारी वेबसाइटों पर भरोसा करें। पैसे लेकर नौकरी या रिज़ल्ट बदलवाने का वादा करने वाले सोशल मीडिया मैसेज और एजेंटों से दूर रहें।",
+    "रेलवे की नौकरियां देश में सबसे ज़्यादा चाही जाने वाली सरकारी नौकरियों में हैं, और पहले की NTPC भर्तियों में एक करोड़ से ज़्यादा आवेदन आ चुके हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Parliament building in New Delhi. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "shreyas-iyer-s-young-india-take-on-sri-lanka-in-the-first",
+  "cat": "Cricket",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Shreyas Iyer's young India take on Sri Lanka in the first T20I at Rajkot tomorrow; Sooryavanshi in, Samson and Bhuvneshwar out",
+  "d": "The three-match series moves to Cuttack on December 24 and Pune on December 27; Kusal Mendis leads Sri Lanka",
+  "b": [
+   "India begin a three-match Twenty20 series against Sri Lanka on Tuesday at the Niranjan Shah Stadium in Rajkot, with the first ball due at 7 pm. The second match will be played in Cuttack on December 24 and the third in Pune on December 27, according to the schedule published by Wisden and others.",
+   "Shreyas Iyer leads a 15-member squad named by the selectors on December 4, with Tilak Varma as his deputy. The most talked-about name is teenage opener Vaibhav Sooryavanshi, while wicketkeeper-batter Sanju Samson and veteran seamer Bhuvneshwar Kumar have been left out, according to reports by Khel Now and others.",
+   "Previews expect Sooryavanshi to open with Abhishek Sharma, with Ishan Kishan keeping wicket and batting at No. 3, followed by Iyer and Tilak. With Bhuvneshwar missing, Mohammed Siraj is tipped to lead the pace attack, though the final eleven will be known only at the toss. Rajkot's pitch has usually favoured batters, and a preview on CricketNews noted that India have conceded 200 twice in T20Is at the ground.",
+   "Sri Lanka are led by Kusal Mendis, with a batting line-up that includes Pathum Nissanka and the experienced all-rounder Dasun Shanaka. Their left-handers are expected to attack early, the previews said.",
+   "The series comes straight after India's ODI win over Sri Lanka in Ahmedabad on Saturday, where Shubman Gill's unbeaten 172 and Virat Kohli's hundred sealed a 2-1 series victory by nine wickets. Kohli became the first batter to score 50 ODI centuries at No. 3. Most of the senior stars from that series are not part of the T20 squad, giving younger players a chance to make a case for places in a busy 2027.",
+   "For Iyer, who took over as T20I captain this year, the series is a chance to stamp his own style on a side in transition. The selectors are also watching how Sooryavanshi, who made his name with explosive hitting in domestic cricket and the IPL, copes with international bowling.",
+   "Evening dew could play a part, and captains winning the toss are likely to prefer chasing."
+  ],
+  "s": [
+   {
+    "n": "Wisden: IND vs SL T20Is schedule, squads, venues and match timings",
+    "u": "https://www.wisden.com/series/india-vs-sri-lanka-m-2026/cricket-news/ind-vs-sl-t20is-schedule-squads-venues-match-timings"
+   },
+   {
+    "n": "Khel Now: Samson and Bhuvneshwar dropped as India announce squad for Sri Lanka T20Is",
+    "u": "https://khelnow.com/cricket/india-squad-sri-lanka-t20is-announced-202612"
+   },
+   {
+    "n": "CricketNews: India vs Sri Lanka 1st T20I predicted XI",
+    "u": "https://www.cricketnews.com/en/cricket/news/india-vs-sri-lanka-1st-t20i-predicted-xi-siraj-start-rajkot/59fd9d8b3fb7da843fad6c0b"
+   },
+   {
+    "n": "Olympics.com: India squad for Sri Lanka T20 series 2026",
+    "u": "https://www.olympics.com/en/news/india-squad-sri-lanka-t20-cricket-team-series-2026"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "राजकोट में कल पहला T20: श्रेयस अय्यर की युवा टीम इंडिया के सामने श्रीलंका",
+   "d": "वैभव सूर्यवंशी टीम में, संजू सैमसन और भुवनेश्वर बाहर; दूसरा मैच 24 दिसंबर को कटक और तीसरा 27 दिसंबर को पुणे में",
+   "b": [
+    "भारत मंगलवार से श्रीलंका के ख़िलाफ़ तीन मैचों की T20 सीरीज़ शुरू करेगा। पहला मैच राजकोट के निरंजन शाह स्टेडियम में शाम 7 बजे से होगा। विज़डन और दूसरी जगहों पर छपे कार्यक्रम के मुताबिक दूसरा मैच 24 दिसंबर को कटक में और तीसरा 27 दिसंबर को पुणे में खेला जाएगा।",
+    "चयनकर्ताओं ने 4 दिसंबर को 15 खिलाड़ियों की टीम चुनी थी, जिसकी कप्तानी श्रेयस अय्यर करेंगे और तिलक वर्मा उपकप्तान हैं। सबसे ज़्यादा चर्चा किशोर ओपनर वैभव सूर्यवंशी की है। खेल नाउ और दूसरी खबरों के मुताबिक विकेटकीपर-बल्लेबाज़ संजू सैमसन और अनुभवी तेज़ गेंदबाज़ भुवनेश्वर कुमार को टीम में जगह नहीं मिली है।",
+    "अनुमान है कि सूर्यवंशी अभिषेक शर्मा के साथ ओपनिंग करेंगे। ईशान किशन विकेटकीपिंग के साथ तीसरे नंबर पर आ सकते हैं, फिर अय्यर और तिलक। भुवनेश्वर की ग़ैरमौजूदगी में मोहम्मद सिराज तेज़ गेंदबाज़ी की अगुवाई कर सकते हैं, हालांकि पक्की टीम टॉस पर ही पता चलेगी। राजकोट की पिच आमतौर पर बल्लेबाज़ों की मदद करती है। CricketNews के मुताबिक भारत इस मैदान पर T20 में दो बार 200 रन दे चुका है।",
+    "श्रीलंका की कप्तानी कुसल मेंडिस करेंगे। उनकी बल्लेबाज़ी में पथुम निसंका और अनुभवी ऑलराउंडर दसुन शनाका हैं। अनुमान है कि उनके बाएं हाथ के बल्लेबाज़ शुरू से ही आक्रामक खेलेंगे।",
+    "यह सीरीज़ शनिवार को अहमदाबाद में श्रीलंका पर वनडे जीत के ठीक बाद हो रही है। वहां शुभमन गिल के नाबाद 172 और विराट कोहली के शतक से भारत ने नौ विकेट से जीतकर सीरीज़ 2-1 से अपने नाम की थी। कोहली तीसरे नंबर पर 50 वनडे शतक लगाने वाले पहले बल्लेबाज़ बने। उस सीरीज़ के ज़्यादातर बड़े खिलाड़ी T20 टीम में नहीं हैं, इसलिए युवाओं के पास 2027 के व्यस्त साल के लिए दावा पेश करने का मौक़ा है।",
+    "इसी साल T20 कप्तान बने अय्यर के लिए यह बदलाव के दौर से गुज़र रही टीम पर अपनी छाप छोड़ने का मौक़ा है। चयनकर्ता यह भी देखेंगे कि घरेलू क्रिकेट और IPL में धमाकेदार बल्लेबाज़ी से नाम कमाने वाले सूर्यवंशी अंतरराष्ट्रीय गेंदबाज़ी का सामना कैसे करते हैं।",
+    "शाम की ओस का भी असर पड़ सकता है, इसलिए टॉस जीतने वाले कप्तान पीछा करना पसंद कर सकते हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "India's T20I captain Shreyas Iyer. File photo.",
+   "The Tigers Squadron",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Shreyas_Iyer_Captain.jpg",
+   "50% 23%"
+  ]
+ },
+ {
+  "id": "avengers-doomsday-needs-about-rs-14-crore-on-monday-to-pass",
+  "cat": "Box office",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Avengers: Doomsday needs about Rs 14 crore on Monday to pass Endgame's India record; advance sales alone near that mark",
+  "d": "The Marvel film has made about Rs 358 crore in four days; Shah Rukh Khan's King arrives on Thursday to challenge it",
+  "b": [
+   "Avengers: Doomsday is set to become the highest-grossing Hollywood film ever in India as early as Monday, its fifth day in cinemas. After four days, the Marvel ensemble had collected about Rs 358.65 crore in India, according to NewsDrum, leaving it roughly Rs 14.40 crore short of the lifetime India total of Avengers: Endgame, the record holder since 2019. Bollywood Hungama put the four-day total at Rs 357.86 crore.",
+   "The film's first Sunday was its biggest day since opening. Trade tracker Sacnilk estimated Sunday's net collection at Rs 82.50 crore, while Bollywood Hungama reported Rs 80.78 crore, the gap probably reflecting different ways of counting net and gross takings. The film had opened with a historic first day of about Rs 150 crore, according to Pinkvilla.",
+   "Monday is usually the toughest test for a big release, as weekday audiences fall away. But advance bookings suggest Doomsday will hold up well. NewsDrum reported that Monday's advance sales had reached about Rs 15.40 crore gross before the first show, while Bollywood Hungama counted Rs 13.89 crore from 5.60 lakh tickets. Sacnilk's tracker showed about Rs 13.43 crore at an earlier stage. Even the lower figure, with walk-in sales added, should be enough to cross Endgame's mark by the end of the day.",
+   "The film's strong run has come at the start of the busy holiday season, with schools closing for winter in many states.",
+   "The real test comes on Thursday, when Shah Rukh Khan's King opens in cinemas. Advance bookings for the action film crossed Rs 15 crore four days before release, ahead of Dunki but well behind Jawan and Pathaan, according to trade reports, and its trailer has crossed 100 million views. Screens will have to be shared between the two films over the Christmas weekend.",
+   "Final figures for Monday will be known on Tuesday. If Doomsday crosses Endgame, the next question will be how close it can get to the Rs 500 crore mark in India before King takes away screens."
+  ],
+  "s": [
+   {
+    "n": "NewsDrum: Avengers Doomsday box office day 5, Rs 14 crore from Endgame's India record",
+    "u": "https://www.newsdrum.in/entertainment/avengers-doomsday-box-office-endgame-record-india-king-clash-12931651"
+   },
+   {
+    "n": "Bollywood Hungama: Day 5 advance booking, Avengers: Doomsday hits Rs 13.89 crore for first Monday",
+    "u": "https://www.bollywoodhungama.com/news/box-office-special-features/day-5-advance-booking-avengers-doomsday-hits-rs-13-89-crores-for-first-monday-sells-5-60-lakh-tickets/"
+   },
+   {
+    "n": "Sacnilk: Avengers: Doomsday box office collection day 5",
+    "u": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_5"
+   },
+   {
+    "n": "Pinkvilla: Avengers Doomsday has a historic Rs 150 crore opening day in India",
+    "u": "https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-marvel-superhero-ensemble-has-a-historic-rs-150-cr-opening-day-in-india-1406989"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "एवेंजर्स: डूम्सडे को एंडगेम का रिकॉर्ड तोड़ने के लिए सोमवार को चाहिए 14 करोड़",
+   "d": "मार्वल फ़िल्म चार दिन में भारत में क़रीब 358 करोड़ कमा चुकी है; गुरुवार को शाहरुख़ ख़ान की किंग से होगी टक्कर",
+   "b": [
+    "एवेंजर्स: डूम्सडे सोमवार को ही भारत में अब तक की सबसे ज़्यादा कमाई करने वाली हॉलीवुड फ़िल्म बन सकती है। सोमवार फ़िल्म का पांचवां दिन है। NewsDrum के मुताबिक चार दिन में फ़िल्म ने भारत में क़रीब 358.65 करोड़ रुपये कमा लिए हैं। यह 2019 से रिकॉर्ड पर क़ाबिज़ एवेंजर्स: एंडगेम की भारत में कुल कमाई से क़रीब 14.40 करोड़ रुपये कम है। बॉलीवुड हंगामा ने चार दिन का आंकड़ा 357.86 करोड़ बताया है।",
+    "पहला रविवार फ़िल्म का अब तक का सबसे बड़ा दिन रहा। ट्रेड ट्रैकर Sacnilk के मुताबिक रविवार को नेट कमाई 82.50 करोड़ रही, जबकि बॉलीवुड हंगामा ने 80.78 करोड़ बताई। यह फ़र्क़ नेट और ग्रॉस गिनने के तरीक़े से हो सकता है। पिंकविला के मुताबिक फ़िल्म ने पहले दिन क़रीब 150 करोड़ की ऐतिहासिक ओपनिंग ली थी।",
+    "बड़ी फ़िल्म के लिए सोमवार सबसे मुश्किल दिन होता है, क्योंकि हफ्ते के दिनों में दर्शक घट जाते हैं। लेकिन एडवांस बुकिंग बताती है कि डूम्सडे मज़बूत रहेगी। NewsDrum के मुताबिक पहले शो से पहले ही सोमवार की एडवांस बुकिंग क़रीब 15.40 करोड़ ग्रॉस पहुंच गई थी। बॉलीवुड हंगामा ने 5.60 लाख टिकटों से 13.89 करोड़ गिने। Sacnilk ने पहले के समय पर क़रीब 13.43 करोड़ दिखाए। काउंटर पर बिकने वाले टिकट जोड़ें, तो सबसे कम आंकड़ा भी दिन ख़त्म होते-होते एंडगेम को पार करने के लिए काफ़ी होना चाहिए।",
+    "फ़िल्म की यह कमाई छुट्टियों के सीज़न की शुरुआत में हो रही है, जब कई राज्यों में सर्दी की छुट्टियों के लिए स्कूल बंद हो रहे हैं।",
+    "असली परीक्षा गुरुवार को होगी, जब शाहरुख़ ख़ान की किंग सिनेमाघरों में आएगी। ट्रेड रिपोर्टों के मुताबिक रिलीज़ से चार दिन पहले ही इस एक्शन फ़िल्म की एडवांस बुकिंग 15 करोड़ पार कर गई थी। यह डंकी से आगे, लेकिन जवान और पठान से काफ़ी पीछे है। इसके ट्रेलर को 10 करोड़ से ज़्यादा बार देखा जा चुका है। क्रिसमस के लंबे वीकेंड पर दोनों फ़िल्मों को स्क्रीन बांटनी होंगी।",
+    "सोमवार के पक्के आंकड़े मंगलवार को आएंगे। अगर डूम्सडे एंडगेम को पार कर लेती है, तो अगला सवाल यह होगा कि किंग के स्क्रीन लेने से पहले यह भारत में 500 करोड़ के कितने क़रीब पहुंचती है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Film set of Avengers: Infinity War in Edinburgh, Scotland (2017). File photo.",
+   "Flush Gorden",
+   "CC BY-SA 2.0",
+   "https://creativecommons.org/licenses/by-sa/2.0",
+   "Avengers_Infinity_War_filming_in_Edinburgh.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "iran-s-revolutionary-guards-say-two-violating-tankers",
+  "cat": "West Asia",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Iran's Revolutionary Guards say two 'violating' tankers exploded after hitting mines in the Strait of Hormuz",
+  "d": "Tehran says the ships used unauthorised routes; the US says it is clearing mines and accuses Iran of drone and missile strikes, as traffic through the strait falls to about an eighth of normal",
+  "b": [
+   "Iran's Islamic Revolutionary Guard Corps navy said two oil tankers exploded and caught fire after striking naval mines in the Strait of Hormuz, describing them as violating vessels that had used unauthorised routes, according to Iranian and Indian news reports carried over the weekend. The claim could not be independently verified.",
+   "Iran's Mehr news agency said the blasts happened on Saturday afternoon and were announced by the navy on Sunday evening, while other outlets reported the incident as taking place on Sunday evening. Some reports said one tanker was hit north of Oman's Khasab port and the other east of the waterway. The navy warned that ships ignoring Iran's maritime rules faced serious risks.",
+   "Separately, the United Kingdom Maritime Trade Operations agency reported that a bulk carrier and a tanker had caught fire after being struck by projectiles in the strait. The US military has said it is clearing mines from shipping lanes and has accused Iran of attacking commercial ships with drones and missiles rather than mines, a view supported by an AFP analysis last week.",
+   "The attacks are part of a wider campaign. Iran struck a record eight ships in a single day on Thursday, the most since the war began in February, and has barred safe passage to ships owned by or linked to Israel and the United States since February 28. Tracking site Hormuz.now counted an average of about ten commercial ships a day crossing the strait over the past week, roughly 12 per cent of the pre-crisis average of nearly 85.",
+   "For India, the danger is direct. About a fifth of the world's oil normally passes through the strait, and Indian seafarers make up a large share of the crews on tankers and bulk carriers in the Gulf. Earlier this month a tanker with 15 Indian sailors on board was struck, though all were reported safe, according to Shipping Minister Sarbananda Sonowal.",
+   "Higher freight and insurance costs and the risk to supplies have kept crude prices volatile, which feeds into India's import bill and the rupee. US Secretary of State Marco Rubio said at the weekend that there had been no progress towards ending the war."
+  ],
+  "s": [
+   {
+    "n": "The Hans India: Iran's IRGC says two 'violating' tankers exploded after hitting mines in Hormuz Strait",
+    "u": "https://www.thehansindia.com/news/international/irans-irgc-says-two-violating-tankers-exploded-after-hitting-mines-in-hormuz-strait-1151954"
+   },
+   {
+    "n": "Mehr News Agency: Two more tankers explode in Strait of Hormuz",
+    "u": "https://en.mehrnews.com/news/250251/Two-more-tankers-explode-in-Strait-of-Hormuz"
+   },
+   {
+    "n": "The Boston Report: Two ships struck in Strait of Hormuz, UK agency says",
+    "u": "https://thebostonreport.com/2026/12/20/two-ships-struck-strait-of-hormuz-ukmto-december-20/"
+   },
+   {
+    "n": "Hormuz.now: Strait of Hormuz traffic",
+    "u": "https://hormuz.now/traffic"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "ईरान का दावा: होर्मुज़ में बारूदी सुरंगों से टकराकर दो टैंकरों में धमाका",
+   "d": "तेहरान का कहना है कि जहाज़ बिना इजाज़त वाले रास्ते पर थे; अमेरिका ड्रोन और मिसाइल हमलों का आरोप लगा रहा है, जलडमरूमध्य से आवाजाही सामान्य के आठवें हिस्से तक गिरी",
+   "b": [
+    "ईरान के इस्लामिक रिवॉल्यूशनरी गार्ड कोर की नौसेना ने कहा है कि होर्मुज़ जलडमरूमध्य में दो तेल टैंकर बारूदी सुरंगों से टकराकर फट गए और उनमें आग लग गई। हफ्ते के आख़िर में आई ईरानी और भारतीय खबरों के मुताबिक नौसेना ने इन्हें नियम तोड़ने वाले जहाज़ बताया, जो बिना इजाज़त वाले रास्ते से जा रहे थे। इस दावे की स्वतंत्र पुष्टि नहीं हो सकी।",
+    "ईरान की मेहर न्यूज़ एजेंसी के मुताबिक धमाके शनिवार दोपहर हुए और नौसेना ने रविवार शाम इसकी जानकारी दी। कुछ दूसरी खबरों में घटना रविवार शाम की बताई गई। कुछ खबरों के मुताबिक एक टैंकर ओमान के ख़सब बंदरगाह के उत्तर में और दूसरा जलमार्ग के पूर्व में निशाना बना। नौसेना ने चेतावनी दी कि ईरान के समुद्री नियम न मानने वाले जहाज़ों को गंभीर ख़तरा है।",
+    "अलग से ब्रिटेन की समुद्री व्यापार एजेंसी UKMTO ने बताया कि जलडमरूमध्य में एक बल्क कैरियर और एक टैंकर पर किसी चीज़ से हमला हुआ और दोनों में आग लग गई। अमेरिकी सेना का कहना है कि वह जहाज़ों के रास्तों से बारूदी सुरंगें हटा रही है। उसका आरोप है कि ईरान सुरंगों से नहीं, बल्कि ड्रोन और मिसाइलों से व्यापारिक जहाज़ों पर हमला कर रहा है। पिछले हफ्ते AFP के एक विश्लेषण में भी यही बात सामने आई थी।",
+    "ये हमले एक बड़े अभियान का हिस्सा हैं। गुरुवार को ईरान ने एक ही दिन में रिकॉर्ड आठ जहाज़ों पर हमला किया, जो फ़रवरी में जंग शुरू होने के बाद सबसे ज़्यादा है। 28 फ़रवरी से ईरान ने इज़रायल और अमेरिका से जुड़े जहाज़ों को सुरक्षित रास्ता देना बंद कर रखा है। ट्रैकिंग साइट Hormuz.now के मुताबिक पिछले हफ्ते रोज़ औसतन क़रीब दस व्यापारिक जहाज़ ही यहां से गुज़रे, जो संकट से पहले के लगभग 85 के औसत का सिर्फ़ 12 फ़ीसदी है।",
+    "भारत के लिए यह ख़तरा सीधा है। आमतौर पर दुनिया का क़रीब पांचवां हिस्सा तेल इसी रास्ते से जाता है, और खाड़ी में टैंकरों और बल्क कैरियर के क्रू में बड़ी संख्या भारतीय नाविकों की है। जहाज़रानी मंत्री सर्बानंद सोनोवाल के मुताबिक इसी महीने 15 भारतीय नाविकों वाले एक टैंकर पर हमला हुआ था, हालांकि सभी सुरक्षित रहे।",
+    "भाड़ा और बीमा महंगा होने और सप्लाई पर ख़तरे की वजह से कच्चे तेल के दाम ऊपर-नीचे हो रहे हैं। इसका असर भारत के आयात बिल और रुपये पर पड़ता है। अमेरिकी विदेश मंत्री मार्को रुबियो ने हफ्ते के आख़िर में कहा था कि जंग ख़त्म करने की दिशा में कोई प्रगति नहीं हुई है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "An oil tanker in the Strait of Hormuz. File photo.",
+   "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:A_port_view_of_the_guided_missile_frigate_USS_TAYLOR_%28FFG-50%29_as_it_passes_a_tanker_after_going_through_the_Strait_of_Hormuz_during_Operation_Desert_Shield_-_DPLA_-_1fb70620034c5304df096b4526972ace.jpeg",
+   "A_port_view_of_the_guided_missile_frigate_USS_TAYLOR_(FFG-50)_as_it_passes_a_tanker_after_going_through_the_Strait_of_Hormuz_during_Operation_Desert_Shield_-_DPLA_-_1fb70620034c5304df096b4526972ace.jpeg",
+   ""
+  ],
+  "lead": 1
+ },
+ {
+  "id": "bank-of-maharashtra-cyber-heist-rs-92-54-crore-siphoned-from",
+  "cat": "Banking",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Bank of Maharashtra cyber heist: Rs 92.54 crore siphoned from accounts including the BCCI's, says Pune Police",
+  "d": "Fraudsters exploited loopholes in the bank's online system between December 14 and 17, police say; the bank has told stock exchanges that its operations will not be materially hit",
+  "b": [
+   "Cyber criminals siphoned off about Rs 92.54 crore from the state-owned Bank of Maharashtra by exploiting weaknesses in its online banking system, Pune Police Commissioner Amitesh Kumar has said. The money was taken between December 14 and 17, according to police statements reported by the Times of India and carried by Gulf News and other outlets.",
+   "The accounts targeted included those of the Board of Control for Cricket in India and of the Chief Minister Gram Sadak Yojana, a rural roads scheme, police said. The BCCI has issued a statement on the attack, according to cricket news listings, but the full extent of any loss to the board has not been made public.",
+   "The Pune-headquartered bank disclosed what it called a cybersecurity incident to the BSE and the National Stock Exchange on December 19. In the filing, it said its preliminary findings showed that the incident would not materially affect its banking operations or business continuity, and that a detailed assessment was under way. The bank did not give the amount involved or explain how its systems had been breached.",
+   "Investigators have yet to say publicly how the attackers got in, whether insiders were involved, or how much of the money has been traced or frozen. In large frauds of this kind, criminals usually move stolen funds quickly through many mule accounts and convert them into cash or cryptocurrency, which makes recovery difficult.",
+   "The case is likely to draw the attention of the Reserve Bank of India, which has been pressing banks to tighten controls on digital channels and to report cyber incidents quickly. It has revived memories of the 2018 Cosmos Bank attack in Pune, in which about Rs 94 crore was stolen through cloned cards and fraudulent transfers.",
+   "For ordinary customers, the bank's assurance that operations are unaffected means accounts and services should continue normally. Experts advise customers to check their statements, avoid sharing one-time passwords, and report any unusual transaction to the bank and the national cyber crime helpline 1930 at once.",
+   "Shares of the bank will be watched closely as more details emerge from the police investigation."
+  ],
+  "s": [
+   {
+    "n": "Gulf News: Rs 925.4 million lost in Bank of Maharashtra cyberattack",
+    "u": "https://gulfnews.com/business/banking/rs9254-million-lost-in-bank-of-maharashtra-cyberattack-1.500789603"
+   },
+   {
+    "n": "TMC Insight: Bank of Maharashtra discloses cyber incident",
+    "u": "https://insight.tmcnet.com/insight/bank-of-maharashtra-discloses-cyber-incident-5a42c6"
+   },
+   {
+    "n": "Open: Bank of Maharashtra's Rs 92 crore cyber heist",
+    "u": "https://openthemagazine.com/india/2026-in-review-bank-of-maharashtras-92-crore-cyber-heist-did-hackers-have-a-field-day-in-2026"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "बैंक ऑफ़ महाराष्ट्र में साइबर सेंध, BCCI समेत कई खातों से 92.54 करोड़ उड़े",
+   "d": "पुणे पुलिस के मुताबिक 14 से 17 दिसंबर के बीच ऑनलाइन सिस्टम की कमज़ोरी का फ़ायदा उठाया गया; बैंक ने स्टॉक एक्सचेंज को बताया कि कामकाज पर बड़ा असर नहीं",
+   "b": [
+    "सरकारी बैंक ऑफ़ महाराष्ट्र के ऑनलाइन बैंकिंग सिस्टम की कमज़ोरियों का फ़ायदा उठाकर साइबर ठगों ने क़रीब 92.54 करोड़ रुपये उड़ा लिए। यह बात पुणे के पुलिस कमिश्नर अमितेश कुमार ने कही है। टाइम्स ऑफ़ इंडिया के हवाले से गल्फ़ न्यूज़ और दूसरी खबरों के मुताबिक पैसा 14 से 17 दिसंबर के बीच निकाला गया।",
+    "पुलिस के मुताबिक निशाने पर भारतीय क्रिकेट कंट्रोल बोर्ड यानी BCCI और ग्रामीण सड़कों की मुख्यमंत्री ग्राम सड़क योजना के खाते भी थे। BCCI ने इस हमले पर बयान जारी किया है, लेकिन बोर्ड को कितना नुक़सान हुआ, यह अभी सामने नहीं आया है।",
+    "पुणे में मुख्यालय वाले इस बैंक ने 19 दिसंबर को BSE और नेशनल स्टॉक एक्सचेंज को एक साइबर सुरक्षा घटना की जानकारी दी थी। बैंक ने कहा कि शुरुआती जांच के मुताबिक इससे बैंकिंग कामकाज पर कोई बड़ा असर नहीं पड़ेगा और पूरी जांच चल रही है। बैंक ने रक़म नहीं बताई और यह भी नहीं बताया कि सिस्टम में सेंध कैसे लगी।",
+    "जांच एजेंसियों ने अभी यह नहीं बताया है कि हमलावर अंदर कैसे घुसे, क्या किसी अंदरूनी व्यक्ति का हाथ था, और कितना पैसा ट्रेस या फ़्रीज़ हुआ है। ऐसी बड़ी ठगी में अपराधी आमतौर पर पैसा तेज़ी से कई म्यूल खातों में घुमाकर नक़द या क्रिप्टो में बदल देते हैं, जिससे वसूली मुश्किल हो जाती है।",
+    "इस मामले पर रिज़र्व बैंक की भी नज़र रहेगी, जो बैंकों से डिजिटल चैनलों पर निगरानी कड़ी करने और साइबर घटनाओं की जल्द रिपोर्ट करने को कहता रहा है। इससे 2018 में पुणे के कॉसमॉस बैंक पर हुए हमले की याद ताज़ा हो गई है, जिसमें क्लोन कार्ड और फ़र्ज़ी ट्रांसफ़र से क़रीब 94 करोड़ रुपये चुराए गए थे।",
+    "आम ग्राहकों के लिए बैंक का कहना है कि कामकाज पर असर नहीं है, यानी खाते और सेवाएं सामान्य रूप से चलती रहनी चाहिए। जानकार सलाह देते हैं कि ग्राहक अपना स्टेटमेंट जांचें, OTP किसी को न बताएं और कोई भी अजीब लेन-देन दिखे तो फ़ौरन बैंक और साइबर क्राइम हेल्पलाइन 1930 पर शिकायत करें।",
+    "पुलिस जांच में नई जानकारी आने के साथ बैंक के शेयरों पर भी नज़र रहेगी।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Parliament building in New Delhi. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "sensex-slips-over-300-points-in-early-trade-as-nifty-drops",
+  "cat": "Markets",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Sensex slips over 300 points in early trade as Nifty drops below 25,700; rupee opens weaker at 92.37",
+  "d": "PSU banks and consumer durables lead the fall at the start of a holiday-short week, while auto and media stocks buck the trend",
+  "b": [
+   "Indian shares opened lower on Monday, extending last week's losses, as investors stayed cautious at the start of a week shortened by the Christmas holiday. The BSE Sensex lost 328 points, or 0.39 per cent, to 83,326 in early trade, while the NSE Nifty 50 slipped below 25,700, according to Business Standard's market blog. Kotak Neo reported the Nifty below 25,650 in early deals.",
+   "The selling was broad but not heavy, with the indices moving in a narrow range with a negative bias, the reports said. Nifty PSU Bank and Nifty Consumer Durables were the worst-performing sectoral indices, while Nifty Auto and Nifty Media were the only sectors in the green. Among mid-sized companies, Kalyan Jewellers and LG Electronics were the top losers in early trade, according to Business Standard.",
+   "The rupee also opened slightly weaker. It started at 92.37 to the US dollar, five paise below Friday's close of 92.32, according to Business Standard, while Kotak Neo put the opening at 92.34. The currency has stayed under pressure near the 92 level for weeks, even after the India-US trade deal briefly lifted it to a nine-month high earlier this month.",
+   "Analysts had expected a quiet week. Crude oil prices, foreign fund flows and US economic data are seen as the main drivers, with the war involving Iran and attacks on ships in the Strait of Hormuz keeping oil markets on edge. Foreign investors have been net buyers of Indian shares in December, but that has not been enough to lift the main indices, which ended last week lower. On Friday, the Sensex had closed at about 83,654 and the Nifty at about 25,728.",
+   "Domestic triggers this week include a meeting of the Securities and Exchange Board of India's board on Tuesday, where relief measures for foreign investors and changes to rules for small and medium enterprise IPOs are on the agenda, and the start of Parliament's Winter Session, where the government plans to bring three GST amendment Bills.",
+   "Markets will be shut on Friday, December 25, for Christmas, leaving four trading sessions this week. With many foreign investors away for the holidays, trading volumes are expected to be thin, which can make prices swing more sharply on any news."
+  ],
+  "s": [
+   {
+    "n": "Business Standard: Stock Market LIVE, December 21",
+    "u": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html"
+   },
+   {
+    "n": "Kotak Neo: Stock market update 21 December 2026",
+    "u": "https://kotakneo.com/news/market-news/stock-market-update-21-december-2026-sensex-fell-over-300-pts-nifty-50-below-25650-in-early-trading"
+   },
+   {
+    "n": "Business Standard: Rupee opens stronger after India-US trade deal",
+    "u": "https://www.business-standard.com/amp/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "शुरुआती कारोबार में सेंसेक्स 300 अंक से ज़्यादा फिसला, रुपया 92.37 पर खुला",
+   "d": "छुट्टियों वाले छोटे हफ्ते की शुरुआत में सरकारी बैंक और कंज़्यूमर ड्यूरेबल्स शेयरों में सबसे ज़्यादा गिरावट, ऑटो और मीडिया में बढ़त",
+   "b": [
+    "सोमवार को शेयर बाज़ार गिरावट के साथ खुला और पिछले हफ्ते का नुक़सान आगे बढ़ा। क्रिसमस की छुट्टी की वजह से यह हफ्ता छोटा है और निवेशक सावधान दिखे। बिज़नेस स्टैंडर्ड के मार्केट ब्लॉग के मुताबिक शुरुआती कारोबार में BSE सेंसेक्स 328 अंक यानी 0.39 फ़ीसदी गिरकर 83,326 पर आ गया। NSE निफ़्टी 50 भी 25,700 से नीचे फिसल गया। कोटक नियो के मुताबिक शुरुआती सौदों में निफ़्टी 25,650 से भी नीचे रहा।",
+    "बिकवाली चौतरफ़ा थी, लेकिन बहुत भारी नहीं। खबरों के मुताबिक बाज़ार एक छोटे दायरे में नीचे की ओर झुकाव के साथ चलता रहा। निफ़्टी PSU बैंक और निफ़्टी कंज़्यूमर ड्यूरेबल्स सबसे कमज़ोर सेक्टर रहे। सिर्फ़ निफ़्टी ऑटो और निफ़्टी मीडिया हरे निशान में थे। बिज़नेस स्टैंडर्ड के मुताबिक मिडकैप में कल्याण ज्वेलर्स और LG इलेक्ट्रॉनिक्स सबसे ज़्यादा गिरे।",
+    "रुपया भी थोड़ा कमज़ोर खुला। बिज़नेस स्टैंडर्ड के मुताबिक यह डॉलर के मुक़ाबले 92.37 पर खुला, जो शुक्रवार के 92.32 के बंद भाव से 5 पैसे कम है। कोटक नियो ने इसे 92.34 बताया। रुपया हफ्तों से 92 के आसपास दबाव में है, जबकि इस महीने की शुरुआत में भारत-अमेरिका व्यापार समझौते के बाद यह कुछ समय के लिए नौ महीने की ऊंचाई पर पहुंचा था।",
+    "जानकारों को इस हफ्ते शांत बाज़ार की उम्मीद थी। कच्चे तेल के दाम, विदेशी निवेश और अमेरिका के आर्थिक आंकड़े सबसे अहम माने जा रहे हैं। ईरान से जुड़ी जंग और होर्मुज़ में जहाज़ों पर हमलों ने तेल बाज़ार को बेचैन रखा है। दिसंबर में विदेशी निवेशकों ने भारतीय शेयर ख़रीदे हैं, लेकिन इससे बड़े इंडेक्स नहीं उठ पाए और पिछला हफ्ता गिरावट पर ख़त्म हुआ। शुक्रवार को सेंसेक्स क़रीब 83,654 और निफ़्टी क़रीब 25,728 पर बंद हुआ था।",
+    "इस हफ्ते घरेलू मोर्चे पर मंगलवार को SEBI बोर्ड की बैठक है, जिसमें विदेशी निवेशकों के लिए राहत और छोटे-मझोले उद्योगों के IPO के नियमों में बदलाव पर फ़ैसला हो सकता है। संसद का शीतकालीन सत्र भी शुरू हो रहा है, जिसमें सरकार GST में बदलाव के तीन बिल ला रही है।",
+    "शुक्रवार 25 दिसंबर को क्रिसमस की वजह से बाज़ार बंद रहेगा, यानी इस हफ्ते चार दिन ही कारोबार होगा। कई विदेशी निवेशक छुट्टियों पर हैं, इसलिए कारोबार हल्का रहने की उम्मीद है। ऐसे में किसी भी खबर पर भाव तेज़ी से ऊपर-नीचे हो सकते हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Nifty Geyser is a very small feature in the Sawmill Group of Yellowstone's Upper Geyser Basin (2017). File photo.",
+   "James St. John",
+   "CC BY 2.0",
+   "https://creativecommons.org/licenses/by/2.0",
+   "Nifty_Geyser_(early_afternoon,_2_June_2017).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "disagree-but-keep-the-dignity-of-debate-om-birla-s-call-as-a",
+  "cat": "Parliament",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Disagree, but keep the dignity of debate: Om Birla's call as a short Winter Session opens; Congress wants SIR, tribal rights and US trade deal discussed",
+  "d": "The ninth session of the 18th Lok Sabha has only seven sittings till December 30; the opposition calls it the shortest separate winter session ever",
+  "b": [
+   "Lok Sabha Speaker Om Birla on Monday urged members of Parliament to use the Winter Session for wide and constructive debate on matters of public interest, as the ninth session of the 18th Lok Sabha began in New Delhi. In a post on X, he asked MPs to keep the national interest above all and said that disagreement may be expressed, but the dignity of dialogue and parliamentary decorum must be upheld.",
+   "The session is short. It runs until December 30, with seven sittings, and the government has listed six new Bills. Finance Minister Nirmala Sitharaman is due to introduce three Bills to amend the GST laws in the Lok Sabha along with the Corporate Laws (Amendment) Bill, 2026, and the government is also expected to give details of three trade agreements, according to reports.",
+   "The Congress made clear what it wants to raise. Party MP Tariq Anwar told ANI that the Congress had set out its priorities at the all-party meeting on Sunday: the problems of tribal communities, the Special Intensive Revision of electoral rolls, and the India-US trade agreement. He accused the government of avoiding transparency and said other national issues must also be taken up in the House.",
+   "Leader of the Opposition Rahul Gandhi and Rajya Sabha Opposition leader Mallikarjun Kharge had written to Prime Minister Narendra Modi before the session, seeking a debate on tribal land and constitutional rights and on the SIR, which they called a massive disenfranchisement of voters. Their letter described this as the shortest separate Winter Session in India's parliamentary history, and Congress general secretary Jairam Ramesh said calling it a session at all was a travesty.",
+   "The government has said it is ready to discuss issues within the rules. At the all-party meeting chaired by Defence Minister Rajnath Singh, Parliamentary Affairs Minister Kiren Rijiju said the opposition's demands would be passed on to the presiding officers of both Houses. Shiv Sena MP Naresh Mhaske accused the opposition of disrupting proceedings instead of raising issues inside the House.",
+   "With so few sittings, any lost day will hurt the government's legislative plans, especially the GST changes it wants passed before the year ends. Some observers expect the session to be as stormy as the recent Monsoon Session."
+  ],
+  "s": [
+   {
+    "n": "ANI: We stated our priorities, MP Tariq Anwar on Congress agenda for Winter Session",
+    "u": "https://www.aninews.in/news/national/politics/we-stated-our-priorities-mp-tariq-anwar-on-congress-agenda-for-winter-session20261221081732/"
+   },
+   {
+    "n": "NationPress: Om Birla urges MPs to uphold decorum",
+    "u": "https://www.nationpress.com/all/om-birlas-decorum-call-as-winter-session-opens"
+   },
+   {
+    "n": "National Herald: Parliament's Winter Session begins today; GST, trade pacts on agenda",
+    "u": "https://www.nationalheraldindia.com/politics/parliaments-winter-session-begins-today-gst-trade-pacts-on-agenda"
+   },
+   {
+    "n": "Deccan Herald: Kharge, Rahul write to PM seeking debate on tribal unrest, SIR",
+    "u": "https://www.deccanherald.com/india/mallikarjun-kharge-rahul-gandhi-write-to-pm-modi-seek-debate-in-parliament-on-tribal-unrest-sir-4260365"
+   }
+  ],
+  "hi": {
+   "h": "असहमति ठीक, पर मर्यादा बनी रहे: शीतकालीन सत्र शुरू होते ही ओम बिरला की अपील",
+   "d": "18वीं लोकसभा के नौवें सत्र में 30 दिसंबर तक सिर्फ़ सात बैठकें; कांग्रेस SIR, आदिवासी अधिकार और अमेरिका से व्यापार समझौते पर बहस चाहती है",
+   "b": [
+    "लोकसभा स्पीकर ओम बिरला ने सोमवार को सांसदों से कहा कि वे शीतकालीन सत्र का इस्तेमाल जनता से जुड़े मुद्दों पर खुली और सकारात्मक बहस के लिए करें। 18वीं लोकसभा का नौवां सत्र आज नई दिल्ली में शुरू हुआ। X पर अपनी पोस्ट में उन्होंने कहा कि देशहित सबसे ऊपर रहे। असहमति जताई जा सकती है, लेकिन बातचीत की गरिमा और संसद की मर्यादा बनी रहनी चाहिए।",
+    "यह सत्र छोटा है। यह 30 दिसंबर तक चलेगा और इसमें सात बैठकें होंगी। सरकार ने छह नए बिल सूचीबद्ध किए हैं। खबरों के मुताबिक वित्त मंत्री निर्मला सीतारमण लोकसभा में GST क़ानूनों में बदलाव के तीन बिल और कॉरपोरेट लॉज़ (संशोधन) बिल, 2026 पेश करेंगी। सरकार तीन व्यापार समझौतों की जानकारी भी दे सकती है।",
+    "कांग्रेस ने साफ़ कर दिया है कि वह क्या उठाना चाहती है। पार्टी सांसद तारिक़ अनवर ने ANI से कहा कि रविवार की सर्वदलीय बैठक में कांग्रेस ने अपनी प्राथमिकताएं रख दी थीं: आदिवासियों की समस्याएं, वोटर लिस्ट का विशेष गहन पुनरीक्षण यानी SIR, और भारत-अमेरिका व्यापार समझौता। उन्होंने सरकार पर पारदर्शिता से बचने का आरोप लगाया और कहा कि दूसरे राष्ट्रीय मुद्दों पर भी सदन में बात होनी चाहिए।",
+    "सत्र से पहले लोकसभा में नेता प्रतिपक्ष राहुल गांधी और राज्यसभा में नेता प्रतिपक्ष मल्लिकार्जुन खड़गे ने प्रधानमंत्री नरेंद्र मोदी को चिट्ठी लिखी थी। इसमें आदिवासियों की ज़मीन और संवैधानिक अधिकारों और SIR पर बहस की मांग की गई थी। उन्होंने SIR को वोटरों के बड़े पैमाने पर नाम काटने वाला बताया। चिट्ठी में इसे संसद के इतिहास का सबसे छोटा अलग शीतकालीन सत्र कहा गया। कांग्रेस महासचिव जयराम रमेश ने कहा कि इसे सत्र कहना ही मज़ाक़ है।",
+    "सरकार का कहना है कि वह नियमों के तहत हर मुद्दे पर बात करने को तैयार है। रक्षा मंत्री राजनाथ सिंह की अध्यक्षता में हुई सर्वदलीय बैठक में संसदीय कार्य मंत्री किरेन रिजिजू ने कहा कि विपक्ष की मांगें दोनों सदनों के पीठासीन अधिकारियों तक पहुंचाई जाएंगी। शिवसेना सांसद नरेश म्हस्के ने विपक्ष पर सदन में मुद्दे उठाने के बजाय कार्यवाही रोकने का आरोप लगाया।",
+    "इतनी कम बैठकों में अगर एक दिन भी हंगामे में गया, तो सरकार के बिलों पर असर पड़ेगा। ख़ासकर GST बदलाव, जिन्हें सरकार साल ख़त्म होने से पहले पास कराना चाहती है। कुछ जानकारों का अंदाज़ा है कि यह सत्र भी पिछले मानसून सत्र जितना हंगामेदार रहेगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Lok Sabha Speaker Om Birla. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Shri_Om_Birla.jpg",
+   "50% 21%"
+  ]
+ },
+ {
+  "id": "mathura-police-shoot-and-arrest-burglary-suspect-carrying-rs",
+  "cat": "Crime",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 2,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Mathura police shoot and arrest burglary suspect carrying Rs 25,000 reward near Yamuna Yard; Rs 37,000 and pistol recovered",
+  "d": "Police say the 46-year-old, known as 'Pandit', fired at a checking team after midnight and was wanted for two major burglaries in the Raya area",
+  "b": [
+   "Police in Mathura arrested a man wanted for two major burglaries after an exchange of fire in the early hours of Monday in which he was shot in the leg, according to reports by IANS and other outlets. Officers said they recovered Rs 37,000 in cash and an illegal firearm from him.",
+   "According to the police account, a team was carrying out a routine checking drive at about 12.05 am on an unpaved road near the Yamuna Yard, roughly 200 metres from the Mathura-Bareilly highway, when a suspect opened fire on the team, police said. In the return fire he was hit and then caught.",
+   "Police identified him as Avadhesh, 46, also known as Pandit. He carried a reward of Rs 25,000 and was wanted in connection with two big burglaries in the Raya police station area, officers said.",
+   "The Mathura arrest came a day after a similar operation in Ghaziabad, where a joint team of the Crime Branch's SWAT unit and local police arrested two robbers after an exchange of fire. Police there said the pair had snatched phones and stolen vehicles across Delhi-NCR.",
+   "A fresh case has been registered against him at the Raya police station under sections dealing with attempted murder and under the Arms Act, according to the reports. The wider police investigation into the two Raya burglaries is continuing.",
+   "The details come from the police, and there was no independent account of the encounter. Such operations, in which suspects are usually shot in the leg, have become routine in Uttar Pradesh since 2017. The state government presents them as proof of its tough stand on crime, and says thousands of wanted criminals have been arrested or killed in encounters.",
+   "Human rights groups and opposition parties have questioned many of these encounters, saying that the near-identical accounts given by police in case after case deserve independent scrutiny, and the National Human Rights Commission has examined several of them. The Supreme Court has laid down guidelines that require an independent inquiry and a magistrate's report whenever someone is killed or injured in a police encounter."
+  ],
+  "s": [
+   {
+    "n": "The Hans India: UP Police arrest burglary accused after encounter in Mathura",
+    "u": "https://www.thehansindia.com/uttarpradesh/up-police-arrest-burglary-accused-after-encounter-in-mathura-cash-illegal-firearm-recovered-1154052"
+   },
+   {
+    "n": "NationPress: Mathura encounter, Rs 25,000 reward accused held",
+    "u": "https://www.nationpress.com/all/mathura-encounter-indian-rupee25000-reward-accused-held"
+   },
+   {
+    "n": "The Hawk: Burglary accused held after encounter in Mathura",
+    "u": "https://www.thehawk.in/news/states-and-uts/uttar-pradesh/up-police-arrest-burglary-accused-after-encounter-in-mathura-cash-illegal-firearm-recovered"
+   },
+   {
+    "n": "The Hans India: Two robbers arrested after encounter with police in Ghaziabad",
+    "u": "https://www.thehansindia.com/news/national/up-two-robbers-arrested-after-encounter-with-police-in-ghaziabad-1153677"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "मथुरा में मुठभेड़: 25 हज़ार का इनामी चोर घायल होकर गिरफ़्तार",
+   "d": "पुलिस के मुताबिक 'पंडित' नाम से जाने जाने वाले 46 साल के आरोपी ने आधी रात के बाद चेकिंग टीम पर गोली चलाई; राया इलाके की दो बड़ी चोरियों में था वांछित",
+   "b": [
+    "मथुरा पुलिस ने सोमवार तड़के मुठभेड़ के बाद दो बड़ी चोरियों में वांछित एक शख़्स को गिरफ़्तार किया। IANS और दूसरी खबरों के मुताबिक मुठभेड़ में उसके पैर में गोली लगी। पुलिस ने उसके पास से 37 हज़ार रुपये नक़द और एक अवैध तमंचा बरामद किया।",
+    "पुलिस के मुताबिक रात क़रीब 12 बजकर 5 मिनट पर यमुना यार्ड के पास एक कच्चे रास्ते पर रूटीन चेकिंग चल रही थी। यह जगह मथुरा-बरेली हाईवे से क़रीब 200 मीटर दूर है। पुलिस का कहना है कि तभी एक शख़्स ने टीम पर गोली चला दी। जवाबी फ़ायरिंग में वह घायल हो गया और पकड़ा गया।",
+    "पुलिस ने उसकी पहचान 46 साल के अवधेश उर्फ़ पंडित के रूप में की है। अफ़सरों के मुताबिक उस पर 25 हज़ार रुपये का इनाम था और वह राया थाना क्षेत्र की दो बड़ी चोरियों में वांछित था।",
+    "मथुरा की यह गिरफ़्तारी ग़ाज़ियाबाद में ऐसी ही एक कार्रवाई के एक दिन बाद हुई। वहां क्राइम ब्रांच की SWAT टीम और स्थानीय पुलिस ने फ़ायरिंग के बाद दो लुटेरों को पकड़ा था। पुलिस के मुताबिक दोनों दिल्ली-एनसीआर में मोबाइल छीनने और वाहन चोरी की वारदातें करते थे।",
+    "खबरों के मुताबिक राया थाने में उसके ख़िलाफ़ हत्या की कोशिश और आर्म्स एक्ट की धाराओं में नया केस दर्ज किया गया है। राया की दोनों चोरियों की जांच आगे जारी है।",
+    "ये सारी जानकारी पुलिस की है, मुठभेड़ का कोई स्वतंत्र ब्योरा सामने नहीं आया है। 2017 के बाद से यूपी में ऐसी कार्रवाइयां आम हो गई हैं, जिनमें आरोपी के पैर में गोली लगती है। राज्य सरकार इन्हें अपराध पर सख़्ती का सबूत बताती है। उसका कहना है कि हज़ारों वांछित अपराधी मुठभेड़ों में पकड़े गए या मारे गए।",
+    "मानवाधिकार संगठन और विपक्षी दल ऐसी कई मुठभेड़ों पर सवाल उठाते रहे हैं। उनका कहना है कि हर केस में पुलिस की लगभग एक जैसी कहानी की स्वतंत्र जांच होनी चाहिए। राष्ट्रीय मानवाधिकार आयोग कई मामलों की जांच कर चुका है। सुप्रीम कोर्ट के दिशानिर्देश कहते हैं कि पुलिस मुठभेड़ में किसी की मौत या घायल होने पर स्वतंत्र जांच और मजिस्ट्रेट की रिपोर्ट ज़रूरी है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Mathura Junction railway station. File photo.",
+   "Apurba Biswas",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "MTJ_-_Mathura_Junction_Railway_Station.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "up-becomes-first-state-with-an-sop-for-survivors-of-sexual",
+  "cat": "Women's safety",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "UP becomes first state with an SOP for survivors of sexual exploitation; 44,000 women constables to be trained",
+  "d": "Police, health and women and child development departments will work together, with a special unit in every district women's hospital for care, protection and rehabilitation",
+  "b": [
+   "Uttar Pradesh has issued a standard operating procedure for the medical care and protection of survivors of sexual exploitation, which officials say makes it the first state in the country to frame such a set of rules, according to reports by UNI, The Statesman and Amar Ujala.",
+   "The procedure ties together three departments that often work separately in such cases: Health, Police, and Women and Child Development. The aim, according to the reports, is that a survivor gets prompt medical treatment, legal help and protection without being sent from one office to another, and that evidence is collected properly so that cases hold up in court.",
+   "Women police personnel have been given a specific role. As soon as a woman constable learns of such a case, she must inform the Station House Officer immediately, The Statesman reported. About 44,000 women constables, a number that has grown after recent recruitment drives, are to receive special training so that they can deal with survivors sensitively and follow the new steps, according to Dynamite News and Amar Ujala.",
+   "The SOP also provides for a dedicated unit in every district women's hospital, where survivors will receive medical care along with protection and help with rehabilitation, the reports said.",
+   "The new rules build on earlier steps to bring more women into frontline policing. The state had earlier set up more than 10,000 Mahila beats, in which women constables are assigned to areas to stay in touch with women and girls, and recent recruitment has sharply raised the number of women in the force. Officials hope survivors will be more willing to report abuse when the first person they meet is a trained woman officer.",
+   "Women's rights groups have long complained that survivors in Uttar Pradesh face delays at police stations and hospitals, and that poorly collected medical evidence weakens prosecutions. Several high-profile cases in the state in recent years, including Hathras in 2020, drew national attention to these gaps.",
+   "The government has made women's safety a major plank, pointing to the Mission Shakti campaign, women's help desks in every police station and beat duties for women police. The opposition says crimes against women remain high and that schemes have not changed the experience of victims on the ground. How quickly the training is completed and the hospital units are set up across all 75 districts will decide whether the new procedure makes a real difference."
+  ],
+  "s": [
+   {
+    "n": "UNI: UP becomes first state to frame SOP for sexual exploitation survivors",
+    "u": "https://www.uniindia.com/north-india/up-frames-sop-for-sexual-exploitation-survivors/281852"
+   },
+   {
+    "n": "The Statesman: UP issues SoPs for treatment of survivors of sexual exploitation",
+    "u": "https://www.thestatesman.com/cities/lucknow/up-issues-sops-for-treatment-of-survivors-of-sexual-exploitation-1503676155.html"
+   },
+   {
+    "n": "Amar Ujala: Women constables to get special training under first SOP",
+    "u": "https://www.amarujala.com/lucknow/female-police-constables-will-be-given-special-training-in-up-they-will-assist-victims-of-misdeeds-harassment-2026-12-20"
+   },
+   {
+    "n": "Dynamite News: New responsibility for women constables in UP",
+    "u": "https://hindi.dynamitenews.com/uttar-pradesh/up-police-first-sop-women-constable-training"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "यौन शोषण पीड़ितों के लिए SOP बनाने वाला पहला राज्य बना यूपी",
+   "d": "पुलिस, स्वास्थ्य और महिला एवं बाल विकास विभाग मिलकर काम करेंगे; 44 हज़ार महिला सिपाहियों को ख़ास ट्रेनिंग, हर ज़िला महिला अस्पताल में अलग यूनिट",
+   "b": [
+    "उत्तर प्रदेश ने यौन शोषण की शिकार महिलाओं के इलाज और सुरक्षा के लिए एक मानक प्रक्रिया यानी SOP जारी की है। UNI, द स्टेट्समैन और अमर उजाला की खबरों के मुताबिक अधिकारी कहते हैं कि ऐसे नियम बनाने वाला यूपी देश का पहला राज्य है।",
+    "यह प्रक्रिया तीन विभागों को एक साथ जोड़ती है, जो ऐसे मामलों में अक्सर अलग-अलग काम करते हैं: स्वास्थ्य, पुलिस और महिला एवं बाल विकास। खबरों के मुताबिक मक़सद यह है कि पीड़िता को जल्दी इलाज, क़ानूनी मदद और सुरक्षा मिले, उसे एक दफ़्तर से दूसरे दफ़्तर न भटकना पड़े, और सबूत सही तरीक़े से जुटाए जाएं ताकि केस कोर्ट में टिक सके।",
+    "महिला पुलिसकर्मियों को ख़ास ज़िम्मेदारी दी गई है। द स्टेट्समैन के मुताबिक जैसे ही किसी महिला सिपाही को ऐसे मामले की जानकारी मिले, उसे फ़ौरन थानेदार को बताना होगा। डायनामाइट न्यूज़ और अमर उजाला के मुताबिक क़रीब 44 हज़ार महिला सिपाहियों को ख़ास ट्रेनिंग दी जाएगी, ताकि वे पीड़िताओं से संवेदनशीलता से पेश आएं और नए नियमों का पालन करें। हाल की भर्तियों के बाद महिला सिपाहियों की संख्या इतनी हो गई है।",
+    "SOP में हर ज़िला महिला अस्पताल में एक अलग यूनिट बनाने की बात है। यहां पीड़िताओं को इलाज के साथ सुरक्षा और पुनर्वास में मदद मिलेगी।",
+    "नए नियम पुलिस में महिलाओं की भागीदारी बढ़ाने की पहले की कोशिशों पर आधारित हैं। राज्य पहले ही 10 हज़ार से ज़्यादा महिला बीट बना चुका है, जिनमें महिला सिपाहियों को इलाक़े दिए जाते हैं ताकि वे महिलाओं और लड़कियों से संपर्क में रहें। हाल की भर्तियों से पुलिस में महिलाओं की संख्या तेज़ी से बढ़ी है। अधिकारियों को उम्मीद है कि जब पीड़िता का सामना सबसे पहले किसी प्रशिक्षित महिला अफ़सर से होगा, तो वह शिकायत करने में ज़्यादा भरोसा महसूस करेगी।",
+    "महिला अधिकार संगठन लंबे समय से शिकायत करते रहे हैं कि यूपी में पीड़िताओं को थानों और अस्पतालों में देरी झेलनी पड़ती है। मेडिकल सबूत ठीक से न जुटाए जाने से केस कमज़ोर हो जाते हैं। 2020 के हाथरस समेत हाल के बरसों के कई बड़े मामलों ने इन कमियों पर देश का ध्यान खींचा था।",
+    "सरकार महिला सुरक्षा को अपना बड़ा मुद्दा बताती है। वह मिशन शक्ति, हर थाने में महिला हेल्प डेस्क और महिला पुलिस की बीट ड्यूटी का हवाला देती है। विपक्ष का कहना है कि महिलाओं के ख़िलाफ़ अपराध अब भी ज़्यादा हैं और योजनाओं से पीड़िताओं का ज़मीनी अनुभव नहीं बदला। सभी 75 ज़िलों में ट्रेनिंग और अस्पताल यूनिट कितनी जल्दी तैयार होती हैं, इसी से तय होगा कि नई व्यवस्था से असल में कितना फ़र्क़ पड़ता है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Parliament building in New Delhi. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "yogi-hears-complaints-at-lucknow-janata-darshan-says-his",
+  "cat": "Uttar Pradesh",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Yogi hears complaints at Lucknow Janata Darshan, says his government's promise is opportunity for youth and security for all",
+  "d": "The Chief Minister told officials to settle grievances quickly and without excuses, hours before handing appointment letters to 2,911 recruits",
+  "b": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath met people who had come with complaints at his Janata Darshan in Lucknow on Monday morning and told police and district officials to resolve them quickly, according to ANI. People from several districts attend these sessions, usually with land disputes, complaints of police inaction or requests for help with medical treatment.",
+   "According to the report, Adityanath took their applications and directed administrative and police officials to act on them promptly. He has often said that no one who comes to the Janata Darshan should have to come back with the same problem, and that officers who delay or ignore complaints will be held answerable.",
+   "Later on Monday, in a message on good governance, Adityanath said the aim of what he called the double-engine government was to raise the prosperity of the people by giving young people chances to use their talent and by giving every citizen social security. Our government's commitment is to honour every talent, support every person in need and give every family the assurance of security, he said, according to ANI.",
+   "The remarks set the tone for the main event of his day, a ceremony at Indira Gandhi Pratishthan in Gomti Nagar, where 2,911 candidates selected through the Uttar Pradesh Subordinate Services Selection Commission were to receive appointment letters for jobs in various departments. More than Rs 51 crore was also to be transferred to the families of 1,037 lawyers who had died, according to IANS reports. Under the Chief Minister Jan Arogya Abhiyan, practising lawyers and their families are to get free treatment of up to Rs 5 lakh.",
+   "Jobs and fairness in recruitment have become a central theme for the BJP ahead of the 2027 Assembly election. The opposition Samajwadi Party has attacked the government over paper leaks and delays in recruitment exams, while the government says lakhs of posts have been filled through transparent selection since 2017.",
+   "Adityanath holds Janata Darshan sessions regularly in Lucknow and at the Gorakhnath temple in Gorakhpur. At the Gorakhpur session over the weekend he had ordered action against strongmen grabbing land and the reopening of blocked roads."
+  ],
+  "s": [
+   {
+    "n": "ANI: UP CM Yogi Adityanath hears public grievances during Janata Darshan in Lucknow",
+    "u": "https://www.aninews.in/news/national/general-news/up-cm-yogi-adityanath-hears-public-grievances-during-janata-darshan-in-lucknow20261221093612/"
+   },
+   {
+    "n": "ANI: Opportunities for youth, security for all, UP CM Yogi Adityanath on good governance",
+    "u": "https://www.aninews.in/news/national/general-news/opportunities-for-youth-security-for-all-up-cm-yogi-adityanath-on-good-governance20261221084527/"
+   },
+   {
+    "n": "The Hans India: CM Yogi to distribute appointment letters to 2,911 candidates",
+    "u": "https://www.thehansindia.com/uttarpradesh/cm-yogi-to-distribute-appointment-letters-to-2911-candidates-announces-aid-for-kin-of-deceased-lawyers-1154053"
+   }
+  ],
+  "hi": {
+   "h": "लखनऊ जनता दर्शन में योगी ने सुनीं फ़रियादें, बोले: युवाओं को मौक़ा, सबको सुरक्षा",
+   "d": "मुख्यमंत्री ने अफ़सरों से शिकायतें जल्दी और बिना बहाने निपटाने को कहा; इसके बाद 2,911 युवाओं को नियुक्ति पत्र देने का कार्यक्रम",
+   "b": [
+    "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने सोमवार सुबह लखनऊ में जनता दर्शन में लोगों की शिकायतें सुनीं। ANI के मुताबिक उन्होंने पुलिस और ज़िला अफ़सरों से इन शिकायतों को जल्दी सुलझाने को कहा। ऐसे जनता दर्शन में कई ज़िलों से लोग आमतौर पर ज़मीन के झगड़े, पुलिस की अनदेखी या इलाज में मदद जैसी समस्याएं लेकर आते हैं।",
+    "खबर के मुताबिक योगी ने लोगों की अर्ज़ियां लीं और प्रशासन व पुलिस के अफ़सरों को उन पर जल्दी कार्रवाई का निर्देश दिया। वे पहले भी कहते रहे हैं कि जनता दर्शन में आए किसी व्यक्ति को उसी समस्या के लिए दोबारा न आना पड़े। जो अफ़सर शिकायतों को टालेंगे या अनदेखा करेंगे, उनकी जवाबदेही तय होगी।",
+    "सोमवार को ही सुशासन पर अपने संदेश में योगी ने कहा कि डबल इंजन सरकार का मक़सद युवाओं की प्रतिभा को मौक़ा देकर और हर नागरिक को सामाजिक सुरक्षा देकर लोगों की ख़ुशहाली बढ़ाना है। ANI के मुताबिक उन्होंने कहा कि हमारी सरकार हर प्रतिभा का सम्मान करने, हर ज़रूरतमंद का साथ देने और हर परिवार को सुरक्षा का भरोसा देने के लिए प्रतिबद्ध है।",
+    "ये बातें दिन के बड़े कार्यक्रम से पहले आईं। गोमती नगर के इंदिरा गांधी प्रतिष्ठान में अधीनस्थ सेवा चयन आयोग से चुने गए 2,911 उम्मीदवारों को अलग-अलग विभागों में नियुक्ति पत्र दिए जाने थे। IANS के मुताबिक जान गंवाने वाले 1,037 वकीलों के परिवारों को 51 करोड़ रुपये से ज़्यादा की मदद भी भेजी जानी थी। मुख्यमंत्री जन आरोग्य अभियान के तहत वकीलों और उनके परिवारों को 5 लाख रुपये तक का मुफ़्त इलाज मिलेगा।",
+    "2027 के विधानसभा चुनाव से पहले नौकरियां और भर्ती में ईमानदारी भाजपा का बड़ा मुद्दा बन गई हैं। विपक्षी समाजवादी पार्टी पेपर लीक और भर्ती परीक्षाओं में देरी को लेकर सरकार पर हमला करती रही है। सरकार का कहना है कि 2017 के बाद से पारदर्शी तरीक़े से लाखों पद भरे गए हैं।",
+    "योगी लखनऊ और गोरखपुर के गोरखनाथ मंदिर में नियमित रूप से जनता दर्शन करते हैं। हफ्ते के आख़िर में गोरखपुर के जनता दर्शन में उन्होंने दबंगों के क़ब्ज़े से ज़मीन छुड़ाने और बंद रास्ते खुलवाने के आदेश दिए थे।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Chief Minister Yogi Adityanath. File photo.",
+   "Vice President's Secretariat",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_Vice_President_of_Bharat,_Shri_C._P._Radhakrishnan_is_warmly_received_by_the_Chief_Minister_of_Uttar_Pradesh,_Shri_Yogi_Adityanath_upon_his_arrival_in_Varanasi.jpg",
+   "50% 7%"
+  ]
+ },
+ {
+  "id": "pil-in-allahabad-high-court-seeks-to-stop-cm-kamal-scheme",
+  "cat": "Uttar Pradesh",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "PIL in Allahabad High Court seeks to stop CM Kamal scheme payments before the first instalment",
+  "d": "The petition questions the use of the voter list as the only test of eligibility and the Rs 60,000 crore cost of grants to three crore women; the government says the scheme will empower women",
+  "b": [
+   "A public interest litigation filed in the Allahabad High Court has challenged the Uttar Pradesh government's CM Kamal scheme for women, asking the court to quash the government order that launched it and to stop money from being sent to beneficiaries' bank accounts, according to reports in Amar Ujala, LiveLaw Hindi and other outlets.",
+   "The petition was filed by Raj Kumar Kaushik, president of the Society for Voice of Human Rights and Justice. It seeks the cancellation of the government order of December 13, 2026, and a stay on direct benefit transfers under the scheme, whose full name is the Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana.",
+   "According to the petition as reported, the scheme proposes a grant totalling Rs 20,000 to about three crore women, followed by interest-free loans of Rs 5 lakh to Rs 10 lakh. The petitioner estimates the cost of the grants alone at about Rs 60,000 crore. One report mentions a first payment of Rs 10,000 planned before December 25.",
+   "The main objection is to eligibility. The petition says that making a woman's name on the voter list the only basis for getting the money, along with payment on self-declaration and a push to add names to the rolls, raises the question of public money being used to win votes just before the 2027 Assembly election. It also questions the documents being sought from applicants. Reports say the court has not yet stayed the scheme, and no date of hearing was given.",
+   "The scheme has drawn huge interest. More than 2.2 crore women registered in less than a week, about three-quarters of the first-phase target of three crore, according to figures released by the state over the weekend. Samajwadi Party chief Akhilesh Yadav has opposed it, and Deputy Chief Minister Keshav Prasad Maurya hit back over the weekend, saying the Samajwadi Party opposes every plan for women and will be wiped out in 2027.",
+   "The government has said the scheme is meant to help women start small businesses and become self-reliant. Its response to the petition has not been reported. If the court takes up the matter before the first transfer, its view on the voter-list condition will be closely watched by other states running similar cash schemes for women."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: CM Kamal scheme challenged in High Court",
+    "u": "https://www.amarujala.com/uttar-pradesh/allahabad/high-court-cm-kamal-scheme-challenged-in-high-court-demand-made-to-quash-the-government-order-2026-12-19"
+   },
+   {
+    "n": "LiveLaw Hindi: UP government's CM Kamal scheme challenged in High Court",
+    "u": "https://hindi.livelaw.in/allahabad-highcourt/allahabad-high-court-cm-kamal-yojana-563360"
+   },
+   {
+    "n": "Dainik Bhaskar UP: CM Kamal Yojana challenged, Rs 60,000 crore burden",
+    "u": "https://dainikbhaskarup.com/yogi-governments-cm-kamal-yojana-challenged-in-allahabad-high-court-plea-seeks-stay-on-payments-and-highlights-a-financial-burden-of-%E2%82%B960000-crore/"
+   },
+   {
+    "n": "Amrit Vichar: CM Kamal scheme PIL",
+    "u": "https://www.amritvichar.com/uttar-pradesh/up-cm-kamal-scheme-high-court-pil/article-602661"
+   }
+  ],
+  "hi": {
+   "h": "सीएम कमल योजना हाईकोर्ट पहुंची, पहली किस्त से पहले भुगतान रोकने की मांग",
+   "d": "याचिका में वोटर लिस्ट को पात्रता का अकेला आधार बनाने और तीन करोड़ महिलाओं पर 60 हज़ार करोड़ के ख़र्च पर सवाल उठाए गए हैं",
+   "b": [
+    "उत्तर प्रदेश सरकार की महिलाओं के लिए सीएम कमल योजना को इलाहाबाद हाईकोर्ट में जनहित याचिका के ज़रिए चुनौती दी गई है। अमर उजाला, LiveLaw हिंदी और दूसरी खबरों के मुताबिक याचिका में योजना शुरू करने वाले शासनादेश को रद्द करने और लाभार्थियों के खातों में पैसा भेजने पर रोक की मांग की गई है।",
+    "याचिका सोसाइटी फ़ॉर वॉयस ऑफ़ ह्यूमन राइट्स एंड जस्टिस के अध्यक्ष राज कुमार कौशिक ने दायर की है। इसमें 13 दिसंबर 2026 के शासनादेश को रद्द करने और DBT पर रोक लगाने को कहा गया है। योजना का पूरा नाम मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना है।",
+    "खबरों के मुताबिक याचिका में बताया गया है कि योजना में क़रीब तीन करोड़ महिलाओं को कुल 20 हज़ार रुपये की मदद और उसके बाद 5 से 10 लाख रुपये तक का बिना ब्याज का लोन देने की बात है। याचिकाकर्ता का अनुमान है कि सिर्फ़ मदद की रक़म पर क़रीब 60 हज़ार करोड़ रुपये ख़र्च होंगे। एक खबर में 25 दिसंबर से पहले 10 हज़ार रुपये की पहली किस्त की तैयारी का ज़िक्र है।",
+    "सबसे बड़ी आपत्ति पात्रता को लेकर है। याचिका कहती है कि सिर्फ़ वोटर लिस्ट में नाम को पैसा पाने का आधार बनाना, ख़ुद के घोषणा पत्र पर भुगतान और वोटर लिस्ट में नाम जुड़वाने पर ज़ोर, 2027 के चुनाव से ठीक पहले सरकारी पैसे से वोट जुटाने का सवाल खड़ा करता है। मांगे जा रहे दस्तावेज़ों पर भी सवाल उठाए गए हैं। खबरों के मुताबिक कोर्ट ने अभी योजना पर कोई रोक नहीं लगाई है और सुनवाई की तारीख़ सामने नहीं आई है।",
+    "योजना को लेकर भारी उत्साह है। राज्य के आंकड़ों के मुताबिक एक हफ्ते से कम में 2.2 करोड़ से ज़्यादा महिलाओं ने रजिस्ट्रेशन कराया, जो पहले चरण के तीन करोड़ के लक्ष्य का क़रीब तीन-चौथाई है। सपा प्रमुख अखिलेश यादव इसका विरोध कर चुके हैं। इस पर उपमुख्यमंत्री केशव प्रसाद मौर्य ने पलटवार करते हुए कहा कि सपा महिलाओं की हर योजना का विरोध करती है और 2027 में उसका सफ़ाया होगा।",
+    "सरकार का कहना है कि योजना का मक़सद महिलाओं को छोटा कारोबार शुरू करने और आत्मनिर्भर बनने में मदद करना है। याचिका पर सरकार का जवाब अभी सामने नहीं आया है। अगर कोर्ट पहली किस्त से पहले सुनवाई करता है, तो वोटर लिस्ट वाली शर्त पर उसकी राय पर उन राज्यों की भी नज़र रहेगी जो महिलाओं के लिए ऐसी नक़द योजनाएं चला रहे हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Parliament building in New Delhi. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "allahabad-high-court-orders-entire-powayan-police-station",
+  "cat": "Courts",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Allahabad High Court orders entire Powayan police station staff replaced over 14-day delay on a 112 emergency call",
+  "d": "A Shahjahanpur man dialled 112 seeking protection for his family, but action was taken only two weeks later; the court has asked the SP for a report by January 7",
+  "b": [
+   "The Allahabad High Court has ordered that every officer at the Powayan police station in Shahjahanpur district, from the Station House Officer down to the constables, be moved out and replaced, after finding that police took about two weeks to act on a call to the 112 emergency helpline, according to reports by LiveLaw and other legal news sites.",
+   "A bench of Justices Ajit Kumar and Garima Prashad passed the order while hearing a petition filed by a man named in reports as Puran Lal, who had dialled 112 seeking protection for his family. The court noted that the call was entered in the police register on November 19, but the final report on the action taken was filed only on December 4, nearly 14 days later.",
+   "The judges described the police approach as casual. Calls to 112 are meant for emergencies and must be treated that way, especially when a caller says his life or property is under threat, the bench said, according to the reports. A delay of this kind defeats the very purpose of an emergency number, it observed.",
+   "The court directed the Superintendent of Police of Shahjahanpur to remove the entire staff of the police station and post fresh personnel in their place. It also asked the SP to inquire into the delay and file a report before the court by January 7. The bench added that the matter called for an inquiry by the state Home Department, because the lapse may point to problems that go beyond a single police station.",
+   "Some reports describe the order as a transfer of the staff, while others call it a replacement. Either way, an order covering an entire police station is rare, and it is likely to be read across the state as a warning about response times on the 112 service.",
+   "The Uttar Pradesh government has often described the 112 system as one of its successes, saying response times have fallen sharply since 2017. The state had not commented publicly on the order when this report was written. The case will be heard again after the SP's report is filed in January."
+  ],
+  "s": [
+   {
+    "n": "LiveLaw: Allahabad High Court orders replacement of entire police station staff over 14-day delay on 112 call",
+    "u": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-replaces-police-station-staff-112-emergency-call-delay-563418"
+   },
+   {
+    "n": "LawChakra: 112 call delay, entire Powayan police station staff replaced",
+    "u": "https://lawchakra.in/high-court/allahabad-high-court/112-call-delay-powayan/"
+   },
+   {
+    "n": "NewsX: Man dialled 112, police took 14 days to act",
+    "u": "https://www.newsx.com/regionals/man-dialled-112-seeking-protection-for-his-family-but-police-took-14-days-to-act-allahabad-high-court-orders-entire-police-station-replaced-300154/"
+   },
+   {
+    "n": "News Dive: High Court tells Shahjahanpur police chief to replace entire station",
+    "u": "https://newsdive.net/2026/12/21/allahabad-high-court-tells-shahjahanpur-police-chief-to-replace-entire-station-over-casual-response-to-112-call/"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "112 पर कॉल के बाद 14 दिन की देरी, हाईकोर्ट ने पूरा थाना बदलवाया",
+   "d": "शाहजहांपुर के पुवायां में एक शख़्स ने परिवार की हिफ़ाज़त के लिए 112 पर फ़ोन किया था; कोर्ट ने एसपी से 7 जनवरी तक रिपोर्ट मांगी",
+   "b": [
+    "इलाहाबाद हाईकोर्ट ने शाहजहांपुर ज़िले के पुवायां थाने के पूरे स्टाफ़ को हटाकर नए पुलिसवाले तैनात करने का आदेश दिया है। इसमें थानेदार से लेकर सिपाही तक सब शामिल हैं। LiveLaw और दूसरी क़ानूनी खबरों की वेबसाइटों के मुताबिक कोर्ट ने पाया कि 112 हेल्पलाइन पर आई एक कॉल पर पुलिस ने क़रीब दो हफ्ते बाद कार्रवाई की।",
+    "जस्टिस अजीत कुमार और जस्टिस गरिमा प्रशाद की बेंच ने यह आदेश पूरन लाल नाम के शख़्स की याचिका पर दिया। उन्होंने अपने परिवार की सुरक्षा के लिए 112 पर फ़ोन किया था। कोर्ट ने देखा कि कॉल 19 नवंबर को पुलिस रजिस्टर में दर्ज हुई, लेकिन कार्रवाई की आख़िरी रिपोर्ट 4 दिसंबर को जमा हुई। यानी क़रीब 14 दिन बाद।",
+    "जजों ने पुलिस के रवैये को लापरवाह बताया। खबरों के मुताबिक बेंच ने कहा कि 112 की कॉल इमरजेंसी के लिए होती है और उसे उसी तरह लेना चाहिए, ख़ासकर तब जब कॉल करने वाला जान या माल के ख़तरे की बात कहे। इतनी देरी से इमरजेंसी नंबर का मक़सद ही ख़त्म हो जाता है।",
+    "कोर्ट ने शाहजहांपुर के एसपी को थाने का पूरा स्टाफ़ हटाकर नए लोग तैनात करने को कहा। एसपी को देरी की जांच करके 7 जनवरी तक कोर्ट में रिपोर्ट देनी है। बेंच ने यह भी कहा कि गृह विभाग को इस मामले की जांच करनी चाहिए, क्योंकि यह गड़बड़ी एक थाने से बड़ी समस्या की ओर इशारा कर सकती है।",
+    "कुछ खबरों में इसे स्टाफ़ का तबादला कहा गया है, तो कुछ में बदली। जो भी हो, पूरे थाने पर ऐसा आदेश बहुत कम देखने को मिलता है। पूरे प्रदेश में इसे 112 सेवा के रिस्पॉन्स टाइम को लेकर एक चेतावनी की तरह देखा जाएगा।",
+    "यूपी सरकार 112 सिस्टम को अपनी बड़ी कामयाबी बताती रही है। उसका कहना है कि 2017 के बाद से पुलिस के पहुंचने का समय काफ़ी घटा है। यह खबर लिखे जाने तक सरकार ने इस आदेश पर कोई सार्वजनिक बयान नहीं दिया था। जनवरी में एसपी की रिपोर्ट आने के बाद मामले की फिर सुनवाई होगी।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Parliament building in New Delhi. File photo.",
+   "Ministry of Parliamentary Affairs",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Glimpses_of_the_new_Parliament_Building,_in_New_Delhi.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "notification-out-for-12-up-legislative-council-seats",
+  "cat": "Elections",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Notification out for 12 UP Legislative Council seats; nominations till December 28, voting on January 7",
+  "d": "Eleven of the 12 retiring members are from the BJP and one from the Samajwadi Party; the contest is the last test of numbers in the Assembly before the 2027 election",
+  "b": [
+   "The process to elect 12 members of the Uttar Pradesh Legislative Council began on Monday with the issue of the formal notification, according to ANI. The seats fall vacant because the terms of the sitting members end on January 30, 2027, a few weeks before the state's Assembly election.",
+   "Under the schedule announced by the Election Commission on December 16, candidates can file nominations until December 28. Papers will be scrutinised on December 29, and the last date to withdraw is December 31. If more candidates remain in the fray than there are seats, polling will be held on January 7 from 9 am to 4 pm, and votes will be counted from 5 pm the same day. The whole process has to be completed by January 9, the Commission said.",
+   "These seats are chosen by the members of the Legislative Assembly, so the result depends on party strength in the 403-member House. Of the 12 members retiring, 11 belong to the BJP and one to the Samajwadi Party, according to reports by ETV Bharat and Dynamite News. Given its large majority, the ruling alliance is expected to win most of the seats, with reports projecting about ten for the BJP, while the Samajwadi Party can hope for one or two depending on how many candidates it fields and how its allies vote.",
+   "Every vote counts in such contests because each seat needs a fixed quota of first-preference votes. In past Council and Rajya Sabha elections in Uttar Pradesh, parties have kept a close eye on cross-voting, and both sides are likely to watch their MLAs closely this time too, with many legislators already thinking about tickets for 2027.",
+   "Both main parties are expected to name candidates in the coming days. For the BJP, the Council has often been a way to reward organisation workers or bring in people who are not in the Assembly. For the Samajwadi Party, which is building its campaign around its PDA formula of backward classes, Dalits and minorities, the choice of candidates will be watched for the caste message it sends.",
+   "The Legislative Council has 100 members, and the BJP already holds a clear majority there. If no extra candidates are in the race when withdrawals close on December 31, the 12 members will be declared elected unopposed."
+  ],
+  "s": [
+   {
+    "n": "ANI: UP: Election notification for 12 Legislative Council seats today",
+    "u": "https://www.aninews.in/news/national/general-news/up-election-notification-for-12-legislative-council-seats-today20261221092028/"
+   },
+   {
+    "n": "ETV Bharat: ECI announces polls for 12 Uttar Pradesh Legislative Council seats",
+    "u": "https://www.etvbharat.com/en/bharat/ec-announces-january-7-poll-for-12-uttar-pradesh-legislative-council-seats-enn26121601901"
+   },
+   {
+    "n": "Dynamite News: UP MLC election 2027 schedule",
+    "u": "https://www.dynamitenews.com/national/up-mlc-election-2027-polling-date-january-7-full-schedule"
+   },
+   {
+    "n": "All India Radio: EC announces biennial elections for 12 UP Council seats",
+    "u": "https://newsonair.gov.in/election-commission-announces-biennial-elections-for-12-up-legislative-council-seats/"
+   }
+  ],
+  "hi": {
+   "h": "यूपी विधान परिषद की 12 सीटों की अधिसूचना जारी, 7 जनवरी को वोटिंग",
+   "d": "रिटायर हो रहे 12 सदस्यों में 11 भाजपा के और एक सपा का है; 2027 के चुनाव से पहले विधानसभा में ताक़त की यह आख़िरी परीक्षा है",
+   "b": [
+    "ANI के मुताबिक उत्तर प्रदेश विधान परिषद की 12 सीटों के चुनाव की औपचारिक अधिसूचना सोमवार को जारी हो गई। मौजूदा सदस्यों का कार्यकाल 30 जनवरी 2027 को ख़त्म हो रहा है। यह विधानसभा चुनाव से कुछ ही हफ्ते पहले की बात है।",
+    "चुनाव आयोग ने 16 दिसंबर को कार्यक्रम का ऐलान किया था। इसके मुताबिक उम्मीदवार 28 दिसंबर तक नामांकन कर सकते हैं। 29 दिसंबर को नामांकन पत्रों की जांच होगी और 31 दिसंबर तक नाम वापस लिए जा सकते हैं। अगर सीटों से ज़्यादा उम्मीदवार मैदान में रहे, तो 7 जनवरी को सुबह 9 से शाम 4 बजे तक वोट पड़ेंगे। उसी दिन शाम 5 बजे से गिनती होगी। पूरी प्रक्रिया 9 जनवरी तक पूरी होनी है।",
+    "इन सीटों पर विधायक वोट डालते हैं, इसलिए नतीजा 403 सदस्यों वाली विधानसभा में पार्टियों की ताक़त पर टिका है। ETV भारत और डायनामाइट न्यूज़ के मुताबिक रिटायर हो रहे 12 में से 11 सदस्य भाजपा के और एक समाजवादी पार्टी का है। बड़े बहुमत की वजह से सत्ताधारी गठबंधन के ज़्यादातर सीटें जीतने की उम्मीद है। खबरों में भाजपा को क़रीब दस सीटें मिलने का अनुमान है। सपा को एक या दो सीटों की उम्मीद है, जो इस पर निर्भर करेगा कि वह कितने उम्मीदवार उतारती है और साथी दल कैसे वोट करते हैं।",
+    "ऐसे चुनाव में हर वोट मायने रखता है, क्योंकि हर सीट के लिए पहली पसंद के तय वोट चाहिए। यूपी में पहले के परिषद और राज्यसभा चुनावों में क्रॉस वोटिंग पर पार्टियों की कड़ी नज़र रही है। इस बार भी दोनों तरफ़ से अपने विधायकों पर नज़र रखी जाएगी, क्योंकि कई विधायक अभी से 2027 के टिकट के बारे में सोच रहे हैं।",
+    "दोनों बड़ी पार्टियां अगले कुछ दिनों में अपने उम्मीदवारों के नाम तय करेंगी। भाजपा के लिए परिषद अक्सर संगठन के कार्यकर्ताओं को इनाम देने या विधानसभा से बाहर के लोगों को लाने का ज़रिया रही है। सपा अपना चुनाव अभियान पिछड़ों, दलितों और अल्पसंख्यकों के PDA फॉर्मूले पर चला रही है, इसलिए उसके उम्मीदवारों से मिलने वाले जातीय संदेश पर सबकी नज़र रहेगी।",
+    "विधान परिषद में कुल 100 सदस्य हैं और वहां भाजपा के पास पहले से साफ़ बहुमत है। अगर 31 दिसंबर को नाम वापसी के बाद सीटों से ज़्यादा उम्मीदवार नहीं बचे, तो सभी 12 सदस्य निर्विरोध चुन लिए जाएंगे।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Interior of the Legislative Council Building, Brunei on 6 December 2025. File photo.",
+   "Yu Chu Chin",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Interior_of_the_Legislative_Council_Building,_Brunei_-_03.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "take-your-children-to-the-fields-to-meet-farmers-yogi-urges",
+  "cat": "Uttar Pradesh",
+  "t": "21 Dec, 11:03 AM",
+  "ts": "2026-12-21T11:03:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Take your children to the fields to meet farmers, Yogi urges in open letter before Kisan Diwas",
+  "d": "The Chief Minister's letter to the people of Uttar Pradesh invokes Chaudhary Charan Singh and Atal Bihari Vajpayee, and holds up the Rs 450 sugarcane price as proof of his government's farm record",
+  "b": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath on Monday wrote an open letter to the people of the state, asking parents to take their children to farms this week so that they understand the labour that goes into the food on their plates. The letter, shared on his official X handle, comes days before Kisan Diwas on December 23 and Good Governance Day on December 25.",
+   "Kisan Diwas marks the birth anniversary of former Prime Minister Chaudhary Charan Singh, the farmer leader from western Uttar Pradesh, while Good Governance Day is celebrated on the birth anniversary of Atal Bihari Vajpayee, who represented Lucknow in the Lok Sabha. According to reports by ANI and India TV, Adityanath described both leaders as men who gave their lives to villages, farmers and the poor, and said that honouring farmers and practising good governance were shared duties of the government and the citizen.",
+   "The Chief Minister used the letter to list what his government has done for growers. He pointed to the increase in the state advised price of sugarcane to Rs 450 a quintal, which he called an unprecedented rise, and said that payments now reach farmers directly in their bank accounts.",
+   "The appeal to take children to the fields was the most unusual part of the letter. Adityanath wrote that a child who meets a farmer and sees the work behind a grain of wheat or a stick of sugarcane will grow up with respect for the annadata, the giver of food. Fulfilling these duties, he wrote, would be a true tribute to Charan Singh and Vajpayee.",
+   "The timing is political as well as ceremonial. With the Assembly election due in early 2027, the BJP is trying to hold on to farmers in western Uttar Pradesh, where Charan Singh's legacy still carries weight and where the Rashtriya Lok Dal is now its ally. Over the weekend Adityanath also announced that farmer rest houses at sugar mills would be named after Charan Singh.",
+   "The Samajwadi Party has repeatedly accused the government of delays in cane payments and of failing to raise prices fast enough to match rising costs. It did not immediately respond to the letter. Kisan Diwas falls on Wednesday, the same day Union Home Minister Amit Shah is due in Ayodhya."
+  ],
+  "s": [
+   {
+    "n": "ANI: UP CM Yogi Adityanath writes letter to state citizens; invokes Chaudhary Charan Singh, Atal Bihari Vajpayee and farmers",
+    "u": "https://www.aninews.in/news/national/general-news/up-cm-yogi-adityanath-writes-letter-to-state-citizens-invokes-chaudhary-charan-singh-atal-bihari-vajpayee-and-farmers20261221075000/"
+   },
+   {
+    "n": "India TV: In letter to UP citizens, Adityanath invokes Charan Singh and Vajpayee",
+    "u": "https://www.indiatvnews.com/uttar-pradesh/in-letter-to-up-citizens-yogi-adityanath-invokes-chaudhary-charan-singh-and-atal-bihari-vajpayee-pays-tribute-to-annadatas-2026-12-21-1062427"
+   },
+   {
+    "n": "The News Mill: Yogi Adityanath calls for teaching children about farmers' toil",
+    "u": "https://thenewsmill.com/2026/12/yogi-adityanath-calls-for-teaching-children-about-farmers-toil/"
+   }
+  ],
+  "hi": {
+   "h": "बच्चों को खेत ले जाकर किसानों से मिलवाएं: योगी की जनता को चिट्ठी",
+   "d": "किसान दिवस से पहले मुख्यमंत्री ने चौधरी चरण सिंह और अटल बिहारी वाजपेयी को याद किया, गन्ने के 450 रुपये के दाम को सरकार की बड़ी कामयाबी बताया",
+   "b": [
+    "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने सोमवार को प्रदेश की जनता के नाम एक खुली चिट्ठी लिखी। इसमें उन्होंने माता-पिता से कहा है कि इस हफ्ते वे अपने बच्चों को खेतों में ले जाएं, ताकि बच्चे समझ सकें कि थाली तक खाना पहुंचाने में कितनी मेहनत लगती है। यह चिट्ठी उनके X हैंडल पर साझा की गई। 23 दिसंबर को किसान दिवस है और 25 दिसंबर को सुशासन दिवस।",
+    "किसान दिवस पूर्व प्रधानमंत्री चौधरी चरण सिंह की जयंती पर मनाया जाता है, जो पश्चिमी यूपी के बड़े किसान नेता थे। सुशासन दिवस अटल बिहारी वाजपेयी की जयंती पर होता है, जो लखनऊ से सांसद रहे। ANI और इंडिया टीवी की खबरों के मुताबिक योगी ने लिखा कि दोनों नेताओं ने अपना जीवन गांव, किसान और गरीब के लिए लगा दिया। किसानों का सम्मान और अच्छा शासन, ये दोनों सरकार और जनता की साझा ज़िम्मेदारी हैं।",
+    "चिट्ठी में मुख्यमंत्री ने किसानों के लिए सरकार के काम भी गिनाए। उन्होंने गन्ने का दाम बढ़ाकर 450 रुपये प्रति क्विंटल करने को अभूतपूर्व बढ़ोतरी बताया। उन्होंने कहा कि अब भुगतान सीधे किसानों के बैंक खाते में पहुंच रहा है।",
+    "चिट्ठी की सबसे अलग बात बच्चों को खेत ले जाने की अपील है। योगी ने लिखा कि जो बच्चा किसान से मिलेगा और गेहूं के एक दाने या गन्ने के पीछे की मेहनत देखेगा, वह अन्नदाता की इज़्ज़त करना सीखेगा। उनके मुताबिक यही चरण सिंह और वाजपेयी को सच्ची श्रद्धांजलि होगी।",
+    "इस चिट्ठी का सियासी मतलब भी है। 2027 की शुरुआत में विधानसभा चुनाव होने हैं। भाजपा पश्चिमी यूपी के किसानों को अपने साथ रखना चाहती है, जहां चरण सिंह की विरासत का आज भी असर है और जहां राष्ट्रीय लोकदल अब उसका साथी है। हफ्ते के आख़िर में योगी ने यह भी ऐलान किया था कि चीनी मिलों में बने किसान विश्राम गृहों का नाम चरण सिंह के नाम पर होगा।",
+    "समाजवादी पार्टी सरकार पर गन्ना भुगतान में देरी और बढ़ती लागत के हिसाब से दाम न बढ़ाने का आरोप लगाती रही है। चिट्ठी पर पार्टी की ओर से तुरंत कोई जवाब नहीं आया। किसान दिवस बुधवार को है, उसी दिन केंद्रीय गृह मंत्री अमित शाह अयोध्या पहुंचेंगे।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Union Minister for Agriculture and Farmers Welfare, Shri Radha Mohan Singh addressing at the celebration of the Mahila Kisan Diwas, in New Delhi on October 15, 2018. File photo.",
+   "Ministry of Agriculture and Farmers' Welfare",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "The_Union_Minister_for_Agriculture_and_Farmers_Welfare,_Shri_Radha_Mohan_Singh_addressing_at_the_celebration_of_the_Mahila_Kisan_Diwas,_in_New_Delhi.JPG",
+   "50% 0%"
+  ]
+ },
+ {
   "id": "jharkhand-assembly-debates-delimitation-tomorrow-jmm-says",
   "cat": "Jharkhand",
   "t": "21 Dec, 8:03 AM",
@@ -561,8 +1474,7 @@
    "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
    "Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg",
    ""
-  ],
-  "lead": 1
+  ]
  },
  {
   "id": "magh-mela-2027-prayagraj-races-to-finish-nine-pontoon",
@@ -11543,947 +12455,6 @@
    "https://creativecommons.org/licenses/by/2.0",
    "Ritesh_Agrawal_OYO_(cropped).jpg",
    "50% 16%"
-  ]
- },
- {
-  "id": "iran-hits-at-least-eight-oil-tankers-in-a-day-the-most-since",
-  "cat": "West Asia",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Iran hits at least eight oil tankers in a day, the most since the war began; oil jumps 4% as Tehran says Hormuz stays shut 'until further notice'",
-  "d": "The Revolutionary Guards say two tankers struck mines east of the strait; the US military says the main routes are clear of mines. Brent settled near $90 a barrel.",
-  "b": [
-   "Iran struck at least eight oil tankers in 24 hours across the Gulf region, the highest single-day number since the US-Israel war with Iran began, according to Al Jazeera's live coverage and a report in the Jerusalem Post citing shipping and security sources. The attacks deepened the crisis in the Strait of Hormuz, the narrow waterway through which about a fifth of the world's oil normally passes.",
-   "The navy of Iran's Islamic Revolutionary Guard Corps said two tankers hit mines and caught fire east of the strait, describing the incidents as part of a 'new phase' of managing and controlling maritime traffic. The US Central Command disputed the mine claim, saying all primary transit routes through the strait had been cleared of sea mines by US forces earlier this year and remained clear.",
-   "Tehran has declared the strait closed until further notice and until what it calls US interference in the region ends. Foreign Minister Abbas Araghchi said Iran would keep 'total oversight and management' of the waterway for the next 30 days, according to the reports. Iran has also announced that ships that call at Israeli ports will be barred from the strait for two years.",
-   "Oil markets reacted sharply. Brent crude futures rose 4 per cent to settle at $89.66 a barrel on Thursday, and US West Texas Intermediate gained 4 per cent to $81.51, CNBC reported.",
-   "For India, which imports most of its crude oil and a large share of it from the Gulf, the escalation is a serious worry. Higher oil prices feed into fuel costs and inflation, and they have already weighed on the rupee, which slipped past 92 to the dollar this week. Indian seafarers are also at risk: two Indian crew members went missing earlier this week after the tanker MT Lilac sank off Djibouti following a suspected attack.",
-   "There is little sign of a diplomatic breakthrough. Iran's envoy to Pakistan said Tehran had offered to reopen the strait if the US lifted its naval blockade, but a source quoted by Iran's Tasnim agency rejected the idea of such a swap. Talks between Iran and Oman on a temporary safe route for shipping are described as the only active diplomatic track. Most of the tanker figures come from Iranian and maritime sources and have not been independently confirmed."
-  ],
-  "s": [
-   {
-    "n": "Al Jazeera: Iran war live, eight oil tankers hit in Hormuz in record single-day toll",
-    "u": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
-   },
-   {
-    "n": "Jerusalem Post: Iran hits at least eight oil tankers in a day",
-    "u": "https://jpost.com/middle-east/iran-news/article-918577"
-   },
-   {
-    "n": "CNBC: Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-    "u": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
-   },
-   {
-    "n": "Times of Israel: Iran says tankers in Hormuz on fire after attempting to skirt closure",
-    "u": "https://www.timesofisrael.com/liveblog_entry/iran-says-tankers-in-hormuz-on-fire-after-attempting-to-skirt-closure"
-   }
-  ],
-  "sec": "world",
-  "hi": {
-   "h": "ईरान ने एक दिन में आठ तेल टैंकरों पर हमला किया, कच्चा तेल 4% उछला",
-   "d": "रिवॉल्यूशनरी गार्ड्स का कहना है कि दो टैंकर स्ट्रेट के पूरब में बारूदी सुरंगों से टकराए। अमेरिकी सेना कहती है कि मुख्य रास्ते साफ़ हैं। ब्रेंट क़रीब 90 डॉलर पर पहुंचा।",
-   "b": [
-    "ईरान ने 24 घंटे में खाड़ी इलाक़े में कम से कम आठ तेल टैंकरों पर हमला किया। अल जज़ीरा की लाइव कवरेज और जहाज़ों व सुरक्षा सूत्रों के हवाले से जेरूसलम पोस्ट की ख़बर के मुताबिक़ अमेरिका-इस्राइल और ईरान के बीच जंग शुरू होने के बाद एक दिन में यह सबसे बड़ी संख्या है। इससे होर्मुज़ स्ट्रेट का संकट और गहरा गया है। आम दिनों में दुनिया का क़रीब पांचवां हिस्सा तेल इसी संकरे रास्ते से गुज़रता है।",
-    "ईरान के इस्लामिक रिवॉल्यूशनरी गार्ड कोर की नौसेना ने कहा कि दो टैंकर स्ट्रेट के पूरब में बारूदी सुरंगों से टकराकर जल उठे। उसने इसे समुद्री आवाजाही पर नियंत्रण का 'नया दौर' बताया। अमेरिकी सेंट्रल कमांड ने यह दावा नकार दिया। उसका कहना है कि स्ट्रेट के सभी मुख्य रास्तों से अमेरिकी सेना इस साल की शुरुआत में ही बारूदी सुरंगें हटा चुकी है और रास्ते साफ़ हैं।",
-    "तेहरान ने ऐलान किया है कि अगले आदेश तक और जब तक इलाक़े में अमेरिका की 'दख़लअंदाज़ी' ख़त्म नहीं होती, स्ट्रेट बंद रहेगा। ख़बरों के मुताबिक़ विदेश मंत्री अब्बास अराक़ची ने कहा कि अगले 30 दिन ईरान इस रास्ते की 'पूरी निगरानी और प्रबंधन' करेगा। ईरान ने यह भी कहा है कि इस्राइली बंदरगाहों पर जाने वाले जहाज़ों पर दो साल तक स्ट्रेट से गुज़रने पर रोक रहेगी।",
-    "तेल बाज़ार में तेज़ उछाल आया। CNBC के मुताबिक़ गुरुवार को ब्रेंट क्रूड 4 फ़ीसदी चढ़कर 89.66 डॉलर प्रति बैरल पर बंद हुआ और अमेरिकी WTI 4 फ़ीसदी बढ़कर 81.51 डॉलर पर।",
-    "भारत अपना ज़्यादातर कच्चा तेल बाहर से मंगाता है और उसका बड़ा हिस्सा खाड़ी से आता है, इसलिए यह बड़ी चिंता है। तेल महंगा होने से पेट्रोल-डीज़ल और महंगाई पर असर पड़ता है। इस हफ़्ते रुपया भी डॉलर के मुक़ाबले 92 के पार फिसल गया। भारतीय नाविकों पर भी ख़तरा है: इसी हफ़्ते जिबूती के पास संदिग्ध हमले के बाद टैंकर MT लिलैक डूबा और दो भारतीय क्रू मेंबर लापता हो गए।",
-    "कूटनीति से हल की उम्मीद कम दिख रही है। पाकिस्तान में ईरान के राजदूत ने कहा कि अमेरिका नौसैनिक घेराबंदी हटाए तो तेहरान स्ट्रेट खोलने को तैयार है, लेकिन ईरान की तसनीम एजेंसी के एक सूत्र ने ऐसे किसी सौदे से इनकार किया। ईरान और ओमान के बीच जहाज़ों के लिए अस्थायी सुरक्षित रास्ते पर बातचीत ही अभी चल रही अकेली कूटनीतिक कोशिश है। टैंकरों के ज़्यादातर आंकड़े ईरानी और समुद्री सूत्रों से हैं और इनकी स्वतंत्र पुष्टि नहीं हुई है।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "The Strait of Hormuz. File photo.",
-   "MODIS Land Rapid Response Team, NASA GSFC",
-   "Public domain",
-   "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
-   "Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
-   ""
-  ]
- },
- {
-  "id": "asansol-mine-blast-toll-rises-to-at-least-36-after-18-more",
-  "cat": "Disaster",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Asansol mine blast: toll rises to at least 36 after 18 more bodies are found; some reports put it at 42 as rescuers reach 3 km inside",
-  "d": "Eastern Coalfields says five of Thursday's 18 bodies have been brought to the surface. The search of the Chinakuri colliery is said to be nearing its end, six days after the explosion.",
-  "b": [
-   "The death toll from the explosion at the Chinakuri No. 3 colliery near Asansol in West Bengal has risen to at least 36, after rescuers found 18 more bodies on Thursday afternoon, according to The Hindu's morning digest. A Newsdrum report on Friday said the toll had reportedly reached 42 after six more bodies were found, but that figure has not been officially confirmed.",
-   "Eastern Coalfields Limited (ECL), the Coal India subsidiary that runs the mine, said in a bulletin that five of the 18 bodies found on Thursday had been brought to the surface and sent to hospital. Rescuers have now reached nearly 3 kilometres inside the underground workings, Newsdrum reported, and the operation is said to be nearing its end.",
-   "The blast took place on December 13 in the Kulti area of Paschim Bardhaman district. In the days that followed, the toll climbed slowly as teams from the National Disaster Response Force, the Army, mine rescue stations and private experts worked through tunnels filled with gas and debris. Arnold Dix, the Australian tunnelling expert who helped in the 2023 Silkyara tunnel rescue in Uttarakhand, joined the effort earlier this week. On Wednesday, rescue leaders described the last 720 metres of the search as the most dangerous stretch.",
-   "Several of the dead came from neighbouring Jharkhand. Their deaths were raised in the Jharkhand Assembly on Thursday, where members asked for compensation for the families. Union Coal Minister G Kishan Reddy had visited the site earlier in the week.",
-   "The disaster is one of the worst in an Indian coal mine in decades. Questions about gas monitoring, ventilation and why so many workers were underground at the time are expected to grow once the search is over. The cause of the blast has not yet been officially established.",
-   "Families of the miners have kept vigil near the pithead through the long search. Once it is declared over, attention is expected to turn to compensation for the families, the identification and handover of the bodies, and whether anyone will be held responsible."
-  ],
-  "s": [
-   {
-    "n": "Newsdrum: Asansol mine tragedy, toll reportedly rises to 42 as rescuers reach nearly 3 km inside",
-    "u": "https://www.newsdrum.in/national/asansol-coal-mine-blast-death-toll-42-rescue-operation-day-six-december-18-2026-12920453"
-   },
-   {
-    "n": "The Hindu Morning Digest: December 18, 2026",
-    "u": "https://thereader.ai/news/politics/the-hindu-morning-digest-december-18-2026-6b248caa4758ec3c2edc8e57"
-   },
-   {
-    "n": "Wikipedia: 2026 Kulti coal mine disaster",
-    "u": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
-   },
-   {
-    "n": "Prabhat Khabar: Asansol mine accident raised in Jharkhand Assembly",
-    "u": "https://www.prabhatkhabar.com/state/jharkhand/jharkhand-cm-hemant-soren-emotional-remembering-mother-mine-accident-dominates-assembly"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "आसनसोल खदान हादसा: 18 और शव मिले, मरने वाले कम से कम 36",
-   "d": "ईस्टर्न कोलफ़ील्ड्स के मुताबिक़ गुरुवार को मिले 18 में से 5 शव बाहर लाए गए। धमाके के छह दिन बाद चिनाकुड़ी खदान में तलाश आख़िरी दौर में बताई जा रही है।",
-   "b": [
-    "पश्चिम बंगाल में आसनसोल के पास चिनाकुड़ी नंबर 3 कोयला खदान में हुए धमाके में मरने वालों की संख्या कम से कम 36 हो गई है। द हिंदू के मॉर्निंग डाइजेस्ट के मुताबिक़ गुरुवार दोपहर बचाव दल को 18 और शव मिले। न्यूज़ड्रम की शुक्रवार की ख़बर में कहा गया है कि छह और शव मिलने के बाद आंकड़ा 42 पहुंच गया है, लेकिन इसकी आधिकारिक पुष्टि नहीं हुई है।",
-    "खदान चलाने वाली कोल इंडिया की कंपनी ईस्टर्न कोलफ़ील्ड्स लिमिटेड (ECL) ने बुलेटिन में बताया कि गुरुवार को मिले 18 में से 5 शव बाहर लाकर अस्पताल भेजे गए हैं। न्यूज़ड्रम के मुताबिक़ बचाव दल अब खदान के अंदर क़रीब 3 किलोमीटर तक पहुंच गया है और अभियान ख़त्म होने के क़रीब है।",
-    "धमाका 13 दिसंबर को पश्चिम बर्धमान ज़िले के कुल्टी इलाक़े में हुआ था। इसके बाद NDRF, सेना, माइन रेस्क्यू टीमें और निजी विशेषज्ञ गैस और मलबे से भरी सुरंगों में धीरे-धीरे आगे बढ़े और मौतों का आंकड़ा बढ़ता गया। 2023 में उत्तराखंड की सिलक्यारा सुरंग से मज़दूरों को निकालने में मदद करने वाले ऑस्ट्रेलियाई विशेषज्ञ आर्नल्ड डिक्स भी इसी हफ़्ते बचाव में जुड़े। बुधवार को बचाव दल ने आख़िरी 720 मीटर को सबसे ख़तरनाक हिस्सा बताया था।",
-    "मरने वालों में कई पड़ोसी झारखंड के थे। गुरुवार को झारखंड विधानसभा में भी यह मुद्दा उठा और विधायकों ने परिवारों के लिए मुआवज़ा मांगा। केंद्रीय कोयला मंत्री जी किशन रेड्डी इसी हफ़्ते घटनास्थल पर गए थे।",
-    "यह दशकों में भारत की किसी कोयला खदान के सबसे बड़े हादसों में है। तलाश ख़त्म होने के बाद गैस की निगरानी, हवा के इंतज़ाम और उस वक़्त इतने मज़दूरों के नीचे होने पर सवाल और तेज़ होंगे। धमाके की वजह अभी आधिकारिक तौर पर तय नहीं हुई है।",
-    "मज़दूरों के परिवार लंबी तलाश के दौरान खदान के पास डटे रहे हैं। तलाश ख़त्म होने के बाद परिवारों के मुआवज़े, शवों की पहचान और सौंपने, और ज़िम्मेदारी तय होने पर नज़र रहेगी।"
-   ]
-  },
-  "st": "west-bengal",
-  "tr": {
-   "h": "আসানসোল খনি বিস্ফোরণ: আরও ১৮টি দেহ উদ্ধার, মৃতের সংখ্যা অন্তত ৩৬; কিছু খবরে ৪২",
-   "d": "ইস্টার্ন কোলফিল্ডস জানিয়েছে, বৃহস্পতিবার পাওয়া ১৮টি দেহের মধ্যে পাঁচটি উপরে আনা হয়েছে। বিস্ফোরণের ছয় দিন পর চিনাকুড়ি খনিতে তল্লাশি শেষ পর্যায়ে।",
-   "b": [
-    "পশ্চিম বর্ধমানের আসানসোলের কাছে চিনাকুড়ি ৩ নম্বর কয়লাখনিতে বিস্ফোরণে মৃতের সংখ্যা বেড়ে অন্তত ৩৬ হয়েছে। দ্য হিন্দুর মর্নিং ডাইজেস্ট অনুযায়ী, বৃহস্পতিবার দুপুরে উদ্ধারকারীরা আরও ১৮টি দেহ খুঁজে পান। নিউজড্রামের শুক্রবারের খবরে বলা হয়েছে, আরও ছয়টি দেহ মেলায় সংখ্যা ৪২-এ পৌঁছেছে, তবে এই সংখ্যা সরকারিভাবে নিশ্চিত হয়নি।",
-    "খনিটি চালায় কোল ইন্ডিয়ার সংস্থা ইস্টার্ন কোলফিল্ডস লিমিটেড (ইসিএল)। তারা বুলেটিনে জানিয়েছে, বৃহস্পতিবার পাওয়া ১৮টি দেহের মধ্যে পাঁচটি উপরে এনে হাসপাতালে পাঠানো হয়েছে। নিউজড্রাম জানিয়েছে, উদ্ধারকারীরা এখন খনির ভেতরে প্রায় ৩ কিলোমিটার পর্যন্ত পৌঁছেছেন এবং অভিযান শেষের দিকে।",
-    "বিস্ফোরণটি ঘটে ১৩ ডিসেম্বর, কুলটি এলাকায়। তার পর থেকে এনডিআরএফ, সেনাবাহিনী, খনি উদ্ধার দল ও বেসরকারি বিশেষজ্ঞরা গ্যাস ও ধ্বংসস্তূপে ভরা সুড়ঙ্গে ধীরে ধীরে এগিয়েছেন, আর মৃতের সংখ্যা বেড়েছে। ২০২৩ সালে উত্তরাখণ্ডের সিলকিয়ারা সুড়ঙ্গ উদ্ধারে সাহায্যকারী অস্ট্রেলীয় বিশেষজ্ঞ আর্নল্ড ডিক্সও এই সপ্তাহে যোগ দেন।",
-    "মৃতদের অনেকে প্রতিবেশী ঝাড়খণ্ডের বাসিন্দা। বৃহস্পতিবার ঝাড়খণ্ড বিধানসভাতেও বিষয়টি ওঠে এবং পরিবারগুলির জন্য ক্ষতিপূরণের দাবি করা হয়। কেন্দ্রীয় কয়লামন্ত্রী জি কিষাণ রেড্ডি এই সপ্তাহে ঘটনাস্থলে গিয়েছিলেন।",
-    "কয়েক দশকের মধ্যে ভারতের কয়লাখনিতে এটি অন্যতম ভয়াবহ দুর্ঘটনা। তল্লাশি শেষ হলে গ্যাস পর্যবেক্ষণ, বায়ু চলাচল এবং সে সময় এত শ্রমিক কেন নিচে ছিলেন, সেই প্রশ্ন আরও জোরালো হবে। বিস্ফোরণের কারণ এখনও সরকারিভাবে নির্ধারিত হয়নি।",
-    "শ্রমিকদের পরিবারগুলি দীর্ঘ তল্লাশির সময় খনির কাছে অপেক্ষা করেছে। তল্লাশি শেষ হলে নজর থাকবে ক্ষতিপূরণ, তদন্তের ফল এবং দায় নির্ধারণের দিকে।"
-   ]
-  },
-  "ph": [
-   "A coal mine in West Bengal. File photo.",
-   "Choti hussain",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Coal_mine_in_West_bengal.jpg",
-   ""
-  ]
- },
- {
-  "id": "tehri-lake-festival-returns-for-a-second-season-from-today",
-  "cat": "Tourism",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 2,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Tehri Lake Festival returns for a second season from today: three days of trekking, cycling, a marathon and Ganga aarti on the lake",
-  "d": "The HimalayanO2 festival runs until December 20. The first edition in March, opened by Pushkar Singh Dhami, focused on water sports such as kayaking and jet-skiing.",
-  "b": [
-   "The second season of the HimalayanO2 Tehri Lake Festival opens on Friday and runs until December 20 on and around the Tehri dam reservoir in Uttarakhand's Tehri Garhwal district, according to Pioneer Edge. The festival is part of the state government's push to make the lake a year-round destination for adventure tourism.",
-   "Tehri MLA Kishore Upadhyay and District Magistrate Nitika Khandelwal launched the festival's website and teaser at the Collectorate ahead of the event, the report said. The programme includes trekking, mountain biking, a marathon, Ganga aarti and several competitions. The organisers have also announced plans for a museum in Koti Colony, the township on the lake's edge.",
-   "The first edition was held from March 7 to 9 this year and was inaugurated by Chief Minister Pushkar Singh Dhami, Hospitalitynews reported. That event focused on water sports such as kayaking, canoeing, jet-skiing, parasailing and scuba diving. At the time, Dhami said the government wanted to make Tehri an important centre for water and adventure sports in India, according to reports by Awaz The Voice and First India. The festival was started at his initiative, Pioneer Edge said.",
-   "The December edition moves the focus to land-based activities, which suit the winter months when the hills are cold but clear. The weather office, however, has forecast rain and snow in the higher hills of Uttarakhand around December 18 and dense fog in the plains, which could affect some outdoor events and travel to the venue.",
-   "The Tehri reservoir, created by one of India's tallest dams, is one of the largest lakes in the Himalayan states. The state has been developing it for tourism with floating huts, boating and a lakeside promenade, and hopes it can draw visitors away from crowded hill stations such as Mussoorie and Nainital. Local hoteliers say the festival brings in visitors during a season that is usually quiet.",
-   "The festival comes as Uttarakhand prepares for the 2027 Assembly elections, and the Dhami government has been highlighting tourism and infrastructure projects across the hill districts in recent weeks."
-  ],
-  "s": [
-   {
-    "n": "Pioneer Edge: Tehri Lake Festival Season 2 set for Dec 18-20; website, teaser launched",
-    "u": "https://pioneeredge.in/tehri-lake-festival-season-2-set-for-dec-18-20-website-teaser-launched/"
-   },
-   {
-    "n": "Hospitalitynews: Tehri Lake Festival 2026 inaugurated in Uttarakhand",
-    "u": "https://hospitalitynews.in/featured/himalayan-o%E2%82%82-the-tehri-lake-festival-2026-inaugurated-in-uttarakhand"
-   },
-   {
-    "n": "Awaz The Voice: Dhami promises adventure and water sports boost for Tehri",
-    "u": "https://www.awazthevoice.in/india-news/dhami-promises-adventure-and-water-sports-boost-for-tehri-53509.html"
-   },
-   {
-    "n": "Panchjanya: Weather update, fog and snowfall expected December 18",
-    "u": "https://panchjanya.com/2026/12/17/503071/bharat/dense-fog-to-blanket-these-states-on-the-morning-of-december-18-rain-and-snowfall-expected-in-the-mountains/"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "टिहरी लेक फ़ेस्टिवल का दूसरा सीज़न आज से, ट्रेकिंग से गंगा आरती तक",
-   "d": "हिमालयन O2 फ़ेस्टिवल 20 दिसंबर तक चलेगा। मार्च में पहले सीज़न का उद्घाटन पुष्कर सिंह धामी ने किया था, तब ज़ोर कयाकिंग और जेट-स्की जैसे वॉटर स्पोर्ट्स पर था।",
-   "b": [
-    "हिमालयन O2 टिहरी लेक फ़ेस्टिवल का दूसरा सीज़न शुक्रवार से शुरू हो रहा है और 20 दिसंबर तक उत्तराखंड के टिहरी गढ़वाल ज़िले में टिहरी बांध की झील पर और उसके आसपास चलेगा। पायनियर एज के मुताबिक़ यह झील को साल भर एडवेंचर टूरिज़्म का ठिकाना बनाने की राज्य सरकार की कोशिश का हिस्सा है।",
-    "ख़बर के मुताबिक़ टिहरी के विधायक किशोर उपाध्याय और ज़िलाधिकारी नितिका खंडेलवाल ने कलेक्ट्रेट में फ़ेस्टिवल की वेबसाइट और टीज़र लॉन्च किया। कार्यक्रम में ट्रेकिंग, माउंटेन बाइकिंग, मैराथन, गंगा आरती और कई प्रतियोगिताएं होंगी। झील किनारे की कोटी कॉलोनी में एक म्यूज़ियम बनाने की योजना भी बताई गई है।",
-    "हॉस्पिटैलिटी न्यूज़ के मुताबिक़ पहला सीज़न इसी साल 7 से 9 मार्च तक हुआ था और उसका उद्घाटन मुख्यमंत्री पुष्कर सिंह धामी ने किया था। तब कयाकिंग, कैनोइंग, जेट-स्की, पैरासेलिंग और स्कूबा डाइविंग पर ज़ोर था। आवाज़ द वॉयस और फ़र्स्ट इंडिया के मुताबिक़ धामी ने तब कहा था कि सरकार टिहरी को देश में वॉटर और एडवेंचर स्पोर्ट्स का बड़ा केंद्र बनाना चाहती है। पायनियर एज के अनुसार यह फ़ेस्टिवल उन्हीं की पहल पर शुरू हुआ।",
-    "दिसंबर वाले सीज़न में ज़ोर ज़मीन पर होने वाली गतिविधियों पर है, जो ठंडे लेकिन साफ़ मौसम वाले सर्दी के महीनों में ठीक रहती हैं। हालांकि मौसम विभाग ने 18 दिसंबर के आसपास उत्तराखंड के ऊंचे पहाड़ों पर बारिश और बर्फ़बारी और मैदानों में घने कोहरे का अनुमान जताया है। इससे कुछ आयोजनों और वहां तक पहुंचने पर असर पड़ सकता है।",
-    "देश के सबसे ऊंचे बांधों में से एक से बनी टिहरी झील हिमालयी राज्यों की सबसे बड़ी झीलों में है। राज्य यहां तैरती झोपड़ियां, बोटिंग और झील किनारे घूमने की जगह बना रहा है, ताकि सैलानी मसूरी और नैनीताल जैसी भीड़ वाली जगहों के अलावा यहां भी आएं। स्थानीय होटल वालों का कहना है कि फ़ेस्टिवल से आमतौर पर सुस्त रहने वाले मौसम में भी लोग आते हैं।",
-    "यह फ़ेस्टिवल ऐसे वक़्त हो रहा है जब उत्तराखंड 2027 के विधानसभा चुनाव की तैयारी में है और धामी सरकार हाल के हफ़्तों में पहाड़ी ज़िलों में पर्यटन और इंफ्रास्ट्रक्चर परियोजनाओं को आगे रख रही है।"
-   ]
-  },
-  "st": "uttarakhand",
-  "ph": [
-   "The Tehri dam reservoir. File photo.",
-   "Clara & James from Auckland, New Zealand",
-   "CC BY-SA 2.0",
-   "https://creativecommons.org/licenses/by-sa/2.0",
-   "Tehri_lake_bridge.jpg",
-   ""
-  ]
- },
- {
-  "id": "third-vande-bharat-between-jammu-and-srinagar-starts-regular",
-  "cat": "Railways",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Third Vande Bharat between Jammu and Srinagar starts regular runs on Saturday after Vaishnaw flags it off; Udhampur gets a halt",
-  "d": "The train leaves Jammu Tawi at 10:30 am and reaches Srinagar at 3:10 pm. The two earlier Vande Bharat services on the route have carried over 17 lakh passengers.",
-  "b": [
-   "A third Vande Bharat Express between Jammu and Srinagar will start regular service on Saturday, December 19, after Railway Minister Ashwini Vaishnaw and Union Minister of State Jitendra Singh flagged off its inaugural run by video conference from New Delhi on Thursday, according to the Kashmir Observer and ANI.",
-   "Under the timetable issued by Northern Railway, the train will leave Jammu Tawi at 10:30 am and reach Srinagar at 3:10 pm, a journey of under five hours. On the way back it will leave Srinagar at 4 pm and reach Jammu Tawi at 8:40 pm, Greater Kashmir reported. The train will stop at Udhampur, among other stations, and ANI reported that the railway ministry has approved regular runs six days a week. The special inaugural train had eight coaches.",
-   "Jitendra Singh said the two Vande Bharat services already running in the valley had together carried more than 17 lakh passengers, and that the new train was added because of rising demand, especially from tourists and from people travelling between the two capitals of the Union Territory. Chief Minister Omar Abdullah thanked Prime Minister Narendra Modi for the service.",
-   "The first Vande Bharat to Kashmir was flagged off by the Prime Minister on June 6, 2025, between Katra and Srinagar, after the completion of the Udhampur-Srinagar-Baramulla rail link, which includes the Chenab bridge, the world's highest railway arch bridge.",
-   "Train travel has become more important for the valley in winter, when snow and landslides often shut the Jammu-Srinagar national highway. Srinagar and the Kashmir plains got the season's first snowfall this week, and the weather office has forecast more rain and snow in the hills over the coming days. The Vande Bharat trains on the route have heated coaches and windscreens designed to work in sub-zero temperatures.",
-   "For travellers, the new service adds a late-morning departure from Jammu and an afternoon return from Srinagar, which suits people travelling between the two capitals for work, hospital visits or government business. Hoteliers in Srinagar and Gulmarg also hope that better rail links will bring more winter tourists to the valley.",
-   "Train numbers for the regular service differ in reports, so passengers are advised to check the Indian Railways booking site before travelling."
-  ],
-  "s": [
-   {
-    "n": "Kashmir Observer: Third Jammu-Srinagar Vande Bharat flagged off",
-    "u": "https://kashmirobserver.net/2026/12/18/third-jammu-srinagar-vande-bharat-flagged-off/"
-   },
-   {
-    "n": "ANI: Third Vande Bharat service between Jammu Tawi and Srinagar to be flagged off by Ashwini Vaishnaw",
-    "u": "https://www.aninews.in/news/national/general-news/third-vande-bharat-service-between-jammu-tawi-and-srinagar-to-be-flagged-off-virtually-by-ashwini-vaishnaw20261217130726/"
-   },
-   {
-    "n": "Greater Kashmir: Northern Railway issues timetable for third Vande Bharat",
-    "u": "https://www.greaterkashmir.com/jammu-kashmir/northern-railway-issues-timetable-for-third-vande-bharat-express-between-jammu-and-srinagar-12918799"
-   },
-   {
-    "n": "Daily Excelsior: 3rd Vande Bharat service between Jammu-Srinagar flagged off",
-    "u": "https://www.dailyexcelsior.com/3rd-vande-bharat-service-between-jammu-srinagar-flagged-off-by-railway-minister-ashwini-vaishnaw/"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "जम्मू-श्रीनगर की तीसरी वंदे भारत शनिवार से नियमित, उधमपुर में भी ठहराव",
-   "d": "ट्रेन सुबह 10:30 बजे जम्मू तवी से चलकर दोपहर 3:10 बजे श्रीनगर पहुंचेगी। इस रूट की दो वंदे भारत में अब तक 17 लाख से ज़्यादा लोग सफ़र कर चुके हैं।",
-   "b": [
-    "जम्मू और श्रीनगर के बीच तीसरी वंदे भारत एक्सप्रेस शनिवार, 19 दिसंबर से नियमित चलेगी। कश्मीर ऑब्ज़र्वर और ANI के मुताबिक़ रेल मंत्री अश्विनी वैष्णव और केंद्रीय राज्य मंत्री जितेंद्र सिंह ने गुरुवार को दिल्ली से वीडियो कॉन्फ़्रेंस के ज़रिए इसकी पहली यात्रा को हरी झंडी दिखाई।",
-    "उत्तर रेलवे की समय-सारिणी के मुताबिक़ ट्रेन सुबह 10:30 बजे जम्मू तवी से चलेगी और दोपहर 3:10 बजे श्रीनगर पहुंचेगी, यानी पांच घंटे से कम का सफ़र। ग्रेटर कश्मीर के मुताबिक़ वापसी में यह शाम 4 बजे श्रीनगर से चलकर रात 8:40 बजे जम्मू तवी पहुंचेगी। ट्रेन उधमपुर में भी रुकेगी। ANI के मुताबिक़ रेल मंत्रालय ने हफ़्ते में छह दिन चलाने की मंज़ूरी दी है। उद्घाटन वाली स्पेशल ट्रेन में आठ डिब्बे थे।",
-    "जितेंद्र सिंह ने बताया कि घाटी में पहले से चल रही दो वंदे भारत ट्रेनों में अब तक 17 लाख से ज़्यादा यात्री सफ़र कर चुके हैं। बढ़ती मांग, ख़ासकर सैलानियों और केंद्रशासित प्रदेश की दोनों राजधानियों के बीच आने-जाने वालों की वजह से नई ट्रेन जोड़ी गई है। मुख्यमंत्री उमर अब्दुल्ला ने इसके लिए प्रधानमंत्री नरेंद्र मोदी का शुक्रिया अदा किया।",
-    "कश्मीर की पहली वंदे भारत को प्रधानमंत्री ने 6 जून 2025 को कटरा और श्रीनगर के बीच हरी झंडी दिखाई थी। यह उधमपुर-श्रीनगर-बारामूला रेल लाइन पूरी होने के बाद हुआ था, जिस पर दुनिया का सबसे ऊंचा रेलवे आर्च पुल, चिनाब ब्रिज, बना है।",
-    "सर्दियों में बर्फ़ और भूस्खलन से जम्मू-श्रीनगर हाईवे अक्सर बंद हो जाता है, इसलिए घाटी के लिए ट्रेन और अहम हो गई है। इस हफ़्ते श्रीनगर और कश्मीर के मैदानों में सीज़न की पहली बर्फ़ गिरी और मौसम विभाग ने अगले कुछ दिनों में पहाड़ों पर बारिश और बर्फ़बारी का अनुमान जताया है। इस रूट की वंदे भारत ट्रेनों में गर्म डिब्बे और ऐसे विंडस्क्रीन हैं जो शून्य से नीचे के तापमान में भी काम करते हैं।",
-    "नई ट्रेन से जम्मू से देर सुबह और श्रीनगर से दोपहर बाद चलने का विकल्प मिलेगा। इससे दोनों राजधानियों के बीच काम, इलाज या सरकारी काम से आने-जाने वालों को सुविधा होगी। श्रीनगर और गुलमर्ग के होटल वालों को उम्मीद है कि बेहतर रेल संपर्क से सर्दियों में ज़्यादा सैलानी आएंगे।",
-    "नियमित ट्रेन के नंबर अलग-अलग ख़बरों में अलग बताए गए हैं, इसलिए यात्री सफ़र से पहले रेलवे की बुकिंग साइट पर जांच लें।"
-   ]
-  },
-  "st": "jammu-kashmir",
-  "tr": {
-   "h": "جموں اور سرینگر کے درمیان تیسری وندے بھارت ہفتے سے باقاعدہ چلے گی، ادھم پور میں بھی رکے گی",
-   "d": "ٹرین صبح 10:30 بجے جموں توی سے روانہ ہو کر سہ پہر 3:10 بجے سرینگر پہنچے گی۔ اس روٹ کی دو وندے بھارت ٹرینوں میں اب تک 17 لاکھ سے زیادہ مسافر سفر کر چکے ہیں۔",
-   "b": [
-    "جموں اور سرینگر کے درمیان تیسری وندے بھارت ایکسپریس ہفتہ، 19 دسمبر سے باقاعدگی سے چلے گی۔ کشمیر آبزرور اور اے این آئی کے مطابق ریلوے کے وزیر اشونی ویشنو اور مرکزی وزیر مملکت جتیندر سنگھ نے جمعرات کو نئی دہلی سے ویڈیو کانفرنس کے ذریعے اس کے پہلے سفر کو ہری جھنڈی دکھائی۔",
-    "ناردرن ریلوے کے ٹائم ٹیبل کے مطابق ٹرین صبح 10:30 بجے جموں توی سے چلے گی اور سہ پہر 3:10 بجے سرینگر پہنچے گی۔ واپسی میں یہ شام 4 بجے سرینگر سے روانہ ہو کر رات 8:40 بجے جموں توی پہنچے گی۔ ٹرین ادھم پور میں بھی رکے گی۔ اے این آئی کے مطابق وزارت ریلوے نے ہفتے میں چھ دن چلانے کی منظوری دی ہے۔",
-    "جتیندر سنگھ نے بتایا کہ وادی میں پہلے سے چل رہی دو وندے بھارت ٹرینوں میں اب تک 17 لاکھ سے زیادہ مسافر سفر کر چکے ہیں، اور بڑھتی مانگ کی وجہ سے نئی ٹرین شامل کی گئی ہے۔ وزیر اعلیٰ عمر عبداللہ نے اس کے لیے وزیر اعظم نریندر مودی کا شکریہ ادا کیا۔",
-    "کشمیر کی پہلی وندے بھارت کو وزیر اعظم نے 6 جون 2025 کو کٹرا اور سرینگر کے درمیان ہری جھنڈی دکھائی تھی۔ یہ ادھم پور-سرینگر-بارہمولہ ریل لائن مکمل ہونے کے بعد ہوا تھا، جس پر دنیا کا سب سے اونچا ریلوے آرچ پل، چناب برج، بنا ہے۔",
-    "سردیوں میں برف اور لینڈ سلائیڈ کی وجہ سے جموں-سرینگر قومی شاہراہ اکثر بند ہو جاتی ہے، اس لیے وادی کے لیے ریل سفر اور اہم ہو گیا ہے۔ اس ہفتے سرینگر اور کشمیر کے میدانی علاقوں میں موسم کی پہلی برف باری ہوئی۔ اس روٹ کی وندے بھارت ٹرینوں میں گرم ڈبے اور ایسی ونڈ اسکرین ہیں جو منفی درجہ حرارت میں بھی کام کرتی ہیں۔",
-    "باقاعدہ ٹرین کے نمبر مختلف رپورٹوں میں مختلف بتائے گئے ہیں، اس لیے مسافر سفر سے پہلے ریلوے کی بکنگ سائٹ پر تصدیق کر لیں۔"
-   ]
-  },
-  "ph": [
-   "A Vande Bharat train in Kashmir. File photo.",
-   "Prime Minister's Office",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_flags-off_the_Vande_Bharat_Express_train_from_Shri_Mata_Vaishno_Devi_Katra_railway_station_to_Srinagar.jpg",
-   ""
-  ]
- },
- {
-  "id": "blast-rips-through-closed-century-old-shop-on-amritsar-s",
-  "cat": "Crime",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Blast rips through closed century-old shop on Amritsar's Tarn Taran Road at dawn; two passersby hurt, roofs of nearby shops collapse",
-  "d": "Police have called in forensic experts and are checking whether an LPG cylinder or stored batteries caused the explosion. CCTV footage is being examined.",
-  "b": [
-   "A powerful explosion tore through a closed shop on Tarn Taran Road in Amritsar early on Friday, injuring two passersby and damaging several buildings nearby, according to the Free Press Journal and Awaz The Voice. The blast took place between about 6 am and 6:15 am, when the street was mostly empty.",
-   "The shop, described as a fruit shop that had been in the same place for about a hundred years, was closed and empty at the time. The two people who were hurt were walking past and were taken to a private hospital for treatment, the reports said. No deaths were reported, and rescuers found no one trapped under the debris.",
-   "The force of the blast brought down the roofs of two or three neighbouring shops and shattered the windows of houses in the area. Awaz The Voice reported that two shops in the building were destroyed. Residents said they were woken by a loud bang and rushed out to find the road covered in rubble.",
-   "Police cordoned off the area and called in a forensic team to collect samples. Officers said they were looking at several possible causes, including an LPG cylinder or batteries that may have been stored inside the shop, and were examining CCTV footage from the street. They have not yet said whether they suspect foul play.",
-   "The explosion has caused concern because Amritsar and nearby districts have seen several blasts and grenade attacks on police posts over the past two years, some of which police linked to gangs and militant groups operating from abroad. Officials urged people not to spread rumours until the investigation is complete.",
-   "Punjab has been on edge this month after the killing of Mohali Congress leader Kamal Kishore Sharma outside his party office in Chandigarh, which a post on social media attributed to the Lawrence Bishnoi gang. The opposition has accused the Bhagwant Mann government of losing control over law and order, a charge the AAP government denies.",
-   "Police are expected to give an update once the forensic report is ready. The injured were said to be out of danger."
-  ],
-  "s": [
-   {
-    "n": "Free Press Journal: Amritsar blast, massive explosion rocks Tarn Taran Road",
-    "u": "https://www.freepressjournal.in/india/amritsar-blast-massive-explosion-rocks-tarn-taran-road-damages-century-old-shop-2-injured-cause-unknown"
-   },
-   {
-    "n": "Awaz The Voice: Punjab blast destroys two shops in Amritsar, two injured",
-    "u": "https://www.awazthevoice.in/india-news/punjab-blast-destroys-two-shops-in-amritsar-two-injured-72764.html"
-   },
-   {
-    "n": "INVC: Blast at closed fruit shop in Amritsar injures two",
-    "u": "https://www.internationalnewsandviews.com/news-f9cc6847293b39c5eaea/"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "अमृतसर में तरनतारन रोड की बंद दुकान में धमाका, दो राहगीर घायल",
-   "d": "पुलिस ने फ़ॉरेंसिक टीम बुलाई है और जांच कर रही है कि धमाका LPG सिलेंडर से हुआ या दुकान में रखी बैटरियों से। CCTV फ़ुटेज खंगाली जा रही है।",
-   "b": [
-    "अमृतसर के तरनतारन रोड पर शुक्रवार तड़के एक बंद दुकान में ज़ोरदार धमाका हुआ। फ़्री प्रेस जर्नल और आवाज़ द वॉयस के मुताबिक़ इसमें दो राहगीर घायल हो गए और आसपास की कई इमारतों को नुक़सान पहुंचा। धमाका सुबह क़रीब 6 से 6:15 बजे के बीच हुआ, जब सड़क लगभग ख़ाली थी।",
-    "यह फलों की दुकान बताई जा रही है जो क़रीब सौ साल से वहीं थी। उस वक़्त दुकान बंद और ख़ाली थी। घायल दोनों लोग वहां से गुज़र रहे थे और उन्हें एक निजी अस्पताल ले जाया गया। किसी की मौत नहीं हुई और मलबे में कोई फंसा नहीं मिला।",
-    "धमाका इतना तेज़ था कि बगल की दो-तीन दुकानों की छतें गिर गईं और आसपास के घरों की खिड़कियों के शीशे टूट गए। आवाज़ द वॉयस के मुताबिक़ इमारत की दो दुकानें पूरी तरह तबाह हो गईं। लोगों ने बताया कि तेज़ आवाज़ से उनकी नींद खुली और बाहर निकले तो सड़क पर मलबा बिखरा था।",
-    "पुलिस ने इलाक़े को घेर लिया और सैंपल लेने के लिए फ़ॉरेंसिक टीम बुलाई। अफ़सरों ने बताया कि कई वजहों की जांच हो रही है, जैसे दुकान में रखा LPG सिलेंडर या बैटरियां। सड़क के CCTV फ़ुटेज भी देखे जा रहे हैं। पुलिस ने अभी यह नहीं कहा है कि इसमें किसी साज़िश का शक है या नहीं।",
-    "धमाके से चिंता इसलिए भी है कि पिछले दो साल में अमृतसर और आसपास के ज़िलों में पुलिस चौकियों पर कई धमाके और ग्रेनेड हमले हुए हैं। पुलिस ने इनमें से कुछ को विदेश से चल रहे गैंग और आतंकी गुटों से जोड़ा था। अफ़सरों ने लोगों से जांच पूरी होने तक अफ़वाहें न फैलाने की अपील की है।",
-    "इस महीने पंजाब पहले से तनाव में है। चंडीगढ़ में मोहाली कांग्रेस नेता कमल किशोर शर्मा की उनके पार्टी दफ़्तर के बाहर हत्या हुई थी और सोशल मीडिया पोस्ट में इसकी ज़िम्मेदारी लॉरेंस बिश्नोई गैंग से जोड़ी गई। विपक्ष भगवंत मान सरकार पर क़ानून-व्यवस्था बिगड़ने का आरोप लगा रहा है, जिसे AAP सरकार नकारती है।",
-    "फ़ॉरेंसिक रिपोर्ट आने के बाद पुलिस और जानकारी देगी। घायलों की हालत ख़तरे से बाहर बताई गई है।"
-   ]
-  },
-  "st": "punjab",
-  "tr": {
-   "h": "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਤਰਨ ਤਾਰਨ ਰੋਡ 'ਤੇ ਤੜਕੇ ਧਮਾਕਾ, ਸੌ ਸਾਲ ਪੁਰਾਣੀ ਬੰਦ ਦੁਕਾਨ ਉੱਡੀ, ਦੋ ਰਾਹਗੀਰ ਜ਼ਖ਼ਮੀ",
-   "d": "ਪੁਲਿਸ ਨੇ ਫੋਰੈਂਸਿਕ ਟੀਮ ਬੁਲਾਈ ਹੈ ਅਤੇ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ ਕਿ ਧਮਾਕਾ ਐਲਪੀਜੀ ਸਿਲੰਡਰ ਨਾਲ ਹੋਇਆ ਜਾਂ ਦੁਕਾਨ ਵਿੱਚ ਰੱਖੀਆਂ ਬੈਟਰੀਆਂ ਨਾਲ। ਸੀਸੀਟੀਵੀ ਫੁਟੇਜ ਦੇਖੀ ਜਾ ਰਹੀ ਹੈ।",
-   "b": [
-    "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਤਰਨ ਤਾਰਨ ਰੋਡ 'ਤੇ ਸ਼ੁੱਕਰਵਾਰ ਤੜਕੇ ਇੱਕ ਬੰਦ ਦੁਕਾਨ ਵਿੱਚ ਜ਼ੋਰਦਾਰ ਧਮਾਕਾ ਹੋਇਆ। ਫ੍ਰੀ ਪ੍ਰੈੱਸ ਜਰਨਲ ਅਤੇ ਆਵਾਜ਼ ਦ ਵੌਇਸ ਮੁਤਾਬਕ ਇਸ ਵਿੱਚ ਦੋ ਰਾਹਗੀਰ ਜ਼ਖ਼ਮੀ ਹੋ ਗਏ ਅਤੇ ਨੇੜਲੀਆਂ ਕਈ ਇਮਾਰਤਾਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਿਆ। ਧਮਾਕਾ ਸਵੇਰੇ ਕਰੀਬ 6 ਤੋਂ 6:15 ਵਜੇ ਦੇ ਵਿਚਕਾਰ ਹੋਇਆ, ਜਦੋਂ ਸੜਕ ਲਗਭਗ ਖਾਲੀ ਸੀ।",
-    "ਇਹ ਫਲਾਂ ਦੀ ਦੁਕਾਨ ਦੱਸੀ ਜਾ ਰਹੀ ਹੈ ਜੋ ਕਰੀਬ ਸੌ ਸਾਲ ਤੋਂ ਉਥੇ ਸੀ। ਉਸ ਵੇਲੇ ਦੁਕਾਨ ਬੰਦ ਅਤੇ ਖਾਲੀ ਸੀ। ਦੋਵੇਂ ਜ਼ਖ਼ਮੀ ਉਥੋਂ ਲੰਘ ਰਹੇ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਨਿੱਜੀ ਹਸਪਤਾਲ ਲਿਜਾਇਆ ਗਿਆ। ਕਿਸੇ ਦੀ ਮੌਤ ਨਹੀਂ ਹੋਈ ਅਤੇ ਮਲਬੇ ਹੇਠ ਕੋਈ ਫਸਿਆ ਨਹੀਂ ਮਿਲਿਆ।",
-    "ਧਮਾਕਾ ਇੰਨਾ ਤੇਜ਼ ਸੀ ਕਿ ਨਾਲ ਦੀਆਂ ਦੋ-ਤਿੰਨ ਦੁਕਾਨਾਂ ਦੀਆਂ ਛੱਤਾਂ ਡਿੱਗ ਪਈਆਂ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਘਰਾਂ ਦੇ ਸ਼ੀਸ਼ੇ ਟੁੱਟ ਗਏ। ਆਵਾਜ਼ ਦ ਵੌਇਸ ਮੁਤਾਬਕ ਇਮਾਰਤ ਦੀਆਂ ਦੋ ਦੁਕਾਨਾਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤਬਾਹ ਹੋ ਗਈਆਂ। ਲੋਕਾਂ ਨੇ ਦੱਸਿਆ ਕਿ ਤੇਜ਼ ਆਵਾਜ਼ ਨਾਲ ਉਨ੍ਹਾਂ ਦੀ ਨੀਂਦ ਖੁੱਲ੍ਹੀ ਅਤੇ ਬਾਹਰ ਨਿਕਲੇ ਤਾਂ ਸੜਕ 'ਤੇ ਮਲਬਾ ਖਿੱਲਰਿਆ ਪਿਆ ਸੀ।",
-    "ਪੁਲਿਸ ਨੇ ਇਲਾਕੇ ਨੂੰ ਘੇਰ ਲਿਆ ਅਤੇ ਨਮੂਨੇ ਲੈਣ ਲਈ ਫੋਰੈਂਸਿਕ ਟੀਮ ਬੁਲਾਈ। ਅਧਿਕਾਰੀਆਂ ਨੇ ਦੱਸਿਆ ਕਿ ਕਈ ਕਾਰਨਾਂ ਦੀ ਜਾਂਚ ਹੋ ਰਹੀ ਹੈ, ਜਿਵੇਂ ਦੁਕਾਨ ਵਿੱਚ ਰੱਖਿਆ ਐਲਪੀਜੀ ਸਿਲੰਡਰ ਜਾਂ ਬੈਟਰੀਆਂ। ਸੜਕ ਦੀ ਸੀਸੀਟੀਵੀ ਫੁਟੇਜ ਵੀ ਦੇਖੀ ਜਾ ਰਹੀ ਹੈ। ਪੁਲਿਸ ਨੇ ਅਜੇ ਇਹ ਨਹੀਂ ਦੱਸਿਆ ਕਿ ਕਿਸੇ ਸਾਜ਼ਿਸ਼ ਦਾ ਸ਼ੱਕ ਹੈ ਜਾਂ ਨਹੀਂ।",
-    "ਪਿਛਲੇ ਦੋ ਸਾਲਾਂ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਨੇੜਲੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਪੁਲਿਸ ਚੌਕੀਆਂ 'ਤੇ ਕਈ ਧਮਾਕੇ ਅਤੇ ਗ੍ਰਨੇਡ ਹਮਲੇ ਹੋਏ ਹਨ, ਇਸ ਲਈ ਇਸ ਧਮਾਕੇ ਨੇ ਚਿੰਤਾ ਵਧਾਈ ਹੈ। ਅਧਿਕਾਰੀਆਂ ਨੇ ਲੋਕਾਂ ਨੂੰ ਜਾਂਚ ਪੂਰੀ ਹੋਣ ਤੱਕ ਅਫ਼ਵਾਹਾਂ ਨਾ ਫੈਲਾਉਣ ਦੀ ਅਪੀਲ ਕੀਤੀ ਹੈ।",
-    "ਇਸ ਮਹੀਨੇ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਮੋਹਾਲੀ ਕਾਂਗਰਸ ਆਗੂ ਕਮਲ ਕਿਸ਼ੋਰ ਸ਼ਰਮਾ ਦੇ ਕਤਲ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਪਹਿਲਾਂ ਹੀ ਤਣਾਅ ਵਿੱਚ ਹੈ। ਵਿਰੋਧੀ ਧਿਰ ਭਗਵੰਤ ਮਾਨ ਸਰਕਾਰ 'ਤੇ ਅਮਨ-ਕਾਨੂੰਨ ਵਿਗੜਨ ਦਾ ਦੋਸ਼ ਲਾ ਰਹੀ ਹੈ, ਜਿਸ ਨੂੰ 'ਆਪ' ਸਰਕਾਰ ਰੱਦ ਕਰਦੀ ਹੈ।",
-    "ਫੋਰੈਂਸਿਕ ਰਿਪੋਰਟ ਆਉਣ ਤੋਂ ਬਾਅਦ ਪੁਲਿਸ ਹੋਰ ਜਾਣਕਾਰੀ ਦੇਵੇਗੀ। ਜ਼ਖ਼ਮੀਆਂ ਦੀ ਹਾਲਤ ਖ਼ਤਰੇ ਤੋਂ ਬਾਹਰ ਦੱਸੀ ਗਈ ਹੈ।"
-   ]
-  },
-  "ph": [
-   "A street in Amritsar. File photo.",
-   "Julian Nyča",
-   "CC BY 3.0",
-   "https://creativecommons.org/licenses/by/3.0",
-   "Amritsar_Street_Scene.JPG",
-   ""
-  ]
- },
- {
-  "id": "mp-rise-2026-in-jabalpur-mohan-yadav-opens-regional-jobs-and",
-  "cat": "Investment",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "MP RISE-2026 in Jabalpur: Mohan Yadav opens regional jobs and investment conclave; logistics park at Hardua Kalan and L&T training deal on the table",
-  "d": "The state's industrial corporation is to sign up with the national highways logistics company for a multi-modal park, and Jabalpur's ITI gets industry training tie-ups.",
-  "b": [
-   "Madhya Pradesh Chief Minister Mohan Yadav is opening MP RISE-2026, a regional industry, skill and employment conclave, in Jabalpur on Friday, according to The Hitavada and Amar Ujala. The one-day event is meant to bring industrialists, investors and training institutes from the Mahakoshal region together, with a focus on jobs for young people.",
-   "The main agreement on the agenda is for a multi-modal logistics park at Hardua Kalan near Jabalpur. The Madhya Pradesh Industrial Development Corporation (MPIDC) is to sign a memorandum of understanding with National Highways Logistics Management Limited, a company under the Union road transport ministry, The Hitavada reported. The MoU would clear the way for a detailed project report. A park that links road and rail freight could cut transport costs for factories and traders in the region, which lies at the centre of the country.",
-   "Jabalpur's Government Divisional ITI is to sign skill-training agreements with three companies. One is with the L&T Construction Skills Training Academy, under which ITI trainees will get two months of free, industry-oriented training. Udaipur Beverages Limited is also named as a partner for on-the-job training and pre-placement offers. Asianet News Hindi reported that Bajaj Auto is also expected to sign up.",
-   "The Chief Minister is to hold one-to-one meetings with investors, hand over letters of intent and lay foundation stones for some projects, the reports said. The Mahakoshal region has lagged behind Indore and Bhopal in attracting industry, and the state government has been holding regional conclaves to spread investment beyond the two big cities.",
-   "Yadav has a packed day. According to Lalluram, he is to open the annual conference of the All India Council of Mayors in Indore in the morning, then inaugurate a hospital in Jabalpur before the conclave, and open the International Herbal Fair, also called the Van Mela, at Bhopal's Lal Parade Ground in the evening.",
-   "The government says such conclaves have led to large investment commitments in the last two years, though opposition leaders have questioned how many of these have turned into factories and jobs on the ground. Earlier this week, the Chief Minister reviewed paddy procurement, which has crossed eight lakh tonnes, and the state's property registry scheme."
-  ],
-  "s": [
-   {
-    "n": "The Hitavada: Jabalpur to Rise: CM to open MP RISE-2026",
-    "u": "https://www.thehitavada.com/Encyc/2026/12/18/jabalpur-to-rise-cm-to-open-mp-rise-2026-big-push-for-jobs-skills-and-investment.html"
-   },
-   {
-    "n": "Amar Ujala: MP RISE-2026, industrialists to meet in Jabalpur today",
-    "u": "https://www.amarujala.com/madhya-pradesh/bhopal/mp-rise-2026-industrialists-to-meet-in-jabalpur-today-mous-on-logistics-parks-and-skill-development-2026-12-18"
-   },
-   {
-    "n": "Asianet News Hindi: MP RISE 2026, MoUs with Bajaj and L&T",
-    "u": "https://hindi.asianetnews.com/state/madhya-pradesh/mp-rise-2026-jabalpur-mohan-yadav-investment-l-and-t-construction-skills-training-academy-industrial-summit-bajaj-auto-articleshow-1bt90iv"
-   },
-   {
-    "n": "Lalluram: MP morning news, CM in Indore and Jabalpur today",
-    "u": "https://lalluram.com/top-morning-news-from-madhya-pradesh-4/"
-   }
-  ],
-  "sec": "business",
-  "hi": {
-   "h": "जबलपुर में एमपी राइज-2026 शुरू, हरदुआ कलां में बनेगा लॉजिस्टिक्स पार्क",
-   "d": "राज्य का औद्योगिक निगम मल्टी-मॉडल पार्क के लिए समझौता करेगा। जबलपुर ITI के छात्रों को L&T समेत कंपनियों से ट्रेनिंग मिलेगी।",
-   "b": [
-    "मध्य प्रदेश के मुख्यमंत्री मोहन यादव शुक्रवार को जबलपुर में एमपी राइज-2026 का शुभारंभ कर रहे हैं। द हितवाद और अमर उजाला के मुताबिक़ यह क्षेत्रीय उद्योग, कौशल और रोज़गार सम्मेलन है। एक दिन के इस आयोजन में महाकौशल के उद्योगपति, निवेशक और ट्रेनिंग संस्थान एक मंच पर होंगे और ज़ोर युवाओं के रोज़गार पर रहेगा।",
-    "सबसे बड़ा समझौता जबलपुर के पास हरदुआ कलां में मल्टी-मॉडल लॉजिस्टिक्स पार्क का है। द हितवाद के मुताबिक़ मध्य प्रदेश औद्योगिक विकास निगम (MPIDC) केंद्र के सड़क परिवहन मंत्रालय की कंपनी नेशनल हाईवेज़ लॉजिस्टिक्स मैनेजमेंट लिमिटेड के साथ MoU करेगा। इसके बाद प्रोजेक्ट की विस्तृत रिपोर्ट बनेगी। सड़क और रेल माल ढुलाई को जोड़ने वाले इस पार्क से इलाक़े के कारख़ानों और व्यापारियों का ख़र्च घट सकता है।",
-    "जबलपुर का सरकारी संभागीय ITI तीन कंपनियों के साथ ट्रेनिंग के समझौते करेगा। इनमें एक L&T कंस्ट्रक्शन स्किल्स ट्रेनिंग एकेडमी है, जो ITI छात्रों को दो महीने की मुफ़्त ट्रेनिंग देगी। उदयपुर बेवरेजेज़ लिमिटेड काम के दौरान ट्रेनिंग और नौकरी के ऑफ़र देगी। एशियानेट न्यूज़ हिंदी के मुताबिक़ बजाज ऑटो के साथ भी समझौता हो सकता है।",
-    "ख़बरों के मुताबिक़ मुख्यमंत्री निवेशकों से अलग-अलग मिलेंगे, निवेश के आशय पत्र सौंपेंगे और कुछ परियोजनाओं की नींव रखेंगे। उद्योग लाने में महाकौशल इलाक़ा इंदौर और भोपाल से पीछे रहा है और सरकार निवेश को इन दो बड़े शहरों से बाहर ले जाने के लिए क्षेत्रीय सम्मेलन कर रही है।",
-    "मुख्यमंत्री का दिन व्यस्त है। लल्लूराम के मुताबिक़ सुबह वे इंदौर में ऑल इंडिया काउंसिल ऑफ़ मेयर्स के सालाना सम्मेलन का उद्घाटन करेंगे, फिर जबलपुर में एक अस्पताल का लोकार्पण करेंगे और शाम को भोपाल के लाल परेड ग्राउंड में अंतरराष्ट्रीय हर्बल मेले यानी वन मेले का उद्घाटन करेंगे।",
-    "सरकार का कहना है कि ऐसे सम्मेलनों से पिछले दो साल में बड़े निवेश के वादे मिले हैं। विपक्ष सवाल उठाता है कि इनमें से कितने ज़मीन पर कारख़ाने और नौकरियां बने। इसी हफ़्ते मुख्यमंत्री ने धान ख़रीद की समीक्षा की थी, जो आठ लाख टन पार कर चुकी है।"
-   ]
-  },
-  "st": "madhya-pradesh",
-  "ph": [
-   "The marble rocks at Bhedaghat near Jabalpur. File photo.",
-   "Sandyadav080",
-   "CC BY-SA 3.0",
-   "https://creativecommons.org/licenses/by-sa/3.0",
-   "White_Marble_Rocks_at_Bhedaghat.jpg",
-   ""
-  ]
- },
- {
-  "id": "five-killed-as-bus-and-auto-collide-head-on-in-dense-fog-in",
-  "cat": "Accident",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Five killed as bus and auto collide head-on in dense fog in Nalanda's Noorsarai; one injured critically",
-  "d": "All five were travelling in the auto-rickshaw. Police are identifying the dead as a fog alert stays in force across 19 districts of Bihar.",
-  "b": [
-   "Five people were killed on Friday morning when a speeding bus and an auto-rickshaw full of passengers collided head-on in dense fog in Bihar's Nalanda district, according to Amar Ujala and Prabhat Khabar. The accident took place near Kewai village in the Noorsarai police station area.",
-   "All five who died were travelling in the auto, and they were killed on the spot, the reports said. A young man from the auto was seriously injured and was taken to hospital. Rajiv Ranjan, deputy superintendent of the Sadar hospital, confirmed the five deaths. Prabhat Khabar reported that a mother and her son were among those killed.",
-   "Noorsarai police reached the spot soon after the crash and started relief work. Officers said they were identifying the dead and informing their families, and that the cause of the accident was being investigated. Local people told reporters that visibility on the road was very low at the time and that the bus was moving fast. The auto was crushed in the impact.",
-   "The crash is the latest in a string of road accidents linked to fog across north India this week. Bihar's weather office has issued a dense fog and cold alert for 19 districts, which is in force until December 19, according to Amar Ujala's live coverage. Visibility in parts of the state has dropped to a few dozen metres in the early morning hours.",
-   "Road safety experts have long warned that overloaded autos on highways and fast buses on narrow rural roads are a dangerous mix, especially in winter. Bihar's transport department has asked drivers to use fog lights, keep their speed down and avoid overtaking when visibility is poor. Separately, the department said this week it had taken action against more than a thousand ambulances in a checking drive.",
-   "The Nalanda district administration is expected to announce compensation for the families under the state's road accident relief rules. Chief Minister Samrat Choudhary's office had not commented on the accident by Friday afternoon. Under existing schemes, the families of those killed in road accidents in Bihar are usually eligible for ex gratia payments from the state government.",
-   "Nalanda is the Chief Minister's predecessor Nitish Kumar's home district, and the Patna-Biharsharif road through Noorsarai is one of the busiest in the region."
-  ],
-  "s": [
-   {
-    "n": "Amar Ujala: Nalanda bus-auto head-on collision, five killed",
-    "u": "https://www.amarujala.com/bihar/patna/nalanda-noorsarai-bus-auto-collision-5-killed-fog-accident-patna-news-c-1-1-noi1243-5046330-2026-12-18"
-   },
-   {
-    "n": "Prabhat Khabar: Fog claims five lives in Nalanda, mother and son among dead",
-    "u": "https://www.prabhatkhabar.com/state/bihar/biharsharif/nalanda-bus-auto-collision-five-killed-two-injured-road-accident"
-   },
-   {
-    "n": "First Bihar: Nalanda bus-auto accident, 5 dead in Noorsarai",
-    "u": "https://firstbihar.com/bihar/nalanda/nalanda-bus-auto-accident-5-dead-nursarai-bihar-191450"
-   },
-   {
-    "n": "Amar Ujala live: Bihar news December 18",
-    "u": "https://www.amarujala.com/live/bihar/bihar-latest-and-breaking-news-today-in-hindi-live-aaj-ke-taaja-samachar-2026-12-18"
-   }
-  ],
-  "sec": "india",
-  "hi": {
-   "h": "नालंदा में कोहरे के बीच बस-ऑटो की आमने-सामने टक्कर, पांच की मौत",
-   "d": "मरने वाले पांचों ऑटो में सवार थे। एक युवक की हालत गंभीर है। बिहार के 19 ज़िलों में कोहरे का अलर्ट जारी है।",
-   "b": [
-    "बिहार के नालंदा ज़िले में शुक्रवार सुबह घने कोहरे के बीच तेज़ रफ़्तार बस और सवारियों से भरे ऑटो की आमने-सामने टक्कर हो गई। अमर उजाला और प्रभात ख़बर के मुताबिक़ इस हादसे में पांच लोगों की मौत हो गई। हादसा नूरसराय थाना इलाक़े में केवई गांव के पास हुआ।",
-    "मरने वाले पांचों लोग ऑटो में सवार थे और उनकी मौक़े पर ही मौत हो गई। ऑटो में बैठा एक युवक गंभीर रूप से घायल है, जिसे अस्पताल ले जाया गया। सदर अस्पताल के उपाधीक्षक राजीव रंजन ने पांच मौतों की पुष्टि की। प्रभात ख़बर के मुताबिक़ मरने वालों में एक मां और उसका बेटा भी हैं।",
-    "हादसे के कुछ देर बाद नूरसराय पुलिस मौक़े पर पहुंची और राहत का काम शुरू किया। पुलिस ने बताया कि मृतकों की पहचान कर उनके परिवारों को ख़बर दी जा रही है और हादसे की वजह की जांच हो रही है। स्थानीय लोगों ने बताया कि उस वक़्त सड़क पर कुछ भी साफ़ नहीं दिख रहा था और बस तेज़ चल रही थी। टक्कर में ऑटो बुरी तरह पिचक गया।",
-    "इस हफ़्ते उत्तर भारत में कोहरे की वजह से कई सड़क हादसे हुए हैं, यह उनमें ताज़ा है। अमर उजाला के लाइव अपडेट के मुताबिक़ बिहार के 19 ज़िलों में घने कोहरे और ठंड का अलर्ट 19 दिसंबर तक है। सुबह के वक़्त कई इलाक़ों में कुछ दर्जन मीटर से आगे दिखना बंद हो जाता है।",
-    "सड़क सुरक्षा के जानकार कहते रहे हैं कि हाईवे पर ठसाठस भरे ऑटो और गांव की पतली सड़कों पर तेज़ बसें बहुत ख़तरनाक हैं, ख़ासकर सर्दियों में। परिवहन विभाग ने ड्राइवरों से फ़ॉग लाइट जलाने, रफ़्तार कम रखने और कम दिखने पर ओवरटेक न करने को कहा है। इसी हफ़्ते विभाग ने जांच अभियान में हज़ार से ज़्यादा एंबुलेंस पर भी कार्रवाई की है।",
-    "नालंदा प्रशासन राज्य के नियमों के तहत पीड़ित परिवारों के लिए मुआवज़े का ऐलान कर सकता है। शुक्रवार दोपहर तक मुख्यमंत्री सम्राट चौधरी के दफ़्तर की ओर से कोई बयान नहीं आया था। बिहार में सड़क हादसे में जान गंवाने वालों के परिवार आमतौर पर राज्य सरकार की अनुग्रह राशि के हक़दार होते हैं।",
-    "नालंदा पूर्व मुख्यमंत्री नीतीश कुमार का गृह ज़िला है और नूरसराय से गुज़रने वाली पटना-बिहारशरीफ़ सड़क इलाक़े की सबसे व्यस्त सड़कों में है।"
-   ]
-  },
-  "st": "bihar",
-  "ph": [
-   "The ruins of Nalanda Mahavihara in Nalanda district. File photo.",
-   "Harishu3011",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Nalanda_Heritage.jpg",
-   ""
-  ]
- },
- {
-  "id": "yogi-in-gorakhpur-rs-145-crore-projects-including",
-  "cat": "Uttar Pradesh",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Yogi in Gorakhpur: Rs 145 crore projects including planetarium upgrade, night shelter checks tonight and scooties for 3,214 girls on Saturday",
-  "d": "The Chief Minister opens nine projects and lays stones for 64 on a two-day visit to his home district, a day after ordering officials to keep anyone from sleeping in the open in the cold.",
-  "b": [
-   "Chief Minister Yogi Adityanath is in Gorakhpur on Friday at the start of a two-day visit to his home district, where he is to inaugurate and lay the foundation stones of projects worth about Rs 145 crore, according to Prabhat Khabar and UP Ki Baat. The programme is to be held at the Veer Bahadur Singh Planetarium.",
-   "According to the reports, the Chief Minister will open nine completed projects and lay foundation stones for 64 more, worth Rs 145.34 crore in all. The main projects are the modernisation of the planetarium itself and the Mahant Avaidyanath Gyan-Vigyan Park, a science park named after his predecessor as head of the Gorakhnath temple.",
-   "In the evening, Adityanath is to inspect four night shelters in the city and hand out blankets and food, Bharat Samachar reported. On Saturday he is to give scooties to 3,214 meritorious girl students, one of the state government's best-known schemes for young women.",
-   "The night-shelter visits follow strict orders on the cold wave. Prabhat Khabar reported that the Chief Minister has told officials that no one in the state should be found sleeping in the open, and that the officers concerned will face action if that happens. District administrations have been asked to keep bonfires burning at crossings, bus stands and railway stations, and to keep enough blankets in stock. Dense fog and cold-day conditions have covered much of Uttar Pradesh this week, and the weather office expects them to continue for several days.",
-   "The visit comes at the end of a busy week for the government in Lucknow. The UP Assembly passed a second supplementary budget of Rs 80,447 crore on Thursday and was adjourned sine die, and the cabinet cleared free chana, soybean oil and salt for about 15 crore ration-card holders. Opposition parties have called these election-year sops ahead of the 2027 Assembly polls, while the government says they are meant to ease household costs.",
-   "Gorakhpur is Adityanath's political base. He represented it in the Lok Sabha five times before becoming Chief Minister, and he visits the city and the Gorakhnath temple almost every month. Newswalas will update this story after the event."
-  ],
-  "s": [
-   {
-    "n": "Prabhat Khabar: CM Yogi in Gorakhpur today, Rs 145 crore projects, scooties for 3,214 girls",
-    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-news-cm-yogi-gorakhpur-visit-3214-girls-scooty-145-crore-projects"
-   },
-   {
-    "n": "UP Ki Baat: CM Yogi to inaugurate and lay stones for 73 projects in Gorakhpur",
-    "u": "https://www.upkibaat.com/cm-yogi-gorakhpur-145-crore-development-projects-73-projects/"
-   },
-   {
-    "n": "Bharat Samachar: Two-day Gorakhpur visit, night shelter inspection",
-    "u": "https://bharatsamachartv.in/cm-yogi-adityanath-gorakhpur-visit-145-crore-projects-night-shelter-inspection-3214-scooty/"
-   },
-   {
-    "n": "Prabhat Khabar: CM Yogi's cold wave alert, officials accountable if people found sleeping in open",
-    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/cm-yogi-up-cold-wave-alert-blanket-distribution-bonfire-night-shelter-orders"
-   }
-  ],
-  "hi": {
-   "h": "गोरखपुर में योगी देंगे 145 करोड़ की सौगात, कल 3,214 बेटियों को स्कूटी",
-   "d": "दो दिन के दौरे पर मुख्यमंत्री 9 परियोजनाओं का लोकार्पण और 64 का शिलान्यास करेंगे। एक दिन पहले उन्होंने कहा था कि ठंड में कोई खुले में सोता न मिले।",
-   "b": [
-    "मुख्यमंत्री योगी आदित्यनाथ शुक्रवार से अपने गृह ज़िले गोरखपुर के दो दिन के दौरे पर हैं। प्रभात ख़बर और UP की बात के मुताबिक़ वे क़रीब 145 करोड़ रुपये की परियोजनाओं का लोकार्पण और शिलान्यास करेंगे। कार्यक्रम वीर बहादुर सिंह नक्षत्रशाला में होगा।",
-    "ख़बरों के अनुसार मुख्यमंत्री 9 पूरी हो चुकी परियोजनाओं का लोकार्पण करेंगे और 64 नई परियोजनाओं की नींव रखेंगे। कुल लागत 145.34 करोड़ रुपये है। इनमें सबसे अहम नक्षत्रशाला का आधुनिकीकरण और महंत अवेद्यनाथ ज्ञान-विज्ञान पार्क हैं। यह पार्क गोरखनाथ मंदिर के पूर्व महंत के नाम पर है, जो योगी के गुरु थे।",
-    "भारत समाचार के मुताबिक़ शाम को योगी शहर के चार रैन बसेरों का निरीक्षण करेंगे और कंबल व खाना बांटेंगे। शनिवार को वे 3,214 मेधावी छात्राओं को स्कूटी देंगे। यह राज्य सरकार की लड़कियों के लिए सबसे चर्चित योजनाओं में से एक है।",
-    "रैन बसेरों का दौरा ठंड पर सख़्त निर्देशों के बाद हो रहा है। प्रभात ख़बर के मुताबिक़ मुख्यमंत्री ने अफ़सरों से कहा है कि प्रदेश में कोई भी खुले आसमान के नीचे सोता न मिले, वरना संबंधित अधिकारियों पर कार्रवाई होगी। ज़िलों से चौराहों, बस अड्डों और रेलवे स्टेशनों पर अलाव जलाने और कंबल का पूरा स्टॉक रखने को कहा गया है। इस हफ़्ते यूपी के बड़े हिस्से में घना कोहरा और कड़ाके की ठंड है और मौसम विभाग के मुताबिक़ यह कुछ दिन और रहेगा।",
-    "यह दौरा लखनऊ में सरकार के व्यस्त हफ़्ते के बाद हो रहा है। गुरुवार को विधानसभा ने 80,447 करोड़ रुपये का दूसरा अनुपूरक बजट पास किया और सत्र अनिश्चित काल के लिए स्थगित हो गया। कैबिनेट ने क़रीब 15 करोड़ राशन कार्ड धारकों को मुफ़्त चना, सोयाबीन तेल और नमक देने को भी मंज़ूरी दी। विपक्ष इन्हें 2027 के चुनाव से पहले की रेवड़ी बता रहा है, जबकि सरकार का कहना है कि इससे घर का ख़र्च हल्का होगा।",
-    "गोरखपुर योगी का सियासी गढ़ है। मुख्यमंत्री बनने से पहले वे पांच बार यहां से सांसद रहे और लगभग हर महीने शहर और गोरखनाथ मंदिर आते हैं। कार्यक्रम के बाद Newswalas इस ख़बर को अपडेट करेगा।"
-   ]
-  },
-  "st": "uttar-pradesh",
-  "ph": [
-   "Lucknow. File photo.",
-   "Slyronit",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Bara_Imambara,_Lucknow_5.jpg",
-   ""
-  ]
- },
- {
-  "id": "hemant-soren-government-tables-second-supplementary-budget",
-  "cat": "Jharkhand",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Hemant Soren government tables second supplementary budget for 2026-27 in Jharkhand Assembly; vote due on Monday",
-  "d": "The House breaks for the weekend and returns on December 21 to debate and pass the extra spending. A special debate and vote on delimitation follow on December 22.",
-  "b": [
-   "The Hemant Soren government is presenting its second supplementary budget for 2026-27 in the Jharkhand Assembly on Friday, on the second day of the winter session, according to the House's list of business reported by Prabhat Khabar and News Aroma. The House will not sit on December 19 and 20, and the supplementary budget will be debated and passed on December 21.",
-   "A supplementary budget asks the Assembly to approve spending beyond what was set aside in the main budget. The government presented its first supplementary budget for this financial year, worth Rs 8,399 crore, during the monsoon session on August 7. The size of the second one will be known once it is tabled.",
-   "The winter session runs from December 17 to 23. Its first day was taken up by obituary references. Prabhat Khabar reported that Chief Minister Hemant Soren became emotional while remembering his late mother, Rupi Soren, and the House was adjourned after tributes. The deaths of workers from Jharkhand in the Asansol coal mine blast in neighbouring West Bengal were also raised, with members asking for compensation for their families.",
-   "Outside the House, BJP legislators protested before the session began, accusing the government of failing students and job-seekers over recruitment through the Jharkhand Public Service Commission and the Jharkhand Staff Selection Commission. The opposition is expected to use Question Hour to press these issues.",
-   "The biggest political moment of the session is due on December 22, when the Assembly will hold a special debate on the delimitation bill passed by Parliament, followed by a vote. Parliamentary Affairs Minister Radhakrishna Kishore had written to the Chief Minister suggesting a debate in the House. Soren's JMM-led alliance has opposed the delimitation bill, and Soren held a meeting of INDIA bloc legislators earlier this week to plan the strategy.",
-   "With a comfortable majority, the ruling alliance is expected to pass the supplementary budget without difficulty. The delimitation vote is largely symbolic, since the Assembly cannot block a law passed by Parliament, but both sides see it as a chance to set the terms of the debate ahead of the next round of elections."
-  ],
-  "s": [
-   {
-    "n": "Prabhat Khabar: Supplementary budget to be presented on December 18, discussion on 21st",
-    "u": "https://www.prabhatkhabar.com/state/jharkhand/ranchi/supplementary-budget-presentation-discussion"
-   },
-   {
-    "n": "News Aroma: Second supplementary budget for 2026-27 to be presented in the Assembly today",
-    "u": "https://www.newsaroma.com/jharkhand-news-second-supplementary-budget-for-2026-27-will-be-presented-in-the-assembly-today/"
-   },
-   {
-    "n": "Prabhat Khabar: CM Hemant Soren emotional remembering mother; mine accident raised in Assembly",
-    "u": "https://www.prabhatkhabar.com/state/jharkhand/jharkhand-cm-hemant-soren-emotional-remembering-mother-mine-accident-dominates-assembly"
-   },
-   {
-    "n": "Johar Live: Winter session begins amid delimitation row, JPSC and jobs issues",
-    "u": "https://www.joharlive.com/news/jharkhand-assembly-winter-session-begins-amid-delimitation-row-jpsc-and-jobs-issues/"
-   }
-  ],
-  "hi": {
-   "h": "झारखंड विधानसभा में हेमंत सरकार का दूसरा अनुपूरक बजट, सोमवार को होगी वोटिंग",
-   "d": "शनिवार-रविवार छुट्टी के बाद 21 दिसंबर को बजट पर बहस होगी और इसे पास किया जाएगा। 22 दिसंबर को परिसीमन पर विशेष बहस और वोटिंग है।",
-   "b": [
-    "हेमंत सोरेन सरकार शुक्रवार को, शीतकालीन सत्र के दूसरे दिन, झारखंड विधानसभा में 2026-27 का दूसरा अनुपूरक बजट पेश कर रही है। प्रभात ख़बर और न्यूज़ अरोमा के मुताबिक़ सदन की कार्यसूची में यही तय है। 19 और 20 दिसंबर को सदन नहीं बैठेगा और 21 दिसंबर को अनुपूरक बजट पर बहस के बाद इसे पास कराया जाएगा।",
-    "अनुपूरक बजट में सरकार मुख्य बजट से ऊपर के ख़र्च की मंज़ूरी मांगती है। इस साल का पहला अनुपूरक बजट 8,399 करोड़ रुपये का था, जो 7 अगस्त को मॉनसून सत्र में पेश हुआ था। दूसरे बजट का आकार सदन में रखे जाने के बाद पता चलेगा।",
-    "शीतकालीन सत्र 17 से 23 दिसंबर तक है। पहला दिन शोक प्रस्तावों में बीता। प्रभात ख़बर के मुताबिक़ अपनी दिवंगत मां रूपी सोरेन को याद करते हुए मुख्यमंत्री हेमंत सोरेन भावुक हो गए और श्रद्धांजलि के बाद सदन स्थगित कर दिया गया। पड़ोसी पश्चिम बंगाल के आसनसोल में खदान धमाके में मारे गए झारखंड के मज़दूरों का मुद्दा भी उठा और विधायकों ने उनके परिवारों को मुआवज़ा देने की मांग की।",
-    "सत्र शुरू होने से पहले BJP विधायकों ने सदन के बाहर प्रदर्शन किया। उन्होंने आरोप लगाया कि JPSC और JSSC की भर्तियों में सरकार छात्रों और नौकरी चाहने वालों के साथ नाइंसाफ़ी कर रही है। विपक्ष प्रश्नकाल में ये मुद्दे उठाएगा।",
-    "सत्र का सबसे बड़ा सियासी पल 22 दिसंबर को होगा, जब संसद से पास परिसीमन बिल पर विशेष बहस के बाद वोटिंग होगी। संसदीय कार्य मंत्री राधाकृष्ण किशोर ने मुख्यमंत्री को चिट्ठी लिखकर सदन में बहस का सुझाव दिया था। सोरेन का JMM गठबंधन परिसीमन बिल का विरोध करता रहा है। इसी हफ़्ते सोरेन ने रणनीति के लिए INDIA गठबंधन के विधायकों की बैठक बुलाई थी।",
-    "सत्ताधारी गठबंधन के पास आराम से बहुमत है, इसलिए अनुपूरक बजट पास होने में दिक़्क़त नहीं दिखती। परिसीमन पर वोटिंग ज़्यादातर प्रतीकात्मक है, क्योंकि विधानसभा संसद के क़ानून को रोक नहीं सकती। लेकिन दोनों पक्ष इसे अगले चुनावों से पहले अपनी बात रखने का मौक़ा मान रहे हैं।"
-   ]
-  },
-  "st": "jharkhand",
-  "ph": [
-   "Jharkhand Chief Minister Hemant Soren. File photo.",
-   "Prime Minister's Office",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "Chief_Minister_of_Jharkhand_Shri_Hemant_Soren.jpg",
-   "50% 11%"
-  ]
- },
- {
-  "id": "delhi-assembly-s-winter-session-opens-rekha-gupta-brings",
-  "cat": "Delhi",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Delhi Assembly's winter session opens: Rekha Gupta brings women's quota and GST bills, private universities bill also listed",
-  "d": "The session runs until December 23 with Question Hour on all four sitting days. AAP plans to press the government on pollution, CAG reports and a shelved coaching scheme.",
-  "b": [
-   "The Delhi Assembly began its winter session on Friday with a heavy agenda for a short sitting. The session runs until December 23, and Question Hour will be held on all four sitting days, according to Amar Ujala. ThePrint reported that eight bills and six reports are due to be tabled during the session.",
-   "Chief Minister Rekha Gupta, who also holds the finance portfolio, is to introduce the Delhi Goods and Services Tax (Amendment) Bill, 2026, according to the List of Business reported by ANI. The bill is expected to bring Delhi's GST law in line with recent changes approved by the GST Council, which Parliament will also take up in its own winter session from December 21.",
-   "Gupta had also said earlier that her government would pass legislation on women's reservation on the session's first day, The Tribune reported. Education Minister Ashish Sood is to table the Delhi Private Universities Bill, 2026, which would set rules for private universities to open campuses in the capital. Navbharat Live reported that a bill on CCTV cameras and public safety is also on the government's list.",
-   "The opposition Aam Aadmi Party is expected to use the session to raise the city's air pollution, which slipped back into the 'very poor' range this week, and the pending reports of the Comptroller and Auditor General. Delhi AAP president Saurabh Bharadwaj said Tourism Minister Kapil Mishra had not answered questions asked in the January session about events organised by his department. AAP MLA Kuldeep Kumar plans to move a resolution asking for the time-bound revival of the Jai Bhim Mukhyamantri Pratibha Vikas Yojana, a free coaching scheme for students from Scheduled Caste families.",
-   "The session also comes days after the Supreme Court gave Delhi voters until December 31 to file their forms in the Special Intensive Revision of electoral rolls. The BJP government and AAP have traded charges over the revision, and the issue is likely to come up in the House.",
-   "The BJP has a large majority in the 70-member Assembly, so the government's bills are expected to pass. The real test for the opposition will be whether it can keep pollution and the CAG reports in the headlines during the four working days."
-  ],
-  "s": [
-   {
-    "n": "Amar Ujala: Delhi Assembly's winter session begins today",
-    "u": "https://www.amarujala.com/delhi-ncr/delhi-assembly-s-winter-session-begins-today-2026-12-18"
-   },
-   {
-    "n": "ANI: Rekha Gupta to introduce GST Amendment Bill, Ashish Sood to table Private Universities Bill",
-    "u": "https://www.aninews.in/news/national/general-news/delhi-assembly-winter-session-rekha-gupta-to-introduce-gst-amendment-bill-ashish-sood-to-table-private-universities-bill20261217233713/"
-   },
-   {
-    "n": "The Tribune: Will pass women's quota bill on first day of winter session, says Rekha Gupta",
-    "u": "https://www.tribuneindia.com/news/delhi/will-pass-womens-quota-bill-on-first-day-of-winter-session-cm-rekha-gupta"
-   },
-   {
-    "n": "ThePrint: Assembly winter session to witness hectic business; 8 bills, 6 reports to be tabled",
-    "u": "https://theprint.in/india/assembly-winter-session-to-witness-hectic-business-8-bills-6-reports-to-be-tabled/3129874/"
-   }
-  ],
-  "hi": {
-   "h": "दिल्ली विधानसभा सत्र शुरू, महिला आरक्षण और GST बिल लाएंगी रेखा गुप्ता",
-   "d": "सत्र 23 दिसंबर तक चलेगा और चारों दिन प्रश्नकाल होगा। AAP प्रदूषण, CAG रिपोर्ट और बंद पड़ी कोचिंग योजना पर सरकार को घेरेगी।",
-   "b": [
-    "दिल्ली विधानसभा का शीतकालीन सत्र शुक्रवार से शुरू हो गया। सत्र छोटा है, लेकिन काम बहुत है। अमर उजाला के मुताबिक़ सत्र 23 दिसंबर तक चलेगा और चारों दिन प्रश्नकाल होगा। ThePrint के अनुसार इस दौरान आठ बिल और छह रिपोर्ट सदन में रखी जानी हैं।",
-    "ANI की ख़बर के मुताबिक़ मुख्यमंत्री रेखा गुप्ता, जिनके पास वित्त विभाग भी है, दिल्ली वस्तु एवं सेवा कर (संशोधन) बिल, 2026 पेश करेंगी। इससे दिल्ली का GST क़ानून GST काउंसिल के हाल के फ़ैसलों के हिसाब से बदला जाएगा। संसद भी 21 दिसंबर से शुरू हो रहे सत्र में ऐसे ही बिल लेगी।",
-    "द ट्रिब्यून के मुताबिक़ रेखा गुप्ता पहले ही कह चुकी थीं कि सरकार सत्र के पहले दिन महिला आरक्षण से जुड़ा क़ानून पास कराएगी। शिक्षा मंत्री आशीष सूद दिल्ली प्राइवेट यूनिवर्सिटी बिल, 2026 पेश करेंगे, जिससे राजधानी में निजी यूनिवर्सिटी खोलने के नियम तय होंगे। नवभारत लाइव के अनुसार CCTV कैमरों और लोगों की सुरक्षा से जुड़ा एक बिल भी सरकार की सूची में है।",
-    "विपक्षी आम आदमी पार्टी इस सत्र में शहर के प्रदूषण को उठाएगी, जो इस हफ़्ते फिर 'बहुत ख़राब' स्तर पर पहुंच गया। CAG की लंबित रिपोर्टें भी उसके निशाने पर हैं। दिल्ली AAP अध्यक्ष सौरभ भारद्वाज ने कहा कि पर्यटन मंत्री कपिल मिश्रा ने जनवरी सत्र में अपने विभाग के कार्यक्रमों पर पूछे गए सवालों के जवाब नहीं दिए। AAP विधायक कुलदीप कुमार जय भीम मुख्यमंत्री प्रतिभा विकास योजना को तय समय में फिर शुरू करने का प्रस्ताव लाएंगे। यह योजना अनुसूचित जाति के छात्रों को मुफ़्त कोचिंग देती थी।",
-    "सत्र ऐसे वक़्त में हो रहा है जब कुछ ही दिन पहले सुप्रीम कोर्ट ने दिल्ली के वोटरों को SIR फ़ॉर्म भरने के लिए 31 दिसंबर तक का समय दिया है। इस पर BJP सरकार और AAP के बीच आरोप-प्रत्यारोप चल रहे हैं और सदन में भी यह मुद्दा उठ सकता है।",
-    "70 सदस्यों वाली विधानसभा में BJP का बड़ा बहुमत है, इसलिए सरकार के बिल पास होना तय माना जा रहा है। विपक्ष के लिए असली परीक्षा यह होगी कि वह चार दिनों में प्रदूषण और CAG रिपोर्ट को कितना सुर्ख़ियों में रख पाता है।"
-   ]
-  },
-  "st": "delhi",
-  "ph": [
-   "Delhi Chief Minister Rekha Gupta. File photo.",
-   "Vice President's Secretariat",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "The_Vice-President_of_Bharat,_Shri_C._P._Radhakrishnan_with_the_Chief_Minister_of_Delhi,_Smt._Rekha_Gupta_at_Uprashtrapati_Bhawan.jpg",
-   "50% 8%"
-  ]
- },
- {
-  "id": "congress-sweeps-last-four-districts-in-rajasthan-panchayat",
-  "cat": "Rajasthan",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Congress sweeps last four districts in Rajasthan panchayat count; BSP takes Baran, BJP fails to win a single zila parishad among them",
-  "d": "Congress won Sriganganagar, Kota and Karauli zila parishads. The result caps a rural poll in which the ruling BJP trailed the Congress across most of the state.",
-  "b": [
-   "The Congress has won majorities in the Sriganganagar, Kota and Karauli zila parishads as the last four districts of Rajasthan's panchayat elections were counted, while the Bahujan Samaj Party (BSP) took control of the Baran zila parishad, according to Zee News and First India. The ruling BJP did not lead a single zila parishad or panchayat samiti in these four districts, the reports said.",
-   "In Baran, the BSP won 17 of the 29 zila parishad seats, a rare district-level win for the party in Rajasthan. Baran borders Madhya Pradesh and has a large Scheduled Caste and Sahariya tribal population, and the BSP has had pockets of support in the Hadoti region for years.",
-   "The four districts were the last to be counted in a rural election held in phases. When most districts declared their results last month, ANI reported that the Congress had won majorities in 27 of 37 zila parishads and the BJP in six, with Hanuman Beniwal's Rashtriya Loktantrik Party taking Nagaur. Figures from the State Election Commission reported by PTI at that stage showed the Congress with 3,701 panchayat samiti seats and 599 zila parishad seats, against 2,181 and 301 for the BJP.",
-   "For Chief Minister Bhajan Lal Sharma, the result is an uncomfortable message from rural Rajasthan, two years into his government. Several reports described it as a setback for the state government. The state BJP chief said the party accepted the mandate and would review its shortcomings.",
-   "Kota's result will sting in particular. The district is the home ground of Lok Sabha Speaker Om Birla, and the BJP has usually done well in the city. The Congress said the result showed farmers' anger over crop prices, power cuts and the slow pace of promised recruitment.",
-   "Panchayat elections are fought largely on local issues and candidates, and they do not always predict Assembly results. But the zila parishads control rural development money, and the party that runs them has a network of elected leaders in every block. The next Assembly election in Rajasthan is due in late 2028.",
-   "The BJP's state leaders are expected to meet in Jaipur to discuss the results. The Congress plans to celebrate the outcome at its December 28 Foundation Day meetings."
-  ],
-  "s": [
-   {
-    "n": "Zee News: Rajasthan rural polls: Congress wins 3 Zila Parishads, BSP 1; BJP draws blank",
-    "u": "https://english.zeenews.com/india/article-rajasthan-panchayat-election-results-2026-congress-wins-three-districts-bjp-defeat-bsp-baran-3165107"
-   },
-   {
-    "n": "First India: Congress wins three Zila Parishads, BSP wins Baran",
-    "u": "https://firstindia.co.in/news/india/rajasthan-panchayat-election-results-congress-secures-majority-in-kota-zila-parishad-bsp-dominates-baran-1797499609"
-   },
-   {
-    "n": "ANI: Congress sweeps Rajasthan Panchayat polls, wins majority in 27 of 37 Zila Parishads",
-    "u": "https://www.aninews.in/news/national/politics/congress-sweeps-rajasthan-panchayat-polls-wins-majority-in-27-of-37-zila-parishads-bjp-takes-6-districts20261120215825/"
-   },
-   {
-    "n": "News24: Congress wins 3,701 Panchayat samiti seats and 599 Zila Parishad seats",
-    "u": "https://news24online.com/india/rajasthan-panchayat-election-results-congress-delivers-major-blow-to-bjp-wins-3701-panchayat-samiti-seats-and-599-zila-parishad-seats/955684"
-   }
-  ],
-  "hi": {
-   "h": "राजस्थान पंचायत चुनाव: आख़िरी चार ज़िलों में कांग्रेस आगे, बारां BSP को",
-   "d": "कांग्रेस ने श्रीगंगानगर, कोटा और करौली ज़िला परिषद जीतीं। पूरे प्रदेश के ग्रामीण चुनाव में सत्ताधारी BJP कांग्रेस से पीछे रही।",
-   "b": [
-    "राजस्थान पंचायत चुनाव के आख़िरी चार ज़िलों की गिनती में कांग्रेस ने श्रीगंगानगर, कोटा और करौली ज़िला परिषद में बहुमत हासिल कर लिया है। बारां ज़िला परिषद बहुजन समाज पार्टी (BSP) के हाथ लगी है। ज़ी न्यूज़ और फ़र्स्ट इंडिया की ख़बरों के मुताबिक़ इन चार ज़िलों में सत्ताधारी BJP एक भी ज़िला परिषद या पंचायत समिति में आगे नहीं रही।",
-    "बारां में BSP ने ज़िला परिषद की 29 में से 17 सीटें जीतीं। राजस्थान में BSP के लिए ज़िला स्तर पर ऐसी जीत कम ही देखने को मिलती है। बारां मध्य प्रदेश से सटा है और यहां अनुसूचित जाति और सहरिया आदिवासी आबादी बड़ी है। हाड़ौती इलाक़े में BSP का कुछ आधार पहले से रहा है।",
-    "ये चार ज़िले कई चरणों में हुए ग्रामीण चुनाव की आख़िरी गिनती थे। पिछले महीने जब ज़्यादातर ज़िलों के नतीजे आए थे, तब ANI के मुताबिक़ 37 में से 27 ज़िला परिषदों में कांग्रेस और 6 में BJP को बहुमत मिला था। नागौर हनुमान बेनीवाल की RLP के हाथ गया था। PTI के मुताबिक़ राज्य चुनाव आयोग के आंकड़ों में तब कांग्रेस के पास पंचायत समिति की 3,701 और ज़िला परिषद की 599 सीटें थीं, जबकि BJP के पास 2,181 और 301।",
-    "मुख्यमंत्री भजनलाल शर्मा की सरकार को दो साल हुए हैं और गांवों से आया यह नतीजा उनके लिए अच्छा संदेश नहीं है। कई ख़बरों में इसे राज्य सरकार के लिए झटका बताया गया है। BJP प्रदेश अध्यक्ष ने कहा कि पार्टी जनादेश स्वीकार करती है और कमियों की समीक्षा करेगी।",
-    "कोटा का नतीजा ख़ास तौर पर चुभेगा। यह लोकसभा स्पीकर ओम बिरला का इलाक़ा है और शहर में BJP अक्सर अच्छा करती रही है। कांग्रेस का कहना है कि नतीजे फ़सल के दाम, बिजली कटौती और भर्तियों में देरी पर किसानों के ग़ुस्से को दिखाते हैं।",
-    "पंचायत चुनाव ज़्यादातर स्थानीय मुद्दों और उम्मीदवारों पर लड़े जाते हैं और ज़रूरी नहीं कि विधानसभा का हाल भी यही हो। लेकिन ज़िला परिषदों के हाथ में गांवों के विकास का पैसा होता है और इन्हें चलाने वाली पार्टी का हर ब्लॉक में नेटवर्क बनता है। राजस्थान में अगला विधानसभा चुनाव 2028 के आख़िर में है।",
-    "BJP के प्रदेश नेता नतीजों पर चर्चा के लिए जयपुर में बैठक कर सकते हैं। कांग्रेस 28 दिसंबर को स्थापना दिवस की सभाओं में इस जीत का जश्न मनाने की तैयारी में है।"
-   ]
-  },
-  "st": "rajasthan",
-  "ph": [
-   "Baran, Rajasthan. File photo.",
-   "डॉ नरेश पाल मीणा",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "विश्व_आदिवासी_दिवस_आयोजन_के_अवसर_पर_उपस्थित_डॉ._नरेश_पाल_मीणा.jpg",
-   "50% 24%"
-  ]
- },
- {
-  "id": "congress-plans-vote-bachao-desh-bachao-public-meetings-in",
-  "cat": "Parties",
-  "t": "18 Dec, 12:04 PM",
-  "ts": "2026-12-18T12:04:34+05:30",
-  "imp": 4,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Congress plans 'Vote Bachao, Desh Bachao' public meetings in over 10,500 blocks on its foundation day, December 28",
-  "d": "The party says the meetings will target delimitation, the voter-roll revision and what it calls 'vote chori'; each will end with an oath to protect the Constitution.",
-  "b": [
-   "The Congress will mark its 142nd Foundation Day on December 28 with public meetings in more than 10,500 blocks across the country, under the slogan 'Vote Bachao, Desh Bachao' (save the vote, save the country). The party announced the campaign on Thursday, according to reports in ETV Bharat and the Deccan Herald.",
-   "Congress general secretary (organisation) K C Venugopal said the meetings, called Jan Sabhas, would be organised by the party's block committees. They are aimed at three things the Congress has been attacking for weeks: the delimitation exercise that will redraw Lok Sabha and Assembly seats, the Special Intensive Revision (SIR) of electoral rolls, and what the party calls 'vote chori', or vote theft.",
-   "According to the Deccan Chronicle, Venugopal accused the government of a 'hidden agenda' behind delimitation. He said the Centre pushed through the constitutional amendment on delimitation and the 33 per cent reservation for women without calling an all-party meeting, even though Congress president Mallikarjun Kharge had written four letters asking for one.",
-   "Every Jan Sabha will end with an oath to protect the Constitution, democracy and the right to vote, the party said. State units have been asked to hold the meetings at block level rather than in big cities, so that the message reaches rural voters directly.",
-   "The timing matters. Parliament's short winter session opens on December 21 and runs until December 30, so the Foundation Day meetings will fall in the middle of it. Several state Assemblies, including those of Jharkhand, Haryana and Delhi, are also meeting this month, and the delimitation bill has been debated or put to a vote in some of them. The Congress has argued that the new seat map will reduce the weight of some states and communities, a charge the BJP rejects.",
-   "The campaign also comes as the party prepares for the 2027 Assembly elections in Uttar Pradesh, Punjab, Uttarakhand and other states. Rahul and Priyanka Gandhi shared a stage at a rally in Saharanpur this week, and the party has been trying to turn its anger over the voter-roll revision into a ground-level movement.",
-   "The BJP has not yet responded to the Jan Sabha plan. Its leaders have earlier said that delimitation is a constitutional requirement and that the SIR is meant only to remove duplicate and ineligible names from voter lists. Newswalas will report on the campaign as it unfolds."
-  ],
-  "s": [
-   {
-    "n": "Deccan Herald: Congress to hold Vote Bachao rallies at 10,500 locations on Dec 28",
-    "u": "https://www.deccanherald.com/india/congress-to-hold-vote-bachao-rallies-at-10500-locations-on-dec-28-4258431"
-   },
-   {
-    "n": "ETV Bharat: Congress to hold 'Vote Bachao, Desh Bachao' rallies in over 10,500 blocks",
-    "u": "https://www.etvbharat.com/en/bharat/congress-to-hold-vote-bachao-desh-bachao-rallies-in-over-10500-blocks-on-december-28-foundation-day-enn26121707511"
-   },
-   {
-    "n": "Deccan Chronicle: Congress to hold Jan Sabhas against vote 'theft', delimitation",
-    "u": "https://www.deccanchronicle.com/nation/politics/congress-to-hold-block-level-jan-sabhas-against-vote-theft-delimitation-on-foundation-day-2014955"
-   }
-  ],
-  "hi": {
-   "h": "स्थापना दिवस पर 10,500 ब्लॉकों में कांग्रेस की 'वोट बचाओ, देश बचाओ' जनसभाएं",
-   "d": "पार्टी का कहना है कि ये सभाएं परिसीमन, वोटर लिस्ट की जांच और 'वोट चोरी' के ख़िलाफ़ होंगी। हर सभा के आख़िर में संविधान बचाने की शपथ ली जाएगी।",
-   "b": [
-    "कांग्रेस 28 दिसंबर को अपना 142वां स्थापना दिवस देश के 10,500 से ज़्यादा ब्लॉकों में जनसभाएं करके मनाएगी। नारा होगा 'वोट बचाओ, देश बचाओ'। ETV भारत और डेक्कन हेराल्ड की ख़बरों के मुताबिक़ पार्टी ने गुरुवार को इसका ऐलान किया।",
-    "कांग्रेस के संगठन महासचिव के सी वेणुगोपाल ने बताया कि ये जनसभाएं पार्टी की ब्लॉक कमेटियां करेंगी। निशाने पर तीन मुद्दे हैं: लोकसभा और विधानसभा सीटों का नया परिसीमन, वोटर लिस्ट की विशेष गहन जांच (SIR), और वह जिसे पार्टी 'वोट चोरी' कहती है।",
-    "डेक्कन क्रॉनिकल के मुताबिक़ वेणुगोपाल ने आरोप लगाया कि परिसीमन के पीछे सरकार का 'छिपा एजेंडा' है। उन्होंने कहा कि केंद्र ने परिसीमन और महिलाओं को 33 फ़ीसदी आरक्षण वाला संविधान संशोधन बिना सर्वदलीय बैठक के पास करा लिया, जबकि कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने इसके लिए चार चिट्ठियां लिखी थीं।",
-    "पार्टी ने कहा है कि हर जनसभा संविधान, लोकतंत्र और वोट के अधिकार की रक्षा की शपथ के साथ ख़त्म होगी। राज्य इकाइयों से कहा गया है कि सभाएं बड़े शहरों में नहीं, ब्लॉक स्तर पर हों, ताकि बात सीधे गांव के वोटरों तक पहुंचे।",
-    "समय भी अहम है। संसद का छोटा शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर तक चलेगा, यानी ये सभाएं सत्र के बीच में होंगी। झारखंड, हरियाणा और दिल्ली समेत कई राज्यों की विधानसभाएं भी इसी महीने बैठ रही हैं और कुछ में परिसीमन बिल पर बहस या वोटिंग हो चुकी है। कांग्रेस का कहना है कि नए नक्शे से कुछ राज्यों और समुदायों का वज़न घटेगा। बीजेपी इस आरोप को ग़लत बताती है।",
-    "यह अभियान ऐसे वक़्त आया है जब पार्टी 2027 में यूपी, पंजाब, उत्तराखंड और दूसरे राज्यों के चुनाव की तैयारी कर रही है। इसी हफ़्ते राहुल और प्रियंका गांधी ने सहारनपुर में एक साथ रैली की थी।",
-    "बीजेपी ने अभी जनसभाओं पर कुछ नहीं कहा है। उसके नेता पहले कह चुके हैं कि परिसीमन संविधान के तहत ज़रूरी है और SIR का मक़सद सिर्फ़ फ़र्ज़ी और अपात्र नाम हटाना है। Newswalas इस अभियान पर नज़र रखेगा।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Congress general secretary K C Venugopal. File photo.",
-   "Ministry of Civil Aviation",
-   "GODL-India",
-   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-   "The_Minister_of_State_for_Civil_Aviation,_Shri_K.C._Venugopal_addressing_at_the_presentation_of_the_Best_Administrator_of_the_Year_Award_instituted_by_K._Karunakaran_Foundation,_in_New_Delhi_on_December_20,_2012.jpg",
-   "50% 0%"
-  ]
- },
- {
-  "id": "big-cricket-saturday-india-and-sri-lanka-meet-in-ahmedabad",
-  "cat": "Cricket",
-  "t": "18 Dec, 6:00 AM",
-  "ts": "2026-12-18T06:00:45+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "Big cricket Saturday: India and Sri Lanka meet in Ahmedabad ODI decider at 1-1, while Harmanpreet's women chase a 2-0 lead at Newlands",
-  "d": "Rohit Sharma's 179 in Bengaluru pulled the men level; the women won the first ODI in Paarl by 80 runs. Both games are on December 19.",
-  "b": [
-   "Indian cricket fans have a double header on Saturday, December 19. The men's team takes on Sri Lanka in the third and deciding one-day international at the Narendra Modi Stadium in Ahmedabad, while the women's team plays South Africa in the second ODI at Newlands in Cape Town, according to the BCCI's match listings.",
-   "The men's series is level at 1-1. Sri Lanka won the first match in Visakhapatnam by six wickets, but India hit back in Bengaluru on Wednesday, when Rohit Sharma's 179 lifted them to 397 for eight. Sri Lanka were bowled out for 301 in 39.4 overs, giving India a 96-run win. The decider starts at 2 pm IST.",
-   "India's batting looked back to its best in Bengaluru after a shaky start to the series, but the bowling will be watched closely. Sri Lanka scored quickly in both matches, and the Ahmedabad pitch has often favoured high scores in white-ball cricket. The team management has yet to confirm whether Ishan Kishan, whose fitness was in doubt before the second match, will be available.",
-   "In South Africa, Harmanpreet Kaur's side are 1-0 up after an 80-run win at Boland Park in Paarl on Wednesday. Harmanpreet rescued India from 89 for three with a hundred, 110, and India's 286 was the highest total at the ground. The spinners then squeezed the South African chase. The second ODI starts at 5:30 pm IST, according to broadcast listings.",
-   "A win at Newlands would give India the series with a match to spare. The final ODI is on December 22 at Mangaung Oval in Bloemfontein, before a T20 International series at the end of the month. The tour began with a hard-fought drawn Test.",
-   "India's women have been in strong form this season, and the batting depth shown in Paarl, after early wickets fell, has given the team management confidence before the T20 leg. Both matches will be shown on Star Sports and streamed on JioHotstar. For the men, the result in Ahmedabad will also shape the selectors' thinking for next year's international season, with several young players pushing for places in the one-day side."
-  ],
-  "s": [
-   {
-    "n": "BCCI: India vs Sri Lanka, 3rd ODI, 19 Dec 2026",
-    "u": "https://www.bcci.tv/matches/1297d057-4e14-4fc6-a1f1-236cd5a81649/india-vs-sri-lanka"
-   },
-   {
-    "n": "BCCI: South Africa Women vs India Women, 2nd ODI, 19 Dec 2026",
-    "u": "https://www.bcci.tv/matches/242329/south-africa-women-vs-india-women/match-details"
-   },
-   {
-    "n": "VAVEL: India vs Sri Lanka 2nd ODI, India won by 96 runs",
-    "u": "https://www.vavel.com/en/cricket/2026/12/16/1283936-india-vs-sri-lanka-2nd-odi-cricket-live-latest-score-wickets-and-updates.html"
-   },
-   {
-    "n": "Wisden: SA-W vs IND-W ODIs schedule, squads, venues",
-    "u": "https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/sa-w-vs-ind-w-odis-schedule-squads-venues-match-timings"
-   }
-  ],
-  "sec": "sports",
-  "hi": {
-   "h": "शनिवार को डबल क्रिकेट: अहमदाबाद में फ़ाइनल, केपटाउन में महिला वनडे",
-   "d": "बेंगलुरु में रोहित शर्मा के 179 रनों से सीरीज़ 1-1 हुई। महिला टीम ने पार्ल में पहला वनडे 80 रन से जीता था। दोनों मैच 19 दिसंबर को हैं।",
-   "b": [
-    "क्रिकेट फ़ैंस के लिए शनिवार, 19 दिसंबर को डबल धमाका है। बीसीसीआई की लिस्ट के मुताबिक़ पुरुष टीम अहमदाबाद के नरेंद्र मोदी स्टेडियम में श्रीलंका के ख़िलाफ़ तीसरा और फ़ैसला करने वाला वनडे खेलेगी। महिला टीम केपटाउन के न्यूलैंड्स में दक्षिण अफ़्रीका से दूसरा वनडे खेलेगी।",
-    "पुरुषों की सीरीज़ 1-1 से बराबर है। श्रीलंका ने विशाखापत्तनम में पहला मैच छह विकेट से जीता था। लेकिन बुधवार को बेंगलुरु में भारत ने ज़ोरदार वापसी की। रोहित शर्मा के 179 रनों से भारत ने आठ विकेट पर 397 रन बनाए। श्रीलंका 39.4 ओवर में 301 पर सिमट गया और भारत 96 रन से जीता। फ़ाइनल मैच दोपहर 2 बजे शुरू होगा।",
-    "सीरीज़ की लड़खड़ाती शुरुआत के बाद बेंगलुरु में भारत की बल्लेबाज़ी पुराने रंग में दिखी। लेकिन गेंदबाज़ी पर नज़र रहेगी। श्रीलंका ने दोनों मैचों में तेज़ी से रन बनाए हैं, और अहमदाबाद की पिच पर सफ़ेद गेंद के मैचों में अक्सर बड़े स्कोर बनते हैं। टीम मैनेजमेंट ने अभी नहीं बताया है कि ईशान किशन खेलेंगे या नहीं। दूसरे मैच से पहले उनकी फ़िटनेस पर सवाल था।",
-    "दक्षिण अफ़्रीका में हरमनप्रीत कौर की टीम 1-0 से आगे है। बुधवार को पार्ल के बोलैंड पार्क में उसने 80 रन से जीत दर्ज की थी। भारत तीन विकेट पर 89 रन पर मुश्किल में था, तब हरमनप्रीत ने 110 रन की पारी खेलकर टीम को संभाला। भारत के 286 रन इस मैदान का सबसे बड़ा स्कोर रहे। इसके बाद स्पिनरों ने दक्षिण अफ़्रीका को बांध दिया। ब्रॉडकास्ट लिस्ट के मुताबिक़ दूसरा वनडे शाम 5:30 बजे शुरू होगा।",
-    "न्यूलैंड्स में जीत से भारत एक मैच बाक़ी रहते सीरीज़ जीत लेगा। आख़िरी वनडे 22 दिसंबर को ब्लोमफ़ोंटेन के मंगाउंग ओवल में है। इसके बाद महीने के आख़िर में टी20 सीरीज़ होगी। दौरे की शुरुआत एक कड़े मुक़ाबले वाले ड्रॉ टेस्ट से हुई थी।",
-    "इस सीज़न में महिला टीम अच्छी लय में है। पार्ल में शुरुआती विकेट गिरने के बाद दिखी बल्लेबाज़ी की गहराई से टी20 मुक़ाबलों से पहले टीम मैनेजमेंट का भरोसा बढ़ा है। दोनों मैच स्टार स्पोर्ट्स पर दिखाए जाएंगे और जियोहॉटस्टार पर स्ट्रीम होंगे। पुरुषों के लिए अहमदाबाद का नतीजा अगले साल के अंतरराष्ट्रीय सीज़न को लेकर चयनकर्ताओं की सोच पर भी असर डालेगा, क्योंकि कई युवा खिलाड़ी वनडे टीम में जगह के लिए दावा ठोक रहे हैं।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "An aerial view of the Narendra Modi Stadium in Ahmedabad, venue of Saturday's deciding ODI. File photo.",
-   "Brihaspati",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Aerial_view_of_Narendra_Modi_Stadium.jpg",
-   ""
-  ]
- },
- {
-  "id": "no-paper-was-compromised-nta-warns-ugc-net-candidates",
-  "cat": "Exams",
-  "t": "18 Dec, 6:00 AM",
-  "ts": "2026-12-18T06:00:45+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "'No paper was compromised': NTA warns UGC-NET candidates against fraudsters selling a fake English question paper for Rs 10,000",
-  "d": "The testing agency has filed a complaint with Delhi Police's cyber unit and asked students not to fall for leak claims on social media during the December exam cycle.",
-  "b": [
-   "The National Testing Agency has warned candidates of the UGC-NET December 2026 exam against fraudsters who are offering a so-called leaked English question paper online for Rs 10,000, according to Business Today. The agency said no question paper had been compromised.",
-   "In a public advisory issued on Thursday, the NTA said the claims being circulated on social media and messaging apps were false and were designed to cheat anxious students. It said it had filed a complaint with the Intelligence Fusion and Strategic Operations unit of the Delhi Police, which handles cyber crime, so that those behind the posts can be traced.",
-   "The UGC-NET is held twice a year to decide eligibility for assistant professor posts and for Junior Research Fellowships in Indian universities and colleges. Lakhs of candidates take it in each cycle, across more than 80 subjects. Admit cards for the December session were released earlier this month, and the exam is being held in phases on a computer-based format.",
-   "The agency asked candidates to rely only on its official websites, ugcnet.nta.nic.in and nta.ac.in, for information, and not to pay anyone who promises question papers or guaranteed results. It also urged students to report such offers to the police or to the agency.",
-   "Fake paper-leak offers have become a common scam around big exams, but the NTA has extra reason to act quickly. In 2024, the UGC-NET June exam was cancelled a day after it was held, after the Education Ministry received inputs that its integrity may have been compromised, and the exam had to be held again. That episode, along with the NEET-UG controversy the same year, led to a high-level review of the agency's working and new rules against unfair means in public exams.",
-   "Under the Public Examinations (Prevention of Unfair Means) Act, 2024, leaking papers or helping others cheat can lead to jail terms of up to ten years and heavy fines. Police have in recent years arrested several people for running Telegram and WhatsApp groups that sold fake papers to students before major exams."
-  ],
-  "s": [
-   {
-    "n": "Business Today: 'No paper was compromised': NTA warns against fake UGC NET English paper being sold for Rs 10,000",
-    "u": "https://www.businesstoday.in/education/exams/story/no-paper-was-compromised-nta-warns-against-fake-ugc-net-english-paper-being-sold-for-rs10000-574138-2026-12-17"
-   },
-   {
-    "n": "Shiksha: UGC NET admit card 2026 for December session",
-    "u": "https://www.shiksha.com/news/sarkari-exams-ugc-net-admit-card-2026-live-direct-link-to-download-hall-ticket-ugcnet-nta-nic-in-blogId-248480"
-   }
-  ],
-  "sec": "education",
-  "hi": {
-   "h": "यूजीसी-नेट पेपर लीक नहीं हुआ, 10 हज़ार में 'पेपर' बेचने वाले ठग: एनटीए",
-   "d": "परीक्षा एजेंसी ने दिल्ली पुलिस की साइबर यूनिट में शिकायत दर्ज कराई है और छात्रों से सोशल मीडिया पर लीक के दावों के झांसे में न आने को कहा है।",
-   "b": [
-    "नेशनल टेस्टिंग एजेंसी (एनटीए) ने यूजीसी-नेट दिसंबर 2026 के उम्मीदवारों को उन ठगों से सावधान किया है जो ऑनलाइन अंग्रेज़ी का कथित 'लीक' पेपर 10,000 रुपये में बेच रहे हैं। बिज़नेस टुडे के मुताबिक़ एजेंसी ने साफ़ कहा है कि कोई भी पेपर लीक नहीं हुआ है।",
-    "गुरुवार को जारी पब्लिक एडवाइज़री में एनटीए ने कहा कि सोशल मीडिया और मैसेजिंग ऐप पर फैलाए जा रहे ये दावे झूठे हैं और परेशान छात्रों को ठगने के लिए हैं। एजेंसी ने बताया कि उसने दिल्ली पुलिस की साइबर अपराध देखने वाली आईएफ़एसओ यूनिट में शिकायत दर्ज कराई है, ताकि इन पोस्ट के पीछे के लोगों का पता लगाया जा सके।",
-    "यूजीसी-नेट साल में दो बार होता है। इससे तय होता है कि कौन कॉलेजों और विश्वविद्यालयों में असिस्टेंट प्रोफ़ेसर बनने और जूनियर रिसर्च फ़ेलोशिप के योग्य है। हर बार 80 से ज़्यादा विषयों में लाखों उम्मीदवार यह परीक्षा देते हैं। दिसंबर सत्र के एडमिट कार्ड इस महीने की शुरुआत में जारी हुए थे और परीक्षा कंप्यूटर पर कई चरणों में हो रही है।",
-    "एजेंसी ने उम्मीदवारों से कहा है कि जानकारी के लिए सिर्फ़ उसकी आधिकारिक वेबसाइटों ugcnet.nta.nic.in और nta.ac.in पर भरोसा करें। पेपर या पक्के नतीजे का वादा करने वाले किसी को पैसे न दें। एजेंसी ने छात्रों से ऐसे ऑफ़र की शिकायत पुलिस या एनटीए से करने को भी कहा है।",
-    "बड़ी परीक्षाओं के आसपास पेपर लीक के झूठे ऑफ़र अब आम ठगी बन गए हैं। लेकिन एनटीए के पास जल्दी क़दम उठाने की ख़ास वजह है। 2024 में यूजीसी-नेट जून की परीक्षा होने के अगले ही दिन रद्द कर दी गई थी। शिक्षा मंत्रालय को सूचना मिली थी कि परीक्षा की शुचिता से समझौता हुआ हो सकता है, और परीक्षा दोबारा करानी पड़ी थी। उसी साल नीट-यूजी विवाद के साथ इस घटना के बाद एजेंसी के कामकाज की उच्च-स्तरीय समीक्षा हुई और सरकारी परीक्षाओं में नक़ल रोकने के नए नियम बने।",
-    "सार्वजनिक परीक्षा (अनुचित साधनों की रोकथाम) क़ानून, 2024 के तहत पेपर लीक करने या नक़ल में मदद करने पर दस साल तक की जेल और भारी जुर्माना हो सकता है। हाल के सालों में पुलिस ने बड़ी परीक्षाओं से पहले छात्रों को नक़ली पेपर बेचने वाले टेलीग्राम और व्हाट्सऐप ग्रुप चलाने वाले कई लोगों को गिरफ़्तार किया है।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "Students sit an exam at a school in Jaura. File photo.",
-   "Yann (talk)",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Exams_in_Jaura,_India.jpg",
-   ""
-  ]
- },
- {
-  "id": "isro-s-year-in-review-first-geosynchronous-imaging-satellite",
-  "cat": "Space",
-  "t": "18 Dec, 6:00 AM",
-  "ts": "2026-12-18T06:00:45+05:30",
-  "imp": 3,
-  "art": [
-   "parliament",
-   28
-  ],
-  "h": "ISRO's year in review: first geosynchronous imaging satellite, NavIC back with four satellites and big engine tests, but PSLV-C62 loss and Gaganyaan delay",
-  "d": "The Department of Space's year-end review lists EOS-05 and NVS-03 as the big wins of 2026; the first uncrewed Gaganyaan flight has slipped to next year.",
-  "b": [
-   "India's space programme had a mixed but busy 2026, according to the Department of Space's year-end review released on Thursday and reported by IANS, The Hawk and The Policy Edge.",
-   "The biggest success listed was the launch of EOS-05, India's first earth observation satellite in geosynchronous orbit. It was carried by GSLV-F17 from the Satish Dhawan Space Centre at Sriharikota on September 4, placed in its planned transfer orbit and then raised to its final position, the review said. From such a high orbit, a satellite can watch the same part of the country continuously, which helps in tracking cyclones, floods and forest fires.",
-   "The review also said that NavIC, India's own satellite navigation system, had been restored. GSLV-F18 launched the NVS-03 satellite on October 30, and it became operational on December 3, bringing the number of working satellites providing position, navigation and timing services back to four. NavIC had been running with too few healthy satellites after earlier failures, which had limited its use in phones and vehicles.",
-   "On rockets, ISRO reported several engine milestones. They included a 200-second hot test of the PS4 engine with a carbon-composite nozzle, a test of a semi-cryogenic engine power-head at 200 tonnes of thrust, and the first ignition, on October 9, and a 200-second test of a gas generator for a new liquid oxygen and methane engine meant for a future launch vehicle, according to the reports.",
-   "Not everything went to plan. The PSLV-C62 mission carrying the EOS-N1 satellite was lost on January 12 after a problem in the rocket's third stage, the review noted. The first uncrewed test flight of Gaganyaan, India's human spaceflight programme, has also slipped, with one tracker listing it for no earlier than February 2027. ISRO did carry out a new test of the crew module's main parachutes this year.",
-   "The year also saw growth in private space activity, with the space industry body ISpA noting the first Indian private rocket to reach orbit. The government has set targets of an Indian space station by 2035 and a crewed Moon landing by 2040, and next year's Gaganyaan flights will be watched closely as the first big step."
-  ],
-  "s": [
-   {
-    "n": "The Hawk (IANS): ISRO advances satellite imaging, navigation, engine development in 2026",
-    "u": "https://www.thehawk.in/news/economy-and-business/isro-advances-satellite-imaging-navigation-engine-development-in-2026"
-   },
-   {
-    "n": "The Policy Edge: India's 2026 space review",
-    "u": "https://www.policyedge.in/p/indias-2026-space-review-satellite-navigation-restored-first-private-rocket-reaches-orbit"
-   },
-   {
-    "n": "Revoi: Department of Space year-end review 2026",
-    "u": "https://english.revoi.in/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
-   },
-   {
-    "n": "Argus: EOS-05 launch, NavIC services restored",
-    "u": "https://argusenglish.in/national/indias-space-power-gets-a-boost-eos-05-launch-navic-services-restored"
-   }
-  ],
-  "sec": "tech",
-  "hi": {
-   "h": "इसरो का 2026: नाविक की वापसी, पर गगनयान में देरी",
-   "d": "अंतरिक्ष विभाग की सालाना समीक्षा में ईओएस-05 और एनवीएस-03 को बड़ी कामयाबी बताया गया है। गगनयान की पहली मानवरहित उड़ान अगले साल तक खिसक गई है।",
-   "b": [
-    "भारत के अंतरिक्ष कार्यक्रम के लिए 2026 व्यस्त रहा, जिसमें कामयाबी भी मिली और झटके भी लगे। गुरुवार को जारी अंतरिक्ष विभाग की सालाना समीक्षा में यह बात सामने आई है। आईएएनएस, द हॉक और द पॉलिसी एज ने इसकी रिपोर्ट दी है।",
-    "सबसे बड़ी कामयाबी ईओएस-05 का लॉन्च रहा। यह जियोसिंक्रोनस कक्षा में भारत का पहला अर्थ ऑब्ज़र्वेशन सैटेलाइट है। समीक्षा के मुताबिक़ इसे 4 सितंबर को श्रीहरिकोटा से जीएसएलवी-एफ़17 रॉकेट ने लॉन्च किया, तय कक्षा में पहुंचाया और फिर इसकी अंतिम जगह तक ऊपर उठाया गया। इतनी ऊंचाई से सैटेलाइट देश के एक ही हिस्से पर लगातार नज़र रख सकता है। इससे चक्रवात, बाढ़ और जंगल की आग पर नज़र रखने में मदद मिलती है।",
-    "समीक्षा में यह भी बताया गया कि भारत का अपना नेविगेशन सिस्टम नाविक फिर से चालू हो गया है। जीएसएलवी-एफ़18 ने 30 अक्टूबर को एनवीएस-03 सैटेलाइट लॉन्च किया, जो 3 दिसंबर से काम करने लगा। इससे लोकेशन, नेविगेशन और टाइमिंग की सेवाएं देने वाले सैटेलाइट फिर चार हो गए हैं। पहले की नाकामियों के बाद नाविक के पास काफ़ी सही सैटेलाइट नहीं थे, जिससे फ़ोन और गाड़ियों में इसका इस्तेमाल सीमित हो गया था।",
-    "रॉकेट के मोर्चे पर इसरो ने इंजन के कई अहम परीक्षण किए। रिपोर्टों के मुताबिक़ इनमें कार्बन-कंपोज़िट नोज़ल वाले पीएस4 इंजन का 200 सेकंड का हॉट टेस्ट, 200 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन के पावर-हेड का टेस्ट, और भविष्य के रॉकेट के लिए बन रहे लिक्विड ऑक्सीजन-मीथेन इंजन के गैस जनरेटर की 9 अक्टूबर को पहली इग्निशन और फिर 200 सेकंड का टेस्ट शामिल हैं।",
-    "सब कुछ योजना के मुताबिक़ नहीं हुआ। समीक्षा में बताया गया कि ईओएस-एन1 सैटेलाइट ले जा रहा पीएसएलवी-सी62 मिशन 12 जनवरी को रॉकेट के तीसरे चरण में गड़बड़ी से नाकाम हो गया। भारत के मानव अंतरिक्ष मिशन गगनयान की पहली मानवरहित परीक्षण उड़ान भी टल गई है। एक ट्रैकर के मुताबिक़ यह फ़रवरी 2027 से पहले नहीं होगी। हालांकि इसरो ने इस साल क्रू मॉड्यूल के मुख्य पैराशूट का नया परीक्षण किया।",
-    "इस साल निजी कंपनियों की अंतरिक्ष गतिविधियां भी बढ़ीं। अंतरिक्ष उद्योग की संस्था इसपा ने पहले भारतीय निजी रॉकेट के कक्षा में पहुंचने का ज़िक्र किया है। सरकार ने 2035 तक भारतीय अंतरिक्ष स्टेशन और 2040 तक चांद पर इंसान उतारने का लक्ष्य रखा है। अगले साल गगनयान की उड़ानों पर सबकी नज़र रहेगी, क्योंकि यह उस दिशा में पहला बड़ा क़दम होगा।"
-   ]
-  },
-  "nat": 1,
-  "ph": [
-   "The Satish Dhawan Space Centre, Sriharikota. File photo.",
-   "Planet Labs, Inc.",
-   "CC BY-SA 4.0",
-   "https://creativecommons.org/licenses/by-sa/4.0",
-   "Satish_Dhawan_Space_Centre,_India_by_Planet_Labs.jpg",
-   ""
   ]
  }
 ]

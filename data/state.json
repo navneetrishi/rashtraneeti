@@ -1,34 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-10T22:26:49+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-11T04:50:00+00:00",
-   "mode": "manual",
-   "written": [
-    "gukesh-loses-world-chess-crown-as-uzbekistan-s-javokhir",
-    "kharge-calls-the-planned-delimitation-commission-a-rubber",
-    "modi-lands-in-canada-on-his-four-nation-tour-as-rubio-says",
-    "no-confidence-motion-against-mohan-yadav-government-falls-on",
-    "row-over-friday-holiday-in-bihar-s-urdu-schools-giriraj",
-    "delhi-assembly-meets-today-to-ratify-the-women-s-quota-and",
-    "a-green-turban-doesn-t-make-anyone-a-farmer-bhagwant-mann"
-   ],
-   "archive": [],
-   "errors": [
-    "2026-12-11-morning.json: Bihar raises paddy procurement target to 50 lakh tonnes, giv: article too short (239 words)"
-   ],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-11T04:52:53+00:00",
    "mode": "manual",
@@ -2123,6 +2098,37 @@
   },
   {
    "at": "2026-12-21T05:18:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T05:33:55+00:00",
+   "mode": "manual",
+   "written": [
+    "take-your-children-to-the-fields-to-meet-farmers-yogi-urges",
+    "notification-out-for-12-up-legislative-council-seats",
+    "allahabad-high-court-orders-entire-powayan-police-station",
+    "pil-in-allahabad-high-court-seeks-to-stop-cm-kamal-scheme",
+    "yogi-hears-complaints-at-lucknow-janata-darshan-says-his",
+    "up-becomes-first-state-with-an-sop-for-survivors-of-sexual",
+    "mathura-police-shoot-and-arrest-burglary-suspect-carrying-rs",
+    "disagree-but-keep-the-dignity-of-debate-om-birla-s-call-as-a",
+    "sensex-slips-over-300-points-in-early-trade-as-nifty-drops",
+    "bank-of-maharashtra-cyber-heist-rs-92-54-crore-siphoned-from",
+    "iran-s-revolutionary-guards-say-two-violating-tankers",
+    "avengers-doomsday-needs-about-rs-14-crore-on-monday-to-pass",
+    "shreyas-iyer-s-young-india-take-on-sri-lanka-in-the-first",
+    "rrb-ntpc-graduate-level-final-result-out-region-by-region",
+    "no-new-nipah-case-in-telangana-for-another-day-all-14"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-21T05:34:54+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
