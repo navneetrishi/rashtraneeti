@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-13T06:25:22+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T06:30:26+00:00",
-   "mode": "manual",
-   "written": [
-    "bhagwant-mann-meets-governor-kataria-over-gujarat-gurdwara",
-    "bhajanlal-sharma-flags-off-15-day-road-safety-drive-in",
-    "yogi-launches-rani-laxmibai-scooty-scheme-in-lucknow-25-561",
-    "supreme-court-sets-up-special-three-judge-bench-under",
-    "sukhu-orders-warm-clothing-boots-and-rain-gear-for-police-on",
-    "over-600-new-officers-pass-out-of-ima-dehradun-in-the-rain",
-    "vaishali-buddhist-conference-ends-today-with-monks-and",
-    "lakhimpur-children-s-deaths-tests-rule-out-a-virus-and-find",
-    "belgian-prime-minister-bart-de-wever-resigns-after-coalition",
-    "gunman-wearing-swastika-on-body-armour-attacks-milwaukee",
-    "sachin-bansal-s-navi-files-for-rs-3-000-crore-ipo-its-second",
-    "week-ahead-for-markets-november-inflation-data-on-monday",
-    "shah-rukh-khan-s-king-trailer-expected-on-monday-ten-days",
-    "ugc-net-december-2026-exams-begin-monday-and-run-till",
-    "khelo-india-youth-games-titli-maji-wins-45kg-weightlifting"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-13T06:31:38+00:00",
    "headlines": 260,
@@ -2155,6 +2124,41 @@
   },
   {
    "at": "2026-12-22T11:36:53+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T14:33:45+00:00",
+   "mode": "manual",
+   "written": [
+    "pwd-worker-asleep-in-tubewell-room-burned-to-death-in",
+    "mba-bba-or-nursing-for-rs-40-000-four-held-in-muzaffarnagar",
+    "landlord-tenant-cases-stuck-in-up-high-court-tells-rent",
+    "selling-your-factory-plot-lease-in-up-won-t-attract-gst-says",
+    "they-came-to-lock-meerut-s-development-office-then-their-own",
+    "cm-kamal-money-2-74-lakh-women-in-aligarh-still-waiting-as-1",
+    "obey-our-order-or-come-to-court-high-court-gives-up",
+    "himachal-to-pay-rs-170-a-kg-for-natural-turmeric",
+    "two-long-delayed-ganga-bridges-get-2027-deadlines-from-bihar",
+    "rajya-sabha-clears-bill-to-save-delhi-s-unauthorised",
+    "hasina-says-she-may-fly-home-between-december-25-and-27-get",
+    "stop-pointing-fingers-india-rejects-pakistan-s-charge-over",
+    "63-indians-have-died-after-joining-the-russian-army-122-are",
+    "several-indians-among-12-workers-killed-in-sharjah-bus-crash",
+    "you-can-now-bid-for-small-company-ipos-with-rs-1-lakh-not-rs",
+    "five-more-rare-diseases-get-government-help-of-up-to-rs-50",
+    "axar-strikes-twice-in-his-first-over-kamindu-mendis-hits",
+    "christmas-at-home-akshay-saif-thriller-haiwaan-and-imran",
+    "we-will-build-the-dam-and-give-your-water-shivakumar-answers"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T14:33:53+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
