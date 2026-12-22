@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-12T18:39:54+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-12T18:44:02+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-12T18:46:23+00:00",
    "headlines": 260,
@@ -2113,6 +2099,39 @@
   },
   {
    "at": "2026-12-22T03:50:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T05:31:37+00:00",
+   "mode": "manual",
+   "written": [
+    "modi-opens-100-bed-eye-hospital-in-varanasi-rs-10-000",
+    "modi-to-visit-charan-singh-s-village-in-hapur-on-wednesday",
+    "778-voter-cards-found-in-a-sack-at-an-aligarh-shop-shown-as",
+    "family-says-wrong-blood-killed-new-mother-at-lucknow-s-queen",
+    "eight-trains-to-be-held-up-to-four-hours-from-today-as",
+    "719-coders-240-teams-27-states-asia-west-programming-contest",
+    "kanpur-s-7-610-lawyers-vote-today-55-candidates-15-posts-and",
+    "foreigners-and-oci-cardholders-can-t-join-protests-in-india",
+    "magnitude-4-0-earthquake-shakes-dakshina-kannada-at-7-20-am",
+    "over-1-000-want-a-bjp-ticket-and-nearly-700-a-congress-one",
+    "world-needs-indigenous-knowledge-sonam-wangchuk-talks-tribal",
+    "narmada-water-to-reach-vindhya-nabin-and-mohan-yadav-to-open",
+    "indigo-now-flies-68-of-every-100-domestic-passengers-a",
+    "sensex-slips-up-to-500-points-after-a-flat-start-nifty-near",
+    "king-nears-rs-40-crore-in-advance-sales-two-days-before",
+    "filipino-worker-killed-in-strike-on-saudi-arabia-s-jazan",
+    "india-vs-sri-lanka-in-rajkot-tonight-batters-pitch-dew-to"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T05:31:51+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
