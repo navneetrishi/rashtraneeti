@@ -408,7 +408,7 @@ def slug(text, taken):
         s = s[:61].rsplit("-", 1)[0]
     s = s or "story"
     base, i = s, 2
-    while s in taken or os.path.exists(os.path.join(SITE, "news", s + ".html")):  # never reuse an old story's page
+    while s in taken or sitegen.page_exists(s):  # never reuse an old story's page
         s, i = f"{base}-{i}", i + 1
     return s
 
@@ -497,7 +497,7 @@ def prune(stories):
         arc = load(f"archive/{month}.json", [])
         arc.append(s)
         save(f"archive/{month}.json", arc)
-        # Keep the photo: the story's own page (site/news/<id>.html) stays online and shows it.
+        # Keep the photo: the story's own page (site/<category>/<id>.html) stays online and shows it.
     return keep
 
 
@@ -519,19 +519,20 @@ def build_site(stories, briefs):
           f"window.PHOTOS={json.dumps(photos, ensure_ascii=False)};\n")
     open(os.path.join(SITE, "news.js"), "w", encoding="utf-8").write(js)
     open(os.path.join(SITE, "version.txt"), "w").write(stamp)
-    import timeline  # archive of past events: archive.js, archive.html and their story pages
-    arc_dates, arc_photos, arc_stories = timeline.build()
-    cfg = sitegen.build(stories, photos, NOW, arc_dates, arc_photos, arc_stories)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
+    import timeline  # archive of past events: archive.js and archive.html
+    arc_photos, arc_stories = timeline.build()
+    cfg = sitegen.build(stories, photos, NOW, arc_photos, arc_stories)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
     idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour (read after build, which sets the analytics tag)
     page = open(idx, encoding="utf-8").read()
     page = re.sub(r'(news|config|archive)\.js\?v=[^"]*"', lambda m: f'{m.group(1)}.js?v={NOW:%Y%m%d%H%M}"', page)
     page = re.sub(r'<meta name="google-adsense-account" content="[^"]*">',
                   f'<meta name="google-adsense-account" content="{html.escape(cfg["adsense"]["client"])}">', page)
     open(idx, "w", encoding="utf-8").write(page)
+    sitegen.category_pages(cfg)
     base = cfg["base_url"]
     # RSS feed of the latest stories (Hindi first, as on the site)
     items = "".join(
-        f"<item><title>{html.escape((s.get('hi') or {}).get('h') or s['h'])}</title><link>{base}news/{s['id']}.html</link><guid isPermaLink=\"false\">{s['id']}</guid>"
+        f"<item><title>{html.escape((s.get('hi') or {}).get('h') or s['h'])}</title><link>{base}{sitegen.story_path(s)}</link><guid isPermaLink=\"false\">{s['id']}</guid>"
         f"<pubDate>{dt.datetime.fromisoformat(s['ts']).strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>"
         f"<description>{html.escape((s.get('hi') or {}).get('d') or s['d'])}</description></item>" for s in stories[:40])
     open(os.path.join(SITE, "feed.xml"), "w", encoding="utf-8").write(

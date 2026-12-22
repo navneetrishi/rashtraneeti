@@ -6,15 +6,24 @@ Reads site.json (repo root) and writes into site/:
   ads.txt        authorised ad sellers (AdSense line plus any extra lines)
   robots.txt     lets crawlers in and points them to the sitemap
   sitemap.xml    home page, policy pages and one page per story
-  news/<id>.html a plain, crawlable page per story (Hindi first) for search
+  <category>/<id>.html
+                 a plain, crawlable page per story (Hindi first) for search
                  engines, ad reviewers and link previews; readers who switch
-                 language go on to the main site
+                 language go on to the main site. The category is the story's
+                 state (uttar-pradesh/...), or else national, business, sports...
+  <category>/index.html
+                 the main site opened on that category, copied from index.html
+  news/<id>.html only for stories published before categories were added to
+                 addresses (Dec 2026): sends the old link to the new address
 """
 import datetime as dt
+import glob
 import html
 import json
 import os
 import re
+
+from states import BY_KEY, HI_NAME, STATES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
@@ -54,6 +63,38 @@ MONTHS_HI = ["जनवरी", "फ़रवरी", "मार्च", "अप
 def hi_date(d):
     d = dt.date.fromisoformat(d)
     return f"{d.day} {MONTHS_HI[d.month - 1]} {d.year}"
+
+
+# ---------------------------------------------------------------- addresses
+# Keep in step with catOf() and SECTIONS in site/index.html. The sections politics (default) and india share "national".
+SECTION_CATS = {"national": ("National", "देश"), "politics": ("Politics", "राजनीति"), "world": ("World", "दुनिया"),
+                "business": ("Business", "कारोबार"), "sports": ("Sports", "खेल"), "entertainment": ("Entertainment", "मनोरंजन"),
+                "tech": ("Tech and science", "टेक और विज्ञान"), "health": ("Health", "सेहत"),
+                "education": ("Education and jobs", "शिक्षा और नौकरी")}
+OTHER_VIEWS = {"archive": ("Archive", "आर्काइव"), "states": ("All states", "सभी राज्य")}
+
+
+def category(s):
+    """The first part of a story's address: its state, or else its section."""
+    if s.get("st"):
+        return s["st"]
+    sec = s.get("sec") or "politics"
+    return "national" if sec in ("politics", "india") else sec
+
+
+def cat_names(cat):
+    """(English, Hindi) name of a category."""
+    return (BY_KEY[cat][1], HI_NAME[cat]) if cat in BY_KEY else SECTION_CATS[cat]
+
+
+def story_path(s):
+    """Address of a story below the site root. GitHub Pages serves <path>.html at <path>."""
+    return f"{category(s)}/{s['id']}"
+
+
+def page_exists(sid):
+    """True if any story, in any category, has ever used this id."""
+    return bool(glob.glob(os.path.join(SITE, "*", sid + ".html")))
 
 
 def esc(s):
@@ -96,14 +137,22 @@ def share_bar(title, url, end=False):
             + f'<button type="button" class="cp" data-share="copy">{_svg("ln")}<span class="lbl">लिंक कॉपी करें</span></button></div>')
 
 
-def share_js(sid, st):
-    """Copy and native share; and ?l=en or ?l=reg (set by the main site's share links) opens the story on the main site
-    in the language the sharer was reading. Link previews and search engines read this page as it is."""
+def share_js(sid, cat, st, in_app):
+    """Copy and native share, and the handover to the main site, which shows the same story at the same address with the
+    language switch. It happens when the link asks for a language (?l=en or ?l=reg, set by the main site's share links),
+    when the reader has chosen English or the state's language before, and when they are already reading on the main site
+    in this tab (so reloading keeps their view). ?p=1 always stays here. Search engines and link previews read this page
+    as it is. Stories that have left the main site's data (in_app false) have no handover."""
+    handover = ""
+    if in_app:
+        handover = ("var q=new URLSearchParams(location.search),l=q.get('l');"
+                    "try{var s=localStorage;if(l==='en'){s.setItem('rn-lang','en');" + (f"s.removeItem('rn-reg-{st}')" if st else "") + "}"
+                    + (f"if(l==='reg')s.setItem('rn-reg-{st}','1');" if st else "")
+                    + "if(!q.has('p')&&(s.getItem('rn-lang')==='en'||sessionStorage.getItem('nw-app')"
+                    + (f"||s.getItem('rn-reg-{st}')==='1'" if st else "")
+                    + f")){{location.replace('/{cat}/?s={sid}');return}}}}catch(e){{}}")
     return ("<script>(function(){var d=document;if(navigator.share)d.documentElement.classList.add('can-share');"
-            "var l=new URLSearchParams(location.search).get('l');"
-            f"try{{if(l==='en'){{localStorage.setItem('rn-lang','en');location.replace('../#story-{sid}');return}}"
-            + (f"if(l==='reg'){{localStorage.setItem('rn-reg-{st}','1');location.replace('../#story-{sid}');return}}" if st else "")
-            + "}catch(e){}"
+            + handover +
             "d.addEventListener('click',function(e){var b=e.target.closest('[data-share]');if(!b)return;var r=b.closest('.share'),u=r.dataset.u,t=r.dataset.t;"
             "if(b.dataset.share==='native'){navigator.share({title:t,text:t,url:u}).catch(function(){});return}"
             "var s=b.querySelector('.lbl'),o=s.textContent,ok=function(){s.textContent='लिंक कॉपी हो गया';b.classList.add('ok');setTimeout(function(){s.textContent=o;b.classList.remove('ok')},2000)};"
@@ -111,11 +160,13 @@ def share_js(sid, st):
             "})()</script>")
 
 
-def story_page(s, cfg, photo):
+def story_page(s, cfg, photo, in_app=True):
     hi = s.get("hi") or {}
     h, d, body, lang = (hi.get("h"), hi.get("d"), hi.get("b"), "hi") if hi.get("h") else (s["h"], s["d"], s["b"], "en")
     base = cfg["base_url"]
-    url = f"{base}news/{s['id']}.html"
+    cat = category(s)
+    cat_en, cat_hi = cat_names(cat)
+    url = base + story_path(s)
     img = f"{base}img/{s['id']}.jpg" if photo else ""
     pub = s["ts"]
     arc = s.get("ev")
@@ -123,7 +174,7 @@ def story_page(s, cfg, photo):
         pub = f'{s["arc"]}T12:00:00+05:30'
     ld = {
         "@context": "https://schema.org", "@type": "NewsArticle", "headline": h[:110], "description": d,
-        "datePublished": pub, "dateModified": pub, "inLanguage": lang, "mainEntityOfPage": url,
+        "datePublished": pub, "dateModified": pub, "inLanguage": lang, "mainEntityOfPage": url, "articleSection": cat_en,
         "author": {"@type": "Organization", "name": cfg["publisher_name"]},
         "publisher": {"@type": "Organization", "name": cfg["publisher_name"]},
     }
@@ -131,7 +182,6 @@ def story_page(s, cfg, photo):
         ld["image"] = [img]
     if arc:
         ld["temporalCoverage"] = arc
-        ld["articleSection"] = "Archive"
     other = "English" if lang == "hi" else "हिन्दी"
     cap = ""
     if photo:
@@ -150,14 +200,76 @@ def story_page(s, cfg, photo):
             + f'<meta property="og:image" content="{esc(img or base + "brand/og-default.jpg")}"><meta name="twitter:card" content="summary_large_image">'
             + f'<meta property="article:published_time" content="{esc(pub)}">'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
-            f'<style>{SHARE_CSS}</style>{share_js(esc(s["id"]), s.get("st", ""))}')
+            f'<style>{SHARE_CSS}</style>{share_js(esc(s["id"]), cat, s.get("st", ""), in_app)}')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
-    inner = (f'<article><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{share_bar(h, url)}{pic}{cap}{paras}{share_bar(h, url, True)}'
-             f'<p class="langs"><a href="../#story-{esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> {arclink}<a href="../#national">सभी ख़बरें</a></p></article>')
+    more = f'<a href="./?s={esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> ' if in_app else ""
+    inner = (f'<article><p class="langs" style="margin:18px 0 0"><a href="./">{esc(cat_hi)}</a></p><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{share_bar(h, url)}{pic}{cap}{paras}{share_bar(h, url, True)}'
+             f'<p class="langs">{more}{arclink}<a href="../">सभी ख़बरें</a></p></article>')
     return shell(h, d, url, lang, inner, head, depth=1)
 
 
-def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=()):
+def moved_page(s, cfg, photo):
+    """At an address a story used to have: sends readers and search engines to the new one. Link previews still work."""
+    v = s["hi"] if (s.get("hi") or {}).get("h") else s
+    url = cfg["base_url"] + story_path(s)
+    img = cfg["base_url"] + (f"img/{s['id']}.jpg" if photo else "brand/og-default.jpg")
+    return (f'<!DOCTYPE html>\n<html lang="{"hi" if v is not s else "en"}">\n<head>\n<meta charset="utf-8">\n<title>{esc(v["h"])} | Newswalas</title>\n'
+            f'<link rel="canonical" href="{esc(url)}">\n<script>location.replace("/{esc(story_path(s))}"+location.search)</script>\n'
+            f'<meta http-equiv="refresh" content="0; url={esc(url)}">\n'
+            f'<meta property="og:type" content="article"><meta property="og:title" content="{esc(v["h"])}"><meta property="og:description" content="{esc(v["d"])}">'
+            f'<meta property="og:url" content="{esc(url)}"><meta property="og:image" content="{esc(img)}"><meta name="twitter:card" content="summary_large_image">\n'
+            f'</head>\n<body><p><a href="{esc(url)}">{esc(v["h"])}</a></p></body>\n</html>\n')
+
+
+def pruned_stories():
+    """Stories that have left the front page (data/archive/*.json). Their pages stay online."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "archive", "*.json"))):
+        out += json.load(open(f, encoding="utf-8"))
+    return out
+
+
+def write_stories(stories, photos, cfg, live_ids):
+    """One page per story in its category's folder, and a redirect at every other address it has had."""
+    by_id = {s["id"]: s for s in stories}
+    for s in stories:
+        path = os.path.join(SITE, story_path(s) + ".html")
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        open(path, "w", encoding="utf-8").write(story_page(s, cfg, photos.get(s["id"]), s["id"] in live_ids))
+    # news/<id>.html from before categories, and stories whose state or section was corrected later
+    for path in glob.glob(os.path.join(SITE, "*", "*.html")):
+        cat, name = os.path.split(os.path.relpath(path, SITE))
+        s = by_id.get(name[:-5])
+        if s and cat != category(s):
+            open(path, "w", encoding="utf-8").write(moved_page(s, cfg, photos.get(s["id"])))
+
+
+def category_pages(cfg):
+    """<category>/index.html, archive/ and states/: index.html with that page's title and address, so that opening or
+    reloading /uttar-pradesh/ works on a static host. Edit index.html, not these copies."""
+    page = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
+    # Data files are versioned by the clock here, so these copies change only when index.html does, not on every publish.
+    page = re.sub(r'<script src="/(config|news)\.js\?v=[^"]*"[^>]*></script>',
+                  lambda m: f"""<script>document.write('<script src="/{m.group(1)}.js?v='+Math.floor(Date.now()/3e5)+'"><\\/script>')</script>""", page)
+    page = re.sub(r"archive\.js\?v=[0-9]*", "archive.js?v=", page)
+    names = {**{s[0]: cat_names(s[0]) for s in STATES}, **SECTION_CATS, **OTHER_VIEWS}
+    for cat, (en, hi) in names.items():
+        title = f"{hi} की ख़बरें" if cat not in OTHER_VIEWS else hi
+        desc = f"{hi} की ताज़ा ख़बरें हिन्दी और अंग्रेज़ी में। {en} news on Newswalas." if cat not in OTHER_VIEWS else f"Newswalas: {hi}. {en}."
+        url = f"{cfg['base_url']}{cat}/"
+        out = page
+        for pat, new in [(r"<title>.*?</title>", f"<title>{esc(title)} | Newswalas</title>"),
+                         (r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{esc(desc)}">'),
+                         (r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{esc(title)} | Newswalas">'),
+                         (r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{esc(url)}"><meta property="og:url" content="{esc(url)}">')]:
+            out, n = re.subn(pat, lambda m: new, out, count=1)
+            if n != 1:
+                raise RuntimeError(f"index.html has no {pat}")
+        os.makedirs(os.path.join(SITE, cat), exist_ok=True)
+        open(os.path.join(SITE, cat, "index.html"), "w", encoding="utf-8").write(out)
+
+
+def build(stories, photos, now, arc_photos=None, arc_stories=()):
     cfg = settings()
     base = cfg["base_url"]
     public = {k: cfg[k] for k in ("base_url", "publisher_name", "contact_email", "grievance_officer", "postal_address", "adsense", "direct_ads")}
@@ -173,18 +285,17 @@ def build(stories, photos, now, arc_dates=None, arc_photos=None, arc_stories=())
 
     open(os.path.join(SITE, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n")
 
-    os.makedirs(os.path.join(SITE, "news"), exist_ok=True)
     urls = [(base, now.date().isoformat())] + [(f"{base}{k}.html", "") for k in POLICY_PAGES]
     if arc_stories:
         urls.append((f"{base}archive.html", ""))
-    dates = {}
-    for s in stories:
-        open(os.path.join(SITE, "news", s["id"] + ".html"), "w", encoding="utf-8").write(story_page(s, cfg, photos.get(s["id"])))
-        dates[s["id"] + ".html"] = s["ts"][:10]
-    # every story page ever written stays listed, so links from search keep working after stories leave the front page
-    for f in sorted(os.listdir(os.path.join(SITE, "news"))):
-        if f.endswith(".html"):
-            urls.append((f"{base}news/{f}", dates.get(f, "") or (arc_dates or {}).get(f, "")))
+    urls += [(f"{base}{k}/", "") for k in [*SECTION_CATS, *BY_KEY]]
+    # every story ever published keeps its page and stays listed, also after it leaves the front page
+    live_ids = {s["id"] for s in [*stories, *arc_stories]}
+    old = [s for s in pruned_stories() if s["id"] not in live_ids]
+    old_photos = {s["id"]: s["ph"] for s in old if s.get("ph") and os.path.exists(os.path.join(SITE, "img", s["id"] + ".jpg"))}
+    every = [*stories, *old, *arc_stories]
+    write_stories(every, {**old_photos, **photos, **(arc_photos or {})}, cfg, live_ids)
+    urls += sorted((base + story_path(s), s.get("ev") or s["ts"][:10]) for s in every)
     for k in POLICY_PAGES:
         open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(
             policy_page(k, cfg, list(stories) + list(arc_stories), {**photos, **(arc_photos or {})}))
@@ -214,12 +325,10 @@ def analytics_tag(ga_id):
 
 def apply_analytics(cfg):
     tag = analytics_tag(cfg.get("google_analytics_id", ""))
-    pages = [os.path.join(SITE, f) for f in os.listdir(SITE) if f.endswith(".html")]
-    news = os.path.join(SITE, "news")
-    if os.path.isdir(news):
-        pages += [os.path.join(news, f) for f in os.listdir(news) if f.endswith(".html")]
-    for path in pages:
+    for path in glob.glob(os.path.join(SITE, "*.html")) + glob.glob(os.path.join(SITE, "*", "*.html")):
         old = open(path, encoding="utf-8").read()
+        if '<meta http-equiv="refresh"' in old:  # a redirect: the visit is counted at the new address
+            continue
         new = GA_RE.sub("", old)
         if tag:
             new = new.replace("<head>\n", "<head>\n" + tag, 1) if "<head>\n" in new else new.replace("<head>", "<head>\n" + tag, 1)
@@ -368,7 +477,7 @@ footer{{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-siz
 </style>
 </head>
 <body>
-<header><div class="w"><a href="{up}./#national"><img class="lm" src="{up}brand/logo-mark.png" alt="" width="62" height="38"><img class="lw" src="{up}brand/logo-word-dark.png" alt="Newswalas" width="197" height="21"></a></div></header>
+<header><div class="w"><a href="{up or './'}"><img class="lm" src="{up}brand/logo-mark.png" alt="" width="62" height="38"><img class="lw" src="{up}brand/logo-word-dark.png" alt="Newswalas" width="197" height="21"></a></div></header>
 <main class="w">
 {inner}
 </main>
