@@ -1,0 +1,130 @@
+[
+ {
+  "region": "national",
+  "section": "world",
+  "category": "Middle East",
+  "importance": 3,
+  "headline": "Filipino worker killed in strike on Saudi Arabia's Jazan port; Houthis say they also hit oil pipeline and Jeddah gas plant",
+  "dek": "Two others were hurt in Sunday's attack. Riyadh says a small fire was put out and work at the port was not affected.",
+  "body": [
+   "A worker from the Philippines has been killed and two other people injured in an attack on Jazan port in south-western Saudi Arabia, Gulf News and other outlets reported. The strike took place on Sunday, December 20, and details have been coming out since then.",
+   "A projectile hit a berth at the port while the man was at work. The Saudi Energy Ministry said it caused a limited fire that was quickly brought under control, and that operations were not affected.",
+   "Saudi authorities and the military coalition led by Riyadh blamed Yemen's Houthis. The group did not deny it. Its spokesman, Yahya Saree, said Houthi forces had struck Jazan port, a pumping station on the East-West oil pipeline and a gas plant in Jeddah. The coalition confirmed a drone attack on a gas company in Jeddah. The other claims could not be independently verified.",
+   "The Houthis described the attacks as revenge for Saudi strikes on Ras Issa, a port they control in Yemen.",
+   "This fight had been quiet for years. A truce in Yemen's civil war held for about four years and then broke down in July. The two sides have been exchanging strikes since. Saudi Arabia backs Yemen's internationally recognised government, while the Houthis control the capital, Sanaa, and much of the north.",
+   "The danger is spreading at a bad time for world trade. Ships are also being attacked in the Strait of Hormuz, on the other side of the Arabian peninsula. The East-West pipeline is important because it lets Saudi Arabia send oil to the Red Sea without using Hormuz. If both routes are under threat, buyers have fewer safe choices.",
+   "India has two reasons to watch closely. The first is oil. Higher crude prices are already pulling down the rupee and the stock market. The second is people. Lakhs of Indians work in Saudi Arabia, many of them at ports, on building sites and in energy plants, doing the same kind of work as the man who was killed. The reports reviewed did not mention any Indian among the dead or injured."
+  ],
+  "sources": [
+   {
+    "name": "Gulf News: Filipino worker killed in attack on Jazan port",
+    "url": "https://gulfnews.com/world/gulf/saudi/filipino-worker-killed-two-injured-in-attack-on-saudi-arabias-jazan-port-1.500791234"
+   },
+   {
+    "name": "JNS: Houthi-claimed strike on Jazan port",
+    "url": "https://www.jns.org/news/world/houthi-claimed-strike-on-saudi-arabias-jazan-port-kills-filipino-worker"
+   },
+   {
+    "name": "The New Arab: Saudi says strike on Jazan port killed one",
+    "url": "https://www.newarab.com/news/saudi-says-strike-jazan-port-sunday-killed-one-person"
+   },
+   {
+    "name": "Business Recorder: Saudi says strike killed one person",
+    "url": "https://www.brecorder.com/news/40454627/saudi-says-strike-on-jazan-port-on-sunday-killed-one-person"
+   }
+  ],
+  "photo": {
+   "file": "Jazan port.jpg",
+   "queries": [
+    {
+     "q": "Jazan port",
+     "caption": "Jazan port on Saudi Arabia's Red Sea coast. File photo."
+    }
+   ],
+   "caption": "Jazan port on Saudi Arabia's Red Sea coast. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 195
+  },
+  "hindi": {
+   "headline": "सऊदी के जज़ान पोर्ट पर हमला, फ़िलीपींस के कामगार की मौत; हूतियों ने ली ज़िम्मेदारी",
+   "dek": "रविवार के हमले में दो लोग घायल भी हुए। हूतियों का दावा है कि तेल पाइपलाइन और जेद्दा के गैस प्लांट पर भी हमला किया।",
+   "body": [
+    "सऊदी अरब के जज़ान पोर्ट पर हुए हमले में फ़िलीपींस के एक कामगार की मौत हो गई और दो लोग घायल हो गए। गल्फ़ न्यूज़ और दूसरे मीडिया संस्थानों ने यह जानकारी दी है। हमला रविवार, 20 दिसंबर को हुआ था और उसके बाद से जानकारी सामने आ रही है।",
+    "कामगार ड्यूटी पर था, तभी पोर्ट की एक बर्थ पर मिसाइल या ड्रोन जैसी कोई चीज़ आकर गिरी। सऊदी ऊर्जा मंत्रालय ने कहा कि इससे छोटी आग लगी, जिसे जल्दी बुझा लिया गया। पोर्ट का काम नहीं रुका।",
+    "सऊदी सरकार और उसके सैन्य गठबंधन ने यमन के हूतियों को ज़िम्मेदार बताया। हूतियों ने भी इससे इनकार नहीं किया। उनके प्रवक्ता याह्या सारी ने कहा कि जज़ान पोर्ट, ईस्ट-वेस्ट तेल पाइपलाइन के एक पंपिंग स्टेशन और जेद्दा के एक गैस प्लांट को निशाना बनाया गया। गठबंधन ने जेद्दा की गैस कंपनी पर ड्रोन हमले की बात मानी है। बाकी दावों की अलग से पुष्टि नहीं हो सकी है।",
+    "हूतियों ने इसे रास ईसा पर सऊदी हमलों का बदला बताया। रास ईसा यमन का वह पोर्ट है, जो हूतियों के कब्ज़े में है।",
+    "यह लड़ाई कई साल से थमी हुई थी। यमन के गृहयुद्ध में करीब चार साल चला युद्धविराम जुलाई में टूट गया। तब से दोनों तरफ़ से हमले हो रहे हैं। सऊदी अरब यमन की उस सरकार के साथ है, जिसे दुनिया मान्यता देती है। राजधानी सना और उत्तर का बड़ा हिस्सा हूतियों के पास है।",
+    "दुनिया के व्यापार के लिए यह बुरा समय है। अरब प्रायद्वीप के दूसरी तरफ़ होर्मुज़ में भी जहाज़ों पर हमले हो रहे हैं। ईस्ट-वेस्ट पाइपलाइन इसलिए अहम है क्योंकि इससे सऊदी तेल होर्मुज़ से गुज़रे बिना लाल सागर तक पहुंचता है। दोनों रास्ते ख़तरे में आए तो तेल ख़रीदने वालों के पास सुरक्षित रास्ते कम बचेंगे।",
+    "भारत के लिए दो बातें अहम हैं। पहली, तेल। महंगे कच्चे तेल से रुपया और शेयर बाज़ार पहले से दबाव में हैं। दूसरी, वहां काम कर रहे भारतीय। सऊदी अरब में लाखों भारतीय हैं। इनमें से कई पोर्ट, निर्माण और ऊर्जा के उसी तरह के काम में हैं, जैसा वह कामगार कर रहा था। रिपोर्टों में मरने वालों या घायलों में किसी भारतीय का ज़िक्र नहीं है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "sports",
+  "category": "Cricket",
+  "importance": 3,
+  "headline": "India vs Sri Lanka in Rajkot tonight: batters' pitch, dew to worry about and two open spots in Iyer's XI",
+  "dek": "Teams batting first have won four of the six T20Is here. Abhishek Sharma and Vaibhav Sooryavanshi are tipped to open.",
+  "body": [
+   "India and Sri Lanka begin their T20 series in Rajkot on Tuesday evening, and the talk before the match is about two things: a pitch that bowlers may not enjoy, and the last two places in Shreyas Iyer's side.",
+   "The Niranjan Shah Stadium has a name for runs. Previews on Tuesday agreed that the surface should help batters, with the ball coming on nicely in the early overs. Spinners could get a little turn as the match goes on.",
+   "The toss may be a tricky call. Dew usually settles on the ground on winter evenings, and a wet ball is hard to grip. That often pushes captains to bowl first and chase. But the record here says something else. One preview noted that teams batting first have won four of the six T20 internationals played at the venue.",
+   "India's likely team is mostly settled, going by the predictions. Abhishek Sharma and the teenager Vaibhav Sooryavanshi are tipped to open. Ishan Kishan is expected to keep wicket, with Iyer and Tilak Varma to follow. Shivam Dube and Axar Patel are the all-rounders most previews pick. Varun Chakravarthy, Arshdeep Singh and Mohammed Siraj lead the bowling.",
+   "The rest is open. Naman Dhir, Gurnoor Brar and Prince Yadav have each been named in different predicted teams. Shahbaz Ahmed is back in the squad too, though it is not known if he will play. Sanju Samson is not part of this group, so younger batters have a real chance to make a case.",
+   "Sri Lanka will lean on experience at the top. Pathum Nissanka and captain Kusal Mendis are the main batters, with Dasun Shanaka and Kamindu Mendis adding all-round options. Maheesh Theekshana's spin and Dushmantha Chameera's pace will be India's biggest test.",
+   "One duel to watch is Sooryavanshi against Chameera with the new ball. If the youngster gets through the first two overs, the crowd could be in for some fun.",
+   "These teams are predictions made before the match. The confirmed elevens will be known only at the toss in the evening."
+  ],
+  "sources": [
+   {
+    "name": "Cricket Times: Playing XI prediction for the series opener",
+    "url": "https://crickettimes.com/2026/12/ind-vs-sl-1st-t20i-playing-xi-prediction-team-combination-for-the-series-opener/"
+   },
+   {
+    "name": "Punjab Kesari: Pitch report and possible XIs",
+    "url": "https://english.punjabkesari.com/cricket-news/india-vs-sri-lanka-1st-t20-pitch-report-possible-playing-xi-december-22"
+   },
+   {
+    "name": "Khel Now: India's strongest XI",
+    "url": "https://khelnow.com/cricket/ind-vs-sl-indias-strongest-xi-1st-t20i-202612"
+   },
+   {
+    "name": "News24: Pitch report and match prediction",
+    "url": "https://news24online.com/sports/india-vs-sri-lanka-1st-t20i-check-out-pitch-report-playing-11-and-match-prediction/964985"
+   }
+  ],
+  "photo": {
+   "file": "SCA Stadium.jpg",
+   "queries": [
+    {
+     "q": "Saurashtra Cricket Association Stadium Rajkot",
+     "caption": "The Saurashtra Cricket Association stadium near Rajkot. File photo."
+    }
+   ],
+   "caption": "The Saurashtra Cricket Association stadium near Rajkot. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 232
+  },
+  "hindi": {
+   "headline": "राजकोट में आज भारत-श्रीलंका का पहला T20: रनों वाली पिच, ओस की चिंता और दो जगह ख़ाली",
+   "dek": "यहां छह में से चार T20 पहले बैटिंग करने वाली टीम ने जीते हैं। अभिषेक और वैभव सूर्यवंशी के ओपनिंग करने की उम्मीद है।",
+   "body": [
+    "भारत और श्रीलंका की T20 सीरीज़ मंगलवार शाम राजकोट से शुरू हो रही है। मैच से पहले दो बातों की चर्चा है। पहली, ऐसी पिच जो गेंदबाज़ों को शायद पसंद न आए। दूसरी, श्रेयस अय्यर की टीम की आख़िरी दो जगहें।",
+    "निरंजन शाह स्टेडियम रनों के लिए जाना जाता है। मंगलवार की ज़्यादातर रिपोर्टों में कहा गया है कि पिच बल्लेबाज़ों की मदद करेगी। शुरुआती ओवरों में गेंद बल्ले पर अच्छे से आएगी। मैच आगे बढ़ने पर स्पिनरों को थोड़ा टर्न मिल सकता है।",
+    "टॉस का फ़ैसला आसान नहीं होगा। सर्दियों की शाम में मैदान पर ओस गिरती है और गीली गेंद पकड़ना मुश्किल होता है। इसलिए कप्तान अक्सर पहले गेंदबाज़ी चुनते हैं। पर यहां का रिकॉर्ड कुछ और कहता है। एक रिपोर्ट के मुताबिक यहां हुए छह T20 इंटरनेशनल में से चार पहले बैटिंग करने वाली टीम ने जीते हैं।",
+    "भारत की टीम काफ़ी हद तक तय मानी जा रही है। अनुमान है कि अभिषेक शर्मा और किशोर बल्लेबाज़ वैभव सूर्यवंशी ओपनिंग करेंगे। ईशान किशन विकेटकीपर हो सकते हैं। इसके बाद अय्यर और तिलक वर्मा आएंगे। ऑलराउंडर में शिवम दुबे और अक्षर पटेल का नाम है। गेंदबाज़ी वरुण चक्रवर्ती, अर्शदीप सिंह और मोहम्मद सिराज संभालेंगे।",
+    "बाकी जगहों पर तस्वीर साफ़ नहीं है। नमन धीर, गुरनूर बराड़ और प्रिंस यादव के नाम अलग-अलग अनुमानों में हैं। शाहबाज़ अहमद भी टीम में लौटे हैं, पर वे खेलेंगे या नहीं, यह तय नहीं है। संजू सैमसन इस टीम में नहीं हैं। इसलिए युवा बल्लेबाज़ों के पास अपनी जगह बनाने का अच्छा मौका है।",
+    "श्रीलंका को अपने अनुभवी बल्लेबाज़ों से उम्मीद होगी। पथुम निसांका और कप्तान कुसल मेंडिस पर सबसे ज़्यादा ज़िम्मेदारी है। दासुन शनाका और कामिंदु मेंडिस ऑलराउंडर के तौर पर मदद करेंगे। महीश तीक्षणा की स्पिन और दुष्मंथा चमीरा की रफ़्तार भारत का असली इम्तिहान लेगी।",
+    "नई गेंद से चमीरा और सूर्यवंशी की टक्कर देखने लायक होगी। वैभव पहले दो ओवर निकाल गए तो दर्शकों को मज़ा आ सकता है।",
+    "ये टीमें मैच से पहले के अनुमान हैं। असली प्लेइंग इलेवन शाम को टॉस के समय ही पता चलेगी।"
+   ]
+  }
+ }
+]
