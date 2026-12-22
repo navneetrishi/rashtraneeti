@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-13T06:34:48+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T06:44:47+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-13T06:47:06+00:00",
    "headlines": 260,
@@ -2159,6 +2145,39 @@
   },
   {
    "at": "2026-12-22T19:10:34+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T21:33:06+00:00",
+   "mode": "manual",
+   "written": [
+    "a-two-hour-traffic-jam-is-no-reason-for-nsa-high-court-frees",
+    "five-kg-lump-of-concrete-falls-from-lucknow-kanpur",
+    "kanpur-lawyers-vote-in-big-numbers-5-952-of-7-610-turn-up",
+    "after-the-fog-rain-western-up-may-see-showers-from-christmas",
+    "retiring-from-an-aided-junior-school-in-up-pension-must-now",
+    "congress-promises-up-weavers-rs-72-power-rate-and-a",
+    "fake-rs-96-tax-slip-won-him-canal-land-in-2004-22-years-on",
+    "rs-20-000-for-women-s-group-members-soon-says-dhami-in-tehri",
+    "axar-s-best-ever-4-for-26-abhishek-s-48-off-19-india-beat",
+    "lok-sabha-clears-rs-1-57-lakh-crore-extra-spending-costly",
+    "would-have-thrown-him-out-of-my-house-naseeruddin-shah-s",
+    "snow-for-christmas-good-chance-in-solang-kufri-and-narkanda",
+    "nta-looks-for-new-firms-to-run-its-computer-exams-neet-2027",
+    "nvidia-sinks-over-4-as-us-tightens-chip-sales-to-china-wall",
+    "a-quantum-chip-designed-at-home-andhra-unveils-10-qubit",
+    "russia-wants-brics-to-talk-about-safe-sea-routes-idea-put",
+    "asansol-mine-families-take-bodies-home-after-written-job"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T21:33:14+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
