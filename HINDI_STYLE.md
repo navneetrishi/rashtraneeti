@@ -72,6 +72,8 @@ These are well known and fine as they are: सरकार, चुनाव, व
 
 - Use nukta where Hindi news sites do: ख़बर, फ़ैसला, ज़्यादा, क़ानून.
 - Numbers as digits with Indian grouping: 30,000 करोड़ रुपये, 2.89 करोड़.
+- किसी अख़बार, चैनल, एजेंसी या वेबसाइट का नाम स्रोत के तौर पर न लिखें ("अमर उजाला के मुताबिक़", "ANI ने बताया"). Say who said it
+  ("पुलिस ने बताया", "मंत्री ने कहा"), or just tell the fact.
 - Write the site's name in English letters, "Newswalas", and treat it as masculine: "Newswalas इस मामले पर नज़र रखेगा" type endings
   briefly, not as a formal promise.
 - Read the paragraph aloud in your head. If it does not sound like a person talking, simplify it.
