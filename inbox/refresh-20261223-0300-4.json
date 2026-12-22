@@ -1,0 +1,333 @@
+[
+ {
+  "region": "national",
+  "section": "education",
+  "category": "Exams",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "NTA: RFP for conducting computer-based tests",
+    "url": "https://nta.ac.in/Download/Tender/Tender_20261220103635.pdf"
+   },
+   {
+    "name": "Education Post: NTA invites bids to empanel agencies",
+    "url": "https://educationpost.in/news/education/nta-invites-bids-to-empanel-agencies-for-conducting-computer-based-entrance-and-eligibility-tests"
+   },
+   {
+    "name": "The Jan Post: Last date to submit bids is January 14",
+    "url": "https://www.thejanpost.com/nta-cbt-tender-2026/"
+   }
+  ],
+  "photo": {
+   "file": "Computer Lab at GGI 3.JPG",
+   "queries": [
+    {
+     "q": "Computer Lab GGI",
+     "caption": "A college computer lab in India. File photo."
+    }
+   ],
+   "caption": "A college computer lab in India. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "headline": "NTA looks for new firms to run its computer exams; NEET 2027 is not on the list yet",
+  "dek": "Bids close on January 14. Companies must encrypt student data and explain any security breach within 72 hours.",
+  "body": [
+   "The National Testing Agency (NTA) has invited companies to bid for running its computer-based entrance and eligibility exams. But students waiting to know whether NEET-UG 2027 will be on paper or on a computer will not find the answer in this tender.",
+   "The document lists the exams that are already held on computers, such as JEE Main, CUET for undergraduate and postgraduate courses, and UGC-NET. NEET-UG is not named among them. The tender also does not say that the medical entrance test will be shifted to computers.",
+   "On that question, the agency has told the court in an affidavit that it is able to hold NEET either way, and that the government will decide. A task force led by Nandan Nilekani is studying the matter, and is expected to suggest a mix of the two systems. More than 20 lakh students take NEET every year, which makes a change far harder than for most exams.",
+   "Companies that want the work will be placed in two groups: one for exams with up to 1 lakh candidates and the other for bigger ones. A meeting to answer bidders' questions will be held on January 4 at noon. Bids must be submitted by 6 pm on January 14.",
+   "The security conditions are a big part of the tender. Agencies will have to protect candidates' personal details and biometric data, and keep the data encrypted. Their systems must be tested for weak points by an auditor approved by CERT-In, the government's cyber security agency. If something goes wrong, they must give a full report on the cause within 72 hours.",
+   "These rules come after a difficult period for the agency. Paper leak claims and complaints about exam centres have shaken students' trust, and NEET has been at the centre of the storm. Computer tests remove the risk of printed papers being stolen on the way, but they bring other worries, such as hacking, poor machines and different question sets in different shifts.",
+   "For now, students should carry on preparing as usual, because the syllabus does not depend on the mode of the exam. Those from small towns who are not comfortable with a mouse and an on-screen test can use NTA's free online mock tests for practice. Any decision on NEET will come from the government and be put up on the agency's official website."
+  ],
+  "hindi": {
+   "headline": "NTA ने कंप्यूटर वाली परीक्षाओं के लिए नई कंपनियां मांगीं, NEET 2027 पर अभी भी सस्पेंस",
+   "dek": "14 जनवरी तक बोली लगेगी। कंपनियों को छात्रों का डेटा सुरक्षित रखना होगा और गड़बड़ी पर 72 घंटे में रिपोर्ट देनी होगी।",
+   "body": [
+    "नेशनल टेस्टिंग एजेंसी (NTA) ने कंप्यूटर पर होने वाली परीक्षाएं कराने के लिए कंपनियों से बोली मांगी है। लेकिन NEET-UG 2027 पेपर पर होगी या कंप्यूटर पर, इसका जवाब इस टेंडर में भी नहीं है।",
+    "टेंडर में उन परीक्षाओं के नाम हैं, जो पहले से कंप्यूटर पर होती हैं। इनमें JEE मेन, CUET और UGC-NET शामिल हैं। NEET-UG का नाम इस सूची में नहीं है। टेंडर में यह भी नहीं कहा गया कि मेडिकल की यह परीक्षा कंप्यूटर पर कराई जाएगी।",
+    "इस सवाल पर NTA कोर्ट में हलफ़नामा दे चुकी है। उसने कहा है कि वह NEET दोनों तरीक़ों से करा सकती है और फ़ैसला सरकार को करना है। नंदन नीलेकणि की अगुवाई वाली टीम इस पर काम कर रही है। उम्मीद है कि वह दोनों तरीक़ों को मिलाकर परीक्षा कराने की सलाह देगी। NEET में हर साल 20 लाख से ज़्यादा छात्र बैठते हैं, इसलिए बदलाव आसान नहीं है।",
+    "काम लेने वाली कंपनियों को दो हिस्सों में बांटा जाएगा। एक हिस्सा एक लाख तक छात्रों वाली परीक्षाओं के लिए और दूसरा उससे बड़ी परीक्षाओं के लिए होगा। कंपनियों के सवालों के जवाब देने के लिए 4 जनवरी को दोपहर 12 बजे बैठक होगी। बोली 14 जनवरी शाम छह बजे तक दी जा सकेगी।",
+    "टेंडर में सुरक्षा की शर्तों पर काफ़ी ज़ोर है। कंपनियों को छात्रों की निजी जानकारी और बायोमेट्रिक डेटा सुरक्षित रखना होगा। सरकार की साइबर सुरक्षा एजेंसी CERT-In से मान्य ऑडिटर उनके सिस्टम की जांच करेगा। कोई गड़बड़ी हुई तो 72 घंटे के अंदर बताना होगा कि वजह क्या थी।",
+    "ये शर्तें ऐसे समय में आई हैं, जब एजेंसी पर भरोसा डगमगाया हुआ है। पेपर लीक के आरोपों और परीक्षा केंद्रों की शिकायतों ने छात्रों को परेशान किया है। NEET इस विवाद के केंद्र में रही है। कंप्यूटर पर परीक्षा हो तो छपे हुए पेपर चोरी होने का ख़तरा नहीं रहता। लेकिन हैकिंग, ख़राब मशीन और अलग-अलग शिफ़्ट में अलग सवाल जैसी चिंताएं रहती हैं।",
+    "छात्र फ़िलहाल अपनी तैयारी पहले की तरह जारी रखें, क्योंकि परीक्षा का तरीक़ा बदलने से सिलेबस नहीं बदलता। छोटे शहरों के जो छात्र कंप्यूटर पर टेस्ट देने में सहज नहीं हैं, वे NTA के मुफ़्त ऑनलाइन मॉक टेस्ट से अभ्यास कर सकते हैं। NEET पर जो भी फ़ैसला होगा, वह एजेंसी की वेबसाइट पर आएगा।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "business",
+  "category": "Markets",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Business Upturn: US stocks slip as Nasdaq leads decline",
+    "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-slip-on-tuesday-as-nasdaq-leads-decline/"
+   },
+   {
+    "name": "Motley Fool: Nvidia drops 4%, Marvell plunges 9%",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+   },
+   {
+    "name": "Business Recorder: Chip stocks fall on US bill to tighten China exports",
+    "url": "https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports"
+   },
+   {
+    "name": "AP via KRON4: Drops for Nvidia and other chip stocks",
+    "url": "https://www.kron4.com/news/business/ap-business/ap-asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/"
+   }
+  ],
+  "photo": {
+   "file": "5.2.11NewYorkStockExchangeByLuigiNovi.jpg",
+   "queries": [
+    {
+     "q": "New York Stock Exchange",
+     "caption": "The New York Stock Exchange. File photo."
+    }
+   ],
+   "caption": "The New York Stock Exchange. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "headline": "Nvidia sinks over 4% as US tightens chip sales to China; Wall Street's four-day run ends",
+  "dek": "The Nasdaq lost 1.2% and oil climbed. Indian shares open on Wednesday after losing 471 points on Tuesday.",
+  "body": [
+   "US stock markets fell on Tuesday, breaking a four-day winning run, as investors sold shares of chip companies after American lawmakers voted to make it harder to sell advanced chips to China. Indian markets will react when they open on Wednesday morning.",
+   "The Nasdaq, home to most big technology companies, dropped 1.22 per cent to 24,711, according to early closing figures. The broader S&P 500 slipped 0.5 per cent to about 7,312.",
+   "Nvidia, whose chips power much of the world's artificial intelligence, lost more than 4 per cent. Marvell Technology was down around 9 per cent during the day, and AMD also fell.",
+   "The trigger was a vote in the House of Representatives, which passed the export curbs by 331 votes to nil. The Senate had already cleared its version. The bill now goes to President Donald Trump, who can sign it or send it back. Trump has opposed such limits in the past. China has warned that it will take steps to protect its companies.",
+   "Nvidia had a second problem. The rating agency S&P Global cut its credit rating by one step, pointing to the risk that it may have broken export rules and to investigations that are still going on.",
+   "Oil added to the worry. US crude rose about 3 per cent to around 84 dollars a barrel during the day after trouble for tankers near the Strait of Hormuz, through which a large part of the world's oil passes.",
+   "For India, oil may matter more than chips. The country imports most of the crude it uses, so a higher price widens the import bill and puts pressure on the rupee. The rupee closed at 92.79 to a dollar on Tuesday, its fifth fall in a row. The Sensex had crashed by over 1,000 points during the day before recovering to end 471 points down.",
+   "Shares of Indian IT companies are the ones to watch, as they often follow the mood of the Nasdaq. Trading may also be thin this week, as many foreign investors are away for Christmas and New Year.",
+   "A single day's fall in the US does not always carry over to Mumbai. Small investors should avoid rushing to buy or sell in the first few minutes, when prices tend to swing the most."
+  ],
+  "hindi": {
+   "headline": "चीन को चिप बेचने पर अमेरिका की सख़्ती, Nvidia 4% से ज़्यादा टूटा; अमेरिकी बाज़ार की चार दिन की तेज़ी ख़त्म",
+   "dek": "नैस्डैक 1.2% गिरा और कच्चा तेल चढ़ा। मंगलवार को 471 अंक गिरने के बाद बुधवार को खुलेगा भारतीय बाज़ार।",
+   "body": [
+    "अमेरिकी शेयर बाज़ार मंगलवार को गिर गए और चार दिन से चल रही तेज़ी थम गई। वजह चिप कंपनियां रहीं। अमेरिकी संसद ने चीन को एडवांस चिप बेचने के नियम सख़्त करने का बिल पास किया है। इसके बाद निवेशकों ने इन कंपनियों के शेयर बेचे। भारतीय बाज़ार पर इसका असर बुधवार सुबह दिखेगा।",
+    "बड़ी टेक कंपनियों वाला नैस्डैक शुरुआती आंकड़ों के मुताबिक़ 1.22 फ़ीसदी गिरकर 24,711 पर आ गया। S&P 500 भी 0.5 फ़ीसदी गिरकर क़रीब 7,312 पर बंद हुआ।",
+    "AI में इस्तेमाल होने वाली चिप बनाने वाली Nvidia का शेयर 4 फ़ीसदी से ज़्यादा टूटा। Marvell दिन में क़रीब 9 फ़ीसदी तक नीचे था। AMD में भी गिरावट रही।",
+    "अमेरिकी संसद के निचले सदन ने यह बिल 331-0 से पास किया। सीनेट पहले ही अपना बिल पास कर चुकी थी। अब यह राष्ट्रपति डोनाल्ड ट्रंप के पास जाएगा। वे इस पर दस्तख़त कर सकते हैं या इसे लौटा सकते हैं। ट्रंप पहले ऐसी पाबंदियों के ख़िलाफ़ रहे हैं। चीन ने कहा है कि वह अपनी कंपनियों को बचाने के लिए क़दम उठाएगा।",
+    "Nvidia के लिए एक और बुरी ख़बर थी। रेटिंग एजेंसी S&P ग्लोबल ने उसकी क्रेडिट रेटिंग एक पायदान घटा दी। एजेंसी ने एक्सपोर्ट के नियम टूटने की आशंका और चल रही जांच को वजह बताया।",
+    "कच्चे तेल ने भी चिंता बढ़ाई। होर्मुज़ के पास टैंकरों पर ख़तरे के बीच अमेरिकी कच्चा तेल दिन में क़रीब 3 फ़ीसदी चढ़कर 84 डॉलर प्रति बैरल के आसपास पहुंच गया। दुनिया का बहुत सा तेल इसी रास्ते से गुज़रता है।",
+    "भारत के लिए चिप से ज़्यादा तेल मायने रखता है। देश अपनी ज़रूरत का ज़्यादातर कच्चा तेल बाहर से ख़रीदता है। तेल महंगा होने पर रुपये पर दबाव बढ़ता है। मंगलवार को रुपया लगातार पांचवें दिन गिरा और एक डॉलर 92.79 रुपये का हो गया। सेंसेक्स भी दिन में 1,000 अंक से ज़्यादा टूटा था, फिर संभलकर 471 अंक नीचे बंद हुआ।",
+    "बुधवार को IT कंपनियों के शेयरों पर नज़र रहेगी, क्योंकि वे अक्सर नैस्डैक की चाल चलते हैं। क्रिसमस और नए साल की छुट्टियों की वजह से बाज़ार में कारोबार भी कम रह सकता है।",
+    "अमेरिका की एक दिन की गिरावट हर बार मुंबई में नहीं दिखती। छोटे निवेशक बाज़ार खुलते ही जल्दबाज़ी में ख़रीदने या बेचने से बचें।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "tech",
+  "category": "Science",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "The Indian Eye: India unveils first indigenous quantum chip in Amaravati",
+    "url": "https://theindianeye.com/2026/12/22/india-unveils-first-indigenous-quantum-chip-in-amaravati/"
+   },
+   {
+    "name": "DQ India: 10-qubit superconducting quantum processor",
+    "url": "https://www.dqindia.com/semiconductors/india-to-unveil-first-indigenously-designed-10-qubit-superconducting-quantum-processor-in-amaravati-12932848"
+   },
+   {
+    "name": "NewsBytes: Andhra Pradesh launches 10-qubit quantum processor",
+    "url": "https://www.newsbytesapp.com/news/science/andhra-pradesh-launches-10-qubit-quantum-processor-at-quantum-leap-day/tldr"
+   },
+   {
+    "name": "APAC News Network: Quantum chip foundry announced",
+    "url": "https://apacnewsnetwork.com/2026/12/amaravati-takes-a-quantum-leap-india-unveils-indigenous-10-qubit-processor-announces-quantum-chip-foundry/"
+   }
+  ],
+  "photo": {
+   "file": "24 Transmon Qubits Patterned by Direct Write LASER Lithography.jpg",
+   "queries": [
+    {
+     "q": "Transmon Qubits",
+     "caption": "A superconducting chip with 24 qubits made in a laboratory. This is not the Amaravati chip. File photo."
+    }
+   ],
+   "caption": "A superconducting chip with 24 qubits made in a laboratory. This is not the Amaravati chip. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "headline": "A quantum chip designed at home: Andhra unveils 10-qubit processor smaller than a fingernail",
+  "dek": "Made by Srsti Quantum with SRM Institute, it is meant for research. A 65-qubit version is planned for mid-2027.",
+  "body": [
+   "Andhra Pradesh has unveiled what it calls India's first quantum chip designed within the country. The processor has 10 qubits, fits on a square just 10 mm wide, and was launched by Chief Minister N. Chandrababu Naidu at the state's Quantum Leap Day event on Monday.",
+   "It was developed by Srsti Quantum along with the SRM Institute of Science and Technology. The makers say it was packaged and tested in India at temperatures below 4 kelvin, which is about minus 269 degrees Celsius. Chips of this kind work only in extreme cold.",
+   "An ordinary computer uses bits, which are either 0 or 1. A quantum computer uses qubits, which can be in a mix of both states at the same time. For certain problems, such as studying molecules for new medicines or finding the best route among millions of choices, this could one day make them far quicker than today's machines.",
+   "Ten qubits is a small number. This chip is meant for students and scientists who want to run experiments and test how qubits behave. It cannot replace a normal computer or break bank passwords. The largest machines abroad already have hundreds of qubits or more.",
+   "India has had bigger machines too. Bengaluru's QpiAI announced a 25-qubit computer in 2025. The claim this time is about the chip's design being done at home.",
+   "The company's plan is to have a 65-qubit processor by the middle of 2027 and a 100-qubit one by the end of that year. These are targets, and building larger chips without increasing errors is the hardest part of this field.",
+   "The state also announced an Open Quantum Foundry, where Indian start-ups and researchers could get their own chips made instead of sending designs abroad. An open-source software project named Bharat Quantum OS was launched as well. Cooling systems and wiring made in Amaravati have started going to buyers in the United States and Europe, officials said.",
+   "Naidu wants Amaravati to become known for quantum technology the way Hyderabad became known for software. The formal opening of the Amaravati Quantum Valley is set for February 3. What will show whether the plan is working is how many researchers actually use the chip, and whether the next versions arrive on time."
+  ],
+  "hindi": {
+   "headline": "देश में डिज़ाइन हुई क्वांटम चिप: आंध्र ने पेश किया 10 क्यूबिट का प्रोसेसर, नाख़ून जितना छोटा",
+   "dek": "इसे सृष्टि क्वांटम और SRM इंस्टीट्यूट ने मिलकर बनाया है। अभी यह रिसर्च के लिए है, 2027 के बीच में 65 क्यूबिट की चिप लाने की योजना है।",
+   "body": [
+    "आंध्र प्रदेश ने एक क्वांटम चिप पेश की है और दावा किया है कि यह भारत में ही डिज़ाइन हुई पहली क्वांटम चिप है। इसमें 10 क्यूबिट हैं और यह सिर्फ़ 10 मिलीमीटर चौड़ी है। मुख्यमंत्री एन. चंद्रबाबू नायडू ने सोमवार को राज्य के 'क्वांटम लीप डे' कार्यक्रम में इसे लॉन्च किया।",
+    "इसे सृष्टि क्वांटम ने SRM इंस्टीट्यूट ऑफ़ साइंस एंड टेक्नोलॉजी के साथ मिलकर बनाया है। बनाने वालों का कहना है कि चिप की पैकेजिंग और टेस्टिंग भी भारत में हुई। टेस्ट 4 केल्विन से कम, यानी क़रीब माइनस 269 डिग्री पर किया गया। ऐसी चिप इतनी ठंड में ही काम करती है।",
+    "आम कंप्यूटर बिट पर चलता है, जो या तो 0 होता है या 1। क्वांटम कंप्यूटर क्यूबिट पर चलता है, जो एक ही समय में दोनों का मेल हो सकता है। इसलिए नई दवा खोजने या लाखों रास्तों में सबसे अच्छा चुनने जैसे कुछ कामों में ये मशीनें आगे चलकर बहुत तेज़ हो सकती हैं।",
+    "हालांकि 10 क्यूबिट छोटी संख्या है। यह चिप छात्रों और वैज्ञानिकों के प्रयोग के लिए है। यह आम कंप्यूटर की जगह नहीं ले सकती और न ही बैंक के पासवर्ड तोड़ सकती है। विदेश की सबसे बड़ी मशीनों में सैकड़ों क्यूबिट हैं।",
+    "भारत में भी इससे बड़ी मशीन आ चुकी है। बेंगलुरु की कंपनी QpiAI ने 2025 में 25 क्यूबिट का कंप्यूटर पेश किया था। इस बार दावा चिप का डिज़ाइन देश में होने को लेकर है।",
+    "कंपनी 2027 के बीच तक 65 क्यूबिट और साल के आख़िर तक 100 क्यूबिट का प्रोसेसर लाना चाहती है। यह अभी सिर्फ़ लक्ष्य है। चिप बड़ी करने पर ग़लतियां भी बढ़ती हैं और उन्हें रोकना ही सबसे मुश्किल काम है।",
+    "राज्य ने 'ओपन क्वांटम फ़ाउंड्री' का भी ऐलान किया है। यहां भारतीय स्टार्टअप और रिसर्चर अपनी चिप बनवा सकेंगे और डिज़ाइन विदेश नहीं भेजना पड़ेगा। 'भारत क्वांटम OS' नाम का ओपन सोर्स सॉफ़्टवेयर भी लॉन्च हुआ। अधिकारियों के मुताबिक़ अमरावती में बने कूलिंग सिस्टम और वायरिंग अमेरिका और यूरोप भेजे जाने लगे हैं।",
+    "नायडू चाहते हैं कि जैसे हैदराबाद सॉफ़्टवेयर के लिए जाना गया, वैसे ही अमरावती की पहचान क्वांटम टेक्नोलॉजी से बने। अमरावती क्वांटम वैली का उद्घाटन 3 फ़रवरी को होना है। असली परीक्षा यह होगी कि कितने वैज्ञानिक इस चिप का इस्तेमाल करते हैं और अगली चिप समय पर आती है या नहीं।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "world",
+  "category": "Diplomacy",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "TASS: Russia plans to launch maritime dialogue within BRICS",
+    "url": "https://tass.com/politics/2238489"
+   },
+   {
+    "name": "ANI: Russia proposes BRICS maritime dialogue",
+    "url": "https://www.aninews.in/news/world/europe/russia-proposes-brics-maritime-dialogue-to-strengthen-shipping-cooperation20261222210356/"
+   },
+   {
+    "name": "Asianet Newsable: Russia proposes new BRICS maritime dialogue",
+    "url": "https://newsable.asianetnews.com/world/russia-proposes-new-brics-maritime-dialogue-to-enhance-global-cooperation-articleshow-0bqg4hc"
+   }
+  ],
+  "photo": {
+   "file": "Meeting with Sergei Ryabkov (01911404).jpg",
+   "queries": [
+    {
+     "q": "Sergei Ryabkov",
+     "caption": "Russian Deputy Foreign Minister Sergei Ryabkov with IAEA chief Rafael Grossi in Vienna in 2020. File photo."
+    }
+   ],
+   "caption": "Russian Deputy Foreign Minister Sergei Ryabkov with IAEA chief Rafael Grossi in Vienna in 2020. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "headline": "Russia wants BRICS to talk about safe sea routes; idea put forward as India hands over the chair in Jaipur",
+  "dek": "Moscow hopes the maritime dialogue will begin in 2027 under China. It comes as tankers face danger near the Strait of Hormuz.",
+  "body": [
+   "Russia wants the BRICS countries to start regular talks on keeping sea routes safe and goods moving. It put the idea forward in Jaipur, at the last big meeting of officials under India's year as chair of the group.",
+   "Deputy Foreign Minister Sergei Ryabkov, who is Russia's lead negotiator for BRICS, called the subject very timely. He said the talks would cover security at sea, shipping and logistics, international transport routes and the steady supply of goods. The countries would also try to form a common view on how the oceans and their resources should be used.",
+   "Moscow hopes the dialogue will begin in 2027, when China leads the group. The Jaipur meeting on December 19 and 20 was where India formally handed over the chair to China.",
+   "Ryabkov also spoke about adding more members. Most countries, he said, would rather strengthen the work already under way than expand again right away. BRICS began with Brazil, Russia, India, China and South Africa and has since taken in several more nations, including Iran, Egypt, Ethiopia, the United Arab Emirates and Indonesia.",
+   "The timing of the proposal is easy to understand. The war in West Asia has made shipping risky and costly. Tankers have come under threat near the Strait of Hormuz, the narrow passage used by much of the Gulf's oil. On Tuesday, a tanker caught fire there, and Iran said it had hit a mine.",
+   "Russia has its own reasons too. Western sanctions have targeted its oil exports and the ships that carry them, so it wants partners who will back its view of free trade by sea.",
+   "For India, the subject is important but also delicate. Most of its trade by volume moves by sea, and it buys oil from both Russia and the Gulf. At the same time, India works closely with the United States, Japan and Australia on security in the Indian Ocean and has its own differences with China.",
+   "No public response from India to the Russian proposal had been reported by Tuesday night. BRICS decides by agreement of all members, so the plan will move ahead only if everyone is comfortable with its scope."
+  ],
+  "hindi": {
+   "headline": "समुद्री रास्तों की सुरक्षा पर BRICS में बातचीत चाहता है रूस, जयपुर की बैठक में रखा प्रस्ताव",
+   "dek": "रूस चाहता है कि 2027 में चीन की अध्यक्षता में यह शुरू हो। जयपुर में भारत ने अध्यक्षता चीन को सौंपी।",
+   "body": [
+    "रूस चाहता है कि BRICS देश समुद्री रास्तों की सुरक्षा और सामान की आवाजाही पर नियमित बातचीत शुरू करें। उसने यह प्रस्ताव जयपुर में रखा, जहां भारत की अध्यक्षता में अधिकारियों की आख़िरी बड़ी बैठक हुई।",
+    "रूस के उप विदेश मंत्री सर्गेई रयाबकोव BRICS में अपने देश के मुख्य वार्ताकार हैं। उन्होंने कहा कि यह मुद्दा इस समय बहुत ज़रूरी है। उनके मुताबिक़ बातचीत में समुद्र में सुरक्षा, जहाज़ों की आवाजाही, अंतरराष्ट्रीय रास्ते और सामान की लगातार सप्लाई पर चर्चा होगी। समुद्र और उसके संसाधनों के इस्तेमाल पर साझा राय बनाने की कोशिश भी होगी।",
+    "रूस को उम्मीद है कि यह बातचीत 2027 में शुरू हो जाएगी, जब BRICS की अध्यक्षता चीन के पास होगी। 19 और 20 दिसंबर की जयपुर बैठक में ही भारत ने औपचारिक तौर पर अध्यक्षता चीन को सौंपी।",
+    "रयाबकोव ने नए सदस्यों पर भी बात की। उन्होंने कहा कि ज़्यादातर देश फ़ौरन विस्तार करने की जगह पहले से चल रहे काम को मज़बूत करना चाहते हैं। BRICS की शुरुआत ब्राज़ील, रूस, भारत, चीन और दक्षिण अफ़्रीका से हुई थी। बाद में ईरान, मिस्र, इथियोपिया, यूएई और इंडोनेशिया जैसे देश भी जुड़े।",
+    "यह प्रस्ताव अभी क्यों आया, यह समझना मुश्किल नहीं है। पश्चिम एशिया की जंग से जहाज़ों का सफ़र ख़तरनाक और महंगा हो गया है। होर्मुज़ के संकरे रास्ते के पास टैंकरों पर ख़तरा बना हुआ है। खाड़ी का बहुत सा तेल यहीं से निकलता है। मंगलवार को वहां एक टैंकर में आग लगी और ईरान ने कहा कि वह बारूदी सुरंग से टकराया था।",
+    "रूस की अपनी वजहें भी हैं। पश्चिमी देशों ने उसके तेल और उसे ढोने वाले जहाज़ों पर पाबंदियां लगा रखी हैं। इसलिए उसे ऐसे साथी चाहिए, जो समुद्री व्यापार पर उसकी बात का साथ दें।",
+    "भारत के लिए मुद्दा अहम है, लेकिन नाज़ुक भी। उसका ज़्यादातर व्यापार समुद्र के रास्ते होता है और वह रूस और खाड़ी, दोनों से तेल ख़रीदता है। दूसरी तरफ़ हिंद महासागर की सुरक्षा पर वह अमेरिका, जापान और ऑस्ट्रेलिया के साथ भी काम करता है। चीन के साथ उसके अपने मतभेद हैं।",
+    "मंगलवार रात तक इस प्रस्ताव पर भारत की कोई सार्वजनिक प्रतिक्रिया सामने नहीं आई थी। BRICS में फ़ैसले सबकी सहमति से होते हैं। इसलिए बात तभी आगे बढ़ेगी, जब सभी सदस्य इसके दायरे पर राज़ी हों।"
+   ]
+  }
+ },
+ {
+  "region": "west-bengal",
+  "section": "politics",
+  "category": "West Bengal",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "Deccan Herald: Rahul Gandhi welcome in Asansol but not Chinakuri",
+    "url": "https://www.deccanherald.com/india/west-bengal/rahul-gandhi-welcome-to-visit-asansol-but-not-explosion-hit-chinakuri-as-rescue-ops-on-suvendu-adhikari-4263585"
+   },
+   {
+    "name": "Deccan Herald: ECL agrees to permanent jobs for kin",
+    "url": "https://www.deccanherald.com/india/west-bengal/bengal-ecl-agrees-to-offer-permanent-jobs-to-kin-of-6-deceased-workers-in-chinakuri-mine-blast-4263170"
+   },
+   {
+    "name": "The Statesman: Rahul can meet victims' families, not enter mine",
+    "url": "https://www.thestatesman.com/cities/kolkata/rahul-can-meet-chinakuri-victims-families-but-not-enter-mine-site-suvendu-1503677436.html"
+   },
+   {
+    "name": "ETV Bharat: Arrests reach 9",
+    "url": "https://www.etvbharat.com/en/state/chinakuri-mine-blast-innovative-mines-finance-director-held-in-ahmedabad-as-arrests-reach-9-jharkhand-mlas-blocked-from-site-enn26122107996"
+   }
+  ],
+  "photo": {
+   "file": "Temple in Coal mine, Raniganj India.jpg",
+   "queries": [
+    {
+     "q": "Coal mine Raniganj",
+     "caption": "A coal mine in the Raniganj belt of West Bengal. File photo."
+    }
+   ],
+   "caption": "A coal mine in the Raniganj belt of West Bengal. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "protest",
+   "hue": 15
+  },
+  "headline": "Asansol mine families take bodies home after written job promise; 20 still feared trapped, Rahul Gandhi visits today",
+  "dek": "Ten days after the Chinakuri blast, 36 bodies are out and 17 have been identified by DNA. Nine people are under arrest.",
+  "body": [
+   "Families of miners killed in the Chinakuri coal mine blast near Asansol have begun taking the bodies home, after the state-run company Eastern Coalfields Ltd (ECL) promised in writing to give them permanent jobs. Around 20 workers are still feared trapped underground, ten days after the explosion.",
+   "Congress leader Rahul Gandhi is due in the area on Wednesday. He plans to meet families of the dead and missing and visit the hospital where bodies are being kept.",
+   "Relatives of six workers had refused to accept the bodies until they got a firm assurance. ECL has now agreed to give a permanent job to one member of each family. It has also promised free medical treatment for dependants, help with children's education and support in getting a house under the Pradhan Mantri Awas Yojana. The handover began from hospitals in Asansol and Burdwan.",
+   "So far, 36 bodies have been brought out. Chief Minister Suvendu Adhikari said 17 people had been identified through DNA tests and 15 bodies had been handed over. He did not give a new death toll on Tuesday. Figures given by different agencies over the past few days have not matched, which has added to the worry of families still waiting for news.",
+   "The blast took place on December 13, when 58 workers were reported trapped. Water and poisonous gas have slowed the rescue teams, who have reached the deepest part of the mine.",
+   "Police have arrested nine people. The latest is a finance director of the private company that runs the mine under a revenue-sharing deal with ECL, who was picked up in Ahmedabad. Some of those held are accused of smashing CCTV equipment and destroying records after the explosion.",
+   "Adhikari has said Rahul Gandhi is welcome in Asansol but cannot enter the mine. The same rule applies to everyone, he said, including himself, as rescue work is on and prohibitory orders are in force there. The Congress leader can meet the district magistrate, the police commissioner and ECL officials instead.",
+   "For the families, the politics comes second. They want to know who is still inside, and whether safety warnings were ignored. That answer will depend on the police case and the official inquiry into how gas built up in the mine."
+  ],
+  "hindi": {
+   "headline": "आसनसोल खदान हादसा: नौकरी के लिखित वादे के बाद शव ले गए परिवार, 20 मज़दूर अब भी फंसे; आज जाएंगे राहुल गांधी",
+   "dek": "चिनाकुड़ी धमाके के दस दिन बाद 36 शव निकाले जा चुके हैं। 17 की पहचान DNA से हुई और नौ लोग गिरफ़्तार हैं।",
+   "body": [
+    "आसनसोल के पास चिनाकुड़ी कोयला खदान के धमाके में मारे गए मज़दूरों के परिवार अब शव घर ले जाने लगे हैं। सरकारी कंपनी ईस्टर्न कोलफ़ील्ड्स (ECL) ने उन्हें पक्की नौकरी का लिखित वादा किया है। धमाके के दस दिन बाद भी क़रीब 20 मज़दूरों के अंदर फंसे होने की आशंका है।",
+    "कांग्रेस नेता राहुल गांधी बुधवार को यहां आने वाले हैं। वे मारे गए और लापता मज़दूरों के परिवारों से मिलेंगे। वे उस अस्पताल भी जाएंगे, जहां शव रखे गए हैं।",
+    "छह मज़दूरों के घरवालों ने पक्का भरोसा मिलने तक शव लेने से मना कर दिया था। अब ECL हर परिवार के एक सदस्य को पक्की नौकरी देने पर राज़ी हो गई है। उसने परिवार के मुफ़्त इलाज, बच्चों की पढ़ाई में मदद और पीएम आवास योजना में घर दिलाने में सहयोग का भी वादा किया है। आसनसोल और बर्धमान के अस्पतालों से शव सौंपने का काम शुरू हुआ।",
+    "अब तक 36 शव निकाले गए हैं। मुख्यमंत्री शुभेंदु अधिकारी ने बताया कि DNA जांच से 17 लोगों की पहचान हुई है और 15 शव सौंपे जा चुके हैं। मंगलवार को उन्होंने मौतों का नया आंकड़ा नहीं दिया। पिछले कुछ दिनों में अलग-अलग एजेंसियों के आंकड़े मेल नहीं खाए हैं। इससे इंतज़ार कर रहे परिवारों की बेचैनी और बढ़ी है।",
+    "धमाका 13 दिसंबर को हुआ था। तब 58 मज़दूरों के फंसे होने की बात कही गई थी। बचाव टीमें खदान के सबसे निचले हिस्से तक पहुंच चुकी हैं, लेकिन पानी और ज़हरीली गैस से काम धीमा है।",
+    "पुलिस अब तक नौ लोगों को गिरफ़्तार कर चुकी है। ताज़ा गिरफ़्तारी अहमदाबाद से हुई है। पकड़ा गया आदमी उस निजी कंपनी का फ़ाइनेंस डायरेक्टर है, जो ECL के साथ कमाई के बंटवारे के समझौते पर यह खदान चलाती है। कुछ आरोपियों पर धमाके के बाद CCTV तोड़ने और रिकॉर्ड नष्ट करने का आरोप है।",
+    "शुभेंदु अधिकारी ने कहा है कि राहुल गांधी का आसनसोल में स्वागत है, लेकिन वे खदान के अंदर नहीं जा सकते। उनके मुताबिक़ यह नियम सब पर है, ख़ुद उन पर भी, क्योंकि वहां बचाव का काम चल रहा है और रोक के आदेश लागू हैं। राहुल ज़िलाधिकारी, पुलिस कमिश्नर और ECL के अफ़सरों से मिल सकते हैं।",
+    "परिवारों के लिए राजनीति बाद की बात है। वे जानना चाहते हैं कि अंदर अब कौन बचा है और क्या सुरक्षा की चेतावनियां नज़रअंदाज़ हुई थीं। इसका जवाब पुलिस की जांच और हादसे की सरकारी जांच से ही मिलेगा।"
+   ]
+  },
+  "translation": {
+   "headline": "আসানসোল খনি দুর্ঘটনা: চাকরির লিখিত আশ্বাসে দেহ নিল পরিবার, এখনও আটকে প্রায় ২০; আজ আসছেন রাহুল গান্ধী",
+   "dek": "চিনাকুড়ি বিস্ফোরণের দশ দিন পরে উদ্ধার ৩৬টি দেহ। ডিএনএ পরীক্ষায় ১৭ জনের পরিচয় মিলেছে, গ্রেফতার ন’জন।",
+   "body": [
+    "আসানসোলের কাছে চিনাকুড়ি কয়লাখনির বিস্ফোরণে মৃত শ্রমিকদের পরিবার দেহ বাড়ি নিয়ে যেতে শুরু করেছে। রাষ্ট্রায়ত্ত সংস্থা ইস্টার্ন কোলফিল্ডস লিমিটেড (ইসিএল) তাঁদের স্থায়ী চাকরির লিখিত আশ্বাস দিয়েছে। বিস্ফোরণের দশ দিন পরেও প্রায় ২০ জন শ্রমিক খনির নীচে আটকে রয়েছেন বলে আশঙ্কা।",
+    "কংগ্রেস নেতা রাহুল গান্ধীর বুধবার এই এলাকায় আসার কথা। তিনি মৃত ও নিখোঁজ শ্রমিকদের পরিবারের সঙ্গে দেখা করবেন। যে হাসপাতালে দেহগুলি রাখা আছে, সেখানেও যাবেন।",
+    "ছ’জন শ্রমিকের পরিবার পাকা আশ্বাস না পাওয়া পর্যন্ত দেহ নিতে রাজি হয়নি। ইসিএল এখন প্রতিটি পরিবারের এক জনকে স্থায়ী চাকরি দিতে সম্মত হয়েছে। পরিবারের নির্ভরশীল সদস্যদের বিনামূল্যে চিকিৎসা, সন্তানদের পড়াশোনায় সাহায্য এবং প্রধানমন্ত্রী আবাস যোজনায় বাড়ি পেতে সহায়তার কথাও দিয়েছে সংস্থা। আসানসোল ও বর্ধমানের হাসপাতাল থেকে দেহ হস্তান্তর শুরু হয়েছে।",
+    "এ পর্যন্ত ৩৬টি দেহ বার করা হয়েছে। মুখ্যমন্ত্রী শুভেন্দু অধিকারী জানিয়েছেন, ডিএনএ পরীক্ষায় ১৭ জনের পরিচয় জানা গিয়েছে এবং ১৫টি দেহ পরিবারের হাতে দেওয়া হয়েছে। মঙ্গলবার তিনি মৃতের নতুন সংখ্যা জানাননি। গত কয়েক দিনে বিভিন্ন সংস্থার দেওয়া হিসেব মেলেনি। তাতে অপেক্ষায় থাকা পরিবারগুলির উদ্বেগ আরও বেড়েছে।",
+    "বিস্ফোরণ হয়েছিল ১৩ ডিসেম্বর। তখন ৫৮ জন শ্রমিক আটকে পড়েছেন বলে জানানো হয়েছিল। উদ্ধারকারীরা খনির সবচেয়ে নীচের অংশে পৌঁছেছেন। তবে জমা জল ও বিষাক্ত গ্যাসের জন্য কাজ ধীরে এগোচ্ছে।",
+    "পুলিশ এখনও পর্যন্ত ন’জনকে গ্রেফতার করেছে। সর্বশেষ গ্রেফতারি আমদাবাদ থেকে। ধৃত ব্যক্তি সেই বেসরকারি সংস্থার ফিনান্স ডিরেক্টর, যারা ইসিএলের সঙ্গে আয় ভাগের চুক্তিতে খনিটি চালায়। ধৃতদের কয়েক জনের বিরুদ্ধে বিস্ফোরণের পরে সিসিটিভি ভাঙা ও নথি নষ্ট করার অভিযোগ রয়েছে।",
+    "শুভেন্দু জানিয়েছেন, রাহুল গান্ধী আসানসোলে স্বাগত, কিন্তু খনিতে ঢুকতে পারবেন না। তাঁর কথায়, এই নিয়ম সকলের জন্য, তাঁর নিজের জন্যও, কারণ সেখানে উদ্ধারকাজ চলছে এবং নিষেধাজ্ঞা জারি রয়েছে। রাহুল জেলাশাসক, পুলিশ কমিশনার ও ইসিএল আধিকারিকদের সঙ্গে দেখা করতে পারেন।",
+    "পরিবারগুলির কাছে রাজনীতি পরের বিষয়। তাঁরা জানতে চান, ভিতরে এখনও কারা রয়েছেন এবং নিরাপত্তার সতর্কবার্তা উপেক্ষা করা হয়েছিল কি না। তার উত্তর মিলবে পুলিশের তদন্ত এবং দুর্ঘটনার সরকারি তদন্ত থেকে।"
+   ]
+  }
+ }
+]
