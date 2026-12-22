@@ -42,4 +42,10 @@ All ad and contact settings live in `site.json`. Edit it and push; the workflow 
 - `ads_txt_extra`: extra lines for `ads.txt` from other ad networks.
 - `google_analytics_id`: the Google Analytics 4 measurement ID (`G-…`). Every publish puts the Google tag at the top of every page in `site/`, old story pages included, and adds a Google Analytics paragraph to the Privacy page. Change it to switch properties, or empty it to remove the tag everywhere.
 
-Every publish also writes `sitemap.xml`, `robots.txt`, static policy pages (`about`, `editorial-standards`, `corrections`, `privacy`, `terms`, `contact`, `advertise`, `photo-credits`) and a crawlable page per story in `site/news/`, so search engines and ad reviewers can read the articles.
+Every publish also writes `sitemap.xml`, `robots.txt`, static policy pages (`about`, `editorial-standards`, `corrections`, `privacy`, `terms`, `contact`, `advertise`, `photo-credits`) and a crawlable page per story, so search engines and ad reviewers can read the articles.
+
+## Addresses
+
+Every address carries a category: `/uttar-pradesh/` lists a state's news and `/uttar-pradesh/<story>` is one story. A story's category is its state if it has one, otherwise its section: `national` (politics and national news), `world`, `business`, `sports`, `entertainment`, `tech`, `health` or `education`. `/politics/` lists all politics stories. The rule is `category()` in `pipeline/sitegen.py` and `catOf()` in `site/index.html`; keep the two in step.
+
+The build writes `site/<category>/<story>.html` for each story and `site/<category>/index.html` as a copy of `site/index.html`, so edit `site/index.html` only. `site/news/` holds redirects from the addresses used before December 2026; the build also leaves a redirect behind when a story's state or section is corrected. To delete a story, remove it from `data/`, then delete its page in every category folder and in `site/news/`.
