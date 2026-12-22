@@ -1,54 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-13T00:29:51+00:00",
-   "mode": "manual",
-   "written": [
-    "women-s-quota-and-delimitation-become-law-president-murmu",
-    "india-and-canada-close-talks-on-a-trade-deal-that-cuts",
-    "30-year-ganga-water-treaty-with-bangladesh-lapses-with-no",
-    "houthis-say-saudi-airstrike-on-saada-prison-killed-at-least",
-    "end-of-an-era-in-jd-u-nitish-kumar-set-to-hand-party",
-    "bharat-taxi-reaches-bihar-cooperative-cab-service-with-zero",
-    "akhilesh-says-80-lakh-duplicate-names-still-on-up-voter-list",
-    "uppsc-releases-pcs-prelims-2026-answer-keys-for-both-papers",
-    "wedding-joy-turns-to-grief-in-chamoli-newlywed-groom-among",
-    "closing-samagam-for-guru-tegh-bahadur-s-350th-martyrdom-year",
-    "sai-government-turns-three-bjp-holds-janadesh-parab-in",
-    "telangana-confirms-seventh-nipah-case-in-karimnagar-a",
-    "gill-leads-india-against-sri-lanka-for-the-first-time-as-odi",
-    "khelo-india-youth-games-maharashtra-top-the-table-as-swimmer",
-    "ramayana-part-one-comes-home-on-december-17-as-a-paid-rental"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T00:31:01+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T00:33:39+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T00:36:03+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-13T06:25:22+00:00",
    "headlines": 260,
@@ -2151,6 +2106,55 @@
   },
   {
    "at": "2026-12-22T08:31:27+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T11:22:33+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T11:33:44+00:00",
+   "mode": "manual",
+   "written": [
+    "one-crore-up-women-get-rs-10-000-under-cm-kamal-2-79-crore",
+    "everything-is-sealed-in-the-file-akhilesh-hints-at-congress",
+    "amit-shah-in-ayodhya-tomorrow-to-open-memorial-for-1990",
+    "ram-temple-146-finished-works-to-be-handed-to-the-trust-bill",
+    "lawyers-from-22-western-up-districts-march-on-parliament-for",
+    "110-turtles-found-with-man-in-bareilly-forest-officials-say",
+    "thar-owner-held-in-noida-for-slapping-e-rickshaw-driver",
+    "rahul-gandhi-can-visit-asansol-but-not-the-blast-hit-mine",
+    "parliament-stalls-again-over-tribal-rights-congress-wants",
+    "rupee-drops-39-paise-to-92-79-in-fifth-straight-loss-sensex",
+    "air-force-gets-its-own-trainer-hal-s-ankur-joins-at-tambaram",
+    "two-shot-dead-inside-ajmer-court-complex-lawyer-wounded-high",
+    "gang-rents-shop-next-door-cuts-through-wall-and-takes-250-kg",
+    "khelo-rajasthan-games-begin-in-jaipur-over-25-lakh-players",
+    "coaching-centres-in-madhya-pradesh-must-now-register-online",
+    "at-85-mother-from-jhansi-family-gives-kidney-to-her-53-year",
+    "upi-gets-a-new-network-inside-its-data-centres-npci-picks-us",
+    "tanker-catches-fire-in-strait-of-hormuz-iran-says-it-hit-a",
+    "rashmika-as-a-gond-woman-looking-for-her-missing-father"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T11:34:00+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T11:36:53+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
