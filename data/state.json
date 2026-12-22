@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-12T18:30:10+00:00",
-   "mode": "manual",
-   "written": [
-    "mohan-yadav-to-send-rs-1-831-crore-to-1-25-crore-ladli-behna",
-    "copying-also-needs-brains-yogi-mocks-akhilesh-s-ayodhya-trip",
-    "yogi-in-kanpur-on-sunday-new-kanpur-city-launch-rs-1-100",
-    "surjewala-lands-in-patna-says-congress-was-shocked-by-rjd",
-    "south-delhi-to-get-a-rs-143-51-crore-mini-secretariat-in",
-    "bhagwant-mann-hands-out-641-government-job-letters-598-of",
-    "avalanche-alert-for-five-uttarakhand-districts-as-fresh-snow",
-    "winter-tightens-its-grip-imd-warns-of-very-dense-fog-in",
-    "india-hang-on-for-a-draw-in-gqeberha-women-s-test-after",
-    "eetha-s-second-saturday-beats-its-first-shraddha-kapoor-film",
-    "busy-week-for-ipos-svatantra-microfin-s-rs-2-116-crore-issue",
-    "pay-your-credit-card-bill-by-chatting-with-chatgpt-or-claude",
-    "ethel-caterham-the-world-s-oldest-person-and-the-oldest-ever",
-    "catalan-separatist-puigdemont-returns-to-spain-after-nine",
-    "thai-prime-minister-anutin-survives-no-confidence-vote-after"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-12T18:31:40+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-12T18:37:24+00:00",
    "headlines": 260,
@@ -2111,6 +2080,39 @@
   },
   {
    "at": "2026-12-21T22:30:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T02:33:46+00:00",
+   "mode": "manual",
+   "written": [
+    "allahabad-high-court-orders-rs-25-000-a-day-for-man-held",
+    "fake-gold-real-loans-canara-bank-says-25-customers-took-rs-5",
+    "robotic-surgery-set-to-begin-at-bhu-hospital-in-varanasi",
+    "gorakhpur-seeks-police-cases-against-19-census-workers-16-of",
+    "gorakhpur-book-festival-opens-tomorrow-with-over-200-stalls",
+    "high-court-asks-for-cctv-footage-in-boy-s-death-during",
+    "antim-panghal-pins-her-way-to-gold-in-varanasi-as-senior",
+    "campaign-over-17-chhattisgarh-towns-vote-tomorrow-in-first",
+    "punjab-opens-window-for-farmers-to-own-land-they-have-tilled",
+    "bill-to-shield-delhi-s-unauthorised-colonies-from-demolition",
+    "run-at-dawn-jewels-by-11-rajasthan-marks-three-years-of",
+    "bullet-trains-below-bankers-above-fadnavis-plans-global",
+    "bangladesh-gives-border-force-officers-magistrate-powers-as",
+    "sensex-nifty-may-open-higher-after-monday-s-fall-costly-oil",
+    "ask-a-question-get-the-study-behind-it-ai-tool-for-indian",
+    "what-is-one-healthy-year-worth-indians-say-rs-2-12-lakh-in",
+    "it-s-never-too-late-to-learn-seema-pahwa-says-sorry-to-women"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T02:33:54+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
