@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-12T18:46:23+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-12T21:58:25+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-13T00:29:51+00:00",
    "mode": "manual",
@@ -2132,6 +2118,39 @@
   },
   {
    "at": "2026-12-22T05:31:51+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T08:31:17+00:00",
+   "mode": "manual",
+   "written": [
+    "garibi-hatao-was-only-a-slogan-modi-attacks-congress-and-sp",
+    "congress-hands-sp-its-list-of-up-seats-and-candidates-talks",
+    "sp-and-officials-argue-in-agra-after-etmadpur-booth-is-moved",
+    "ghaziabad-police-check-3-085-booths-ahead-of-up-polls",
+    "second-godown-sealed-in-agra-fake-medicine-case-over-50",
+    "check-the-facts-before-ordering-an-fir-says-allahabad-high",
+    "moradabad-shuts-schools-up-to-class-5-as-day-temperature",
+    "sensex-crashes-over-1-000-points-nifty-near-25-250-investors",
+    "take-down-four-more-posts-on-rekha-gupta-in-24-hours-delhi",
+    "delhi-police-tell-court-fir-has-been-filed-in-sonia-gandhi",
+    "pen-paper-or-computer-for-neet-2027-nilekani-panel-has-met",
+    "digi-yatra-journeys-jump-62-in-2026-to-12-5-crore-face-scan",
+    "samrat-choudhary-to-hold-year-s-last-cabinet-meeting-in",
+    "us-house-clears-ai-chip-curbs-on-china-bill-goes-to-trump",
+    "emraan-hashmi-returns-to-horror-shooting-of-musical-rooh",
+    "world-champion-manisha-bhanwala-adds-national-title-wins",
+    "half-the-doctors-at-shimla-s-igmc-and-chamiana-on-winter"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T08:31:27+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
