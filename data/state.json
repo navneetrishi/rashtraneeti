@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-13T12:30:28+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T12:33:33+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-13T12:35:41+00:00",
    "headlines": 260,
@@ -2180,6 +2166,41 @@
   },
   {
    "at": "2026-12-23T02:33:26+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T05:37:01+00:00",
+   "mode": "manual",
+   "written": [
+    "modi-in-hapur-today-charan-singh-statue-at-noon-then-farmers",
+    "up-tgt-exam-begins-8-91-lakh-candidates-540-centres-charbagh",
+    "tanker-had-broken-down-in-the-fast-lane-three-perfume-trader",
+    "prayagraj-tubewell-killing-four-held-after-burned-pwd-worker",
+    "16-hours-to-reach-katra-or-ujjain-bareilly-mp-asks-rajya",
+    "six-sailors-from-up-stuck-in-yemen-after-missile-hits-their",
+    "a-special-day-for-me-shah-heads-to-ayodhya-for-karsevak",
+    "chhattisgarh-votes-in-17-towns-6-80-lakh-voters-400-wards",
+    "chandigarh-picks-its-new-civic-house-today-long-queues-and",
+    "no-more-hooters-for-bihar-s-ministers-samrat-choudhary",
+    "ashoka-era-caves-of-bihar-move-a-step-closer-to-world",
+    "sprinklers-were-dry-though-fire-certificate-ran-till-2028",
+    "sensex-slips-again-in-early-trade-nifty-near-25-400-rupee-at",
+    "phones-are-now-india-s-biggest-export-item-electronics",
+    "oxytocin-injection-and-a-paracetamol-batch-among-53-samples",
+    "kerala-shuts-the-door-on-new-three-star-bars-and-liquor",
+    "seven-killed-in-ukraine-hours-before-christmas-truce",
+    "ahan-shetty-to-lead-1920-cold-winter-as-vikram-bhatt-and",
+    "win-in-cuttack-tomorrow-and-the-series-is-india-s-sri-lanka"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T05:37:15+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
