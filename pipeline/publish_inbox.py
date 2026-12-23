@@ -36,6 +36,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import update as U  # noqa: E402
 import timeline  # noqa: E402
 import photos  # noqa: E402
+import horoscope  # noqa: E402
 import outlets  # noqa: E402
 
 INBOX = os.path.join(U.ROOT, "inbox")
@@ -197,7 +198,7 @@ def refocus(stories, state):
 
 
 def main():
-    files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not f.endswith(("briefs.json", "photos.json")))
+    files = sorted(f for f in glob.glob(os.path.join(INBOX, "*.json")) if not os.path.basename(f).startswith(("briefs.", "photos.", "horoscope-")))
     bfile = os.path.join(INBOX, "briefs.json")
     if not files and not os.path.exists(bfile) and not glob.glob(os.path.join(timeline.INBOX, "*.json")):
         U.log("Inbox is empty: rebuilding the site from data/")
@@ -236,10 +237,12 @@ def main():
     refocus(stories, state)
     arc_added, arc_errors = timeline.publish(taken, photo_for)
     errors += arc_errors
+    horo_errors = horoscope.ingest(U.log)  # inbox/horoscope-*.json: see HOROSCOPE.md
+    errors += horo_errors
     if os.path.exists(bfile):
         briefs = json.load(open(bfile, encoding="utf-8"))[:U.config.MAX_BRIEFS]
         os.remove(bfile)
-    if files or arc_added or arc_errors:
+    if files or arc_added or arc_errors or horo_errors:
         run = {"at": U.NOW.isoformat(timespec="seconds"), "mode": "manual", "written": added, "archive": arc_added,
                "errors": errors, "cost": 0.0}
         state["runs"] = (state.get("runs", []) + [run])[-200:]

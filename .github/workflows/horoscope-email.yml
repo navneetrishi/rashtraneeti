@@ -1,0 +1,38 @@
+name: Horoscope emails
+
+# Every morning: emails today's rashifal to subscribers (pipeline/send_horoscope.py). Does nothing until the
+# BREVO_API_KEY secret is set. Running it again on the same day does not send anything twice.
+
+on:
+  schedule:
+    - cron: "47 23 * * *"   # 5:17 AM IST; GitHub often starts it a little late
+  workflow_dispatch:
+    inputs:
+      setup_only:
+        description: "Only create the lists and fields in Brevo, send nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: horoscope-email
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "ephem>=4.1"
+      - name: Send
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python pipeline/send_horoscope.py ${{ inputs.setup_only && '--setup' || '' }}

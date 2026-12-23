@@ -2,3 +2,4 @@ anthropic>=2.19
 feedparser>=6.0
 Pillow>=10.0
 opencv-python-headless>=4.9,<5
+ephem>=4.1

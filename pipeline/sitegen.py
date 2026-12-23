@@ -38,6 +38,7 @@ DEFAULTS = {
     "direct_ads": [],
     "ads_txt_extra": [],
     "google_analytics_id": "",
+    "horoscope_email": {},
 }
 POLICY_PAGES = ["about", "editorial-standards", "corrections", "privacy", "terms", "contact", "advertise", "photo-credits"]
 
@@ -52,6 +53,8 @@ def settings():
     client = (cfg.get("adsense") or {}).get("client", "").strip()
     if client and not client.startswith("ca-pub-"):
         client = "ca-" + client if client.startswith("pub-") else "ca-pub-" + client
+    cfg["horoscope_email"] = {"form_url": "", "sender_name": "Newswalas राशिफल", "sender_email": "rashifal@newswalas.com",
+                              **(cfg.get("horoscope_email") or {})}
     cfg["google_analytics_id"] = str(cfg.get("google_analytics_id") or "").strip()
     cfg["adsense"] = {"client": client, "slots": (cfg.get("adsense") or {}).get("slots", {})}
     return cfg
@@ -71,7 +74,7 @@ SECTION_CATS = {"national": ("National", "देश"), "politics": ("Politics", 
                 "business": ("Business", "कारोबार"), "sports": ("Sports", "खेल"), "entertainment": ("Entertainment", "मनोरंजन"),
                 "tech": ("Tech and science", "टेक और विज्ञान"), "health": ("Health", "सेहत"),
                 "education": ("Education and jobs", "शिक्षा और नौकरी")}
-OTHER_VIEWS = {"archive": ("Archive", "आर्काइव"), "states": ("All states", "सभी राज्य")}
+OTHER_VIEWS = {"archive": ("Archive", "आर्काइव"), "states": ("All states", "सभी राज्य"), "astrology": ("Daily horoscope", "आज का राशिफल")}
 
 
 def category(s):
@@ -245,7 +248,7 @@ def write_stories(stories, photos, cfg, live_ids):
 
 
 def category_pages(cfg):
-    """<category>/index.html, archive/ and states/: index.html with that page's title and address, so that opening or
+    """<category>/index.html, archive/, states/ and astrology/: index.html with that page's title and address, so that opening or
     reloading /uttar-pradesh/ works on a static host. Edit index.html, not these copies."""
     page = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
     # Data files are versioned by the clock here, so these copies change only when index.html does, not on every publish.
@@ -255,7 +258,11 @@ def category_pages(cfg):
     names = {**{s[0]: cat_names(s[0]) for s in STATES}, **SECTION_CATS, **OTHER_VIEWS}
     for cat, (en, hi) in names.items():
         title = f"{hi} की ख़बरें" if cat not in OTHER_VIEWS else hi
+        if cat == "astrology":
+            title = "आज का राशिफल, सभी 12 राशियां"
         desc = f"{hi} की ताज़ा ख़बरें हिन्दी और अंग्रेज़ी में। {en} news on Newswalas." if cat not in OTHER_VIEWS else f"Newswalas: {hi}. {en}."
+        if cat == "astrology":
+            desc = "मेष से मीन तक सभी 12 राशियों का आज का राशिफल, हिन्दी और अंग्रेज़ी में। Today's horoscope for all 12 signs."
         url = f"{cfg['base_url']}{cat}/"
         out = page
         for pat, new in [(r"<title>.*?</title>", f"<title>{esc(title)} | Newswalas</title>"),
@@ -296,6 +303,11 @@ def build(stories, photos, now, arc_photos=None, arc_stories=()):
     every = [*stories, *old, *arc_stories]
     write_stories(every, {**old_photos, **photos, **(arc_photos or {})}, cfg, live_ids)
     urls += sorted((base + story_path(s), s.get("ev") or s["ts"][:10]) for s in every)
+    try:  # the horoscope must never hold up the news
+        import horoscope
+        urls += [(f"{base}astrology/", now.date().isoformat())] + horoscope.build(cfg)
+    except Exception as e:
+        print(f"::warning::horoscope pages not updated: {type(e).__name__}: {e}")
     for k in POLICY_PAGES:
         open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(
             policy_page(k, cfg, list(stories) + list(arc_stories), {**photos, **(arc_photos or {})}))
@@ -372,7 +384,8 @@ POLICY = {
 <p><b>Grievance officer.</b> Under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021: {go_en}. We acknowledge a grievance within 24 hours and decide on it within 15 days.</p>
 """),
 "privacy": ("गोपनीयता नीति", "Privacy policy", """
-<p>Newswalas पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम, फ़ोन नंबर या ईमेल नहीं मांगते।</p>
+<p>Newswalas पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम{or_mail_hi} नहीं मांगते।{except_hi}</p>
+{subs_hi}
 <p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
 <p><b>होस्टिंग और फ़ॉन्ट।</b> साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए आपका आईपी पता लॉग कर सकता है। अक्षर Google Fonts से लोड होते हैं।</p>
 <p><b>विज्ञापन और कुकी।</b> हम Google AdSense समेत तीसरे पक्ष के विज्ञापन दिखा सकते हैं। Google जैसे तीसरे पक्ष के विक्रेता इस और दूसरी वेबसाइटों पर आपकी पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकी का उपयोग करते हैं। Google की विज्ञापन कुकी उसे और उसके भागीदारों को आपकी विज़िट के आधार पर विज्ञापन दिखाने देती हैं। आप <a href="https://adssettings.google.com" rel="noopener">Google विज्ञापन सेटिंग</a> में वैयक्तिकृत विज्ञापन बंद कर सकते हैं, या <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a> पर दूसरे विक्रेताओं की कुकी से बाहर निकल सकते हैं। Google डेटा का उपयोग कैसे करता है, यह <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">यहां</a> पढ़ें।</p>
@@ -380,7 +393,8 @@ POLICY = {
 <p><b>आपके अधिकार।</b> डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के तहत आप अपने बारे में रखे गए डेटा की जानकारी मांग सकते हैं, उसे सुधारने या मिटाने को कह सकते हैं। इसके लिए {email_or_soon} पर लिखें। शिकायत अधिकारी: {go}।</p>
 <p>इस नीति में बदलाव होने पर यह पेज अपडेट किया जाएगा।</p>
 """, """
-<p>You do not need an account to read Newswalas, and we do not ask for your name, phone number or email.</p>
+<p>You do not need an account to read Newswalas, and we do not ask for your {name_mail_en}.{except_en}</p>
+{subs_en}
 <p><b>In your browser.</b> Your language choice and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
 <p><b>Hosting and fonts.</b> The site is hosted on GitHub Pages, which may log your IP address for security. Fonts load from Google Fonts.</p>
 <p><b>Advertising and cookies.</b> We may show third-party ads, including Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>, or opt out of other vendors' cookies at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data when you use partners' sites</a>.</p>
@@ -431,7 +445,18 @@ def _fill(cfg):
     mail = f'<a href="mailto:{esc(email)}">{esc(email)}</a>' if email else ""
     go_mail = (go.get("email") or email or "").strip()
     go_line = ", ".join(x for x in [esc(go.get("name", "")), f'<a href="mailto:{esc(go_mail)}">{esc(go_mail)}</a>' if go_mail else ""] if x)
+    subs = bool((cfg.get("horoscope_email") or {}).get("form_url"))
     return {
+        "or_mail_hi": " या फ़ोन नंबर" if subs else ", फ़ोन नंबर या ईमेल",
+        "name_mail_en": "name or phone number" if subs else "name, phone number or email",
+        "except_hi": " ईमेल सिर्फ़ तब मांगते हैं जब आप रोज़ का राशिफल ईमेल पर पाना चाहें।" if subs else "",
+        "except_en": " We ask for your email address only if you want the daily horoscope by email." if subs else "",
+        "subs_hi": ("<p><b>राशिफल ईमेल।</b> अगर आप रोज़ का राशिफल मांगते हैं, तो हम आपका ईमेल पता, राशि और भाषा रखते हैं, और इनका इस्तेमाल सिर्फ़ यही ईमेल भेजने के लिए करते हैं। "
+                    "यह जानकारी हमारी ईमेल सेवा Brevo के पास रहती है, जो यह भी गिनती है कि ईमेल खोला गया या नहीं। हम इसे किसी को बेचते नहीं हैं। "
+                    "हर ईमेल के नीचे उसे बंद करने का लिंक होता है। यह सेवा 18 साल या उससे ज़्यादा उम्र के लोगों के लिए है।</p>\n") if subs else "",
+        "subs_en": ("<p><b>Horoscope emails.</b> If you ask for the daily horoscope, we keep your email address, sign and language, and use them only to send it. "
+                    "They are held by our email service, Brevo, which also counts whether an email was opened. We do not sell them. "
+                    "Every email has a link to stop. This service is for people aged 18 or over.</p>\n") if subs else "",
         "publisher": esc(cfg["publisher_name"]),
         "analytics_hi": ('<p><b>विज़िटर गिनती।</b> हम Google Analytics से गिनते हैं कि कितने लोग साइट पढ़ते हैं और कौन-सी ख़बरें पढ़ी जाती हैं। '
                          'इसके लिए Google कुकी रखता है और आपके ब्राउज़र, डिवाइस और लगभग जगह की जानकारी लेता है। इससे हमें यह पता नहीं चलता कि आप कौन हैं। '
