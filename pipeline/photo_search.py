@@ -4,6 +4,9 @@ Used by the scheduled refresh (REFRESH.md) to pick an event-specific photo befor
 
   python3 pipeline/photo_search.py "Pushkar Singh Dhami Silkyara tunnel" "Silkyara tunnel rescue"
   python3 pipeline/photo_search.py --used uttarakhand      # photos already on Uttarakhand stories, most used first
+  python3 pipeline/photo_search.py --bank                  # who and what photo_bank.json has photos of
+  python3 pipeline/photo_search.py --bank "Rahul Gandhi"   # checked photos of one person or party, least used first
+  python3 pipeline/photo_search.py --check inbox/*.json    # drafts whose photo is missing, repeated or already on the site
 
 For each query it prints up to 12 freely licensed photos (JPEG, at least 800 px wide), newest first within
 Commons' relevance order, with the date taken, the description, and how many site stories already use it.
@@ -27,7 +30,8 @@ SKIP = ("map", "constituenc", "locator", "logo", "flag", "emblem", "seal of", "c
 
 def all_stories():
     out = []
-    for f in [os.path.join(ROOT, "data", "stories.json")] + sorted(glob.glob(os.path.join(ROOT, "data", "timeline", "*.json"))):
+    for f in [os.path.join(ROOT, "data", "stories.json")] + sorted(
+            glob.glob(os.path.join(ROOT, "data", "archive", "*.json")) + glob.glob(os.path.join(ROOT, "data", "timeline", "*.json"))):
         try:
             out += json.load(open(f, encoding="utf-8"))
         except (OSError, ValueError):
@@ -76,6 +80,33 @@ def search(query, limit=30):
     return out
 
 
+def show_bank(subjects, used):
+    bank = json.load(open(os.path.join(ROOT, "pipeline", "photo_bank.json"), encoding="utf-8"))
+    if not subjects:
+        for who, rows in bank.items():
+            print(f"{len(rows):4} photos, {sum(not used[r['file'].replace('_', ' ')] for r in rows)} unused  {who}")
+    for who in subjects:
+        print(f"\n== {who}")
+        for r in sorted(bank.get(who, []), key=lambda r: used[r["file"].replace("_", " ")]):
+            print(f"   [used x{used[r['file'].replace('_', ' ')]}] {r['file']}\n        {r['caption']}")
+
+
+def check(files, used):
+    """Print a line for each draft whose photo needs another look before it is pushed."""
+    here = collections.Counter()
+    for f in files:
+        drafts = json.load(open(f, encoding="utf-8"))
+        for d in drafts if isinstance(drafts, list) else [drafts]:
+            if not isinstance(d, dict) or not d.get("headline"):
+                continue  # briefs.json and photos.json
+            name = ((d.get("photo") or {}).get("file") or "").replace("_", " ")
+            here[name] += 1
+            why = "no exact file named" if not name else f"already on {used[name]} stories" if used[name] else \
+                "twice in these drafts" if here[name] > 1 else ""
+            if why:
+                print(f"- {why}: {name or '(none)'}\n    {d['headline'][:110]}")
+
+
 def main(argv):
     if not argv:
         print(__doc__)
@@ -85,6 +116,12 @@ def main(argv):
             print(f"{n:4}  {name}")
         return
     used = used_counts()
+    if argv[0] == "--bank":
+        show_bank(argv[1:], used)
+        return
+    if argv[0] == "--check":
+        check(argv[1:], used)
+        return
     for q in argv:
         print(f"\n== {q}")
         try:

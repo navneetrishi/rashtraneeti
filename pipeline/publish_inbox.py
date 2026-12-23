@@ -30,6 +30,7 @@ Run from the repository root: python pipeline/publish_inbox.py
 import glob
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -89,16 +90,42 @@ FALLBACK = {
 }
 
 
-def photo_for(d, avoid=()):
+def from_bank(d, avoid=()):
+    """{file: meta} for a checked photo (photo_bank.json) of a person the draft's queries name, or {}."""
+    for q in d["photo"].get("queries", []):
+        who = re.sub(r"\s*\(.*\)$", "", q.get("person") or "") if isinstance(q, dict) else ""
+        for r in photos.bank_options(who, used(), f"{d.get('headline')} {d.get('dek')}", avoid)[:2]:
+            meta = U.commons_file(r["file"])
+            if meta:
+                d["photo"].update(file=r["file"], caption=r["caption"], crop="")
+                U.log(f"  bank photo of {who}: {r['file']}")
+                return {r["file"]: meta}
+    return {}
+
+
+def photo_for(d, avoid=(), exact=False):
     """Check the draft's photo on Commons, or find one for the event (see photos.py). Returns {file name: meta} or {}.
-    d: a draft (region, headline, dek, photo). avoid: file names not to use (e.g. the photo being replaced)."""
+    d: a draft (region, headline, dek, photo). avoid: file names not to use (e.g. the photo being replaced).
+    exact: keep the named file even when other stories use it (inbox/photos.json, chosen by hand)."""
     cache, region = {}, d.get("region", "national")
-    if d["photo"].get("file"):
+    if d["photo"].get("file") and not exact:
+        other = photos.fresher(d, used())
+        meta = U.commons_file(other["file"]) if other else None
+        if meta:
+            U.log(f"  {d['photo']['file']} is already on the site, using {other['file']}")
+            d["photo"].update(file=other["file"], caption=other["caption"], crop="")
+            cache[other["file"]] = meta
+        elif used().count(d["photo"]["file"]) >= 3:
+            U.log(f"  ~ repeated photo ({used().count(d['photo']['file'])} stories): {d['photo']['file']}")
+    if d["photo"].get("file") and not cache:
         meta = U.commons_file(d["photo"]["file"])
         if meta:
             cache[d["photo"]["file"]] = meta
         else:
             U.log("  photo not usable (missing or not freely licensed):", d["photo"]["file"])
+    first = (d["photo"].get("queries") or [None])[0]
+    if not cache and isinstance(first, dict) and first.get("person"):
+        cache = from_bank(d, avoid)  # a story about a person: a checked photo beats a search
     if not cache:
         # Event-specific search: the draft's queries plus names from the headline, scored against the story,
         # with photos already used elsewhere on the site pushed down.
@@ -107,6 +134,8 @@ def photo_for(d, avoid=()):
             name, meta, cap, crop = found
             d["photo"]["file"], d["photo"]["caption"], d["photo"]["crop"] = name, cap, crop
             cache[name] = meta
+    if not cache:
+        cache = from_bank(d, avoid)
     if not cache:
         # The photo on the person's Wikipedia page, unless this state's stories already use it
         for q in d["photo"].get("queries", []):
@@ -144,7 +173,9 @@ def fix_photos(stories):
         return
     fixes = json.load(open(f, encoding="utf-8"))
     arc = timeline.load_all()
+    left = {f: json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(U.DATA, "archive", "*.json"))}
     by_id = {s["id"]: s for s in arc}
+    by_id.update({s["id"]: s for items in left.values() for s in items})  # stories that have left the front page
     by_id.update({s["id"]: s for s in stories})
     for sid, ph in fixes.items():
         s = by_id.get(sid)
@@ -158,7 +189,7 @@ def fix_photos(stories):
         old = s["ph"][4].replace("_", " ") if s.get("ph") else None
         if old:
             used().remove(old, region)  # replacing it: don't count the story's own photo against the new one
-        cache = photo_for(d, avoid=(old,) if old and not ph.get("file") else ())
+        cache = photo_for(d, avoid=(old,) if old and not ph.get("file") else (), exact=True)
         new = U.save_photo(sid, d, cache)
         if new:
             s["ph"] = new
@@ -169,6 +200,9 @@ def fix_photos(stories):
             U.log(f"  ! photo fix found nothing for {sid}")
     if any(k in {s["id"] for s in arc} for k in fixes):
         timeline.save_all(arc)
+    for path, items in left.items():
+        if any(s["id"] in fixes for s in items):
+            U.save(os.path.relpath(path, U.DATA), items)
     os.remove(f)
 
 

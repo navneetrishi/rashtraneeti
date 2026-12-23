@@ -41,12 +41,14 @@ def words(text):
 
 
 def all_stories():
+    """Every story with a page: the front page, stories that have left it (data/archive) and past events (data/timeline)."""
     out = U.load("stories.json", [])
-    for f in sorted(glob.glob(os.path.join(U.DATA, "timeline", "*.json"))):
-        try:
-            out += json.load(open(f, encoding="utf-8"))
-        except (OSError, ValueError):
-            pass
+    for folder in ("archive", "timeline"):
+        for f in sorted(glob.glob(os.path.join(U.DATA, folder, "*.json"))):
+            try:
+                out += json.load(open(f, encoding="utf-8"))
+            except (OSError, ValueError):
+                pass
     return out
 
 
@@ -73,9 +75,49 @@ class Used:
         self.all[k] -= 1
         self.region[region][k] -= 1
 
+    def count(self, name):
+        return self.all[self.key(name)]
+
     def penalty(self, name, region):
         k = self.key(name)
         return 6 * self.region[region][k] + 3 * (self.all[k] - self.region[region][k])
+
+
+BANK_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_bank.json")
+_bank = None
+
+
+def bank():
+    """photo_bank.json: {"Rahul Gandhi": [{"file", "caption", "for": "words"}, ...]}. Free photos of the people, parties
+    and institutions we write about most. Each one was looked at before it was added, so it shows who it says it shows."""
+    global _bank
+    if _bank is None:
+        _bank = json.load(open(BANK_FILE, encoding="utf-8")) if os.path.exists(BANK_FILE) else {}
+    return _bank
+
+
+def bank_subject(file_name):
+    """The bank entry a file belongs to ('Rahul Gandhi'), or None."""
+    k = Used.key(file_name)
+    return next((who for who, rows in bank().items() if any(Used.key(r["file"]) == k for r in rows)), None)
+
+
+def bank_options(subject, used, story="", avoid=()):
+    """The subject's photos, best first: least used on the site, then most words in common with the story."""
+    skip, story_w = {Used.key(a) for a in avoid if a}, words(story)
+    rows = [r for r in bank().get(subject, []) if Used.key(r["file"]) not in skip]
+    return sorted(rows, key=lambda r: used.count(r["file"]) - 0.6 * min(3, len(words(r["caption"] + " " + r.get("for", "")) & story_w)))
+
+
+def fresher(d, used):
+    """When a draft names a bank photo the site already shows, a less used bank photo of the same subject, or None.
+    (The same Rahul Gandhi photo ran on six stories because every draft named the file that worked last time.)"""
+    name = d["photo"].get("file") or ""
+    subject = bank_subject(name)
+    if not subject or not used.count(name):
+        return None
+    options = bank_options(subject, used, f"{d.get('headline')} {d.get('dek')}", avoid=(name,))
+    return next((r for r in options if used.count(r["file"]) < used.count(name)), None)
 
 
 _cache = {}
@@ -88,16 +130,27 @@ def search(query, limit=25):
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
               "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": str(limit), "prop": "imageinfo",
               "iiprop": "url|extmetadata|size", "iiurlwidth": "1280"}
-    data = None
-    for wait in (0, 5, 20):
-        time.sleep(wait or 0.3)
-        try:
-            data = json.loads(U.http_get(API + urllib.parse.urlencode(params)))
+    pages, more = {}, {}
+    for _ in range(5):  # Commons sends the licence details of a long result list in several parts
+        data = None
+        for wait in (0, 5, 15, 40):
+            time.sleep(wait or 0.3)
+            try:
+                data = json.loads(U.http_get(API + urllib.parse.urlencode({**params, **more})))
+                if "error" not in data:
+                    break
+                U.log(f"  commons search '{query}': {data['error'].get('code')}")  # often "too busy": no photos listed, so try again
+            except Exception as e:
+                U.log(f"  commons search '{query}' failed: {e}")
+        for k, v in (((data or {}).get("query") or {}).get("pages") or {}).items():
+            pages.setdefault(k, {}).update(v)
+        more = (data or {}).get("continue") or {}
+        if not any(k.startswith("ii") for k in more):
             break
-        except Exception as e:
-            U.log(f"  commons search '{query}' failed: {e}")
+    if not pages:
+        U.log(f"  commons search '{query}': nothing found")
     out = []
-    for p in sorted(((data or {}).get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 0)):
+    for p in sorted(pages.values(), key=lambda p: p.get("index", 0)):
         ii = (p.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata", {})
         v = lambda k: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", U.html.unescape(md.get(k, {}).get("value", "")))).strip()
