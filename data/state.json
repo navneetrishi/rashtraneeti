@@ -1,41 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-14T00:32:33+00:00",
-   "mode": "manual",
-   "written": [
-    "sanjay-nishad-breaks-down-again-tells-bjp-no-reservation-no",
-    "sanjay-jha-takes-jd-u-chair-with-nitish-as-guide-party",
-    "congress-releases-60-point-chargesheet-against-mohan-yadav",
-    "saini-announces-rs-172-crore-of-projects-for-nilokheri-at",
-    "modi-lands-in-miami-for-g20-trump-confirms-one-on-one",
-    "congress-and-bjp-target-mann-s-office-over-rs-1-000-crore",
-    "four-years-on-sukhu-bets-on-kishau-dam-and-bbmb-wins-to-fix",
-    "their-mindset-wasn-t-even-to-fight-naxalism-sai-hits-out-at",
-    "runaway-tiger-t37-caught-alive-after-eight-day-hunt-around",
-    "nipah-in-telangana-all-75-samples-tested-on-sunday-negative",
-    "rajasthan-opens-an-innovation-portal-for-young-people-s",
-    "pepsico-aims-to-double-its-india-business-in-five-years",
-    "ipl-auction-in-goa-on-wednesday-marsh-pulls-out-jansen-quits",
-    "400-was-on-gill-blames-late-collapse-and-leaky-bowling-for",
-    "pope-leo-names-his-first-seven-cardinals-from-new-york-to",
-    "israel-s-new-eisenkot-cabinet-set-to-approve-a-state"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-14T00:33:55+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-14T00:37:05+00:00",
    "headlines": 260,
@@ -2200,6 +2168,39 @@
   },
   {
    "at": "2026-12-23T09:31:22+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T11:34:36+00:00",
+   "mode": "manual",
+   "written": [
+    "they-filled-their-safes-while-cane-farmers-waited-modi-goes",
+    "modi-hugs-mohammed-shami-on-hapur-stage-jayant-says",
+    "9-655-cartridges-on-17-gun-licences-16-of-them-fake-ex",
+    "fire-in-agra-basement-shoe-factory-owner-s-face-burned-smoke",
+    "noida-and-greater-noida-schools-to-open-at-9-30-am-for",
+    "no-doctor-for-six-months-at-10-lucknow-health-centres-15-to",
+    "delhi-to-prayagraj-by-bus-now-takes-up-to-20-hours-drivers",
+    "these-workers-were-murdered-rahul-gandhi-stopped-short-of",
+    "sensex-ends-two-day-slide-with-134-point-gain-nifty-at-25",
+    "speed-locks-driver-health-checks-two-audits-a-year-delhi-s",
+    "bill-to-shield-delhi-s-unauthorised-colonies-reaches-lok",
+    "slow-morning-busy-afternoon-birgaon-crosses-45-by-1-pm-in",
+    "raipur-s-ambedkar-hospital-changes-opd-hours-for-winter",
+    "dhaka-aide-says-hasina-reached-the-border-and-was-turned",
+    "starc-out-cummins-racing-to-be-fit-australia-trail-new",
+    "india-s-ai-year-in-numbers-38-000-gpus-20-home-grown-models",
+    "best-year-ever-at-indian-cinemas-films-cross-rs-13-400-crore"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T11:34:51+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
