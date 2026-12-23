@@ -133,11 +133,13 @@ def search(query, limit=25):
     pages, more = {}, {}
     for _ in range(5):  # Commons sends the licence details of a long result list in several parts
         data = None
-        for wait in (0, 5, 20):
+        for wait in (0, 5, 15, 40):
             time.sleep(wait or 0.3)
             try:
                 data = json.loads(U.http_get(API + urllib.parse.urlencode({**params, **more})))
-                break
+                if "error" not in data:
+                    break
+                U.log(f"  commons search '{query}': {data['error'].get('code')}")  # often "too busy": no photos listed, so try again
             except Exception as e:
                 U.log(f"  commons search '{query}' failed: {e}")
         for k, v in (((data or {}).get("query") or {}).get("pages") or {}).items():
@@ -146,7 +148,7 @@ def search(query, limit=25):
         if not any(k.startswith("ii") for k in more):
             break
     if not pages:
-        U.log(f"  commons search '{query}': nothing found {(data or {}).get('error') or (data or {}).get('warnings') or ''}")
+        U.log(f"  commons search '{query}': nothing found")
     out = []
     for p in sorted(pages.values(), key=lambda p: p.get("index", 0)):
         ii = (p.get("imageinfo") or [{}])[0]
