@@ -38,6 +38,23 @@ def candidates(queries_by_story, out_file):
     json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def bank(queries_by_key, out_file):
+    """For {"key": ["query", ...]}: every free photo found (up to 50 a query) with a preview address, to look at
+    the pictures before adding them to photo_bank.json. A query may use Commons' own search words, for example
+    deepcat:"Rahul Gandhi" for everything filed under a person."""
+    used = photos.Used()
+    out = {}
+    for key, qs in queries_by_key.items():
+        rows = {}
+        for q in qs:
+            for c in photos.search(q, 50):
+                rows.setdefault(c["file"], {"file": c["file"], "date": c["date"], "desc": c["desc"][:220],
+                                            "url": c["meta"]["url"], "used": used.all[photos.Used.key(c["file"])]})
+        out[key] = list(rows.values())
+        print(f"{key}: {len(rows)}", file=sys.stderr)
+    json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main(min_uses=3, out_file="photo-review/picks.json"):
     stories = photos.all_stories()
     used = photos.Used(stories)
@@ -70,6 +87,9 @@ def main(min_uses=3, out_file="photo-review/picks.json"):
 
 if __name__ == "__main__":
     req = os.path.join(U.ROOT, "photo-review", "request.json")
+    if os.path.exists(req) and json.load(open(req)).get("bank"):
+        bank(json.load(open(req))["bank"], os.path.join(U.ROOT, "photo-review", "picks.json"))
+        sys.exit()
     if os.path.exists(req) and json.load(open(req)).get("stories"):
         candidates(json.load(open(req))["stories"], os.path.join(U.ROOT, "photo-review", "picks.json"))
         sys.exit()

@@ -1,0 +1,338 @@
+{
+ "bank": {
+  "rahul": [
+   "deepcat:\"Rahul Gandhi\"",
+   "Rahul Gandhi",
+   "Rahul Gandhi 2024",
+   "Rahul Gandhi rally",
+   "Rahul Gandhi Lok Sabha",
+   "Rahul Gandhi 2025",
+   "Bharat Jodo Nyay Yatra",
+   "Rahul Gandhi Raebareli"
+  ],
+  "rahul_priyanka": [
+   "Rahul Gandhi Priyanka Gandhi",
+   "Bharat Jodo Yatra Priyanka"
+  ],
+  "kharge": [
+   "deepcat:\"Mallikarjun Kharge\"",
+   "Mallikarjun Kharge",
+   "Mallikarjun Kharge 2024"
+  ],
+  "priyanka": [
+   "deepcat:\"Priyanka Gandhi\"",
+   "Priyanka Gandhi",
+   "Priyanka Gandhi Vadra Wayanad"
+  ],
+  "sonia": [
+   "deepcat:\"Sonia Gandhi\"",
+   "Sonia Gandhi"
+  ],
+  "congress": [
+   "deepcat:\"Indian National Congress campaigns\"",
+   "Indian National Congress rally",
+   "Congress party flag India",
+   "Congress workers protest India",
+   "Indira Bhawan Congress headquarters",
+   "All India Congress Committee office",
+   "Uttar Pradesh Congress Committee",
+   "Congress session Ahmedabad 2025",
+   "Youth Congress protest"
+  ],
+  "venugopal": [
+   "deepcat:\"K. C. Venugopal\"",
+   "K. C. Venugopal"
+  ],
+  "jairam": [
+   "deepcat:\"Jairam Ramesh\"",
+   "Jairam Ramesh"
+  ],
+  "pilot": [
+   "deepcat:\"Sachin Pilot\"",
+   "Sachin Pilot"
+  ],
+  "surjewala": [
+   "deepcat:\"Randeep Surjewala\"",
+   "Randeep Surjewala"
+  ],
+  "ajayrai": [
+   "Ajay Rai Congress",
+   "Ajay Rai Varanasi"
+  ],
+  "akhilesh": [
+   "deepcat:\"Akhilesh Yadav\"",
+   "Akhilesh Yadav",
+   "Samajwadi Party rally",
+   "Samajwadi Party"
+  ],
+  "yogi": [
+   "deepcat:\"Yogi Adityanath\"",
+   "Yogi Adityanath",
+   "Yogi Adityanath 2025",
+   "Yogi Adityanath 2024",
+   "Yogi Adityanath rally",
+   "Chief Minister of Uttar Pradesh Yogi Adityanath meeting"
+  ],
+  "shah": [
+   "deepcat:\"Amit Shah\"",
+   "Amit Shah",
+   "Amit Shah 2025",
+   "Amit Shah 2024",
+   "Amit Shah rally",
+   "Amit Shah Varanasi",
+   "Amit Shah Bihar"
+  ],
+  "modi": [
+   "deepcat:\"Narendra Modi in 2026\"",
+   "Narendra Modi in 2026",
+   "Narendra Modi rally 2025",
+   "Prime Minister Modi Varanasi 2025",
+   "Modi Uttar Pradesh rally",
+   "Modi G20 summit",
+   "Modi European Union leaders",
+   "Modi Carney"
+  ],
+  "dhami": [
+   "deepcat:\"Pushkar Singh Dhami\"",
+   "Pushkar Singh Dhami"
+  ],
+  "mohan": [
+   "deepcat:\"Mohan Yadav\"",
+   "Mohan Yadav",
+   "Chief Minister Madhya Pradesh Mohan Yadav"
+  ],
+  "sai": [
+   "deepcat:\"Vishnu Deo Sai\"",
+   "Vishnu Deo Sai",
+   "Vishnu Deo Sai Chhattisgarh"
+  ],
+  "mann": [
+   "deepcat:\"Bhagwant Mann\"",
+   "Bhagwant Mann",
+   "Bhagwant Mann Chief Minister"
+  ],
+  "nabin": [
+   "deepcat:\"Nitin Nabin\"",
+   "Nitin Nabin"
+  ],
+  "saini": [
+   "deepcat:\"Nayab Singh Saini\"",
+   "Nayab Singh Saini",
+   "Nayab Singh Saini Chief Minister Haryana"
+  ],
+  "sukhu": [
+   "deepcat:\"Sukhvinder Singh Sukhu\"",
+   "Sukhvinder Singh Sukhu"
+  ],
+  "rekha": [
+   "deepcat:\"Rekha Gupta\"",
+   "Rekha Gupta"
+  ],
+  "bhajanlal": [
+   "deepcat:\"Bhajan Lal Sharma\"",
+   "Bhajan Lal Sharma",
+   "Bhajan Lal Sharma Rajasthan Chief Minister"
+  ],
+  "samrat": [
+   "deepcat:\"Samrat Choudhary\"",
+   "Samrat Choudhary",
+   "Samrat Chaudhary"
+  ],
+  "tejashwi": [
+   "deepcat:\"Tejashwi Yadav\"",
+   "Tejashwi Yadav",
+   "Rashtriya Janata Dal rally"
+  ],
+  "hemant": [
+   "deepcat:\"Hemant Soren\"",
+   "Hemant Soren"
+  ],
+  "nishad": [
+   "deepcat:\"Sanjay Nishad\"",
+   "Sanjay Nishad",
+   "NISHAD Party"
+  ],
+  "bjp": [
+   "Bharatiya Janata Party rally",
+   "deepcat:\"Bharatiya Janata Party\"",
+   "BJP headquarters Delhi",
+   "BJP flag supporters"
+  ],
+  "aap": [
+   "Aam Aadmi Party rally Punjab",
+   "Aam Aadmi Party protest"
+  ],
+  "umang": [
+   "deepcat:\"Umang Singhar\"",
+   "Umang Singhar"
+  ],
+  "patwari": [
+   "deepcat:\"Jitu Patwari\"",
+   "Jitu Patwari"
+  ],
+  "selja": [
+   "deepcat:\"Kumari Selja\"",
+   "Kumari Selja"
+  ],
+  "bajwa": [
+   "deepcat:\"Pratap Singh Bajwa\"",
+   "Pratap Singh Bajwa"
+  ],
+  "wadettiwar": [
+   "deepcat:\"Vijay Wadettiwar\"",
+   "Vijay Wadettiwar"
+  ],
+  "dotasra": [
+   "Govind Singh Dotasra"
+  ],
+  "rijiju": [
+   "deepcat:\"Kiren Rijiju\"",
+   "Kiren Rijiju"
+  ],
+  "goyal": [
+   "deepcat:\"Piyush Goyal\"",
+   "Piyush Goyal",
+   "Piyush Goyal 2025"
+  ],
+  "birla": [
+   "deepcat:\"Om Birla\"",
+   "Om Birla"
+  ],
+  "parliament": [
+   "deepcat:\"New Parliament House, New Delhi\"",
+   "Rajya Sabha session",
+   "Parliament House opposition MPs protest"
+  ],
+  "up_assembly": [
+   "Uttar Pradesh Legislative Assembly",
+   "Vidhan Bhavan Lucknow",
+   "deepcat:\"Vidhan Bhavan, Lucknow\""
+  ],
+  "up_police": [
+   "Uttar Pradesh Police",
+   "Lucknow police"
+  ],
+  "sc": [
+   "deepcat:\"Supreme Court of India\""
+  ],
+  "ahc": [
+   "deepcat:\"Allahabad High Court\""
+  ],
+  "bse": [
+   "deepcat:\"Bombay Stock Exchange\"",
+   "stock market India trading screen",
+   "Indian rupee notes"
+  ],
+  "tribal": [
+   "Adivasi protest Chhattisgarh",
+   "tribal rally India",
+   "Bastar tribal people"
+  ],
+  "punjab_police": [
+   "Punjab Police India",
+   "Chandigarh Police"
+  ],
+  "voters": [
+   "voters queue Uttar Pradesh election",
+   "polling station India voters women",
+   "electronic voting machine India polling"
+  ],
+  "asansol": [
+   "coal mine Asansol",
+   "Eastern Coalfields",
+   "coal miners India",
+   "mine rescue India"
+  ],
+  "ipl": [
+   "Indian Premier League auction",
+   "Matheesha Pathirana",
+   "Indian Premier League match"
+  ],
+  "rohit": [
+   "deepcat:\"Rohit Sharma\"",
+   "Rohit Sharma",
+   "Rohit Sharma batting 2023"
+  ],
+  "gill": [
+   "deepcat:\"Shubman Gill\"",
+   "Shubman Gill"
+  ],
+  "nipah": [
+   "Nipah virus Kerala",
+   "hospital isolation ward India"
+  ],
+  "fog": [
+   "fog train India",
+   "dense fog road India",
+   "fog Uttar Pradesh winter"
+  ],
+  "robot": [
+   "World Robot Olympiad"
+  ],
+  "fta": [
+   "European Union India free trade agreement 2026",
+   "von der Leyen Modi 2026"
+  ],
+  "tablet": [
+   "students tablet distribution India",
+   "tablet distribution Uttar Pradesh"
+  ],
+  "wq": [
+   "Khelo India race walk"
+  ],
+  "jk": [
+   "Manoj Sinha Lieutenant Governor",
+   "Jammu and Kashmir Legislative Assembly"
+  ],
+  "mpolice": [
+   "Madhya Pradesh Police"
+  ],
+  "sugar": [
+   "sugar mill Bihar",
+   "sugarcane farmers Uttar Pradesh"
+  ],
+  "school_mp": [
+   "government school Madhya Pradesh",
+   "school children Madhya Pradesh"
+  ],
+  "ugc": [
+   "Uttar Pradesh Public Service Commission",
+   "exam candidates India"
+  ],
+  "mahakumbh": [
+   "Maha Kumbh 2025 crowd"
+  ],
+  "drone": [
+   "drone India IIT Kanpur",
+   "ideaForge drone"
+  ],
+  "credit": [
+   "UPI payment India phone"
+  ],
+  "bengal": [
+   "Suvendu Adhikari",
+   "West Bengal Legislative Assembly"
+  ],
+  "fadnavis": [
+   "deepcat:\"Devendra Fadnavis\"",
+   "Devendra Fadnavis"
+  ],
+  "satheesan": [
+   "deepcat:\"V. D. Satheesan\"",
+   "V. D. Satheesan"
+  ],
+  "azam": [
+   "deepcat:\"Azam Khan\"",
+   "Azam Khan"
+  ],
+  "jayant": [
+   "deepcat:\"Jayant Chaudhary\"",
+   "Jayant Chaudhary"
+  ],
+  "mamata_x": [
+   "Priyanka Gandhi Akhilesh Yadav",
+   "Rahul Gandhi Akhilesh Yadav",
+   "INDIA alliance leaders meeting"
+  ]
+ }
+}
