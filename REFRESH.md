@@ -81,6 +81,8 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
      person. New good photos of leaders go in `pipeline/photo_bank.json`, but only after you have looked at the picture:
      push `photo-review/request.json` with `{"bank": {"name": ["search", ...]}}` to list candidates (with addresses in
      `picks.json`), then `{"sheets": [{"file", "url"}, ...]}` for numbered preview sheets.
+- **A photo Navneet sends** goes to `inbox/uploads/<name>.jpg`, with `"photo": {"upload": "<name>.jpg", "caption": "...", "credit": "..."}`
+  in the draft (or in `inbox/photos.json` for a published story). Use this only for photos he supplied, never for one found online.
 - `inbox/briefs.json`: 8-12 entries `[region, "English sentence", "Hindi sentence"]` for items too small for a story.
 - Run `python3 pipeline/outlets.py inbox/refresh-*.json inbox/briefs.json`: it lists every sentence that names an outlet.
   Rewrite those before pushing.

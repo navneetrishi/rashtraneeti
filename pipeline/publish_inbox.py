@@ -14,6 +14,8 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
                                                                          # that person's Wikipedia page (best for people)
              "caption": "...", "crop": ""},   # if file is missing or not free, the first query whose
                                               # top free result has every query word in its file name wins
+   # A photo the editor sent: push it to inbox/uploads/ and give "photo": {"upload": "name.jpg", "caption": "...",
+   # "credit": "who supplied it"} instead of file and queries (the same keys work in inbox/photos.json).
    "illustration": {"kind": "parliament|dome|rally|ballot|alliance|protest|chart", "hue": 0-359},
    "hindi": {"headline": "...", "dek": "...", "body": [...]},        # every story (Hindi is the site's default);
                                                                      # simple, conversational Hindi: see HINDI_STYLE.md
@@ -107,6 +109,8 @@ def photo_for(d, avoid=(), exact=False):
     """Check the draft's photo on Commons, or find one for the event (see photos.py). Returns {file name: meta} or {}.
     d: a draft (region, headline, dek, photo). avoid: file names not to use (e.g. the photo being replaced).
     exact: keep the named file even when other stories use it (inbox/photos.json, chosen by hand)."""
+    if d["photo"].get("upload"):
+        return {}  # a supplied photo: update.save_photo reads it from inbox/uploads/
     cache, region = {}, d.get("region", "national")
     if d["photo"].get("file") and not exact:
         other = photos.fresher(d, used())
@@ -165,6 +169,14 @@ def photo_for(d, avoid=(), exact=False):
     return cache
 
 
+def drop_uploads(names):
+    """Remove supplied photos from inbox/uploads/ once a story has its copy in site/img/."""
+    for name in names:
+        path = os.path.join(INBOX, "uploads", name)
+        if os.path.exists(path):
+            os.remove(path)
+
+
 def fix_photos(stories):
     """inbox/photos.json: {"story-id": {"queries": [...], "file": "", "caption": "", "crop": ""}, ...}
     finds a new photo for a published story (to fill a missing one or replace a poor one)."""
@@ -177,6 +189,7 @@ def fix_photos(stories):
     by_id = {s["id"]: s for s in arc}
     by_id.update({s["id"]: s for items in left.values() for s in items})  # stories that have left the front page
     by_id.update({s["id"]: s for s in stories})
+    spent = set()
     for sid, ph in fixes.items():
         s = by_id.get(sid)
         if not s:
@@ -185,7 +198,8 @@ def fix_photos(stories):
         region = s.get("st") or "national"
         d = {"region": region, "headline": s["h"], "dek": s.get("d", ""),
              "photo": {"file": ph.get("file", ""), "queries": ph.get("queries", []),
-                       "caption": ph.get("caption", ""), "crop": ph.get("crop", "")}}
+                       "caption": ph.get("caption", ""), "crop": ph.get("crop", ""),
+                       "upload": ph.get("upload", ""), "credit": ph.get("credit", "")}}
         old = s["ph"][4].replace("_", " ") if s.get("ph") else None
         if old:
             used().remove(old, region)  # replacing it: don't count the story's own photo against the new one
@@ -193,7 +207,9 @@ def fix_photos(stories):
         new = U.save_photo(sid, d, cache)
         if new:
             s["ph"] = new
-            U.log(f"  photo fixed for {sid}: {d['photo']['file']}")
+            U.log(f"  photo fixed for {sid}: {ph.get('upload') or d['photo']['file']}")
+            if ph.get("upload"):
+                spent.add(os.path.basename(ph["upload"]))
         else:
             if old:
                 used().add(old, region)
@@ -203,6 +219,7 @@ def fix_photos(stories):
     for path, items in left.items():
         if any(s["id"] in fixes for s in items):
             U.save(os.path.relpath(path, U.DATA), items)
+    drop_uploads(spent)
     os.remove(f)
 
 
@@ -261,6 +278,8 @@ def main():
                 taken.add(story["id"])
                 stories.insert(0, story)
                 added.append(story["id"])
+                if d["photo"].get("upload") and "ph" in story:
+                    drop_uploads([os.path.basename(d["photo"]["upload"])])
                 U.log(f"  + {story['id']} ({'photo' if 'ph' in story else 'illustration'}, "
                       f"{'Hindi' if 'hi' in story else 'NO HINDI'}{', +' + story['st'] if 'tr' in story else ''})")
             except Exception as e:
