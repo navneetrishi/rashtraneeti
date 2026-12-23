@@ -1,0 +1,126 @@
+[
+ {
+  "region": "national",
+  "section": "tech",
+  "category": "AI",
+  "importance": 3,
+  "headline": "India's AI year in numbers: 38,000 GPUs, 20 home-grown models and a data library five times bigger",
+  "dek": "The IT ministry's year-end review lists what the AI mission has built. Big computing centres are planned in Delhi and Pune.",
+  "body": [
+   "India now has more than 38,000 GPUs that researchers and start-ups can use for artificial intelligence, and 20 home-grown AI models are being built with government support. The figures are part of the IT ministry's review of 2026, put out this week.",
+   "GPUs are the powerful chips on which AI systems are trained. They are costly and hard to get, so the government pools them through private cloud companies and lets Indian users have them at a lower price. The ministry says that about 11 crore hours of GPU time have been set aside for building Indian AI, and that 237 users have been approved.",
+   "Data is the other half. AIKosh, the national library of data for AI, now holds over 16,250 datasets from 22 sectors, along with 386 models. They have come from 689 organisations. The ministry's previous annual report had counted 3,011 datasets from 39 organisations, so the growth is more than five times.",
+   "Why does this matter to an ordinary user? A model trained mostly on English data from abroad struggles with Bhojpuri, Marathi or a farmer's question about blight. Indian data makes for tools that work in Indian languages and situations.",
+   "More is planned. A computing facility of 1.1 exaflops is coming up at Shastri Park in Delhi, and a much larger one of 15 exaflops is proposed in Pune. One exaflop means a billion billion calculations in a second. The ministry has also approved 58 centres of excellence in AI across states.",
+   "On chips, the review points to the Rs 1.27 lakh crore Semicon 2.0 programme and says five semiconductor units have begun commercial production.",
+   "The numbers need some care. A dataset uploaded is not the same as one being used, and the review does not say how good the 20 models are or when the public can try them. A parliamentary committee has pointed to delays in the ministry's programmes this year. In March it was told of plans to reach one lakh GPUs by the end of 2026. The latest count is far below that.",
+   "Jobs are the other worry. Many young people in IT want to know if these tools will help them or replace them, and the review does not answer that."
+  ],
+  "sources": [
+   {
+    "name": "Indian Television: MeitY's 2026 review",
+    "url": "https://indiantelevision.com/technology/meitys-2026-review-puts-ai-chips-and-digital-infrastructure-in-focus/"
+   },
+   {
+    "name": "PIB: year-end review",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&reg=48&lang=2"
+   },
+   {
+    "name": "Ten News: Chips to AI in 2026",
+    "url": "https://tennews.in/chips-to-ai-india-advances-digital-transformation-tech-self-reliance-in-2026/"
+   },
+   {
+    "name": "Nation Press: 38,000 GPUs",
+    "url": "https://www.nationpress.com/sciencetech/indias-ai-year-38000-gpus-job-fears"
+   },
+   {
+    "name": "Electronics For You: Parliament flags delays",
+    "url": "https://www.electronicsforyou.biz/industry-buzz/parliament-flags-delays-in-meitys-technology-programme-rollout/"
+   }
+  ],
+  "photo": {
+   "file": "Ashwini Vaishnaw Minister of IT.jpg",
+   "queries": [],
+   "caption": "Union IT minister Ashwini Vaishnaw. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 250
+  },
+  "hindi": {
+   "headline": "भारत में AI का साल: 38,000 GPU, 20 देसी मॉडल और पांच गुना बड़ा डेटा भंडार",
+   "dek": "IT मंत्रालय ने साल भर का हिसाब दिया। दिल्ली और पुणे में बड़े कंप्यूटिंग सेंटर बनाने की तैयारी है।",
+   "body": [
+    "भारत में रिसर्च करने वालों और स्टार्टअप के लिए अब 38,000 से ज़्यादा GPU मौजूद हैं। सरकारी मदद से 20 देसी AI मॉडल भी बन रहे हैं। ये आंकड़े 2026 पर IT मंत्रालय की रिपोर्ट में हैं, जो इसी हफ़्ते आई है।",
+    "GPU वे ताक़तवर चिप हैं, जिन पर AI को ट्रेनिंग दी जाती है। ये महंगी हैं और आसानी से नहीं मिलतीं। इसलिए सरकार प्राइवेट क्लाउड कंपनियों के ज़रिए इन्हें जुटाती है और भारतीय यूज़र को कम दाम पर देती है। मंत्रालय के मुताबिक़ देसी AI बनाने के लिए क़रीब 11 करोड़ GPU घंटे दिए गए हैं। 237 यूज़र को मंज़ूरी मिली है।",
+    "AI के लिए डेटा भी उतना ही ज़रूरी है। AIKosh सरकार का डेटा भंडार है। इसमें अब 22 सेक्टर के 16,250 से ज़्यादा डेटासेट और 386 मॉडल हैं। ये 689 संस्थाओं से आए हैं। मंत्रालय की पिछली सालाना रिपोर्ट में 39 संस्थाओं के 3,011 डेटासेट थे। यानी भंडार पांच गुना से ज़्यादा बढ़ा है।",
+    "आम आदमी को इससे क्या मिलेगा? जो AI ज़्यादातर विदेशी अंग्रेज़ी डेटा पर बना हो, वह भोजपुरी, मराठी या फ़सल की बीमारी पर किसान का सवाल ठीक से नहीं समझ पाता। भारतीय डेटा से ऐसे टूल बनेंगे, जो यहां की भाषा और ज़रूरत के हिसाब से काम करें।",
+    "आगे की तैयारी भी है। दिल्ली के शास्त्री पार्क में 1.1 एक्साफ़्लॉप का कंप्यूटिंग सेंटर बन रहा है। पुणे में 15 एक्साफ़्लॉप का उससे काफ़ी बड़ा सेंटर बनाने की योजना है। एक एक्साफ़्लॉप का मतलब है एक सेकंड में एक अरब गुणा एक अरब हिसाब। राज्यों में AI के 58 सेंटर ऑफ़ एक्सीलेंस भी मंज़ूर हुए हैं।",
+    "चिप के मोर्चे पर रिपोर्ट में 1.27 लाख करोड़ रुपये के सेमीकॉन 2.0 प्रोग्राम का ज़िक्र है। इसमें कहा गया है कि पांच सेमीकंडक्टर यूनिट में कारोबारी उत्पादन शुरू हो चुका है।",
+    "इन आंकड़ों को थोड़ा संभलकर देखना चाहिए। डेटासेट अपलोड होना और उसका इस्तेमाल होना अलग बात है। रिपोर्ट यह नहीं बताती कि 20 मॉडल कितने अच्छे हैं और लोग उन्हें कब चला सकेंगे। संसद की एक समिति इसी साल मंत्रालय के कार्यक्रमों में देरी पर सवाल उठा चुकी है। मार्च में 2026 के आख़िर तक एक लाख GPU करने की योजना बताई गई थी। अभी का आंकड़ा उससे बहुत कम है।",
+    "दूसरी चिंता नौकरियों की है। IT में काम करने वाले कई युवा जानना चाहते हैं कि ये टूल उनकी मदद करेंगे या उनकी जगह ले लेंगे। रिपोर्ट में इसका जवाब नहीं है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "entertainment",
+  "category": "Box office",
+  "importance": 3,
+  "headline": "Best year ever at Indian cinemas: films cross Rs 13,400 crore, and 'King' is still to open",
+  "dek": "'Dhurandhar 2' leads 2026, with 'Ramayana' and 'Jailer 2' behind it. Thirty films have crossed Rs 100 crore.",
+  "body": [
+   "Indian films have had their best year at the box office, and Shah Rukh Khan's 'King' has not even opened yet. By December 22, 1,338 Indian films had together sold tickets worth about Rs 13,406 crore in the country in 2026.",
+   "That is already past the previous record. All films shown in India in 2025, foreign ones included, had made Rs 13,395 crore. A separate count for 2026 that includes Hollywood puts this year's total at over Rs 14,400 crore.",
+   "The biggest hit is Ranveer Singh's 'Dhurandhar 2'. Its net collection in India is put at around Rs 1,149 crore, though different trackers give figures between Rs 1,108 crore and Rs 1,186 crore. Ranbir Kapoor's 'Ramayana' is second and Rajinikanth's 'Jailer 2' third.",
+   "Thirty films have crossed Rs 100 crore net. This also shows where the money is going. A small group of big films, many of them sequels or parts of a series, brings in a large share, while hundreds of smaller ones come and go in a week.",
+   "Hindi films earned about Rs 5,742 crore, or 43 per cent of what Indian films made. Telugu cinema has kept its share of about 18 per cent of the overall market, and Tamil cinema has grown to around 15 per cent. Hollywood has had a better year too. Foreign films now have about 13 per cent of the market, up from 10 per cent last year.",
+   "A record in rupees is not the same as a record in people. Tickets cost more than they did a few years ago, especially in multiplexes and on big screens. Part of the rise comes from there, and not only from fuller halls.",
+   "The final number will be higher. 'King' opens on Thursday, with 5.80 lakh tickets sold in advance for the first day, and Christmas and New Year holidays follow. It will compete for screens with 'Avengers: Doomsday'.",
+   "Net collection means the money left after tax, while gross is the full amount paid at the counter. Trackers use both, and they do not get their numbers from one official source. Treat small gaps between two films with some caution."
+  ],
+  "sources": [
+   {
+    "name": "NewsBytes: Rs 13,406 crore in 2026",
+    "url": "https://www.newsbytesapp.com/news/entertainment/indian-cinema-posts-rs1340664-crore-domestic-box-office-in-2026/tldr"
+   },
+   {
+    "name": "NewsBytes: Dhurandhar 2, Ramayana lead",
+    "url": "https://www.newsbytesapp.com/news/entertainment/indian-movies-made-rs-13-000cr-in-2026/story"
+   },
+   {
+    "name": "Business Today: Rs 14,471 crore and counting",
+    "url": "https://www.businesstoday.in/trending/entertainment/story/rs14471-crore-and-counting-how-ramayana-scene-project-hail-mary-shaped-indias-box-office-in-2026-574290-2026-12-18"
+   },
+   {
+    "name": "Koimoi: 2026 verdicts",
+    "url": "https://www.koimoi.com/box-office/hits-flops/bollywood-box-office-collection-verdicts/"
+   }
+  ],
+  "photo": {
+   "file": "Raj Mandir Theatre, Jaipur.jpg",
+   "queries": [],
+   "caption": "The Raj Mandir cinema in Jaipur. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 320
+  },
+  "hindi": {
+   "headline": "सिनेमाघरों का सबसे बड़ा साल: 2026 में भारतीय फ़िल्मों ने कमाए 13,400 करोड़, 'किंग' अभी बाक़ी",
+   "dek": "'धुरंधर 2' सबसे आगे है, फिर 'रामायण' और 'जेलर 2'। 30 फ़िल्में 100 करोड़ के पार पहुंचीं।",
+   "body": [
+    "भारतीय फ़िल्मों के लिए यह कमाई का सबसे अच्छा साल रहा है और शाहरुख़ ख़ान की 'किंग' तो अभी आई भी नहीं है। 22 दिसंबर तक 2026 में 1,338 भारतीय फ़िल्मों ने देश में क़रीब 13,406 करोड़ रुपये के टिकट बेचे।",
+    "पिछला रिकॉर्ड टूट चुका है। 2025 में विदेशी फ़िल्में मिलाकर कुल 13,395 करोड़ रुपये की कमाई हुई थी। 2026 के एक और हिसाब में हॉलीवुड भी शामिल है। उसमें इस साल का कुल आंकड़ा 14,400 करोड़ रुपये से ऊपर है।",
+    "सबसे बड़ी हिट रणवीर सिंह की 'धुरंधर 2' है। भारत में इसकी नेट कमाई क़रीब 1,149 करोड़ रुपये बताई जा रही है। अलग-अलग ट्रैकर इसे 1,108 से 1,186 करोड़ के बीच रखते हैं। दूसरे नंबर पर रणबीर कपूर की 'रामायण' और तीसरे पर रजनीकांत की 'जेलर 2' है।",
+    "30 फ़िल्में 100 करोड़ रुपये की नेट कमाई पार कर चुकी हैं। इससे यह भी दिखता है कि पैसा कहां जा रहा है। कुछ बड़ी फ़िल्में कमाई का बड़ा हिस्सा ले जाती हैं। इनमें कई सीक्वल या सीरीज़ की फ़िल्में हैं। सैकड़ों छोटी फ़िल्में एक हफ़्ते में उतर जाती हैं।",
+    "हिंदी फ़िल्मों ने क़रीब 5,742 करोड़ रुपये कमाए। यह भारतीय फ़िल्मों की कमाई का 43% है। पूरे बाज़ार में तेलुगु फ़िल्मों का हिस्सा क़रीब 18% बना हुआ है और तमिल का बढ़कर क़रीब 15% हो गया है। हॉलीवुड का साल भी बेहतर रहा। विदेशी फ़िल्मों का हिस्सा पिछले साल के 10% से बढ़कर क़रीब 13% हो गया।",
+    "कमाई का रिकॉर्ड और दर्शकों का रिकॉर्ड अलग बातें हैं। टिकट अब पहले से महंगे हैं, ख़ासकर मल्टीप्लेक्स और बड़ी स्क्रीन पर। इसलिए बढ़त का एक हिस्सा महंगे टिकट से आया है, सिर्फ़ भरे हुए हॉल से नहीं।",
+    "आख़िरी आंकड़ा और बढ़ेगा। 'किंग' गुरुवार को आ रही है और पहले दिन के 5.80 लाख टिकट पहले ही बिक चुके हैं। इसके बाद क्रिसमस और नए साल की छुट्टियां हैं। स्क्रीन के लिए इसका मुक़ाबला 'एवेंजर्स: डूम्सडे' से होगा।",
+    "नेट कमाई का मतलब है टैक्स हटाने के बाद बचा पैसा। ग्रॉस में काउंटर पर दिया गया पूरा पैसा गिना जाता है। ट्रैकर दोनों का इस्तेमाल करते हैं और उनका कोई एक सरकारी स्रोत नहीं है। इसलिए दो फ़िल्मों के बीच छोटे फ़र्क़ को पक्का न मानें।"
+   ]
+  }
+ }
+]
