@@ -10,18 +10,23 @@
 <title>सुधार और शिकायत | Newswalas</title>
 <meta name="description" content="Corrections and grievances">
 <link rel="canonical" href="https://www.newswalas.com/corrections.html">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="brand/favicon-64.png"><meta name="theme-color" content="#091b44">
 
 <style>
-:root{color-scheme:light dark;--navy:#091b44;--org:#fd5302;--bg:light-dark(#fff,#070f24);--ink:light-dark(#0b1530,#eef1f8);--mute:light-dark(#4f5a70,#a3adc2);--rule:light-dark(#dde2ec,#24304d);--card:light-dark(#f3f5fa,#0f1a36);--saf:light-dark(#d24500,#ff8a4c)}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans Devanagari","Noto Sans",system-ui,sans-serif}
+:root{color-scheme:light dark;--navy:#091b44;--org:#fd5302;--bg:light-dark(#fbf5ea,#0b1122);--ink:light-dark(#24160c,#f4ecdf);--mute:light-dark(#665243,#b9ae9f);--rule:light-dark(#e6d9c3,#2c3350);--card:light-dark(#fff,#151d38);--saf:light-dark(#a83a12,#ff9a5e)}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}
 a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 18px}
-header{background:var(--navy);border-bottom:3px solid var(--org);padding:12px 0}header a{display:inline-flex;align-items:center;gap:10px;text-decoration:none}header img{width:auto;border-radius:0;display:block}header .lm{height:30px;background:#fff;border-radius:8px;padding:4px 6px;box-sizing:content-box}header .lw{height:21px}
-h1{font-size:clamp(28px,4.4vw,42px);line-height:1.42;margin:22px 0 10px}h2{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}
-.dek{font-size:19px;color:var(--mute)}.meta,.cap{font-size:13px;color:var(--mute)}img{width:100%;height:auto;border-radius:6px;display:block}
+header{background:var(--navy);border-bottom:4px solid #ffb52e;padding:12px 0}header a{display:inline-flex;align-items:center;gap:10px;text-decoration:none}header img{width:auto;border-radius:0;display:block}header .lm{height:30px;background:#fff;border-radius:8px;padding:4px 6px;box-sizing:content-box}header .lw{height:21px}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.3;font-weight:800;margin:22px 0 10px}h2{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}
+.dek{font-size:19px;color:var(--mute)}.meta,.cap{font-size:13px;color:var(--mute)}img{width:100%;height:auto;border-radius:12px;display:block}
 .src{background:var(--card);border-radius:8px;padding:14px 18px;font-size:14px;margin:24px 0}
 .langs a{display:inline-block;margin:0 8px 8px 0;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}
 footer{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-size:13px;color:var(--mute)}footer a{margin-right:14px;display:inline-block}
+.hear{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 20px;border:0;border-radius:999px;background:#ffb52e;color:#24160c;font:800 17px/1.2 Mukta,sans-serif;cursor:pointer}.hear svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:760px){article>img{width:100vw;max-width:none;margin-inline:-18px;border-radius:0}}
+.bnav{display:none}
+@media(max-width:760px){.bnav{position:fixed;inset:auto 0 0;z-index:55;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#091b44;border-top:3px solid #ffb52e;padding-bottom:env(safe-area-inset-bottom)}.bnav :is(a,button){display:grid;justify-items:center;align-content:center;gap:2px;height:60px;padding:0;border:0;background:none;color:#dbe1f0;font:600 13px/1.25 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;text-decoration:none;cursor:pointer}.bnav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.bnav .on{color:#ffb52e}.bnav :focus-visible{outline:3px solid #fff;outline-offset:-4px}body{padding-bottom:calc(63px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body>
@@ -36,5 +41,7 @@ footer{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-size
 </div>
 </main>
 <footer><div class="w"><a href="about.html">हमारे बारे में</a><a href="editorial-standards.html">संपादकीय मानक</a><a href="corrections.html">सुधार और शिकायत</a><a href="privacy.html">गोपनीयता नीति</a><a href="terms.html">उपयोग की शर्तें</a><a href="advertise.html">विज्ञापन दें</a><a href="contact.html">संपर्क</a><br>© 2026 Newswalas</div></footer>
+<nav class="bnav" aria-label="Menu"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5.5v-6h-5v6H4z"/></svg><span>होम</span></a><a href="/reels/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM3 7v10M21 7v10"/></svg><span>रील</span></a><button type="button" data-listen-page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3.5v6H4zM20 14h-3.5v6H20z"/></svg><span>सुनें</span></button><a href="/states/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg><span>राज्य</span></a><a href="/festivals/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><span>पोस्टर</span></a></nav>
+<script src="listen.js"></script>
 </body>
 </html>
