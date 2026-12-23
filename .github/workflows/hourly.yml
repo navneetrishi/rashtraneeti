@@ -9,7 +9,12 @@ name: Publish news
 on:
   schedule:
     - cron: "5 * * * *"   # every hour at :05 UTC (GitHub may start it a few minutes late)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      audio:
+        description: "Started by Record voices, to put new recordings on the site"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["inbox/**", "site/**", "pipeline/**", ".github/workflows/**", "site.json"]
@@ -18,6 +23,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write   # to start Record voices
 
 concurrency:
   group: publish-news
@@ -63,7 +69,7 @@ jobs:
         run: python pipeline/publish_inbox.py
 
       - name: Automatic update (needs ANTHROPIC_API_KEY)
-        if: steps.mode.outputs.go == 'true' && env.ANTHROPIC_API_KEY != '' && github.event_name != 'push'
+        if: steps.mode.outputs.go == 'true' && env.ANTHROPIC_API_KEY != '' && github.event_name != 'push' && !inputs.audio
         run: python pipeline/update.py
 
       - name: Save the new edition
@@ -76,6 +82,21 @@ jobs:
           git commit -m "Update $(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')"
           git pull --rebase -X theirs origin main && git push origin HEAD:main
 
+      # Recorded voices are not in the repository: voice.yml keeps them in the Actions cache. A problem here never holds up the news,
+      # because the reader's own phone reads any story that has no recording.
+      - name: Fetch recorded voices
+        if: steps.mode.outputs.go == 'true'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: audio
+          key: voice-audio-none
+          restore-keys: voice-audio-
+      - name: Add recorded voices to the site
+        if: steps.mode.outputs.go == 'true'
+        continue-on-error: true
+        run: python pipeline/voice.py index
+
       - if: steps.mode.outputs.go == 'true'
         uses: actions/configure-pages@v5
       - if: steps.mode.outputs.go == 'true'
@@ -85,6 +106,13 @@ jobs:
       - id: deploy
         if: steps.mode.outputs.go == 'true'
         uses: actions/deploy-pages@v4
+
+      - name: Start Record voices
+        if: steps.mode.outputs.go == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run voice.yml --ref main
 
       - name: Flag failed stories (GitHub emails you when a run fails)
         if: steps.mode.outputs.go == 'true'

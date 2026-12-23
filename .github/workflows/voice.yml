@@ -1,0 +1,59 @@
+name: Record voices
+
+# Records each story in the Newswalas voice (pipeline/voice.py), newest first, then starts Publish news to put the recordings on
+# the site. Publish news starts this again, so a backlog clears itself; when nothing is left to record, it stops. Free: the voice model
+# runs on the GitHub runner. The recordings live in the Actions cache; if GitHub clears it, they are recorded again.
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: record-voices
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache/restore@v4
+        with:
+          path: audio
+          key: voice-audio-${{ github.run_id }}
+          restore-keys: voice-audio-
+      - uses: actions/cache@v4
+        with:
+          path: .voice-model
+          key: voice-model-${{ hashFiles('requirements-voice.txt') }}
+      - run: pip install -r requirements-voice.txt
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -qy --no-install-recommends ffmpeg)
+
+      - name: Record
+        id: record
+        run: python pipeline/voice.py record --minutes 25
+
+      - name: Keep the recordings
+        if: steps.record.outputs.new > 0
+        uses: actions/cache/save@v4
+        with:
+          path: audio
+          key: voice-audio-${{ github.run_id }}
+      - name: Put them on the site
+        if: steps.record.outputs.new > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run hourly.yml --ref main -f audio=true
+          # The newest copy holds everything; keep one older copy as a spare
+          gh cache list --key voice-audio- --sort created_at --order desc --limit 50 --json id --jq '.[2:][].id' \
+            | while read -r id; do gh cache delete "$id" || true; done
