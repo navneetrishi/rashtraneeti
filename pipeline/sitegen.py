@@ -19,6 +19,7 @@ Reads site.json (repo root) and writes into site/:
 import datetime as dt
 import glob
 import html
+import hashlib
 import json
 import os
 import re
@@ -74,7 +75,8 @@ SECTION_CATS = {"national": ("National", "देश"), "politics": ("Politics", 
                 "business": ("Business", "कारोबार"), "sports": ("Sports", "खेल"), "entertainment": ("Entertainment", "मनोरंजन"),
                 "tech": ("Tech and science", "टेक और विज्ञान"), "health": ("Health", "सेहत"),
                 "education": ("Education and jobs", "शिक्षा और नौकरी")}
-OTHER_VIEWS = {"archive": ("Archive", "आर्काइव"), "states": ("All states", "सभी राज्य"), "astrology": ("Daily horoscope", "आज का राशिफल")}
+OTHER_VIEWS = {"archive": ("Archive", "आर्काइव"), "states": ("All states", "सभी राज्य"), "astrology": ("Daily horoscope", "आज का राशिफल"),
+               "reels": ("News reels", "ख़बर रील"), "festivals": ("Festivals and greeting posters", "त्योहार और पोस्टर")}
 
 
 def category(s):
@@ -206,7 +208,7 @@ def story_page(s, cfg, photo, in_app=True):
             f'<style>{SHARE_CSS}</style>{share_js(esc(s["id"]), cat, s.get("st", ""), in_app)}')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
     more = f'<a href="./?s={esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> ' if in_app else ""
-    inner = (f'<article><p class="langs" style="margin:18px 0 0"><a href="./">{esc(cat_hi)}</a></p><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{share_bar(h, url)}{pic}{cap}{paras}{share_bar(h, url, True)}'
+    inner = (f'<article><p class="langs" style="margin:18px 0 0"><a href="./">{esc(cat_hi)}</a></p><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{HEAR}{share_bar(h, url)}{pic}{cap}{paras}{share_bar(h, url, True)}'
              f'<p class="langs">{more}{arclink}<a href="../">सभी ख़बरें</a></p></article>')
     return shell(h, d, url, lang, inner, head, depth=1)
 
@@ -247,9 +249,22 @@ def write_stories(stories, photos, cfg, live_ids):
             open(path, "w", encoding="utf-8").write(moved_page(s, cfg, photos.get(s["id"])))
 
 
+def version_scripts():
+    """index.html asks for listen.js and festivals.js by a hash of their contents, so browsers fetch them again only when they change."""
+    path = os.path.join(SITE, "index.html")
+    page = open(path, encoding="utf-8").read()
+    for name in ("listen", "festivals"):
+        tag = hashlib.md5(open(os.path.join(SITE, name + ".js"), "rb").read()).hexdigest()[:8]
+        page, n = re.subn(rf'src="/{name}\.js\?v=[^"]*"', f'src="/{name}.js?v={tag}"', page)
+        if n != 1:
+            raise RuntimeError(f"index.html does not load {name}.js once")
+    open(path, "w", encoding="utf-8").write(page)
+
+
 def category_pages(cfg):
-    """<category>/index.html, archive/, states/ and astrology/: index.html with that page's title and address, so that opening or
+    """<category>/index.html and the folders in OTHER_VIEWS: index.html with that page's title and address, so that opening or
     reloading /uttar-pradesh/ works on a static host. Edit index.html, not these copies."""
+    version_scripts()
     page = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
     # Data files are versioned by the clock here, so these copies change only when index.html does, not on every publish.
     page = re.sub(r'<script src="/(config|news)\.js\?v=[^"]*"[^>]*></script>',
@@ -263,6 +278,10 @@ def category_pages(cfg):
         desc = f"{hi} की ताज़ा ख़बरें हिन्दी और अंग्रेज़ी में। {en} news on Newswalas." if cat not in OTHER_VIEWS else f"Newswalas: {hi}. {en}."
         if cat == "astrology":
             desc = "मेष से मीन तक सभी 12 राशियों का आज का राशिफल, हिन्दी और अंग्रेज़ी में। Today's horoscope for all 12 signs."
+        if cat == "festivals":
+            desc = "त्योहार और ख़ास दिनों का कैलेंडर। अपने नाम और फ़ोटो के साथ शुभकामना पोस्टर बनाएं और WhatsApp पर भेजें। Make a free greeting poster for any day."
+        if cat == "reels":
+            desc = "एक स्क्रीन पर एक ख़बर: दिन की बड़ी ख़बरें कार्ड में पढ़ें, सुनें और भेजें। The day's top stories as swipeable cards."
         url = f"{cfg['base_url']}{cat}/"
         out = page
         for pat, new in [(r"<title>.*?</title>", f"<title>{esc(title)} | Newswalas</title>"),
@@ -295,7 +314,7 @@ def build(stories, photos, now, arc_photos=None, arc_stories=()):
     urls = [(base, now.date().isoformat())] + [(f"{base}{k}.html", "") for k in POLICY_PAGES]
     if arc_stories:
         urls.append((f"{base}archive.html", ""))
-    urls += [(f"{base}{k}/", "") for k in [*SECTION_CATS, *BY_KEY]]
+    urls += [(f"{base}{k}/", "") for k in [*SECTION_CATS, *BY_KEY, "reels", "festivals"]]
     # every story ever published keeps its page and stays listed, also after it leaves the front page
     live_ids = {s["id"] for s in [*stories, *arc_stories]}
     old = [s for s in pruned_stories() if s["id"] not in live_ids]
@@ -477,6 +496,15 @@ def _fill(cfg):
     }
 
 
+# The menu at the foot of the screen on phones. Keep in step with .bnav in site/index.html. Listen reads the page aloud (site/listen.js).
+BNAV = """<nav class="bnav" aria-label="Menu"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5.5v-6h-5v6H4z"/></svg><span>होम</span></a><a href="/reels/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7zM3 7v10M21 7v10"/></svg><span>रील</span></a><button type="button" data-listen-page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3.5v6H4zM20 14h-3.5v6H20z"/></svg><span>सुनें</span></button><a href="/states/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg><span>राज्य</span></a><a href="/festivals/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><span>पोस्टर</span></a></nav>"""
+BNAV_CSS = """.bnav{display:none}
+@media(max-width:760px){.bnav{position:fixed;inset:auto 0 0;z-index:55;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#091b44;border-top:3px solid #ffb52e;padding-bottom:env(safe-area-inset-bottom)}.bnav :is(a,button){display:grid;justify-items:center;align-content:center;gap:2px;height:60px;padding:0;border:0;background:none;color:#dbe1f0;font:600 13px/1.25 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;text-decoration:none;cursor:pointer}.bnav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.bnav .on{color:#ffb52e}.bnav :focus-visible{outline:3px solid #fff;outline-offset:-4px}body{padding-bottom:calc(63px + env(safe-area-inset-bottom))}}
+"""
+HEAR = ('<p><button type="button" class="hear" data-listen-page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4.5V4.5L7 9zM15 8.5a5 5 0 0 1 0 7M17.5 6a8.5 8.5 0 0 1 0 12"/></svg>'
+        "यह ख़बर सुनें</button></p>")
+
+
 def shell(title, desc, url, lang, inner, head="", depth=0):
     up = "../" * depth
     return f"""<!DOCTYPE html>
@@ -487,19 +515,22 @@ def shell(title, desc, url, lang, inner, head="", depth=0):
 <title>{esc(title)} | Newswalas</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="{up}brand/favicon-64.png"><meta name="theme-color" content="#091b44">
 {head}
 <style>
-:root{{color-scheme:light dark;--navy:#091b44;--org:#fd5302;--bg:light-dark(#fff,#070f24);--ink:light-dark(#0b1530,#eef1f8);--mute:light-dark(#4f5a70,#a3adc2);--rule:light-dark(#dde2ec,#24304d);--card:light-dark(#f3f5fa,#0f1a36);--saf:light-dark(#d24500,#ff8a4c)}}
-body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans Devanagari","Noto Sans",system-ui,sans-serif}}
+:root{{color-scheme:light dark;--navy:#091b44;--org:#fd5302;--bg:light-dark(#fbf5ea,#0b1122);--ink:light-dark(#24160c,#f4ecdf);--mute:light-dark(#665243,#b9ae9f);--rule:light-dark(#e6d9c3,#2c3350);--card:light-dark(#fff,#151d38);--saf:light-dark(#a83a12,#ff9a5e)}}
+body{{margin:0;background:var(--bg);color:var(--ink);font:19px/1.7 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}}
 a{{color:inherit}}.w{{max-width:760px;margin:0 auto;padding:0 18px}}
-header{{background:var(--navy);border-bottom:3px solid var(--org);padding:12px 0}}header a{{display:inline-flex;align-items:center;gap:10px;text-decoration:none}}header img{{width:auto;border-radius:0;display:block}}header .lm{{height:30px;background:#fff;border-radius:8px;padding:4px 6px;box-sizing:content-box}}header .lw{{height:21px}}
-h1{{font-size:clamp(28px,4.4vw,42px);line-height:1.42;margin:22px 0 10px}}h2{{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}}
-.dek{{font-size:19px;color:var(--mute)}}.meta,.cap{{font-size:13px;color:var(--mute)}}img{{width:100%;height:auto;border-radius:6px;display:block}}
+header{{background:var(--navy);border-bottom:4px solid #ffb52e;padding:12px 0}}header a{{display:inline-flex;align-items:center;gap:10px;text-decoration:none}}header img{{width:auto;border-radius:0;display:block}}header .lm{{height:30px;background:#fff;border-radius:8px;padding:4px 6px;box-sizing:content-box}}header .lw{{height:21px}}
+h1{{font-size:clamp(30px,4.4vw,44px);line-height:1.3;font-weight:800;margin:22px 0 10px}}h2{{margin:34px 0 8px;font-size:22px;border-top:1px solid var(--rule);padding-top:20px}}
+.dek{{font-size:19px;color:var(--mute)}}.meta,.cap{{font-size:13px;color:var(--mute)}}img{{width:100%;height:auto;border-radius:12px;display:block}}
 .src{{background:var(--card);border-radius:8px;padding:14px 18px;font-size:14px;margin:24px 0}}
 .langs a{{display:inline-block;margin:0 8px 8px 0;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}}
 footer{{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-size:13px;color:var(--mute)}}footer a{{margin-right:14px;display:inline-block}}
-</style>
+.hear{{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:8px 20px;border:0;border-radius:999px;background:#ffb52e;color:#24160c;font:800 17px/1.2 Mukta,sans-serif;cursor:pointer}}.hear svg{{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}}
+@media(max-width:760px){{article>img{{width:100vw;max-width:none;margin-inline:-18px;border-radius:0}}}}
+{BNAV_CSS}</style>
 </head>
 <body>
 <header><div class="w"><a href="{up or './'}"><img class="lm" src="{up}brand/logo-mark.png" alt="" width="62" height="38"><img class="lw" src="{up}brand/logo-word-dark.png" alt="Newswalas" width="197" height="21"></a></div></header>
@@ -507,6 +538,8 @@ footer{{border-top:1px solid var(--rule);margin-top:30px;padding:18px 0;font-siz
 {inner}
 </main>
 <footer><div class="w"><a href="{up}about.html">हमारे बारे में</a><a href="{up}editorial-standards.html">संपादकीय मानक</a><a href="{up}corrections.html">सुधार और शिकायत</a><a href="{up}privacy.html">गोपनीयता नीति</a><a href="{up}terms.html">उपयोग की शर्तें</a><a href="{up}advertise.html">विज्ञापन दें</a><a href="{up}contact.html">संपर्क</a><br>© {dt.date.today().year} Newswalas</div></footer>
+{BNAV}
+<script src="{up}listen.js"></script>
 </body>
 </html>
 """

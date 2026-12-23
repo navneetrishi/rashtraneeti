@@ -58,6 +58,12 @@ Emails go out through [Brevo](https://www.brevo.com) from the "Horoscope emails"
 
 Brevo's free plan sends 300 emails a day; the workflow warns when subscribers pass 240.
 
+## Reels, listening and festival posters
+
+- `/reels/` shows one story a screen, made in `site/index.html` from the same `news.js`.
+- `site/listen.js` reads stories aloud with the reader's own phone or computer voice. It costs nothing and sends nothing. A phone without a voice for the language says so.
+- `/festivals/` and `site/festivals.js` hold the calendar of special days and the poster maker. **Every December, add the next year's dates to `MOVING`** for festivals that follow the Moon, checked against a panchang and the government holiday list. Names and photos on posters stay on the reader's phone.
+
 ## Addresses
 
 Every address carries a category: `/uttar-pradesh/` lists a state's news and `/uttar-pradesh/<story>` is one story. A story's category is its state if it has one, otherwise its section: `national` (politics and national news), `world`, `business`, `sports`, `entertainment`, `tech`, `health` or `education`. `/politics/` lists all politics stories. The rule is `category()` in `pipeline/sitegen.py` and `catOf()` in `site/index.html`; keep the two in step.
