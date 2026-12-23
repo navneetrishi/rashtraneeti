@@ -1,14 +1,19 @@
-/* Reads stories aloud with the phone's or computer's own voice (Web Speech API): nothing is sent anywhere and no audio is
-   downloaded. Used by site/index.html (one story, or a bulletin of many) and by the plain story pages written by
+/* Reads stories aloud. Stories recorded in the Newswalas voice (pipeline/voice.py) are played from /audio/, listed in
+   /audio/index.json. Anything else (archive stories, other languages) falls back to the phone's or computer's own voice (Web Speech API).
+   Used by site/index.html (one story, or a bulletin of many) and by the plain story pages written by
    pipeline/sitegen.py, where any [data-listen-page] button reads the page's article.
-   NWListen.play([{h, text, lang, label}], start) opens the small player at the foot of the screen. */
+   NWListen.play([{h, text, lang, label, id, brief}], start) opens the small player at the foot of the screen. id finds the recording;
+   brief plays only its headline and summary. */
 (function(){
-  const synth=window.speechSynthesis, ok=!!(synth&&window.SpeechSynthesisUtterance);
+  const synth=window.speechSynthesis, tts=!!(synth&&window.SpeechSynthesisUtterance), ok=tts||!!window.Audio;
+  let REC={}, au=null, cur="";  /* REC: story id -> language -> [file, seconds of headline and summary, seconds in all] */
+  fetch("/audio/index.json?v="+Math.floor(Date.now()/3e5)).then(r=>r.ok?r.json():{}).then(d=>{REC=d||{}}).catch(()=>{});
+  const rec=n=>window.Audio&&n&&n.id&&REC[n.id]&&REC[n.id][n.lang];
   const TXT={
-    hi:{prev:"पिछली ख़बर",next:"अगली ख़बर",play:"सुनें",pause:"रोकें",close:"बंद करें",end:"बुलेटिन पूरा हुआ",player:"ख़बरें सुनें",
+    hi:{prev:"पिछली ख़बर",next:"अगली ख़बर",play:"सुनें",pause:"रोकें",close:"बंद करें",end:"बुलेटिन पूरा हुआ",player:"ख़बरें सुनें",ai:"AI आवाज़",
       none:"इस ब्राउज़र में सुनने की सुविधा नहीं है। Chrome या Safari में खोलकर देखें।",
       voice:"आपके फ़ोन में इस भाषा की आवाज़ नहीं है। फ़ोन की सेटिंग में Text-to-speech से जोड़ सकते हैं।"},
-    en:{prev:"Previous story",next:"Next story",play:"Listen",pause:"Pause",close:"Close",end:"End of the bulletin",player:"Listen to the news",
+    en:{prev:"Previous story",next:"Next story",play:"Listen",pause:"Pause",close:"Close",end:"End of the bulletin",player:"Listen to the news",ai:"AI voice",
       none:"This browser cannot read stories aloud. Try Chrome or Safari.",
       voice:"Your device has no voice for this language. You can add one under Text-to-speech in its settings."}};
   const t=k=>TXT[document.documentElement.lang==="hi"?"hi":"en"][k];
@@ -39,7 +44,7 @@
     ui();
     const n=list[at]||{}, pp=bar.querySelector(".pp");
     bar.className=msg?"msg":list.length<2?"one":"";
-    bar.querySelector("small").textContent=msg?"":[n.label,list.length>1?(at+1)+"/"+list.length:""].filter(Boolean).join(" · ");
+    bar.querySelector("small").textContent=msg?"":[n.label,list.length>1?(at+1)+"/"+list.length:"",rec(n)?t("ai"):""].filter(Boolean).join(" · ");
     bar.querySelector("b").textContent=msg||n.h||"";
     pp.innerHTML=ic(on?"pause":"play"); pp.setAttribute("aria-label",t(on?"pause":"play"));
     tell();
@@ -57,20 +62,47 @@
     return out;
   }
   const code=v=>v.lang.toLowerCase().replace("_","-").split("-")[0];
+  /* The best voice the device has: an Indian one, and a natural or online one before the old robotic one */
+  const good=v=>(/-in$/i.test(v.lang.replace("_","-"))?4:0)+(/natural|neural|premium|enhanced|google|siri/i.test(v.name)?2:0)+(v.localService?0:1)-(/espeak|compact|eloquence/i.test(v.name)?4:0);
+  function after(){  /* one story is over */
+    part=0;
+    if(at<list.length-1){at++;speak()}
+    else{on=false;const many=list.length>1;at=0;many?paint(t("end")):paint()}
+  }
+  function quiet(){run++;clearTimeout(keep);if(tts)synth.cancel();if(au)au.pause()}
+  function rewind(){part=0;cur=""}
+  function playRec(n,r){
+    const me=run, src="/audio/"+r[0], stopAt=n.brief&&r[1]?r[1]-.3:0;
+    /* One element for the whole bulletin: iPhones let it go on to the next story because the reader's tap started it */
+    if(!au){au=new Audio();au.preload="auto"}
+    let over=false;
+    const fail=()=>{if(me!==run||!on||over)return;over=true;delete REC[n.id];speak()};  /* the phone's own voice takes over */
+    const done=()=>{if(me!==run||!on||over)return;over=true;cur="";after()};
+    au.onended=done; au.onerror=fail;
+    au.ontimeupdate=()=>{if(stopAt&&au.currentTime>=stopAt){au.pause();done()}};
+    au.onpause=()=>{if(me===run&&on&&!over&&!au.ended&&!(stopAt&&au.currentTime>=stopAt))pause()};  /* a call, or headphones pulled out */
+    if(cur!==src){au.src=src;cur=src}
+    const p=au.play(); if(p) p.catch(e=>{if(e.name==="NotAllowedError"){if(me===run&&on)pause()}else if(e.name!=="AbortError")fail()});
+    if(navigator.mediaSession&&window.MediaMetadata){
+      const m=navigator.mediaSession;
+      m.metadata=new MediaMetadata({title:n.h,artist:"Newswalas",album:n.label||"",artwork:[{src:"/brand/favicon-64.png",sizes:"64x64",type:"image/png"}]});
+      const set=(k,f)=>{try{m.setActionHandler(k,f)}catch(e){}};
+      set("play",()=>{if(!on)toggle()}); set("pause",pause);
+      set("nexttrack",list.length>1?()=>step(1):null); set("previoustrack",list.length>1?()=>step(-1):null);
+    }
+  }
   function speak(){
-    const me=++run, n=list[at], P=pieces(n), voices=synth.getVoices(), v=voices.filter(x=>code(x)===n.lang);
-    synth.cancel(); clearTimeout(keep);
+    quiet();
+    const n=list[at], r=rec(n);
+    if(r){paint();playRec(n,r);return}
+    if(!tts){on=false;paint(t("none"));return}
+    const me=run, P=pieces(n), voices=synth.getVoices(), v=voices.filter(x=>code(x)===n.lang).sort((a,b)=>good(b)-good(a));
     if(voices.length&&!v.length){on=false;paint(t("voice"));return}
     const say=()=>{
       if(me!==run||!on) return;
-      if(part>=P.length){
-        part=0;
-        if(at<list.length-1){at++;speak()}
-        else{on=false;const many=list.length>1;at=0;many?paint(t("end")):paint()}
-        return;
-      }
+      if(part>=P.length){after();return}
       const u=new SpeechSynthesisUtterance(P[part]);
-      u.lang=n.lang+"-IN"; u.rate=.95; if(v.length) u.voice=v.find(x=>/-in$/i.test(x.lang.replace("_","-")))||v[0];
+      u.lang=n.lang+"-IN"; u.rate=.95; if(v.length) u.voice=v[0];
       u.onstart=()=>{if(me===run)clearTimeout(keep)};
       u.onend=()=>{if(me===run&&on){part++;say()}};
       u.onerror=e=>{if(me!==run||e.error==="interrupted"||e.error==="canceled")return;clearTimeout(keep);on=false;paint(t("voice"))};
@@ -83,21 +115,22 @@
   }
   function play(items,start){
     if(!items.length) return;
-    list=items; at=start||0; part=0;
+    list=items; at=start||0; rewind();
     if(!ok){on=false;paint(t("none"));return}
     on=true; speak();
   }
-  function pause(){on=false;run++;clearTimeout(keep);if(ok)synth.cancel();if(bar)paint()}
+  function pause(){on=false;quiet();if(bar)paint()}
   function toggle(){if(!list.length)return;if(on)pause();else if(!ok)paint(t("none"));else{on=true;speak()}}
-  function step(d){if(!list.length)return;at=(at+d+list.length)%list.length;part=0;if(on)speak();else paint()}
-  function stop(){on=false;run++;clearTimeout(keep);if(ok)synth.cancel();list=[];at=part=0;if(bar)bar.hidden=true;tell()}
-  if(ok){synth.getVoices();window.addEventListener("pagehide",()=>synth.cancel())}
+  function step(d){if(!list.length)return;at=(at+d+list.length)%list.length;rewind();if(on)speak();else paint()}
+  function stop(){on=false;quiet();rewind();list=[];at=0;if(bar)bar.hidden=true;tell()}
+  if(tts){synth.getVoices();window.addEventListener("pagehide",()=>synth.cancel())}
 
   document.addEventListener("click",e=>{
     if(!e.target.closest("[data-listen-page]")) return;
     if(list.length){toggle();return}
     const a=document.querySelector("article")||document.querySelector("main"), h=a.querySelector("h1");
     play([{h:h?h.textContent:document.title,lang:(document.documentElement.lang||"hi").split("-")[0],label:"Newswalas",
+      id:decodeURIComponent(location.pathname.split("/").pop()).replace(/\.html$/,""),
       text:[...a.querySelectorAll("p")].filter(p=>!p.matches(".meta,.cap,.langs,.hn,.kick")&&!p.closest("form,.share")).map(p=>p.textContent).join(" ")}]);
   });
   window.NWListen={play,pause,toggle,step,stop,ok,active:()=>on,state:()=>({on,at,list}),on:f=>subs.push(f)};

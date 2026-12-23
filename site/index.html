@@ -503,7 +503,7 @@ function dancers(){
 }
 /* Listening (site/listen.js). A story is read in the language it is shown in. */
 const L=window.NWListen, F=window.NWFest;
-const voice=(n,full)=>{const [v,l]=V(n);return {h:v.h,text:full?[v.d,...v.b].join(" "):v.d,lang:l,label:kick(n)}};
+const voice=(n,full)=>{const [v,l]=V(n);return {h:v.h,text:full?[v.d,...v.b].join(" "):v.d,lang:l,label:kick(n),id:n.id,brief:!full}};
 const homeOrder=()=>{const lead=NEWS.find(n=>n.lead)||NEWS[0];return lead?[lead].concat(NEWS.filter(n=>n!==lead)):[]};
 let station="";
 const stationList=()=>(station?NEWS.filter(n=>secOf(n)===station):homeOrder()).slice(0,12);

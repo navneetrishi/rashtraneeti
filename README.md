@@ -61,7 +61,9 @@ Brevo's free plan sends 300 emails a day; the workflow warns when subscribers pa
 ## Reels, listening and festival posters
 
 - `/reels/` shows one story a screen, made in `site/index.html` from the same `news.js`.
-- `site/listen.js` reads stories aloud with the reader's own phone or computer voice. It costs nothing and sends nothing. A phone without a voice for the language says so.
+- The Listen buttons play a recording of each story, in Hindi and English, made by the free Supertonic 3 voice. "Record voices" (`.github/workflows/voice.yml`) runs after every publish and records new stories, newest first; they reach the site about 10 to 30 minutes after the story. It runs on GitHub's machines, so there is no key and no cost per story. The recordings are kept in the Actions cache, never in the repository.
+- **If a word is said wrongly**, add it to `SAY_HI` or `SAY_EN` in `pipeline/spoken.py`. That file also turns numbers, times, money and short forms into words. Stories that contain the word are recorded again on the next run. To change the voice, edit `SPEAKER` in `pipeline/voice.py` (0 to 4 are women, 5 to 9 men); every story on the site is then recorded again, which takes a few hours.
+- `site/listen.js` plays the recordings. Stories without one (just published, in the archive, or in another Indian language) are read by the reader's own phone or computer, as before. The player shows "AI आवाज़" while a recording plays; keep that label.
 - `/festivals/` and `site/festivals.js` hold the calendar of special days and the poster maker. **Every December, add the next year's dates to `MOVING`** for festivals that follow the Moon, checked against a panchang and the government holiday list. Names and photos on posters stay on the reader's phone.
 
 ## Addresses
