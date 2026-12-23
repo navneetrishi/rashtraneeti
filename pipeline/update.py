@@ -418,12 +418,17 @@ def slug(text, taken):
 
 def save_photo(sid, art, cache):
     p = art.get("photo") or {}
+    supplied = p.get("upload")
     meta = cache.get(p.get("file", ""))
-    if not meta:
+    if not meta and not supplied:
         return None
     try:
         from PIL import Image
-        im = Image.open(io.BytesIO(http_get(meta["url"], 60))).convert("RGB")
+        if supplied:  # a photo the editor sent, pushed to inbox/uploads/
+            src = os.path.join(ROOT, "inbox", "uploads", os.path.basename(supplied))
+        else:
+            src = io.BytesIO(http_get(meta["url"], 60))
+        im = Image.open(src).convert("RGB")
         im.thumbnail((1280, 1280))
         path = os.path.join(SITE, "img", sid + ".jpg")
         im.save(path, "JPEG", quality=80, optimize=True, progressive=True)
@@ -432,6 +437,8 @@ def save_photo(sid, art, cache):
         return None
     import focus  # keep the faces in the cropped 16:9 picture; the writer's crop only when no face is found
     crop = focus.focus(path, p.get("crop", ""))
+    if supplied:  # no licence or Commons page: an empty licence tells the site to show only the credit
+        return [p["caption"].strip(), p.get("credit") or "By special arrangement", "", "", "supplied:" + sid, crop]
     return [p["caption"].strip(), meta["author"], meta["licence"], meta["licence_url"],
             p["file"].replace(" ", "_"), crop]
 

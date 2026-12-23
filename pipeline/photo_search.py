@@ -99,6 +99,8 @@ def check(files, used):
         for d in drafts if isinstance(drafts, list) else [drafts]:
             if not isinstance(d, dict) or not d.get("headline"):
                 continue  # briefs.json and photos.json
+            if (d.get("photo") or {}).get("upload"):
+                continue  # a photo the editor sent
             name = ((d.get("photo") or {}).get("file") or "").replace("_", " ")
             here[name] += 1
             why = "no exact file named" if not name else f"already on {used[name]} stories" if used[name] else \

@@ -190,8 +190,8 @@ def story_page(s, cfg, photo, in_app=True):
     other = "English" if lang == "hi" else "हिन्दी"
     cap = ""
     if photo:
-        cap = (f'<p class="cap">{esc(photo[0])} Photo: {esc(photo[1])}, '
-               f'<a href="{esc(photo[3])}" rel="noopener">{esc(photo[2])}</a>.</p>')
+        lic = f', <a href="{esc(photo[3])}" rel="noopener">{esc(photo[2])}</a>' if photo[2] else ""  # none on supplied photos
+        cap = f'<p class="cap">{esc(photo[0])} Photo: {esc(photo[1])}{lic}.</p>'
     paras = "".join(f"<p>{esc(p)}</p>" for p in body)
     when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
     meta, arclink = f"Newswalas डेस्क · {esc(when)}", ""
@@ -549,6 +549,7 @@ def policy_page(key, cfg, stories, photos):
     url = f"{cfg['base_url']}{key}.html"
     if key == "photo-credits":
         items = "".join(
+            f'<li>{esc(photos[s["id"]][0])} Photo: {esc(photos[s["id"]][1])}.</li>' if not photos[s["id"]][2] else  # supplied photo
             f'<li>{esc(photos[s["id"]][0])} Photo: {esc(photos[s["id"]][1])}, <a href="{esc(photos[s["id"]][3])}" rel="noopener">{esc(photos[s["id"]][2])}</a>, '
             f'<a href="https://commons.wikimedia.org/wiki/File:{esc(photos[s["id"]][4].replace(" ", "_"))}" rel="noopener">source</a>.</li>'
             for s in stories if photos.get(s["id"]))
