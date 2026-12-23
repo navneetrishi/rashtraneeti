@@ -7,7 +7,8 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
    "category": for politics one of update.CATEGORIES, otherwise a short label (Cricket, Markets, Films...),
    "importance": 1-5,
    "headline": "...", "dek": "...", "body": ["paragraph", ...],
-   "sources": [{"name": "Outlet: page title", "url": "https://..."}],
+   "sources": [{"name": "Outlet: page title", "url": "https://..."}],   # kept for checking only: never name an
+                                                                         # outlet in the text (python3 pipeline/outlets.py <file>)
    "photo": {"file": "Exact Wikimedia Commons file name.jpg" or "", "queries": [{"person": "Full name as on Wikipedia", "caption": "..."},
              "Search words" or {"q": "...", "caption": "..."}, ...],   # person entries are tried first: the photo on
                                                                          # that person's Wikipedia page (best for people)
@@ -35,6 +36,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import update as U  # noqa: E402
 import timeline  # noqa: E402
 import photos  # noqa: E402
+import outlets  # noqa: E402
 
 INBOX = os.path.join(U.ROOT, "inbox")
 
@@ -219,6 +221,8 @@ def main():
                 pick = {"region": d["region"], "section": d.get("section", "politics"), "category": d.get("category", "Government"),
                         "importance": int(d.get("importance", 3))}
                 story = U.to_story(d, pick, cache, taken)
+                for found, sentence in outlets.problems(d):
+                    U.log(f"  ~ names {', '.join(found)}: {sentence[:120]}")
                 taken.add(story["id"])
                 stories.insert(0, story)
                 added.append(story["id"])

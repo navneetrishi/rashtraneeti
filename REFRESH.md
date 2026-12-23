@@ -33,7 +33,13 @@ nobody is watching the run.
 Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YYYYMMDD-HHMM>-<n>.json`
 (one file per 4-5 stories is fine; a list of story objects per file).
 - Original writing, 350-450 English words (**at least 330**: the runner rejects bodies under ~290 words).
-  Attribute facts ("according to...", "X told reporters"). Never copy wire (PTI/ANI) or outlet text.
+  Never copy wire (PTI/ANI) or outlet text.
+- **Never name a news outlet as the source in the text** (Navneet, 22 Dec): no "as per Amar Ujala", "ANI reported",
+  "अमर उजाला के मुताबिक़", in any language, in headlines, deks, bodies, briefs or captions. Write it as our own story.
+  Attribute to the person or body that said it ("police said", "the court held", "he told reporters", "पुलिस ने बताया").
+  If a claim is unconfirmed and no one can be named, say so plainly ("reports said", "this is not confirmed"), once, not
+  in every paragraph. Where accounts differ, write "one report put it at..., another at...". Don't write about the
+  coverage itself ("the paper's report is dated..."). An outlet may be named only when it is the news (a raid on its office).
 - 2-5 real source URLs from the search results (kept in data/ for fact-checking and corrections; not shown on the site). Do not add a
   "translated from the English original" or similar disclaimer to the Hindi or state-language text.
 - `"hindi"` {headline, dek, body} on every story: simple conversational Hindi written from the meaning
@@ -62,6 +68,8 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
   that the first person its description names is in the story. Crops are automatic now: the runner finds the faces
   (pipeline/focus.py) and sets `crop` so heads show in the 16:9 picture, so leave `crop` empty.
 - `inbox/briefs.json`: 8-12 entries `[region, "English sentence", "Hindi sentence"]` for items too small for a story.
+- Run `python3 pipeline/outlets.py inbox/refresh-*.json inbox/briefs.json`: it lists every sentence that names an outlet.
+  Rewrite those before pushing.
 - Validate every file with `python3 -c "import json,sys; json.load(open(sys.argv[1]))" <file>` before committing.
 
 ## 5. Publish
