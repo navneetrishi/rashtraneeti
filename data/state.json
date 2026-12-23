@@ -1,96 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-13T06:31:38+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T06:34:48+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T06:44:47+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T06:47:06+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T09:35:32+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T12:29:00+00:00",
-   "mode": "manual",
-   "written": [
-    "nitish-kumar-steps-aside-as-jd-u-chief-sanjay-jha-takes-over",
-    "ab-na-sahibo-nitin-nabin-recalls-2023-pledge-at-raipur-s",
-    "rs-1-831-crore-reaches-1-25-crore-ladli-behna-accounts-as",
-    "yogi-gives-kanpur-285-projects-worth-rs-2-940-crore-hands",
-    "dhami-raises-journalists-pension-to-rs-10-000-a-month-lays",
-    "satheesan-launches-clean-keralam-green-keralam-with",
-    "udaipur-tense-after-road-rage-killing-of-20-year-old-auto",
-    "india-s-first-military-drone-technology-hub-opens-at-iit",
-    "modi-trump-and-xi-head-for-miami-g20-summit-growth-energy",
-    "india-us-trade-deal-goyal-says-consensus-near-on-almost-all",
-    "japan-s-princess-aiko-barred-from-the-throne-by-new-law-her",
-    "eetha-closes-in-on-rs-100-crore-worldwide-as-shraddha-kapoor",
-    "kohli-s-136-and-rohit-s-116-power-india-past-320-in-vizag",
-    "cbse-board-exams-2027-75-attendance-rule-enforced-shortage",
-    "no-more-trips-to-munger-for-every-hearing-samrat-choudhary"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T12:30:28+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T12:33:33+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T12:35:41+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-13T12:57:51+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-13T13:08:38+00:00",
    "headlines": 260,
@@ -2159,6 +2072,135 @@
   },
   {
    "at": "2026-12-22T14:33:53+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T19:10:34+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T21:33:06+00:00",
+   "mode": "manual",
+   "written": [
+    "a-two-hour-traffic-jam-is-no-reason-for-nsa-high-court-frees",
+    "five-kg-lump-of-concrete-falls-from-lucknow-kanpur",
+    "kanpur-lawyers-vote-in-big-numbers-5-952-of-7-610-turn-up",
+    "after-the-fog-rain-western-up-may-see-showers-from-christmas",
+    "retiring-from-an-aided-junior-school-in-up-pension-must-now",
+    "congress-promises-up-weavers-rs-72-power-rate-and-a",
+    "fake-rs-96-tax-slip-won-him-canal-land-in-2004-22-years-on",
+    "rs-20-000-for-women-s-group-members-soon-says-dhami-in-tehri",
+    "axar-s-best-ever-4-for-26-abhishek-s-48-off-19-india-beat",
+    "lok-sabha-clears-rs-1-57-lakh-crore-extra-spending-costly",
+    "would-have-thrown-him-out-of-my-house-naseeruddin-shah-s",
+    "snow-for-christmas-good-chance-in-solang-kufri-and-narkanda",
+    "nta-looks-for-new-firms-to-run-its-computer-exams-neet-2027",
+    "nvidia-sinks-over-4-as-us-tightens-chip-sales-to-china-wall",
+    "a-quantum-chip-designed-at-home-andhra-unveils-10-qubit",
+    "russia-wants-brics-to-talk-about-safe-sea-routes-idea-put",
+    "asansol-mine-families-take-bodies-home-after-written-job"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-22T21:33:14+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T00:21:39+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T02:33:12+00:00",
+   "mode": "manual",
+   "written": [
+    "yogi-to-hand-over-tractor-keys-on-kisan-diwas-today-1-235-up",
+    "issue-the-advertisement-teacher-aspirants-break-barricade-in",
+    "trucks-back-on-jajmau-ganga-bridge-after-101-days-long",
+    "a-heated-argument-is-not-proof-of-misconduct-high-court",
+    "got-him-drunk-then-killed-him-with-a-brick-three-friends-get",
+    "shop-theft-of-1992-verdict-in-2026-agra-man-cleared-after-34",
+    "waste-that-looks-like-leather-burns-for-days-near-school",
+    "jharkhand-assembly-says-no-to-132nd-constitution-change",
+    "where-are-the-remaining-rs-1-90-lakh-for-women-tejashwi",
+    "no-immediate-plan-to-strike-iran-says-trump-after-first",
+    "mandhana-137-shafali-131-and-four-wickets-india-women-thrash",
+    "avengers-doomsday-crosses-1-billion-dollars-but-its-india",
+    "landslide-on-the-road-himachal-staff-will-now-report-it-by",
+    "jaipur-to-get-a-gem-and-jewellery-bourse-96-of-such-exports",
+    "gold-slips-to-about-rs-1-27-lakh-for-10-grams-global-price",
+    "delhi-s-air-worst-of-the-month-at-359-little-relief-on",
+    "no-online-slot-no-darshan-sabarimala-stops-spot-booking-from"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T02:33:26+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T05:37:01+00:00",
+   "mode": "manual",
+   "written": [
+    "modi-in-hapur-today-charan-singh-statue-at-noon-then-farmers",
+    "up-tgt-exam-begins-8-91-lakh-candidates-540-centres-charbagh",
+    "tanker-had-broken-down-in-the-fast-lane-three-perfume-trader",
+    "prayagraj-tubewell-killing-four-held-after-burned-pwd-worker",
+    "16-hours-to-reach-katra-or-ujjain-bareilly-mp-asks-rajya",
+    "six-sailors-from-up-stuck-in-yemen-after-missile-hits-their",
+    "a-special-day-for-me-shah-heads-to-ayodhya-for-karsevak",
+    "chhattisgarh-votes-in-17-towns-6-80-lakh-voters-400-wards",
+    "chandigarh-picks-its-new-civic-house-today-long-queues-and",
+    "no-more-hooters-for-bihar-s-ministers-samrat-choudhary",
+    "ashoka-era-caves-of-bihar-move-a-step-closer-to-world",
+    "sprinklers-were-dry-though-fire-certificate-ran-till-2028",
+    "sensex-slips-again-in-early-trade-nifty-near-25-400-rupee-at",
+    "phones-are-now-india-s-biggest-export-item-electronics",
+    "oxytocin-injection-and-a-paracetamol-batch-among-53-samples",
+    "kerala-shuts-the-door-on-new-three-star-bars-and-liquor",
+    "seven-killed-in-ukraine-hours-before-christmas-truce",
+    "ahan-shetty-to-lead-1920-cold-winter-as-vikram-bhatt-and",
+    "win-in-cuttack-tomorrow-and-the-series-is-india-s-sri-lanka"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T05:37:15+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T05:40:04+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T07:05:41+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
