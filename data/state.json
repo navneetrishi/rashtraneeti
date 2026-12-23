@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-14T18:29:07+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-14T18:34:30+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T00:29:44+00:00",
    "mode": "manual",
@@ -2171,6 +2157,41 @@
   },
   {
    "at": "2026-12-23T20:35:01+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T21:35:46+00:00",
+   "mode": "manual",
+   "written": [
+    "agreement-very-soon-akhilesh-upbeat-on-congress-tie-up-as",
+    "lock-up-your-interest-business-azam-khan-hits-back-at-owaisi",
+    "why-object-only-now-high-court-grills-petitioner-who-wants",
+    "she-called-it-public-interest-the-court-found-a-family-feud",
+    "strangled-in-2011-justice-in-2026-kanpur-husband-and-mother",
+    "greater-noida-s-2-700-cameras-must-wait-till-after-the",
+    "49-schools-shut-51-staff-missing-bareilly-inspectors-ask",
+    "india-condemns-pakistan-s-air-strikes-on-afghan-homes",
+    "no-more-arrests-by-gst-officers-sitharaman-tells-lok-sabha",
+    "fog-forces-haryana-cm-saini-s-helicopter-down-in-rohtak-he",
+    "smoke-fills-dhanbad-mine-after-cable-blast-26-workers-taken",
+    "will-garbage-pile-up-in-mp-from-december-26-sanitation",
+    "december-30-is-the-day-dhami-sets-date-for-first-baini-bhuli",
+    "they-started-a-generator-and-shut-the-doors-nine-workers",
+    "walk-properly-row-over-right-of-way-ends-in-murder-of-23",
+    "ed-at-gippy-grewal-s-door-punjabi-star-s-mohali-home",
+    "wall-street-gets-its-cheer-back-before-christmas-dow-ends",
+    "cricket-and-hockey-not-on-first-list-for-brisbane-2032-but",
+    "money-pours-into-india-s-ai-startups-1-68-billion-in-nine"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T21:35:58+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
