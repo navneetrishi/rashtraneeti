@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-14T12:29:01+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-14T12:34:27+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-14T12:37:54+00:00",
    "headlines": 260,
@@ -2168,6 +2154,41 @@
   },
   {
    "at": "2026-12-23T13:15:02+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T14:36:34+00:00",
+   "mode": "manual",
+   "written": [
+    "is-a-farmer-worth-25-paise-yogi-goes-after-akhilesh-in-hapur",
+    "cm-kamal-sign-ups-cross-3-09-crore-in-up-past-the-3-crore",
+    "going-to-magh-mela-up-roadways-to-run-1-800-buses-daily-3",
+    "aman-sehrawat-pins-his-way-to-61kg-gold-in-varanasi-vicky",
+    "together-for-15-days-apart-for-over-a-year-high-court-in",
+    "masked-students-with-sticks-at-kashi-vidyapith-groups-clash",
+    "suv-with-bjp-flag-rams-auto-at-varanasi-crossing-two-women",
+    "parliament-clears-bill-to-protect-delhi-s-unauthorised",
+    "why-don-t-rjd-leaders-say-it-s-over-bihar-congress-chief",
+    "narmada-water-reaches-vindhya-nabin-and-mohan-yadav-open",
+    "tamil-nadu-declares-24-of-38-districts-drought-hit-vijay",
+    "manali-gets-a-bypass-before-new-year-rush-1-8-km-road-opens",
+    "chandigarh-votes-like-never-before-turnout-crosses-72-in",
+    "shreyas-iyer-to-lead-india-against-zimbabwe-rohit-and-kohli",
+    "insurer-acko-files-for-an-ipo-of-up-to-rs-3-000-crore-amazon",
+    "government-opens-its-own-app-store-over-2-180-official-apps",
+    "scarred-bloodied-and-fearless-in-love-ahaan-panday-s",
+    "over-69-000-hospital-admissions-of-children-with-cancer",
+    "ukraine-s-christmas-truce-begins-tonight-after-a-barrage"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-23T14:37:26+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
