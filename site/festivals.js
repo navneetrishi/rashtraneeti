@@ -154,7 +154,7 @@ function out(share){
 const logo=new Image(); logo.src="/brand/logo-word-dark.png"; logo.onload=()=>{if($("pcv"))draw()};
 let tick=0, fonts=null;
 function draw(){cancelAnimationFrame(tick);tick=requestAnimationFrame(()=>{if($("pcv"))paint($("pcv"))});
-  if(!fonts&&document.fonts) fonts=Promise.all(['400 90px "Rozha One"','600 40px Mukta','800 40px Mukta'].map(f=>document.fonts.load(f,"शुभ Ab"))).then(()=>{if($("pcv"))paint($("pcv"))},()=>{})}
+  if(!fonts&&document.fonts) fonts=Promise.all(['800 90px Poppins','600 40px Mukta','800 40px Mukta'].map(f=>document.fonts.load(f,"शुभ Ab"))).then(()=>{if($("pcv"))paint($("pcv"))},()=>{})}
 function lines(x,t,w){const o=[];let l="";for(const p of t.split(/\s+/)){const n=l?l+" "+p:p;if(l&&x.measureText(n).width>w){o.push(l);l=p}else l=n}if(l)o.push(l);return o}
 /* Marigold garland hung across the top */
 function toran(x,W,drop,c){
@@ -192,11 +192,11 @@ function paint(cv){
   rangoli(x,W/2,cy,r,ink,acc);
   if(P.photo){const q=P.photo,s=Math.max(2*r/q.width,2*r/q.height);x.save();x.beginPath();x.arc(W/2,cy,r*.98,0,7);x.clip();x.drawImage(q,W/2-q.width*s/2,cy-q.height*s/2,q.width*s,q.height*s);x.restore();x.strokeStyle=ink;x.lineWidth=8;x.beginPath();x.arc(W/2,cy,r*.98,0,7);x.stroke()}
   x.textBaseline="middle";x.fillStyle=ink;const es=P.photo?r*.62:r*1.15;x.font=`${es}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;x.fillText(f[2],W/2+(P.photo?r*.86:0),cy+(P.photo?r*.8:es*.06));x.textBaseline="alphabetic";
-  let fs=st?138:94,T;for(;;){x.font=`400 ${fs}px "Rozha One",serif`;T=lines(x,f[i()],W-130);if((T.length<=2&&T.every(l=>x.measureText(l).width<=W-120))||fs<56)break;fs-=6}
+  let fs=st?124:84,T;for(;;){x.font=`800 ${fs}px Poppins,sans-serif`;T=lines(x,f[i()],W-130);if((T.length<=2&&T.every(l=>x.measureText(l).width<=W-120))||fs<56)break;fs-=6}
   let y=(st?1040:618)+(T.length<2?(st?40:26):0);x.fillStyle=acc;for(const l of T){x.fillText(l,W/2,y);y+=fs*1.12}
   const msg=(P.msg===null?f[3+i()]:P.msg).trim();x.fillStyle=ink;const ms=st?52:38;x.font=`600 ${ms}px Mukta,sans-serif`;y+=st?-6:-14;for(const l of lines(x,msg,W-170).slice(0,st?3:2)){x.fillText(l,W/2,y);y+=ms*1.36}
   if(P.name){y+=st?34:12;x.font=`600 ${st?34:26}px Mukta,sans-serif`;x.globalAlpha=.85;x.fillText(quiet?(lang==="hi"?P.name+" "+S.hi.from:S.en.from+" "+P.name):S[lang].wish,W/2,y);x.globalAlpha=1;
-    if(!quiet){let ns=st?80:56;do{x.font=`400 ${ns}px "Rozha One",serif`;ns-=4}while(x.measureText(P.name).width>W-140&&ns>30);x.fillStyle=acc;x.fillText(P.name,W/2,y+(st?86:60))}}
+    if(!quiet){let ns=st?72:50;do{x.font=`800 ${ns}px Poppins,sans-serif`;ns-=4}while(x.measureText(P.name).width>W-140&&ns>30);x.fillStyle=acc;x.fillText(P.name,W/2,y+(st?86:60))}}
   const fh=st?112:80;if(st)row(x,W,H-fh-34,190,ink,acc,quiet);
   x.fillStyle="#091b44";x.fillRect(0,H-fh,W,fh);x.fillStyle="#fd5302";x.fillRect(0,H-fh,W,6);
   if(logo.complete&&logo.naturalWidth){const lh=st?40:30,lw=lh*logo.naturalWidth/logo.naturalHeight;x.drawImage(logo,48,H-fh/2-lh/2+3,lw,lh)}
