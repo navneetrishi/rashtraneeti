@@ -9,6 +9,7 @@ Claude thread can review the list and then apply it with inbox/photos.json ({"st
 import json
 import os
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(__file__))
 import photos  # noqa: E402
@@ -47,6 +48,7 @@ def bank(queries_by_key, out_file):
     for key, qs in queries_by_key.items():
         rows = {}
         for q in qs:
+            time.sleep(2)  # Commons limits quick runs of searches
             for c in photos.search(q, 50):
                 rows.setdefault(c["file"], {"file": c["file"], "date": c["date"], "desc": c["desc"][:220],
                                             "url": c["meta"]["url"], "used": used.all[photos.Used.key(c["file"])]})
