@@ -44,6 +44,20 @@ All ad and contact settings live in `site.json`. Edit it and push; the workflow 
 
 Every publish also writes `sitemap.xml`, `robots.txt`, static policy pages (`about`, `editorial-standards`, `corrections`, `privacy`, `terms`, `contact`, `advertise`, `photo-credits`) and a crawlable page per story, so search engines and ad reviewers can read the articles.
 
+## Astrology and daily horoscope emails
+
+`/astrology/` shows the day's rashifal for all 12 signs in Hindi and English, and `/astrology/<sign>` one sign. `pipeline/astro.py` works out the Moon's sign, nakshatra and tithi at sunrise in New Delhi. The texts are in `data/horoscope.json`, written ahead by a weekly Claude task that follows `HOROSCOPE.md`; a day without a written text uses the text bank in `pipeline/horoscope.py`.
+
+Emails go out through [Brevo](https://www.brevo.com) from the "Horoscope emails" workflow at about 5:20 AM IST. Subscribers' addresses are kept only in Brevo, never in this public repository or its logs. To turn the emails on:
+
+1. In Brevo, authenticate the domain newswalas.com (Settings > Senders, domains & dedicated IPs) and add the sender in `site.json` (`horoscope_email.sender_email`).
+2. Create an API key in Brevo and save it as the repository secret `BREVO_API_KEY`.
+3. Run Actions > Horoscope emails > Run workflow with "Only create the lists and fields" ticked.
+4. In Brevo, create a sign-up form with the fields EMAIL, RASHI and LANG, no CAPTCHA, adding people to the list "Rashifal subscribers", with double confirmation. Send people to `https://www.newswalas.com/astrology/?sub=check` after they submit and `https://www.newswalas.com/astrology/?sub=ok` after they confirm.
+5. Put the form's address (`https://….sibforms.com/serve/…`, from its "Simple HTML" code) in `site.json` as `horoscope_email.form_url`. The form then appears on the astrology pages and the privacy policy gains a paragraph about it. Leave it empty and the site shows the horoscope without a sign-up form.
+
+Brevo's free plan sends 300 emails a day; the workflow warns when subscribers pass 240.
+
 ## Addresses
 
 Every address carries a category: `/uttar-pradesh/` lists a state's news and `/uttar-pradesh/<story>` is one story. A story's category is its state if it has one, otherwise its section: `national` (politics and national news), `world`, `business`, `sports`, `entertainment`, `tech`, `health` or `education`. `/politics/` lists all politics stories. The rule is `category()` in `pipeline/sitegen.py` and `catOf()` in `site/index.html`; keep the two in step.
