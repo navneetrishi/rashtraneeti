@@ -1,0 +1,348 @@
+[
+ {
+  "region": "himachal-pradesh",
+  "section": "tech",
+  "category": "Digital governance",
+  "importance": 3,
+  "headline": "Landslide on the road? Himachal staff will now report it by phone app, and repairs can be tracked live",
+  "dek": "CM Sukhu launched two digital systems for the Public Works Department, one for road damage and one for tenders and bills.",
+  "body": [
+   "Himachal Pradesh will now use a mobile-based system to record broken roads, damaged bridges, landslides and blocked stretches. Chief Minister Sukhvinder Singh Sukhu launched it on Tuesday along with a second digital platform that will follow every public works project from approval to final payment.",
+   "The first is called the Road Status Information System, or RSIS. Field staff of the Public Works Department will report damage from the spot on their phones. The information will go into a common digital record of roads and bridges across the state.",
+   "That matters in a hill state where one landslide can cut off a valley. Today, news of a blocked road often travels by phone calls from one office to another. With RSIS, senior officers should be able to see which stretches are shut and send machines faster. Sukhu said the data would also help in planning repairs before a road fails, and would be especially useful during disasters.",
+   "The second platform is the Works and Accounts Management Information System, or WAMIS. It covers the whole life of a project: approval, tender, execution, billing, payment and accounts. Officers will be able to check how much work has been done and how much money has been spent, in real time.",
+   "The WAMIS project began in 2023 and has an administrative approval of Rs 20.52 crore. The systems were developed with the technical team of the Centre for Development of Advanced Computing, or C-DAC, in Pune.",
+   "The government says the two systems will make the department's work more open and reduce delays. Contractors often complain of bills stuck in files, while villagers complain of roads that are shown as repaired but are still full of potholes. A digital trail makes it easier to check both.",
+   "Much will depend on how it is used. Sukhu told officers to keep the data updated, train the staff and coordinate between offices. A map of road damage is only as good as the last report entered in it, and mobile signal is weak in several remote parts of the state.",
+   "The timing is useful. Rain and snow are expected in Himachal from December 25 to 27, with heavy snow possible in some districts, and thousands of tourists are heading to the hills for Christmas and New Year. For now, the reports made available do not say whether the public will be able to see RSIS road updates directly. Travellers should continue to check police and district advisories."
+  ],
+  "sources": [
+   {
+    "name": "Tribune: digital initiatives in PWD",
+    "url": "https://www.tribuneindia.com/news/himachal/himachal-cm-launches-digital-initiatives-to-enhance-transparency-efficiency-in-pwd-functioning"
+   },
+   {
+    "name": "The News Himachal: RSIS",
+    "url": "https://thenewshimachal.com/2026/12/himachal-to-digitally-track-road-damage-landslides-and-blockages-through-rsis/"
+   },
+   {
+    "name": "Himachal Headlines: WAMIS and RSIS",
+    "url": "https://himachalheadlines.com/news/sukhu-launches-wamis-and-rsis-to-enhance-transparency-and-efficiency-in-pwd-functioning/"
+   }
+  ],
+  "photo": {
+   "file": "A_cliffhanger_road_in_Pangi_Valley_of_Chamba_District_of_Himachal_Pradesh.jpg",
+   "queries": [
+    {
+     "q": "Himachal Pradesh road landslide",
+     "caption": "A road cut into the cliffs in Pangi Valley, Chamba district. File photo."
+    }
+   ],
+   "caption": "A road cut into the cliffs in Pangi Valley, Chamba district. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 170
+  },
+  "hindi": {
+   "headline": "सड़क पर भूस्खलन? हिमाचल में अब मोबाइल से होगी रिपोर्ट, मरम्मत पर रहेगी लाइव नज़र",
+   "dek": "मुख्यमंत्री सुक्खू ने PWD के लिए दो डिजिटल सिस्टम शुरू किए। एक सड़कों के नुक़सान के लिए, दूसरा टेंडर और बिल के लिए।",
+   "body": [
+    "हिमाचल प्रदेश में टूटी सड़कों, ख़राब पुलों, भूस्खलन और बंद रास्तों की जानकारी अब मोबाइल से दर्ज होगी। मुख्यमंत्री सुखविंदर सिंह सुक्खू ने मंगलवार को इसके लिए नया सिस्टम शुरू किया। साथ ही एक दूसरा डिजिटल प्लेटफ़ॉर्म भी शुरू हुआ, जो हर सरकारी निर्माण पर मंज़ूरी से भुगतान तक नज़र रखेगा।",
+    "पहले सिस्टम का नाम RSIS है, यानी रोड स्टेटस इंफ़ॉर्मेशन सिस्टम। PWD के कर्मचारी मौक़े से ही अपने फ़ोन पर नुक़सान की जानकारी भेजेंगे। इससे पूरे राज्य की सड़कों और पुलों का एक डिजिटल रिकॉर्ड बनेगा।",
+    "पहाड़ी राज्य में यह बहुत काम की चीज़ है। वहां एक भूस्खलन पूरी घाटी का रास्ता काट देता है। अभी सड़क बंद होने की ख़बर अक्सर एक दफ़्तर से दूसरे दफ़्तर फ़ोन पर पहुंचती है। नए सिस्टम से बड़े अफ़सर देख सकेंगे कि कौन सा रास्ता बंद है और मशीनें जल्दी भेज सकेंगे। सुक्खू ने कहा कि इससे सड़क टूटने से पहले मरम्मत की योजना बनाने में भी मदद मिलेगी।",
+    "दूसरे प्लेटफ़ॉर्म का नाम WAMIS है। इसमें मंज़ूरी, टेंडर, काम, बिल, भुगतान और हिसाब, सब एक जगह होगा। अफ़सर उसी वक़्त देख सकेंगे कि कितना काम हुआ और कितना पैसा ख़र्च हुआ।",
+    "WAMIS पर काम 2023 में शुरू हुआ था। इसके लिए 20.52 करोड़ रुपये की मंज़ूरी है। दोनों सिस्टम पुणे के C-DAC की तकनीकी टीम के साथ मिलकर बनाए गए हैं।",
+    "सरकार का कहना है कि इससे काम में पारदर्शिता आएगी और देरी घटेगी। ठेकेदार अक्सर बिल अटकने की शिकायत करते हैं। गांव वाले कहते हैं कि काग़ज़ पर सड़क ठीक हो जाती है, पर गड्ढे वहीं रहते हैं। डिजिटल रिकॉर्ड से दोनों की जांच आसान होगी।",
+    "असली बात इस्तेमाल की है। सुक्खू ने अफ़सरों से कहा कि जानकारी लगातार अपडेट करें और कर्मचारियों को ट्रेनिंग दें। जानकारी समय पर न डाली गई तो सिस्टम का फ़ायदा नहीं होगा। राज्य के कई दूर के इलाक़ों में मोबाइल सिग्नल भी कमज़ोर है।",
+    "यह शुरुआत सही वक़्त पर हुई है। 25 से 27 दिसंबर के बीच हिमाचल में बारिश और बर्फ़बारी के आसार हैं। क्रिसमस और नए साल के लिए हज़ारों सैलानी भी पहुंच रहे हैं। आम लोग RSIS की जानकारी सीधे देख पाएंगे या नहीं, यह अभी साफ़ नहीं है। इसलिए सफ़र से पहले पुलिस और ज़िला प्रशासन की सलाह ज़रूर देखें।"
+   ]
+  }
+ },
+ {
+  "region": "rajasthan",
+  "section": "business",
+  "category": "Trade",
+  "importance": 3,
+  "headline": "Jaipur to get a gem and jewellery bourse; 96% of such exports can enter Europe duty-free, says Bhajan Lal",
+  "dek": "The Rajasthan CM opened the Jaipur Jewellery Show, which runs till December 25. Land for the trading hub is in Sitapura.",
+  "body": [
+   "Jaipur's gem and jewellery traders are to get a trading hub of their own. Rajasthan Chief Minister Bhajan Lal Sharma said on Tuesday that land has been allotted in Sitapura for a gem and jewellery bourse with modern laboratories and customs clearance on the premises.",
+   "He was speaking at the opening of the Jaipur Jewellery Show at the convention centre in Sitapura. The show runs till December 25 and its theme this year is coloured gemstones, the trade for which Jaipur is best known.",
+   "A bourse is a secure market where buyers and sellers meet under one roof. Mumbai and Surat already have large ones for diamonds. For a small exporter in Jaipur, having a testing laboratory and a customs desk in the same complex can save days. Stones have to be checked and certified before they are sent abroad, and each trip outside carries a security risk.",
+   "Sharma also pointed to Europe. He said the trade agreement between India and the European Union allows more than 96 per cent of India's gems and jewellery products to enter that market without import duty. That could make Indian pieces cheaper for European buyers than those from countries that still pay the tax.",
+   "The figure is the Chief Minister's. Exporters will have to check the rules for their own product, because duty-free entry usually depends on proving where the goods were made.",
+   "He asked the industry to push local products and take them to the world. He also told investors that their proposals would not be held up without reason, and that officers would have to answer for delays.",
+   "The trade needs good news. Gold prices remain very high for ordinary buyers in spite of the recent fall, and shipping has become costlier because of attacks on vessels in West Asia. A weak rupee, on the other hand, helps exporters, who are paid in dollars and euros.",
+   "Jaipur's gem business supports a large number of families, many of them craftsmen who cut, polish and set stones in small workshops in the old city. Whether the bourse helps them, or only the big exporters, will depend on how much space is kept for small traders and what it costs.",
+   "No opening date for the bourse was available in the reports seen on Wednesday morning."
+  ],
+  "sources": [
+   {
+    "name": "The Hawk: Vocal for Local, Jaipur show",
+    "url": "https://www.thehawk.in/news/states-and-uts/rajasthan/pushing-vocal-for-local-to-give-gems-and-jewellery-global-platform-rajasthan-cm"
+   },
+   {
+    "name": "Hans India: investment hub",
+    "url": "https://www.thehansindia.com/business/state-govt-working-on-to-make-rajasthan-major-hub-of-investments-industries-cm-1154491"
+   },
+   {
+    "name": "Udaipur Times: show inaugurated",
+    "url": "https://udaipurtimes.com/news/cm-bhajanlal-sharma-inaugurated-jaipur-jewellery-show/cid19753503.htm"
+   }
+  ],
+  "photo": {
+   "file": "Jewellery_shop.jpg",
+   "queries": [
+    {
+     "q": "Jaipur jewellery",
+     "caption": "A jewellery shop in India. File photo."
+    },
+    {
+     "q": "Jewellery shop India",
+     "caption": "A jewellery shop in India. File photo."
+    }
+   ],
+   "caption": "A jewellery shop in India. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 330
+  },
+  "hindi": {
+   "headline": "जयपुर में बनेगा जेम-ज्वेलरी बोर्स, भजनलाल बोले- 96% गहने यूरोप में बिना ड्यूटी जा सकेंगे",
+   "dek": "मुख्यमंत्री ने जयपुर ज्वेलरी शो की शुरुआत की, जो 25 दिसंबर तक चलेगा। नए ट्रेडिंग सेंटर के लिए सीतापुरा में ज़मीन दी गई है।",
+   "body": [
+    "जयपुर के रत्न और गहना कारोबारियों को अपना ट्रेडिंग सेंटर मिलने जा रहा है। मुख्यमंत्री भजनलाल शर्मा ने मंगलवार को बताया कि सीतापुरा में जेम एंड ज्वेलरी बोर्स के लिए ज़मीन दे दी गई है। वहां मॉडर्न लैब और कस्टम क्लियरेंस की सुविधा भी होगी।",
+    "वे सीतापुरा में जयपुर ज्वेलरी शो के उद्घाटन पर बोल रहे थे। शो 25 दिसंबर तक चलेगा। इस बार की थीम रंगीन रत्न हैं, जिनके लिए जयपुर दुनिया भर में मशहूर है।",
+    "बोर्स एक सुरक्षित बाज़ार होता है, जहां ख़रीदार और बेचने वाले एक ही छत के नीचे मिलते हैं। मुंबई और सूरत में हीरों के बड़े बोर्स पहले से हैं। छोटे एक्सपोर्टर के लिए लैब और कस्टम एक ही जगह होना बड़ी राहत है। विदेश भेजने से पहले रत्नों की जांच और सर्टिफ़िकेट ज़रूरी होता है। बार-बार बाहर ले जाने में सुरक्षा का ख़तरा भी रहता है।",
+    "मुख्यमंत्री ने यूरोप के बाज़ार की भी बात की। उन्होंने कहा कि भारत और यूरोपीय संघ के व्यापार समझौते से 96 फ़ीसदी से ज़्यादा रत्न और गहने वहां बिना इंपोर्ट ड्यूटी के जा सकेंगे। इससे यूरोप के ख़रीदारों को भारतीय गहने सस्ते पड़ सकते हैं।",
+    "यह आंकड़ा मुख्यमंत्री का बताया हुआ है। एक्सपोर्टरों को अपने प्रोडक्ट का नियम अलग से देखना होगा। ड्यूटी की छूट के लिए आमतौर पर यह साबित करना पड़ता है कि सामान कहां बना है।",
+    "उन्होंने कारोबारियों से लोकल सामान को दुनिया तक पहुंचाने को कहा। निवेशकों को भरोसा दिया कि उनके प्रस्ताव बेवजह नहीं अटकेंगे और देरी पर अफ़सरों से जवाब मांगा जाएगा।",
+    "कारोबार को ऐसी ख़बर की ज़रूरत भी है। हाल की गिरावट के बाद भी सोना आम ख़रीदार के लिए बहुत महंगा है। पश्चिम एशिया में जहाज़ों पर हमलों से माल भेजना भी महंगा हुआ है। दूसरी तरफ़, कमज़ोर रुपये से एक्सपोर्टरों को फ़ायदा होता है, क्योंकि उन्हें डॉलर और यूरो में पैसा मिलता है।",
+    "जयपुर में बहुत से परिवार इसी काम से चलते हैं। पुराने शहर की छोटी वर्कशॉप में कारीगर पत्थर काटते, चमकाते और जड़ते हैं। बोर्स का फ़ायदा उन तक पहुंचेगा या सिर्फ़ बड़े कारोबारियों तक, यह जगह और किराये पर निर्भर करेगा।",
+    "बोर्स कब खुलेगा, इसकी तारीख़ बुधवार सुबह तक सामने नहीं आई थी।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "business",
+  "category": "Gold",
+  "importance": 3,
+  "headline": "Gold slips to about Rs 1.27 lakh for 10 grams; global price falls below 3,600 dollars on US rate fears",
+  "dek": "The metal has lost over Rs 2,000 in nine days in India. A strong dollar and rising US bond returns are pulling it down.",
+  "body": [
+   "Gold has become a little cheaper in India this week. On Wednesday morning, 24-carat gold was quoted at around Rs 1,27,000 for 10 grams, while 22-carat gold, which is used for most jewellery, was near Rs 1,16,500.",
+   "On December 14, the 24-carat rate was about Rs 1,29,370. So the price has come down by more than Rs 2,000 in nine days. For a family buying 50 grams of jewellery for a wedding, that is a saving of around Rs 10,000 before making charges and tax.",
+   "The reason lies mainly in the United States. The Federal Reserve, the American central bank, raised interest rates on December 9 and hinted that more increases could follow in 2027. When rates go up, bank deposits and government bonds pay more. Gold pays no interest, so some investors sell it and move their money.",
+   "The dollar has also become stronger, and US bond yields have crossed 5 per cent. In the world market, gold fell below 3,600 dollars an ounce on Tuesday, its lowest level in nearly three weeks. It is now about 35 per cent below the peak of close to 5,600 dollars reached in January.",
+   "Indian buyers have not enjoyed the full benefit of that fall. The rupee closed at 92.79 to the dollar on Tuesday, after five straight days of losses. India imports most of its gold and pays in dollars, so a weaker rupee keeps the local price up.",
+   "Silver has been falling as well, but its rates vary widely between cities and websites. Quotes in the past two days have ranged from about Rs 1.48 lakh to Rs 1.75 lakh a kilogram, so buyers should confirm the price with more than one jeweller.",
+   "Will gold fall further? Nobody can say for sure. Higher US rates push it down, but trouble in West Asia can quickly push it up, because people buy gold when they are worried. The first test is US inflation data due this week.",
+   "If you are buying, a few checks help. Ask for the day's rate for the exact purity, look for the BIS hallmark and the six-digit HUID number on the piece, and get making charges written separately on the bill. City rates differ slightly because of local taxes and transport. This report is for information and is not investment advice."
+  ],
+  "sources": [
+   {
+    "name": "DNA: gold and silver on December 23",
+    "url": "https://www.dnaindia.com/personal-finance/report-gold-silver-prices-today-december-23-2026-check-city-wise-rates-in-delhi-mumbai-chennai-kolkata-and-more-3225889"
+   },
+   {
+    "name": "Kotak Neo: gold rates",
+    "url": "https://www.kotakneo.com/gold-rates/"
+   },
+   {
+    "name": "Kitco: gold below $3,600",
+    "url": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike"
+   },
+   {
+    "name": "USAGold: daily report",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-21-2026/"
+   }
+  ],
+  "photo": {
+   "file": "4_bangles.JPG",
+   "queries": [
+    {
+     "q": "gold bangles India",
+     "caption": "Gold bangles. File photo."
+    }
+   ],
+   "caption": "Gold bangles. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 48
+  },
+  "hindi": {
+   "headline": "सोना गिरकर क़रीब 1.27 लाख रुपये प्रति 10 ग्राम, अमेरिका में ब्याज बढ़ने के डर से दुनिया भर में सस्ता",
+   "dek": "नौ दिन में 24 कैरेट सोना 2,000 रुपये से ज़्यादा टूटा है। मज़बूत डॉलर और अमेरिकी बॉन्ड की बढ़ती कमाई इसकी वजह है।",
+   "body": [
+    "इस हफ़्ते सोना थोड़ा सस्ता हुआ है। बुधवार सुबह 24 कैरेट सोने का भाव क़रीब 1,27,000 रुपये प्रति 10 ग्राम रहा। गहनों में इस्तेमाल होने वाला 22 कैरेट सोना 1,16,500 रुपये के आसपास था।",
+    "14 दिसंबर को 24 कैरेट का भाव क़रीब 1,29,370 रुपये था। यानी नौ दिन में 2,000 रुपये से ज़्यादा की गिरावट आई है। शादी के लिए 50 ग्राम गहने ख़रीदने वाले परिवार को मेकिंग चार्ज और टैक्स से पहले क़रीब 10,000 रुपये की बचत होगी।",
+    "इसकी बड़ी वजह अमेरिका में है। वहां के केंद्रीय बैंक फ़ेडरल रिज़र्व ने 9 दिसंबर को ब्याज दर बढ़ाई और 2027 में और बढ़ाने का इशारा किया। ब्याज बढ़ता है तो बैंक जमा और सरकारी बॉन्ड पर ज़्यादा कमाई होती है। सोने पर ब्याज नहीं मिलता, इसलिए कई निवेशक इसे बेच देते हैं।",
+    "डॉलर भी मज़बूत हुआ है और अमेरिकी बॉन्ड पर कमाई 5 फ़ीसदी के पार जा चुकी है। दुनिया के बाज़ार में मंगलवार को सोना 3,600 डॉलर प्रति औंस से नीचे आ गया। यह क़रीब तीन हफ़्ते का सबसे निचला स्तर है। जनवरी में सोना 5,600 डॉलर के क़रीब पहुंचा था, अब वह उससे क़रीब 35 फ़ीसदी नीचे है।",
+    "भारत में इस गिरावट का पूरा फ़ायदा नहीं मिला। वजह है कमज़ोर रुपया। मंगलवार को एक डॉलर 92.79 रुपये का था और रुपया लगातार पांच दिन गिरा है। भारत ज़्यादातर सोना बाहर से डॉलर में ख़रीदता है, इसलिए यहां भाव उतना नहीं घटता।",
+    "चांदी भी गिरी है, लेकिन अलग-अलग जगह उसके भाव में बड़ा फ़र्क़ है। दो दिन में 1.48 लाख से 1.75 लाख रुपये किलो तक के भाव बताए गए। इसलिए ख़रीदने से पहले एक से ज़्यादा दुकानों पर पूछ लें।",
+    "क्या सोना और गिरेगा? यह कोई पक्के तौर पर नहीं कह सकता। अमेरिका में ब्याज बढ़ने से सोना गिरता है। लेकिन पश्चिम एशिया में तनाव बढ़े तो लोग सोना ख़रीदने लगते हैं और भाव चढ़ जाता है। इस हफ़्ते अमेरिका के महंगाई के आंकड़ों पर नज़र रहेगी।",
+    "सोना ख़रीदते समय उसी शुद्धता का उस दिन का भाव पूछें। गहने पर BIS हॉलमार्क और छह अंकों का HUID नंबर देखें। मेकिंग चार्ज बिल में अलग लिखवाएं। शहरों के भाव में थोड़ा फ़र्क़ हो सकता है। यह ख़बर जानकारी के लिए है, निवेश की सलाह नहीं।"
+   ]
+  }
+ },
+ {
+  "region": "delhi",
+  "section": "health",
+  "category": "Air quality",
+  "importance": 3,
+  "headline": "Delhi's air worst of the month at 359, little relief on Tuesday; 'very poor' spell likely to run through today",
+  "dek": "The index was 248 on Saturday and jumped past 350 by Monday. Still winds and fog are holding smoke close to the ground.",
+  "body": [
+   "Delhi is waking up to another day of bad air. The city's average air quality index touched 359 on Monday evening, the worst reading of December so far, and stayed in the \"very poor\" band on Tuesday. The forecast is for no real change through Wednesday.",
+   "The rise was quick. The index was 248 on Saturday, which counts as \"poor\". It went up to 304 on Sunday and then to 359 on Monday. On Tuesday morning the official readings ranged between 328 and 346 at different hours.",
+   "A figure between 301 and 400 is called \"very poor\". Beyond 400, the air is \"severe\" and can affect even healthy people.",
+   "The weather is the main culprit. Winds have been weak, and a layer of warm air above is acting like a lid that keeps smoke and dust near the ground. Fog makes it worse. On Monday, visibility at Safdarjung fell from 1,800 metres to 400 metres, and 62 flights were delayed at the city's airport.",
+   "Among the sources of pollution within Delhi, vehicles made the largest contribution, according to estimates released this week. Stage II of the anti-pollution plan, known as GRAP, is in force across Delhi and nearby cities. It brings more road cleaning and water sprinkling, and curbs on diesel generators. Tougher steps follow if the air turns severe.",
+   "What does this mean for health? Air in this band can cause breathing trouble after long exposure. Those with asthma, bronchitis or heart disease, along with children, older people and pregnant women, are at higher risk. Common early signs are a scratchy throat, burning eyes, a dry cough and tiredness.",
+   "Doctors usually suggest some simple steps on such days. Avoid morning walks when fog and smoke are thickest, and move exercise indoors. Wear a well-fitted N95 mask outside, as a cloth mask does not stop fine particles. Keep inhalers within reach. Do not burn waste, wood or coal for heat in a closed room, as it can be deadly.",
+   "See a doctor without delay if there is breathlessness at rest, chest pain or a child who is breathing fast.",
+   "Some hope lies in the weather. A fresh spell of rain is expected in parts of north-west India around Christmas, and rain or stronger winds usually clean the air. Until then, daytime temperatures of 21 to 24 degrees Celsius may feel pleasant, but the air will not be."
+  ],
+  "sources": [
+   {
+    "name": "Business Standard: AQI at 337",
+    "url": "https://www.business-standard.com/india-news/delhi-pollution-refuses-to-ease-aqi-at-337-transport-tops-local-sources-126122200100_1.html"
+   },
+   {
+    "name": "NewsMobile: AQI 328",
+    "url": "https://www.newsmobile.in/climate/delhi-aqi-stays-in-very-poor-category-at-328-stagnant-winds-raise-risk-of-severe-pollution/"
+   },
+   {
+    "name": "Open: AQI nears 360",
+    "url": "https://openthemagazine.com/india/delhi-weather-aqi-nears-360-as-pollution-and-winter-fog-grip-the-capital"
+   },
+   {
+    "name": "Inshorts: 62 flights delayed",
+    "url": "https://inshorts.com/en/news/delhi-fog-cuts-visibility--delays-62-flights--aqi-at-340-1797845738004"
+   }
+  ],
+  "photo": {
+   "file": "Delhi_air_pollution_2019.jpg",
+   "queries": [
+    {
+     "q": "Delhi air pollution",
+     "caption": "Air pollution in Delhi in 2019. File photo."
+    }
+   ],
+   "caption": "Air pollution in Delhi in 2019. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 35
+  },
+  "hindi": {
+   "headline": "दिल्ली की हवा दिसंबर में सबसे ख़राब, AQI 359 तक पहुंचा; आज भी राहत के आसार नहीं",
+   "dek": "शनिवार को AQI 248 था, सोमवार को 350 के पार चला गया। हवा थमी है और कोहरे से धुआं ज़मीन के पास अटका है।",
+   "body": [
+    "दिल्ली में आज फिर ख़राब हवा के बीच सुबह हुई है। सोमवार शाम शहर का औसत AQI 359 पहुंच गया। यह दिसंबर में अब तक का सबसे ख़राब स्तर है। मंगलवार को भी हवा \"बहुत ख़राब\" रही। अनुमान है कि बुधवार को भी ज़्यादा बदलाव नहीं होगा।",
+    "हालत तेज़ी से बिगड़ी है। शनिवार को AQI 248 था, यानी \"ख़राब\"। रविवार को यह 304 हुआ और सोमवार को 359। मंगलवार सुबह अलग-अलग समय पर सरकारी आंकड़ा 328 से 346 के बीच रहा।",
+    "301 से 400 के बीच की हवा \"बहुत ख़राब\" मानी जाती है। 400 के ऊपर हवा \"गंभीर\" हो जाती है और सेहतमंद लोगों पर भी असर डालती है।",
+    "सबसे बड़ी वजह मौसम है। हवा बहुत धीमी है। ऊपर गर्म हवा की परत ढक्कन की तरह काम कर रही है, इसलिए धुआं और धूल नीचे ही फंसे हैं। कोहरा परेशानी और बढ़ा रहा है। सोमवार को सफ़दरजंग में विज़िबिलिटी 1,800 मीटर से घटकर 400 मीटर रह गई। दिल्ली एयरपोर्ट पर 62 उड़ानें लेट हुईं।",
+    "इस हफ़्ते के अनुमान के मुताबिक़ दिल्ली के अपने प्रदूषण में सबसे बड़ा हिस्सा गाड़ियों का है। दिल्ली-NCR में अभी GRAP का दूसरा चरण लागू है। इसमें सड़कों की ज़्यादा सफ़ाई, पानी का छिड़काव और डीज़ल जनरेटर पर रोक जैसे क़दम आते हैं। हवा और बिगड़ी तो पाबंदियां बढ़ेंगी।",
+    "सेहत के लिए इसका क्या मतलब है? ऐसी हवा में देर तक रहने से सांस की तकलीफ़ हो सकती है। दमा, ब्रोंकाइटिस और दिल के मरीज़ों को ज़्यादा ख़तरा है। बच्चे, बुज़ुर्ग और गर्भवती महिलाएं भी ध्यान रखें। गले में ख़राश, आंखों में जलन, सूखी खांसी और थकान शुरुआती संकेत हैं।",
+    "डॉक्टर ऐसे दिनों में कुछ आसान बातें बताते हैं। घने कोहरे में सुबह की सैर न करें, कसरत घर के अंदर करें। बाहर N95 मास्क पहनें, कपड़े का मास्क बारीक कण नहीं रोकता। इनहेलर पास रखें। बंद कमरे में लकड़ी या कोयला न जलाएं, यह जानलेवा हो सकता है।",
+    "आराम करते हुए भी सांस फूले, सीने में दर्द हो या बच्चा तेज़ सांस ले रहा हो, तो तुरंत डॉक्टर के पास जाएं।",
+    "थोड़ी उम्मीद मौसम से है। क्रिसमस के आसपास उत्तर-पश्चिम भारत के कुछ हिस्सों में बारिश के आसार हैं। बारिश या तेज़ हवा से प्रदूषण घटता है। तब तक दिन का तापमान 21 से 24 डिग्री रहेगा, लेकिन हवा साफ़ नहीं होगी।"
+   ]
+  }
+ },
+ {
+  "region": "kerala",
+  "section": "india",
+  "category": "Pilgrimage",
+  "importance": 4,
+  "headline": "No online slot, no darshan: Sabarimala stops spot booking from December 25 on High Court order",
+  "dek": "The court said it is better to control the crowd now than count lives lost later. The case comes up again today.",
+  "body": [
+   "Pilgrims planning to reach Sabarimala and book a darshan slot on arrival will have to change their plans. The Kerala High Court has ordered that spot booking at the hill shrine must stop from December 25, as the rush this season has gone beyond what the roads and queues can handle.",
+   "The order came from a bench of Justices Raja Vijayaraghavan V and K V Jayakumar. The ban will continue when the temple opens again on December 30 for the Makaravilakku festival. Until then the number of spot bookings is to be brought down. From December 25, only those with a slot in the online Virtual Queue will be allowed.",
+   "At present, up to 19,000 people a day can book on the spot. These places will now move to the online queue. The aim is to keep the number of pilgrims within 90,000 a day.",
+   "The judges said crowd control had to be treated as a matter of public safety and of preventing a disaster. The state and the Travancore Devaswom Board, which runs the temple, have a duty to protect life, they said. It was better to regulate the pilgrimage now than to account for deaths later.",
+   "The court had noticed a large gap between the number of people booked and the number who actually reached the shrine. The police told the judges that many devotees were coming with no booking at all.",
+   "The effect is visible on the roads. Queues of vehicles have stretched for kilometres on the Laha-Nilakkal route, and pilgrims have been stuck for hours. The head of the Devaswom Board has appealed to devotees not to set out without a Virtual Queue booking.",
+   "The rush is set to peak with the Mandala Puja on December 27. Devaswom Minister K Muraleedharan will camp at Sabarimala from December 25 until it is over, and other ministers have been given duties to manage the crowd.",
+   "The High Court is to take up the matter again on Wednesday, so the details may still change. A separate case about gold missing from the temple is also listed for the day. The state has told the court that it has cleared the prosecution of four former Devaswom Board officials in that case.",
+   "For devotees from other states, the advice is simple. Book the slot online before buying train or bus tickets, carry the booking slip and identity card, and keep extra time for the journey."
+  ],
+  "sources": [
+   {
+    "name": "Onmanorama: spot bookings halted",
+    "url": "https://www.onmanorama.com/news/kerala/2026/12/22/sabarimala-spot-bookings-halted-kerala-high-court.html"
+   },
+   {
+    "name": "Bar and Bench: HC order",
+    "url": "https://www.barandbench.com/news/kerala-high-court-orders-halt-on-sabarimala-spot-bookings-from-december-25"
+   },
+   {
+    "name": "The Week: HC steps in",
+    "url": "https://www.theweek.in/news/india/2026/12/22/keralam-hc-steps-in-to-regulate-pilgrim-rush-suspends-spot-booking-for-darshan-at-sabarimala-from-dec-25.html"
+   },
+   {
+    "name": "ETV Bharat: TDB chief's appeal",
+    "url": "https://www.etvbharat.com/en/bharat/sabarimala-rush-tdb-chief-makes-urgent-appeal-to-pilgrims-says-do-not-come-without-virtual-queue-booking-enn26122206029"
+   }
+  ],
+  "photo": {
+   "file": "Sabarimala.jpg",
+   "queries": [
+    {
+     "q": "Sabarimala temple",
+     "caption": "The Sabarimala temple in Kerala. File photo."
+    },
+    {
+     "q": "Sabarimala pilgrims",
+     "caption": "The Sabarimala temple in Kerala. File photo."
+    }
+   ],
+   "caption": "The Sabarimala temple in Kerala. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 15
+  },
+  "hindi": {
+   "headline": "सबरीमाला में 25 दिसंबर से स्पॉट बुकिंग बंद, ऑनलाइन स्लॉट के बिना दर्शन नहीं",
+   "dek": "केरल हाईकोर्ट ने कहा, बाद में मौतें गिनने से अच्छा है कि भीड़ अभी संभाली जाए। आज फिर सुनवाई होनी है।",
+   "body": [
+    "सबरीमाला पहुंचकर वहीं दर्शन की बुकिंग कराने की सोच रहे हैं, तो योजना बदल लें। केरल हाईकोर्ट ने 25 दिसंबर से स्पॉट बुकिंग बंद करने का आदेश दिया है। इस बार भीड़ इतनी ज़्यादा है कि सड़कें और क़तारें उसे संभाल नहीं पा रहीं।",
+    "यह आदेश जस्टिस राजा विजयराघवन वी और जस्टिस के वी जयकुमार की बेंच ने दिया। 30 दिसंबर को मकरविलक्कु उत्सव के लिए मंदिर दोबारा खुलेगा, तब भी यह रोक जारी रहेगी। तब तक स्पॉट बुकिंग की संख्या घटाई जाएगी। 25 दिसंबर से सिर्फ़ ऑनलाइन वर्चुअल क्यू के स्लॉट वालों को ही दर्शन मिलेंगे।",
+    "अभी रोज़ 19,000 लोग मौक़े पर बुकिंग करा सकते हैं। ये जगहें अब ऑनलाइन क़तार में जोड़ दी जाएंगी। कोशिश है कि एक दिन में 90,000 से ज़्यादा श्रद्धालु न पहुंचें।",
+    "जजों ने कहा कि भीड़ संभालना लोगों की सुरक्षा और हादसा रोकने का मामला है। लोगों की जान बचाना राज्य सरकार और मंदिर चलाने वाले त्रावणकोर देवस्वम बोर्ड की ज़िम्मेदारी है। बाद में मौतों का हिसाब देने से बेहतर है कि यात्रा को अभी संभाला जाए।",
+    "कोर्ट ने देखा कि जितने लोगों की बुकिंग थी और जितने लोग मंदिर पहुंचे, उन आंकड़ों में बड़ा फ़र्क़ है। पुलिस ने बताया कि कई लोग बिना किसी बुकिंग के आ रहे हैं।",
+    "असर सड़कों पर दिख रहा है। लाहा-निलक्कल रास्ते पर कई किलोमीटर तक गाड़ियों की क़तार लगी है। देवस्वम बोर्ड के प्रमुख ने अपील की है कि वर्चुअल क्यू की बुकिंग के बिना कोई न निकले।",
+    "27 दिसंबर को मंडला पूजा है, तब भीड़ सबसे ज़्यादा होगी। देवस्वम मंत्री के मुरलीधरन 25 दिसंबर से पूजा ख़त्म होने तक सबरीमाला में ही रहेंगे। दूसरे मंत्रियों को भी भीड़ संभालने की ज़िम्मेदारी दी गई है।",
+    "हाईकोर्ट बुधवार को फिर सुनवाई करेगा, इसलिए कुछ बातें बदल सकती हैं। मंदिर के सोने की चोरी का अलग मामला भी आज सूची में है। सरकार ने कोर्ट को बताया है कि उसने देवस्वम बोर्ड के चार पूर्व पदाधिकारियों पर मुक़दमा चलाने की मंज़ूरी दे दी है।",
+    "दूसरे राज्यों से जाने वाले पहले ऑनलाइन स्लॉट लें, फिर ट्रेन या बस का टिकट कराएं। बुकिंग की पर्ची और पहचान पत्र साथ रखें और सफ़र के लिए ज़्यादा समय लेकर चलें।"
+   ]
+  },
+  "translation": {
+   "headline": "ശബരിമലയിൽ ഡിസംബർ 25 മുതൽ സ്പോട്ട് ബുക്കിങ് ഇല്ല; ഓൺലൈൻ സ്ലോട്ട് ഇല്ലെങ്കിൽ ദർശനമില്ല",
+   "dek": "പിന്നീട് ജീവനഷ്ടത്തിന്റെ കണക്കെടുക്കുന്നതിനേക്കാൾ നല്ലത് ഇപ്പോൾ തിരക്ക് നിയന്ത്രിക്കുന്നതാണെന്ന് ഹൈക്കോടതി. കേസ് ഇന്ന് വീണ്ടും പരിഗണിക്കും.",
+   "body": [
+    "ശബരിമലയിൽ എത്തിയ ശേഷം ദർശനത്തിന് ബുക്ക് ചെയ്യാമെന്ന് കരുതുന്നവർ യാത്രാപദ്ധതി മാറ്റേണ്ടിവരും. ഡിസംബർ 25 മുതൽ സ്പോട്ട് ബുക്കിങ് നിർത്താൻ കേരള ഹൈക്കോടതി ഉത്തരവിട്ടു. റോഡുകൾക്കും ക്യൂവിനും താങ്ങാനാവാത്ത തിരക്കാണ് ഇത്തവണ.",
+    "ജസ്റ്റിസുമാരായ രാജ വിജയരാഘവൻ വി, കെ വി ജയകുമാർ എന്നിവരുടെ ബെഞ്ചിന്റേതാണ് ഉത്തരവ്. മകരവിളക്ക് ഉത്സവത്തിനായി ഡിസംബർ 30-ന് നട വീണ്ടും തുറക്കുമ്പോഴും നിയന്ത്രണം തുടരും. അതുവരെ സ്പോട്ട് ബുക്കിങ്ങിന്റെ എണ്ണം കുറയ്ക്കും. ഡിസംബർ 25 മുതൽ വെർച്വൽ ക്യൂവിൽ സ്ലോട്ട് ഉള്ളവർക്ക് മാത്രമാണ് ദർശനം.",
+    "ഇപ്പോൾ ദിവസം 19,000 പേർക്ക് സ്പോട്ട് ബുക്കിങ് നടത്താം. ഈ സ്ലോട്ടുകൾ ഇനി ഓൺലൈൻ ക്യൂവിലേക്ക് മാറ്റും. ഒരു ദിവസം എത്തുന്ന തീർഥാടകരുടെ എണ്ണം 90,000 കവിയാതിരിക്കുകയാണ് ലക്ഷ്യം.",
+    "തിരക്ക് നിയന്ത്രണം പൊതുസുരക്ഷയുടെയും ദുരന്തം തടയുന്നതിന്റെയും വിഷയമായി കാണണമെന്ന് കോടതി പറഞ്ഞു. ജനങ്ങളുടെ ജീവൻ സംരക്ഷിക്കാൻ സർക്കാരിനും തിരുവിതാംകൂർ ദേവസ്വം ബോർഡിനും ബാധ്യതയുണ്ട്. പിന്നീട് ജീവനഷ്ടത്തിന് കണക്ക് പറയുന്നതിനേക്കാൾ നല്ലത് ഇപ്പോൾ തീർഥാടനം നിയന്ത്രിക്കുന്നതാണെന്നും കോടതി വ്യക്തമാക്കി.",
+    "ബുക്ക് ചെയ്തവരുടെ എണ്ണവും സന്നിധാനത്ത് എത്തിയവരുടെ എണ്ണവും തമ്മിൽ വലിയ വ്യത്യാസമുണ്ടെന്ന് കോടതി കണ്ടെത്തി. പലരും ഒരു ബുക്കിങ്ങും ഇല്ലാതെയാണ് വരുന്നതെന്ന് പൊലീസ് അറിയിച്ചു.",
+    "ളാഹ-നിലയ്ക്കൽ റോഡിൽ കിലോമീറ്ററുകളോളം വാഹനങ്ങളുടെ നിരയാണ്. വെർച്വൽ ക്യൂ ബുക്കിങ് ഇല്ലാതെ ആരും പുറപ്പെടരുതെന്ന് ദേവസ്വം ബോർഡ് പ്രസിഡന്റ് അഭ്യർഥിച്ചു.",
+    "ഡിസംബർ 27-ലെ മണ്ഡലപൂജയോടെ തിരക്ക് ഏറ്റവും കൂടും. ദേവസ്വം മന്ത്രി കെ മുരളീധരൻ ഡിസംബർ 25 മുതൽ പൂജ കഴിയുന്നതുവരെ ശബരിമലയിൽ ക്യാംപ് ചെയ്യും. മറ്റു മന്ത്രിമാർക്കും തിരക്ക് നിയന്ത്രണത്തിന്റെ ചുമതല നൽകിയിട്ടുണ്ട്.",
+    "ഹൈക്കോടതി ബുധനാഴ്ച കേസ് വീണ്ടും പരിഗണിക്കും. അതിനാൽ ചില കാര്യങ്ങളിൽ മാറ്റം വരാം. ശബരിമല സ്വർണക്കേസും ഇന്ന് പരിഗണിക്കാനുണ്ട്. ദേവസ്വം ബോർഡിന്റെ നാല് മുൻ ഭാരവാഹികളെ പ്രോസിക്യൂട്ട് ചെയ്യാൻ അനുമതി നൽകിയതായി സർക്കാർ കോടതിയെ അറിയിച്ചിട്ടുണ്ട്.",
+    "മറ്റു സംസ്ഥാനങ്ങളിൽ നിന്ന് വരുന്നവർ ആദ്യം ഓൺലൈൻ സ്ലോട്ട് എടുക്കുക, പിന്നീട് മാത്രം ട്രെയിൻ, ബസ് ടിക്കറ്റ് ബുക്ക് ചെയ്യുക. ബുക്കിങ് രസീതും തിരിച്ചറിയൽ കാർഡും കൈയിൽ കരുതുക. യാത്രയ്ക്ക് കൂടുതൽ സമയം മാറ്റിവയ്ക്കുക."
+   ]
+  }
+ }
+]
