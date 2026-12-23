@@ -5,6 +5,9 @@ Text comes from data/horoscope.json, written ahead by Claude (see HOROSCOPE.md):
 New days arrive as inbox/horoscope-<anything>.json in the same shape. A day nobody has written gets text from the
 bank below, chosen by the Moon's house from each sign, so the page and the emails never stop.
 
+The rest of a sign's page (work, money, love, family, health, studies, planets, do and do not) is put together by
+detail() from rashifal_bank.py, from where the Moon and planets are that day.
+
 build() writes site/horoscope.js (read by site/index.html for /astrology/) and a plain page per sign,
 site/astrology/<sign>.html. pipeline/send_horoscope.py emails the same text to subscribers.
 
@@ -19,13 +22,14 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import astro  # noqa: E402
+import rashifal_bank as B  # noqa: E402
 import sitegen  # noqa: E402
 
 ROOT, SITE, esc = sitegen.ROOT, sitegen.SITE, sitegen.esc
 DATA = os.path.join(ROOT, "data", "horoscope.json")
 INBOX = os.path.join(ROOT, "inbox", "horoscope-*.json")
 SIGN = {s[0]: s for s in astro.SIGNS}
-MIN_WORDS, MAX_WORDS = 25, 90
+MIN_WORDS, MAX_WORDS = 25, 160
 
 # ---------------------------------------------------------------- text bank
 # Two versions for each house the Moon can be in, counted from the reader's sign (1 = Moon in the sign itself).
@@ -156,7 +160,52 @@ def for_day(date, days=None):
             text = list(BANK[h][date.toordinal() % 2])
         seed = date.toordinal() + i * 5 + h
         signs[k] = {"t": text, "mood": MOOD[h], "colour": COLOURS[seed % 9], "n": seed * 2 % 9 + 1}
-    return {"moon": [SIGN[f["moon"]][2], SIGN[f["moon"]][1]], "nak": f["nakshatra"][::-1], "tithi": f["tithi"][::-1], "s": signs}
+    return {"moon": [SIGN[f["moon"]][2], SIGN[f["moon"]][1]], "nak": f["nakshatra"][::-1], "tithi": f["tithi"][::-1], "s": signs,
+            "v": date.toordinal() % 2, "m": astro.KEYS.index(f["moon"]), "p": f["planets"],
+            "until": [date_text(f["leaves"], g) for g in ("hi", "en")]}
+
+
+# ---------------------------------------------------------------- the detailed page
+ORD_HI = ["पहले", "दूसरे", "तीसरे", "चौथे", "पांचवें", "छठे", "सातवें", "आठवें", "नौवें", "दसवें", "ग्यारहवें", "बारहवें"]
+ORD_EN = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th", "10th", "11th", "12th"]
+HEADS = {"moon": ("आज का ग्रह योग", "The sky today"), "planets": ("ग्रह क्या कहते हैं", "What the planets say"), "dos": ("आज क्या करें, क्या न करें", "Do and do not today"),
+         "do": ("करें", "Do"), "dont": ("न करें", "Do not")}
+ORDER = ["career", "money", "love", "family", "health", "students"]
+
+
+def detail(k, day, lang):
+    """The detailed prediction as HTML. DETAIL_JS below does the same in the browser: keep the two in step."""
+    i, me = 0 if lang == "hi" else 1, astro.KEYS.index(k)
+    house = lambda sign: (sign - me) % 12
+    name = lambda n: astro.SIGNS[n][2 - i]
+    h = house(day["m"])
+    tone = B.TONE["good" if h + 1 in (1, 3, 6, 7, 10, 11) else "mixed" if h + 1 in (2, 5, 9) else "care"][i]
+    if lang == "hi":
+        sky = f"आज चंद्रमा {name(day['m'])} राशि में है, जो {name(me)} से {ORD_HI[h]} घर में पड़ती है। यह घर {B.THEME[h][0]} से जुड़ा माना जाता है। {tone} चंद्रमा {day['until'][0]} तक इसी राशि में रहेगा।"
+        line = lambda p, s: f"{p['h'][0]} {name(s)} राशि में, आपसे {ORD_HI[house(s)]} घर में है। यह {p['t'][house(s)][0]}"
+    else:
+        sky = f"The Moon is in {name(day['m'])} today, the {ORD_EN[h]} house from {name(me)}. This house is linked to {B.THEME[h][1]}. {tone} The Moon stays in this sign until {day['until'][1]}."
+        line = lambda p, s: f"{p['h'][1]} is in {name(s)}, your {ORD_EN[house(s)]} house. It {p['t'][house(s)][1]}"
+    out = [(HEADS["moon"][i], f"<p>{esc(sky)}</p>")]
+    out += [(B.SECTIONS[c]["h"][i], f"<p>{esc(B.SECTIONS[c]['t'][h][day['v']][i])}</p>") for c in ORDER]
+    out.append((HEADS["planets"][i], "<ul>" + "".join(f"<li>{esc(line(B.PLANETS[p], s))}</li>" for p, s in day["p"].items()) + "</ul>"))
+    do, dont = B.DOS[h][i]
+    out.append((HEADS["dos"][i], f"<p><b>{HEADS['do'][i]}:</b> {esc(do)}</p><p><b>{HEADS['dont'][i]}:</b> {esc(dont)}</p>"))
+    return "".join(f"<h3>{a}</h3>{b}" for a, b in out)
+
+
+DETAIL_JS = """HORO.detail=function(key,d,i){
+var H=HORO,B=H.bank,D=H.days[d],me=H.signs.findIndex(function(s){return s[0]===key}),house=function(s){return (s-me+12)%12},name=function(n){return H.signs[n][2-i]},
+h=house(D.m),tone=B.tone[[1,3,6,7,10,11].indexOf(h+1)>=0?"good":[2,5,9].indexOf(h+1)>=0?"mixed":"care"][i],
+sky=i?"The Moon is in "+name(D.m)+" today, the "+B.ord[1][h]+" house from "+name(me)+". This house is linked to "+B.theme[h][1]+". "+tone+" The Moon stays in this sign until "+D.until[1]+"."
+:"आज चंद्रमा "+name(D.m)+" राशि में है, जो "+name(me)+" से "+B.ord[0][h]+" घर में पड़ती है। यह घर "+B.theme[h][0]+" से जुड़ा माना जाता है। "+tone+" चंद्रमा "+D.until[0]+" तक इसी राशि में रहेगा।",
+line=function(p,s){return i?p.h[1]+" is in "+name(s)+", your "+B.ord[1][house(s)]+" house. It "+p.t[house(s)][1]:p.h[0]+" "+name(s)+" राशि में, आपसे "+B.ord[0][house(s)]+" घर में है। यह "+p.t[house(s)][0]},
+o=[[B.heads.moon[i],"<p>"+sky+"</p>"]];
+B.order.forEach(function(c){o.push([B.sections[c].h[i],"<p>"+B.sections[c].t[h][D.v][i]+"</p>"])});
+o.push([B.heads.planets[i],"<ul>"+Object.keys(D.p).map(function(p){return "<li>"+line(B.planets[p],D.p[p])+"</li>"}).join("")+"</ul>"]);
+o.push([B.heads.dos[i],"<p><b>"+B.heads.do[i]+":</b> "+B.dos[h][i][0]+"</p><p><b>"+B.heads.dont[i]+":</b> "+B.dos[h][i][1]+"</p>"]);
+return o.map(function(x){return "<h3>"+x[0]+"</h3>"+x[1]}).join("")};
+"""
 
 
 # ---------------------------------------------------------------- sign-up form
@@ -200,6 +249,7 @@ CSS = (".hsub{background:var(--card);border:1px solid var(--rule);border-radius:
        ".hsub button{font:inherit;font-weight:700;min-height:46px;padding:8px 22px;border:0;border-radius:999px;background:var(--org);color:#091b44;cursor:pointer}.hsub .hn{margin:12px 0 0;font-size:13px}"
        ".hmsg{background:var(--card);border-left:4px solid var(--org);padding:12px 16px;border-radius:6px;font-weight:600}"
        ".hfacts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:14px 0;padding:0}.hfacts li{background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:5px 14px;font-size:14px}"
+       ".hdet h3{font-size:19px;line-height:1.45;margin:24px 0 4px}.hdet p,.hdet li,.hsub .hdet p{font-size:17px;line-height:1.75;margin:0 0 8px;color:var(--ink)}.hdet ul{margin:0;padding-left:20px}"
        ".htext{font-size:19px;line-height:1.75}.hsign{font-size:42px;line-height:1;color:var(--saf)}")
 
 NOTE = {"hi": "राशिफल चंद्र राशि और उस दिन चंद्रमा की स्थिति (गोचर) के हिसाब से लिखा जाता है, और इसे लिखने में एआई की मदद ली जाती है। यह आस्था और मनोरंजन के लिए है। सेहत, पैसे या क़ानूनी मामलों के फ़ैसले इसके भरोसे न लें।",
@@ -227,7 +277,7 @@ def sign_page(k, date, day, cfg):
         i = 0 if lang == "hi" else 1
         li = "".join(f"<li>{esc(v)}</li>" for v in facts(x, lang))
         return (f'<p class="meta" data-hd="{lang}">{date_text(date, lang)}</p><p class="htext" data-ht="{lang}">{esc(x["t"][i])}</p>'
-                f'<ul class="hfacts" data-hf="{lang}">{li}</ul>')
+                f'<ul class="hfacts" data-hf="{lang}">{li}</ul><div class="hdet" data-hl="{lang}">{detail(k, day, lang)}</div>')
     others = "".join(f'<a href="{o[0]}">{o[4]}&#xFE0E; {o[2]}</a>' for o in astro.SIGNS if o[0] != k)
     inner = (f'<article><p class="langs" style="margin:18px 0 0"><a href="./">राशिफल</a></p><h1><span class="hsign" aria-hidden="true">{s[4]}&#xFE0E;</span> {s[2]} राशिफल</h1>{part("hi")}'
              f'<p class="meta">नाम के अक्षर: {s[5]}</p>{sitegen.share_bar(s[2] + " राशिफल आज का", url)}{form(cfg, "hi", k)}'
@@ -236,6 +286,7 @@ def sign_page(k, date, day, cfg):
     fresh = ("<script src=\"/horoscope.js\"></script><script>(function(){var H=window.HORO,d=new Date(Date.now()+198e5).toISOString().slice(0,10),D=H&&H.days[d];"
              f"if(!D||d==='{date.isoformat()}')return;var x=D.s['{k}'],q=function(a,l){{return document.querySelector('['+a+'='+l+']')}};"
              "['hi','en'].forEach(function(l,i){q('data-ht',l).textContent=x.t[i];"
+             f"q('data-hl',l).innerHTML=H.detail('{k}',d,i);"
              "q('data-hd',l).textContent=new Date(d+'T12:00:00+05:30').toLocaleDateString(l+'-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'});"
              "var f=q('data-hf',l).children;f[0].textContent=x.mood[i];f[1].textContent=(i?'Lucky colour: ':'शुभ रंग: ')+x.colour[i];f[2].textContent=(i?'Lucky number: ':'शुभ अंक: ')+x.n})})()</script>")
     head = (f'<meta property="og:type" content="article"><meta property="og:site_name" content="Newswalas"><meta property="og:title" content="{esc(title)}">'
@@ -251,9 +302,10 @@ def build(cfg):
     for n in range(-1, 5):
         d = now + dt.timedelta(days=n)
         span[d.isoformat()] = for_day(d, days)
-    out = {"signs": [list(s) for s in astro.SIGNS], "note": NOTE, "form": {lang: form(cfg, lang) for lang in ("hi", "en")}, "days": span}
+    out = {"signs": [list(s) for s in astro.SIGNS], "note": NOTE, "form": {lang: form(cfg, lang) for lang in ("hi", "en")}, "days": span,
+           "bank": {"order": ORDER, "sections": B.SECTIONS, "planets": B.PLANETS, "theme": B.THEME, "tone": B.TONE, "dos": B.DOS, "heads": HEADS, "ord": [ORD_HI, ORD_EN]}}
     open(os.path.join(SITE, "horoscope.js"), "w", encoding="utf-8").write(
-        f"/* Generated by pipeline/horoscope.py */\nwindow.HORO={json.dumps(out, ensure_ascii=False)};\n")
+        f"/* Generated by pipeline/horoscope.py */\nwindow.HORO={json.dumps(out, ensure_ascii=False)};\n{DETAIL_JS}")
     os.makedirs(os.path.join(SITE, "astrology"), exist_ok=True)
     for k in astro.KEYS:
         open(os.path.join(SITE, "astrology", k + ".html"), "w", encoding="utf-8").write(sign_page(k, now, span[now.isoformat()], cfg))
