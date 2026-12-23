@@ -67,6 +67,20 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
   searches for that person at any event before falling back to a landmark. If you set `photo.file` yourself, check
   that the first person its description names is in the story. Crops are automatic now: the runner finds the faces
   (pipeline/focus.py) and sets `crop` so heads show in the 16:9 picture, so leave `crop` empty.
+- **Photo of a leader or party: use the checked bank, never the file that worked last time.** Navneet (23 Dec): the same
+  photo of Rahul Gandhi in Goa was on every Congress story, because each run reused a known file name. So:
+  1. `python3 pipeline/photo_search.py --bank` lists who has checked photos (Rahul Gandhi, Yogi Adityanath, Amit Shah,
+     Congress and so on); `--bank "Rahul Gandhi"` shows them, least used first. Take an unused one that suits the story.
+  2. The photo must be about *this* story: the person who speaks or acts in the headline, or the place it happened.
+     A story where the RJD attacks Congress needs the RJD leader, not Rahul Gandhi. A photo whose caption names another
+     state's event (Goa, Raigad) does not belong on an Uttar Pradesh story when a neutral or local one exists.
+  3. Before pushing run `python3 pipeline/photo_search.py --check inbox/refresh-*.json`: it lists drafts whose photo is
+     missing, or already on the site. Change every one you can. Courts, assemblies and stock exchanges count too: vary
+     the picture, or show the person or place in the story instead.
+  4. If a draft still names a bank photo that the site already shows, the runner swaps in a less used one of the same
+     person. New good photos of leaders go in `pipeline/photo_bank.json`, but only after you have looked at the picture:
+     push `photo-review/request.json` with `{"bank": {"name": ["search", ...]}}` to list candidates (with addresses in
+     `picks.json`), then `{"sheets": [{"file", "url"}, ...]}` for numbered preview sheets.
 - `inbox/briefs.json`: 8-12 entries `[region, "English sentence", "Hindi sentence"]` for items too small for a story.
 - Run `python3 pipeline/outlets.py inbox/refresh-*.json inbox/briefs.json`: it lists every sentence that names an outlet.
   Rewrite those before pushing.
