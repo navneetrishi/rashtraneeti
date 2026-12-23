@@ -51,20 +51,32 @@ def sunrise(date):
     return o.next_rising(ephem.Sun()).datetime().replace(tzinfo=dt.timezone.utc).astimezone(IST)
 
 
-def longitudes(when):
-    """Sidereal longitudes (degrees) of the Sun and Moon at an aware datetime."""
+PLANETS = {"sun": ephem.Sun, "mars": ephem.Mars, "mercury": ephem.Mercury, "jupiter": ephem.Jupiter, "venus": ephem.Venus, "saturn": ephem.Saturn}
+
+
+def longitudes(when, bodies=(ephem.Sun, ephem.Moon)):
+    """Sidereal longitudes (degrees) at an aware datetime, by default of the Sun and Moon."""
     d = _utc(when)
     # Lahiri ayanamsha: 23.853 degrees at J2000, growing by precession (50.29 arcseconds a year)
     ayan = 23.853 + (d - ephem.J2000) / 365.25 * 50.29 / 3600
     out = []
-    for body in (ephem.Sun(d), ephem.Moon(d)):
+    for body in [b(d) for b in bodies]:
         lon = math.degrees(ephem.Ecliptic(ephem.Equatorial(body.g_ra, body.g_dec, epoch=d), epoch=d).lon)
         out.append((lon - ayan) % 360)
     return out
 
 
+def moon_leaves(when):
+    """The date (IST) on which the Moon leaves the sign it is in."""
+    sign, t = int(longitudes(when)[1] // 30), when
+    while int(longitudes(t)[1] // 30) == sign:
+        t += dt.timedelta(minutes=20)
+    return t.astimezone(IST).date()
+
+
 def day(date):
-    """Facts for one day: Moon sign, nakshatra and tithi at sunrise, and the Moon's house counted from each sign."""
+    """Facts for one day: Moon sign, nakshatra and tithi at sunrise, the Moon's house counted from each sign, the date the
+    Moon leaves its sign, and the sign (0 = Aries) each planet is in."""
     rise = sunrise(date)
     sun, moon = longitudes(rise)
     m, t = int(moon // 30), int(((moon - sun) % 360) // 12)
@@ -75,7 +87,8 @@ def day(date):
     else:
         en, hi = TITHIS[t % 15]
         tithi = (("Shukla " if t < 15 else "Krishna ") + en, ("शुक्ल " if t < 15 else "कृष्ण ") + hi)
-    return {"date": date.isoformat(), "sunrise": rise.strftime("%H:%M"), "moon": KEYS[m], "nakshatra": NAKSHATRAS[int(moon / (360 / 27))],
+    return {"date": date.isoformat(), "sunrise": rise.strftime("%H:%M"), "moon": KEYS[m], "leaves": moon_leaves(rise), "planets": {k: int(x // 30) for k, x in zip(PLANETS, longitudes(rise, PLANETS.values()))},
+            "nakshatra": NAKSHATRAS[int(moon / (360 / 27))],
             "tithi": tithi, "house": {k: (m - i) % 12 + 1 for i, k in enumerate(KEYS)}}
 
 
@@ -83,4 +96,5 @@ if __name__ == "__main__":
     for a in sys.argv[1:] or [dt.datetime.now(IST).date().isoformat()]:
         f = day(dt.date.fromisoformat(a))
         print(f["date"], "sunrise", f["sunrise"], "| Moon in", f["moon"], "|", f["nakshatra"][0], "|", f["tithi"][0])
+        print("  Planets:", ", ".join(f"{k} in {KEYS[i]}" for k, i in f["planets"].items()))
         print("  Moon's house from each sign:", ", ".join(f"{k} {h}" for k, h in f["house"].items()))

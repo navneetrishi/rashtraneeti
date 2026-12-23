@@ -46,7 +46,7 @@ Every publish also writes `sitemap.xml`, `robots.txt`, static policy pages (`abo
 
 ## Astrology and daily horoscope emails
 
-`/astrology/` shows the day's rashifal for all 12 signs in Hindi and English, and `/astrology/<sign>` one sign. `pipeline/astro.py` works out the Moon's sign, nakshatra and tithi at sunrise in New Delhi. The texts are in `data/horoscope.json`, written ahead by a weekly Claude task that follows `HOROSCOPE.md`; a day without a written text uses the text bank in `pipeline/horoscope.py`. The date-of-birth box finds a reader's Moon sign in their own browser from `site/moon-signs.js` (written once by `pipeline/moon_signs.py`, good until 2035).
+`/astrology/` shows the day's rashifal for all 12 signs in Hindi and English, and `/astrology/<sign>` one sign. `pipeline/astro.py` works out the Moon's sign, nakshatra and tithi at sunrise in New Delhi. The texts are in `data/horoscope.json`, written ahead by a weekly Claude task that follows `HOROSCOPE.md`; a day without a written text uses the text bank in `pipeline/horoscope.py`. The longer sections on each sign's page (work, money, love, family, health, studies, planets) come from `pipeline/rashifal_bank.py`, chosen by where the Moon and planets are that day. The date-of-birth box finds a reader's Moon sign in their own browser from `site/moon-signs.js` (written once by `pipeline/moon_signs.py`, good until 2035).
 
 Emails go out through [Brevo](https://www.brevo.com) from the "Horoscope emails" workflow at about 5:20 AM IST. Subscribers' addresses are kept only in Brevo, never in this public repository or its logs. To turn the emails on:
 

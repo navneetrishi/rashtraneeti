@@ -13,8 +13,10 @@ nothing breaks: days without written text use the text bank in `pipeline/horosco
      10 career, 11 friends and gains: a good day;
    - 2 money, family, speech, 5 children, studies, love, ideas, 9 elders, luck, learning, travel: a mixed day;
    - 4 home, mother, rest, 8 caution, private matters, 12 expense, rest, people far away: a careful day.
-4. For every date and all 12 signs write `[Hindi, English]`, 25 to 45 words each: what the day is like, one or two things
-   to do, one thing to avoid. Hindi follows `HINDI_STYLE.md` and is written from the meaning, not translated word by word.
+4. For every date and all 12 signs write `[Hindi, English]`, 80 to 120 words each. This is the opening of a one to two page
+   prediction: what the day is like and why, how the morning and evening may go, two or three things to do, one thing to
+   avoid. The page adds the sections on work, money, love, family, health, studies and planets by itself
+   (`pipeline/rashifal_bank.py`), so do not write those one by one; tell the story of the day instead. Hindi follows `HINDI_STYLE.md` and is written from the meaning, not translated word by word.
    - Every text is original and different from the others. Do not copy or paraphrase another site's horoscope.
    - Be kind and practical. Never predict illness, death, accidents, divorce, court results or exam results. Never tell
      anyone to invest, bet, borrow, stop a medicine or buy a gemstone or remedy. Nothing about caste, religion or politics.
