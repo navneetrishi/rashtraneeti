@@ -58,6 +58,11 @@ Emails go out through [Brevo](https://www.brevo.com) from the "Horoscope emails"
 
 Brevo's free plan sends 300 emails a day; the workflow warns when subscribers pass 240.
 
+## Weather and panchang on the home page
+
+- `pipeline/today.py` writes `site/today.js` at every publish: tithi, nakshatra, yoga and lunar month for the next 45 days (at sunrise in New Delhi, from the Sun and Moon positions) and hourly weather for the cities in `CITIES`. Sunrise, sunset and Rahu Kaal are worked out in the reader's browser for the chosen city.
+- Weather comes from MET Norway, which asks callers to say who they are: put the site's address in `weather_user_agent` in `site.json`. Left empty, the panel shows the panchang without weather. Only the publish job calls the service.
+
 ## Reels, listening and festival posters
 
 - `/reels/` shows one story a screen, made in `site/index.html` from the same `news.js`.
