@@ -36,7 +36,7 @@ All ad and contact settings live in `site.json`. Edit it and push; the workflow 
 
 - `contact_email`, `grievance_officer` (name, email), `postal_address`: shown on the Contact, Corrections and Privacy pages. The IT Rules 2021 require digital news publishers to name a grievance officer.
 - `base_url`: change to `https://yourdomain.in/` once the custom domain is live.
-- `adsense.client`: the AdSense publisher ID (`ca-pub-…`). Setting it adds the AdSense verification meta tag, loads the AdSense script, writes `ads.txt` and shows a cookie notice.
+- `adsense.client`: the AdSense publisher ID (`ca-pub-…`). Setting it adds the AdSense verification meta tag, puts the AdSense script in the `<head>` of every page in `site/` (old story pages included), writes `ads.txt` and shows a cookie notice.
 - `adsense.slots`: ad unit IDs for four positions: `top` (home, under the lead), `list` (home and state pages, after the story grid), `article` (inside stories, after the third paragraph), `end` (after each story). Leave them empty to use AdSense Auto ads only.
 - `direct_ads`: government (CBC, state DIPR) or sponsor campaigns, shown before AdSense in the same position. Each entry: `{"pos": "top", "img": "ads/campaign.jpg", "url": "https://…", "alt": "…", "from": "2026-12-15", "to": "2026-12-31", "lang": "hi"}` (`url`, dates and `lang` are optional). Put the creative under `site/ads/`.
 - `ads_txt_extra`: extra lines for `ads.txt` from other ad networks.

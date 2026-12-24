@@ -2,7 +2,7 @@
 
 Reads site.json (repo root) and writes into site/:
   config.js      window.SITE: contact details and ad settings for index.html
-  every .html    the Google Analytics tag, from site.json google_analytics_id (old story pages included)
+  every .html    the Google Analytics and AdSense tags, from site.json (old story pages included)
   ads.txt        authorised ad sellers (AdSense line plus any extra lines)
   robots.txt     lets crawlers in and points them to the sitemap
   sitemap.xml    home page, policy pages and one page per story
@@ -338,17 +338,19 @@ def build(stories, photos, now, arc_photos=None, arc_stories=()):
     body = "".join(f"<url><loc>{esc(u)}</loc>{f'<lastmod>{m}</lastmod>' if m else ''}</url>" for u, m in urls)
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
-    apply_analytics(cfg)
+    apply_head_tags(cfg)
     return cfg
 
 
-# ---------------------------------------------------------------- Google Analytics
+# ---------------------------------------------------------------- Google Analytics and AdSense
 # One pass over every page in site/, so the homepage, archive, policy pages and every story page ever written
-# carry the same tag. The tag sits between GA_START and GA_END right after <head>; changing or clearing
-# google_analytics_id in site.json updates or removes it everywhere on the next publish.
+# carry the same tags. Each tag sits between its own markers right after <head>; changing or clearing
+# google_analytics_id or adsense.client in site.json updates or removes it everywhere on the next publish.
 
 GA_START, GA_END = "<!-- google-analytics -->", "<!-- /google-analytics -->"
-GA_RE = re.compile(re.escape(GA_START) + r".*?" + re.escape(GA_END) + r"\n?", re.S)
+ADS_START, ADS_END = "<!-- google-adsense -->", "<!-- /google-adsense -->"
+HEAD_TAGS_RE = re.compile("|".join(re.escape(a) + r".*?" + re.escape(b) + r"\n?"
+                                   for a, b in [(GA_START, GA_END), (ADS_START, ADS_END)]), re.S)
 
 
 def analytics_tag(ga_id):
@@ -359,13 +361,20 @@ def analytics_tag(ga_id):
             f"gtag('js',new Date());gtag('config','{ga_id}');</script>\n{GA_END}\n")
 
 
-def apply_analytics(cfg):
-    tag = analytics_tag(cfg.get("google_analytics_id", ""))
+def adsense_tag(client):
+    if not re.fullmatch(r"ca-pub-\d+", client or ""):
+        return ""
+    return (f'{ADS_START}\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={client}"\n'
+            f'     crossorigin="anonymous"></script>\n{ADS_END}\n')
+
+
+def apply_head_tags(cfg):
+    tag = analytics_tag(cfg.get("google_analytics_id", "")) + adsense_tag(cfg["adsense"]["client"])
     for path in glob.glob(os.path.join(SITE, "*.html")) + glob.glob(os.path.join(SITE, "*", "*.html")):
         old = open(path, encoding="utf-8").read()
         if '<meta http-equiv="refresh"' in old:  # a redirect: the visit is counted at the new address
             continue
-        new = GA_RE.sub("", old)
+        new = HEAD_TAGS_RE.sub("", old)
         if tag:
             new = new.replace("<head>\n", "<head>\n" + tag, 1) if "<head>\n" in new else new.replace("<head>", "<head>\n" + tag, 1)
         if new != old:
