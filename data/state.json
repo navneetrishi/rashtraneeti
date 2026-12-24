@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T00:50:56+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-15T00:54:37+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T06:29:29+00:00",
    "mode": "manual",
@@ -2196,6 +2182,42 @@
   },
   {
    "at": "2026-12-24T02:39:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T05:34:42+00:00",
+   "mode": "manual",
+   "written": [
+    "karnataka-pilgrims-on-way-to-ram-temple-die-in-ayodhya-crash",
+    "asleep-under-a-tarpaulin-family-of-four-crushed-as-sugarcane",
+    "president-murmu-in-vindhyachal-and-varanasi-today-traffic",
+    "big-electricity-bill-pending-in-up-yogi-to-launch-settlement",
+    "7-890-new-lekhpals-to-get-job-letters-from-yogi-in-lucknow",
+    "bluetooth-in-the-ear-solver-on-the-line-stf-breaks-tgt-exam",
+    "after-military-drone-hub-kanpur-plans-a-drone-city-on-50",
+    "women-mps-honour-modi-at-nda-meet-half-of-india-has-got-a",
+    "bihar-shuffles-14-ias-officers-vinay-kumar-becomes-principal",
+    "i-have-got-a-new-life-khan-sir-back-in-patna-after-car-crash",
+    "rewa-gets-a-12-foot-bronze-vajpayee-and-52-projects-worth-rs",
+    "delhi-fog-35-flights-cancelled-67-trains-late-and-air-at-23",
+    "dhami-walks-haridwar-s-kumbh-sites-asks-for-pending-work-in",
+    "lion-claws-95-wild-boar-teeth-raid-on-a-sirsa-home-finds-205",
+    "cold-brings-more-heart-attacks-to-raipur-up-to-30-patients-a",
+    "it-s-like-a-multi-headed-monster-down-there-arnold-dix-on",
+    "quiet-start-before-christmas-sensex-slips-about-195-points",
+    "drums-at-4-am-first-show-at-5-30-king-gets-a-hero-s-welcome",
+    "us-and-china-push-trade-fight-to-july-truce-extended-by-six",
+    "china-sends-patrol-ships-east-of-taiwan-for-second-time-this"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T05:34:57+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
