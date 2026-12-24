@@ -416,12 +416,40 @@ def slug(text, taken):
     return s
 
 
+def save_pair(sid, p, cache):
+    """Two photos side by side (pair.py), credited to both: [caption, authors, licences, licence page, "a.jpg|b.jpg", crop]."""
+    import tempfile
+    import pair
+    metas = [cache.get(f) for f in p["pair"]]
+    if None in metas:
+        return None
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = [os.path.join(tmp, f"{i}.jpg") for i in range(2)]
+            for path, m in zip(paths, metas):
+                open(path, "wb").write(http_get(m["url"], 60))
+            if not pair.compose(*paths, os.path.join(SITE, "img", sid + ".jpg"), p.get("faces") or ("only", "only")):
+                log("  no clear face for a side-by-side photo:", " | ".join(p["pair"]))
+                return None
+    except Exception as e:
+        log("side-by-side photo failed", e)
+        return None
+    a, b = metas
+    return [p["caption"].strip(), f"{a['author']} (left), {b['author']} (right)", " and ".join(dict.fromkeys([a["licence"], b["licence"]])),
+            a["licence_url"], "|".join(f.replace(" ", "_") for f in p["pair"]), ""]
+
+
 def save_photo(sid, art, cache):
     p = art.get("photo") or {}
     supplied = p.get("upload")
     meta = cache.get(p.get("file", ""))
     if not meta and not supplied:
         return None
+    if p.get("pair") and not supplied:
+        ph = save_pair(sid, p, cache)
+        if ph:
+            return ph
+        p["caption"] = p.get("alone") or p["caption"]  # no clear face in one of them: show the first photo alone
     try:
         from PIL import Image
         if supplied:  # a photo the editor sent, pushed to inbox/uploads/

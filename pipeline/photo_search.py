@@ -6,7 +6,7 @@ Used by the scheduled refresh (REFRESH.md) to pick an event-specific photo befor
   python3 pipeline/photo_search.py --used uttarakhand      # photos already on Uttarakhand stories, most used first
   python3 pipeline/photo_search.py --bank                  # who and what photo_bank.json has photos of
   python3 pipeline/photo_search.py --bank "Rahul Gandhi"   # checked photos of one person or party, least used first
-  python3 pipeline/photo_search.py --check inbox/*.json    # drafts whose photo is missing, repeated or already on the site
+  python3 pipeline/photo_search.py --check inbox/*.json    # drafts whose photo is missing, repeated or shows the wrong person
 
 For each query it prints up to 12 freely licensed photos (JPEG, at least 800 px wide), newest first within
 Commons' relevance order, with the date taken, the description, and how many site stories already use it.
@@ -46,7 +46,7 @@ def used_counts(region=None):
         if region and (s.get("st") or "national") != region:
             continue
         if s.get("ph"):
-            c[s["ph"][4].replace("_", " ")] += 1
+            c.update(s["ph"][4].replace("_", " ").split("|"))  # "a.jpg|b.jpg": two photos side by side
     return c
 
 
@@ -93,6 +93,8 @@ def show_bank(subjects, used):
 
 def check(files, used):
     """Print a line for each draft whose photo needs another look before it is pushed."""
+    import photos
+    counts = photos.Used()
     here = collections.Counter()
     for f in files:
         drafts = json.load(open(f, encoding="utf-8"))
@@ -105,6 +107,17 @@ def check(files, used):
             here[name] += 1
             why = "no exact file named" if not name else f"already on {used[name]} stories" if used[name] else \
                 "twice in these drafts" if here[name] > 1 else ""
+            lead, row = photos.headline_people(d), photos.bank_row(name) if name else None
+            seen = " ".join([name, (d.get("photo") or {}).get("caption") or "", *((row or {}).get("with", []))])
+            two = photos.together({**d, "photo": d.get("photo") or {}}, counts)
+            other = photos.outsiders(row, d) if row else []
+            if two:
+                print(f"  (the publisher will show {' and '.join(lead[:2])} together)\n    {d['headline'][:110]}")
+                continue
+            if other:
+                why = f"shows {', '.join(other)}, who is not in the story"
+            elif not why and lead and not any(photos.person_at(p, seen.replace("_", " "), p) is not None for p in lead):
+                why = f"headline is about {' and '.join(lead[:2])}, the photo does not show them (fine only if it shows the place of the event)"
             if why:
                 print(f"- {why}: {name or '(none)'}\n    {d['headline'][:110]}")
 
