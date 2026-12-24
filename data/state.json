@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T18:49:16+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-16T00:32:27+00:00",
-   "mode": "manual",
-   "written": [
-    "india-and-eu-set-to-sign-their-long-awaited-free-trade",
-    "vijay-diwas-india-marks-55-years-since-the-1971-victory-that",
-    "president-murmu-begins-nine-day-southern-tour-with-prayers",
-    "sara-duterte-s-impeachment-trial-reaches-final-arguments",
-    "high-court-orders-1-220-hrtc-buses-back-on-routes-after-a",
-    "kanpur-s-rs-55-lakh-road-starts-peeling-within-48-hours-of",
-    "yogi-government-moves-29-ips-officers-months-before-the-2027",
-    "relief-for-uppsc-allahabad-high-court-stays-single-judge",
-    "vinesh-phogat-cleared-for-haryana-state-trials-as-delhi-high",
-    "punjab-assembly-meets-today-in-special-session-over-gujarat",
-    "after-ujjain-bhopal-bans-chinese-manjha-ahead-of-the",
-    "telangana-nipah-no-new-case-or-death-for-another-day-as-all",
-    "eu-countries-vote-to-approve-tesla-s-supervised-assisted",
-    "oyo-parent-prism-s-rs-3-350-crore-ipo-scrapes-through-on-the",
-    "avengers-doomsday-opens-in-india-on-thursday-a-day-before"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-16T00:33:47+00:00",
    "headlines": 260,
@@ -2213,6 +2182,41 @@
   },
   {
    "at": "2026-12-24T16:22:24+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T21:35:31+00:00",
+   "mode": "manual",
+   "written": [
+    "from-ayodhya-kashi-and-mathura-today-bjp-begins-six-yatras",
+    "no-villain-bigger-than-circumstances-akhilesh-gives-a-soft",
+    "college-principal-says-agra-police-beat-the-soles-of-his",
+    "she-is-a-police-officer-still-not-safe-agra-woman-sub",
+    "no-one-can-be-kept-at-a-gorakhpur-police-station-overnight",
+    "prayagraj-first-sitapur-second-lucknow-19th-where-up-s-women",
+    "a-tejas-made-of-flowers-bhu-opens-its-malaviya-flower-show",
+    "kishan-s-82-saves-the-day-india-win-2-000th-international-by",
+    "two-indian-sailors-missing-after-attack-on-tanker-near-oman",
+    "king-ends-day-one-just-short-of-rs-50-crore-becomes-shah",
+    "days-if-not-hours-hasina-s-party-says-she-is-about-to-go",
+    "congress-takes-21-of-38-pradhan-posts-in-rajasthan-bjp-loses",
+    "power-went-the-lift-stopped-between-floors-young-doctor",
+    "you-can-t-say-we-are-just-a-platform-government-seeks-public",
+    "dow-gains-0-9-on-christmas-eve-as-us-china-truce-lifts-mood",
+    "india-now-makes-over-90-of-a-key-cancer-treatment-material",
+    "story-of-guru-gobind-singh-s-young-sons-enters-chhattisgarh",
+    "a-lake-for-satpuli-dhami-opens-rs-97-crore-project-in-pauri",
+    "going-to-himachal-for-snow-orange-alert-from-today-till"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T21:35:58+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
