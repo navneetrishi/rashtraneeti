@@ -1,2 +1,2 @@
 /* Generated from site.json by pipeline/sitegen.py. Edit site.json, not this file. */
-window.SITE={"base_url": "https://www.newswalas.com/", "publisher_name": "Newswalas", "contact_email": "connect@newswalas.com", "grievance_officer": {"name": "", "email": ""}, "postal_address": "", "adsense": {"client": "ca-pub-7442533821620700", "slots": {"top": "", "list": "", "article": "", "end": ""}}, "direct_ads": []};
+window.SITE={"base_url": "https://www.newswalas.com/", "publisher_name": "Newswalas", "contact_email": "connect@newswalas.com", "grievance_officer": {"name": "Navneet", "email": "connect@newswalas.com"}, "postal_address": "", "adsense": {"client": "ca-pub-7442533821620700", "slots": {"top": "", "list": "", "article": "", "end": ""}}, "direct_ads": []};
