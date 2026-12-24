@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T12:31:11+00:00",
-   "mode": "manual",
-   "written": [
-    "tribal-protesters-storm-chhattisgarh-assembly-during-winter",
-    "rahul-gandhi-s-phagwara-insaaf-rally-drugs-and-law-and-order",
-    "after-women-farmers-and-workers-next-yogi-may-announce-state",
-    "sukhu-calls-sujanpur-crowd-a-seal-of-approval-as-he-unveils",
-    "thiruparankundram-lamp-row-supreme-court-starts-contempt",
-    "fadnavis-announces-rs-57-757-crore-drought-package-for",
-    "no-more-paper-leaks-samrat-choudhary-meets-nandan-nilekani-s",
-    "rekha-gupta-launches-saans-drive-to-make-delhi-pneumonia",
-    "trade-deal-cheer-fades-sensex-ends-143-points-lower-at-84",
-    "qatari-lng-tanker-al-kharsaah-hit-by-unidentified-object-in",
-    "asansol-mine-day-three-rescuers-push-to-level-27-of-32-as",
-    "haryana-farmers-can-now-download-land-records-on-their",
-    "neet-ug-2027-on-paper-or-on-computer-nta-tells-supreme-court",
-    "vijay-hazare-trophy-opens-with-19-centuries-in-a-day-sai",
-    "eetha-holds-firm-with-rs-5-07-crore-on-second-monday-and"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T12:32:00+00:00",
    "headlines": 260,
@@ -2222,6 +2198,13 @@
   },
   {
    "at": "2026-12-24T08:39:43+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T08:42:32+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
