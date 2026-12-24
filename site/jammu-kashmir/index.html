@@ -345,7 +345,7 @@ function wanted(n){const s=n.st&&stOf(n.st);return s&&isReg(n.st)?s[2]:UL()}
 /* The photo's file name is part of the image URL, so a replaced photo shows at once instead of the cached old one */
 const phv=p=>{let h=0;for(const c of String(p[4]))h=(h*31+c.charCodeAt(0))>>>0;return h.toString(36)};
 function pic(n){const p=PHOTOS[n.id];return p?`<img src="/img/${n.id}.jpg?v=${phv(p)}" alt="${esc(p[0])}" loading="lazy" decoding="async"${p[5]?` style="object-position:${p[5]}"`:""}>`:art(...n.art)}
-function credit(n){const p=PHOTOS[n.id];if(!p)return esc(T("illus"));if(!p[2])return `${esc(p[0])}<small>${T("photo")}: ${esc(p[1])}</small>`;return `${esc(p[0])}<small>${T("photo")}: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, ${T("via")} <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p[4])}" rel="noopener">Wikimedia Commons</a></small>`}
+function credit(n){const p=PHOTOS[n.id];if(!p)return esc(T("illus"));if(!p[2])return `${esc(p[0])}<small>${T("photo")}: ${esc(p[1])}</small>`;return `${esc(p[0])}<small>${T("photo")}: ${esc(p[1])}, <a href="${esc(p[3])}" rel="noopener">${esc(p[2])}</a>, ${T("via")} ${p[4].split("|").map((f,i)=>`<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}" rel="noopener">Wikimedia Commons${i?" (2)":""}</a>`).join(", ")}</small>`}
 const kick=n=>n.sec?secName(n.sec)+(n.st?" · "+stName(n.st):""):catName(n.cat);
 const regionOf=n=>n.st?stName(n.st):T("national");
 /* Addresses: /<category>/ and /<category>/<story id>. A story's category is its state, or else its section; the sections
