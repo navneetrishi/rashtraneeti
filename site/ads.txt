@@ -1,1 +1,2 @@
 # Authorised digital sellers for Newswalas (IAB ads.txt). Generated from site.json.
+google.com, pub-7442533821620700, DIRECT, f08c47fec0942fa0

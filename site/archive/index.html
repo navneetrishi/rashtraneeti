@@ -5,6 +5,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZPG20V4HK"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2ZPG20V4HK');</script>
 <!-- /google-analytics -->
+<!-- google-adsense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7442533821620700"
+     crossorigin="anonymous"></script>
+<!-- /google-adsense -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>आर्काइव | Newswalas</title>
@@ -12,7 +16,7 @@
 <meta property="og:site_name" content="Newswalas"><meta property="og:type" content="website"><meta property="og:title" content="आर्काइव | Newswalas"><meta property="og:image" content="https://www.newswalas.com/brand/og-default.jpg">
 <link rel="canonical" href="https://www.newswalas.com/archive/"><meta property="og:url" content="https://www.newswalas.com/archive/">
 <link rel="icon" type="image/png" href="/brand/favicon-64.png"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png"><meta name="theme-color" content="#091b44">
-<meta name="google-adsense-account" content="">
+<meta name="google-adsense-account" content="ca-pub-7442533821620700">
 <meta name="claude:search" content="Newswalas is an Indian daily news portal, in Hindi by default, with sections for politics, India, world, business, sports, entertainment, tech and science, health, and education and jobs, plus a page for every state and union territory. Every story switches between Hindi and English, and state stories also to the state language. Styled like a modern newspaper front page.">
 <link rel="alternate" type="application/rss+xml" title="Newswalas" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -487,11 +491,7 @@ function ad(pos){
   if(g.client&&slot) return `<aside class="ad ad-${pos}" aria-label="${esc(T("ad"))}">${lab}<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(g.client)}" data-ad-slot="${esc(slot)}" ${pos==="article"?'data-ad-layout="in-article" data-ad-format="fluid"':'data-ad-format="auto" data-full-width-responsive="true"'}></ins></aside>`;
   return "";
 }
-function fillAds(){document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
-if(window.SITE&&SITE.adsense&&SITE.adsense.client){
-  const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";
-  sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(SITE.adsense.client);document.head.appendChild(sc);
-}
+function fillAds(){document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}  // the AdSense script itself is put in <head> by pipeline/sitegen.py
 function consent(){
   if(!(window.SITE&&SITE.adsense&&SITE.adsense.client)||store.get("rn-consent")||$("#consent")) return;
   const c=document.createElement("div");c.id="consent";c.setAttribute("role","region");c.setAttribute("aria-label",T("privacy"));
