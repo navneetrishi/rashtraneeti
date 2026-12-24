@@ -12,5 +12,6 @@
   "direct_ads": [],
   "ads_txt_extra": [],
   "google_analytics_id": "G-2ZPG20V4HK",
+  "weather_user_agent": "www.newswalas.com",
   "horoscope_email": {"form_url": "", "sender_name": "Newswalas राशिफल", "sender_email": "rashifal@newswalas.com"}
 }

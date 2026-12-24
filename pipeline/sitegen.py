@@ -267,7 +267,7 @@ def category_pages(cfg):
     version_scripts()
     page = open(os.path.join(SITE, "index.html"), encoding="utf-8").read()
     # Data files are versioned by the clock here, so these copies change only when index.html does, not on every publish.
-    page = re.sub(r'<script src="/(config|news)\.js\?v=[^"]*"[^>]*></script>',
+    page = re.sub(r'<script src="/(config|news|today)\.js\?v=[^"]*"[^>]*></script>',
                   lambda m: f"""<script>document.write('<script src="/{m.group(1)}.js?v='+Math.floor(Date.now()/3e5)+'"><\\/script>')</script>""", page)
     page = re.sub(r"archive\.js\?v=[0-9]*", "archive.js?v=", page)
     names = {**{s[0]: cat_names(s[0]) for s in STATES}, **SECTION_CATS, **OTHER_VIEWS}
@@ -327,6 +327,11 @@ def build(stories, photos, now, arc_photos=None, arc_stories=()):
         urls += [(f"{base}astrology/", now.date().isoformat())] + horoscope.build(cfg)
     except Exception as e:
         print(f"::warning::horoscope pages not updated: {type(e).__name__}: {e}")
+    try:
+        import today
+        today.build(cfg)
+    except Exception as e:
+        print(f"::warning::weather and panchang not updated: {type(e).__name__}: {e}")
     for k in POLICY_PAGES:
         open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(
             policy_page(k, cfg, list(stories) + list(arc_stories), {**photos, **(arc_photos or {})}))
@@ -405,7 +410,7 @@ POLICY = {
 "privacy": ("गोपनीयता नीति", "Privacy policy", """
 <p>Newswalas पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम{or_mail_hi} नहीं मांगते।{except_hi}</p>
 {subs_hi}
-<p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
+<p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा, राज्य और शहर, और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
 <p><b>होस्टिंग और फ़ॉन्ट।</b> साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए आपका आईपी पता लॉग कर सकता है। अक्षर Google Fonts से लोड होते हैं।</p>
 <p><b>विज्ञापन और कुकी।</b> हम Google AdSense समेत तीसरे पक्ष के विज्ञापन दिखा सकते हैं। Google जैसे तीसरे पक्ष के विक्रेता इस और दूसरी वेबसाइटों पर आपकी पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकी का उपयोग करते हैं। Google की विज्ञापन कुकी उसे और उसके भागीदारों को आपकी विज़िट के आधार पर विज्ञापन दिखाने देती हैं। आप <a href="https://adssettings.google.com" rel="noopener">Google विज्ञापन सेटिंग</a> में वैयक्तिकृत विज्ञापन बंद कर सकते हैं, या <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a> पर दूसरे विक्रेताओं की कुकी से बाहर निकल सकते हैं। Google डेटा का उपयोग कैसे करता है, यह <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">यहां</a> पढ़ें।</p>
 {analytics_hi}<p><b>सरकारी और सीधे विज्ञापन</b> हमारी अपनी साइट से तस्वीर के रूप में दिखते हैं और कोई कुकी नहीं रखते।</p>
@@ -414,7 +419,7 @@ POLICY = {
 """, """
 <p>You do not need an account to read Newswalas, and we do not ask for your {name_mail_en}.{except_en}</p>
 {subs_en}
-<p><b>In your browser.</b> Your language choice and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
+<p><b>In your browser.</b> The language, state and city you choose and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
 <p><b>Hosting and fonts.</b> The site is hosted on GitHub Pages, which may log your IP address for security. Fonts load from Google Fonts.</p>
 <p><b>Advertising and cookies.</b> We may show third-party ads, including Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>, or opt out of other vendors' cookies at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data when you use partners' sites</a>.</p>
 {analytics_en}<p><b>Government and direct ads</b> are shown as images from our own site and set no cookies.</p>
