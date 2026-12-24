@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T16:35:56+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-15T18:30:55+00:00",
-   "mode": "manual",
-   "written": [
-    "asansol-mine-toll-rises-to-five-as-ndrf-finds-four-bodies",
-    "after-tribal-protesters-ransack-assembly-sai-government",
-    "akhilesh-and-rahul-should-stay-ready-on-counting-day-shah",
-    "delhi-raises-farm-land-circle-rate-nearly-fourfold-to-rs-2",
-    "relief-for-samrat-choudhary-munger-court-acquits-the-chief",
-    "mauritius-president-dharambeer-gokhool-addresses-haryana",
-    "situation-of-tribal-people-is-dire-across-india-hemant-soren",
-    "up-pgt-exam-for-2-607-lecturer-posts-opens-with-77-74",
-    "king-trailer-finally-out-a-day-late-fans-hail-shah-rukh-khan",
-    "on-g20-s-final-day-trump-signs-trump-route-corridor",
-    "atomberg-ipo-closes-with-about-132-times-subscription-as-big",
-    "nipah-alert-spreads-beyond-telangana-karnataka-puts-border",
-    "dhami-becomes-first-chief-minister-to-reach-kartik-swami",
-    "iran-threatens-to-strike-any-location-used-for-us-attacks",
-    "cold-wave-grips-up-yogi-government-readies-1-278-night"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T18:35:38+00:00",
    "headlines": 260,
@@ -2208,6 +2177,42 @@
   },
   {
    "at": "2026-12-24T11:48:52+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T14:36:42+00:00",
+   "mode": "manual",
+   "written": [
+    "full-interest-waiver-if-you-pay-in-january-yogi-launches-up",
+    "7-890-new-lekhpals-get-job-letters-allowances-go-up-yogi",
+    "they-hunted-for-cancer-patients-to-insure-them-three-held-in",
+    "schoolboy-kidnapped-for-ransom-and-buried-in-a-forest-four",
+    "not-just-sp-and-congress-bjp-s-allies-in-up-also-want-more",
+    "driving-home-at-9-pm-stopped-and-beaten-with-rods-kanpur-man",
+    "come-later-and-closed-gates-bareilly-s-posh-colonies-won-t",
+    "fog-on-christmas-then-rain-up-s-weather-to-turn-from",
+    "you-may-end-up-alone-in-your-own-party-shah-hits-back-at",
+    "high-court-stops-punjab-s-monthly-cash-scheme-for-women-pay",
+    "clean-air-hospitals-traffic-homes-dreams-rekha-gupta-s-five",
+    "will-dhami-change-his-seat-uttarakhand-cm-set-to-fight-from",
+    "opd-counters-locked-surgeries-put-off-at-patna-s-igims",
+    "not-eligible-under-the-rules-but-she-will-be-a-judge-supreme",
+    "from-a-shimla-cinema-to-worst-news-indian-stars-say-goodbye",
+    "gold-jumps-rs-900-in-delhi-a-day-before-christmas-rupee",
+    "fill-your-details-once-use-them-for-jee-neet-cuet-and-net",
+    "five-more-rare-diseases-to-get-government-help-of-up-to-rs",
+    "bangladesh-pm-tarique-rahman-may-come-to-india-in-january",
+    "india-s-2-000th-international-match-a-shaky-start-in-cuttack"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T14:39:03+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
