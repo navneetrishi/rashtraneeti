@@ -1,48 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T13:51:42+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-15T16:22:11+00:00",
-   "mode": "manual",
-   "written": [
-    "what-has-india-conceded-kharge-and-rahul-gandhi-demand-full",
-    "bhajanlal-sharma-brings-three-year-report-card-and-dares",
-    "haryana-to-bring-its-own-uniform-civil-code-saini-tells",
-    "congress-releases-19-point-chargesheet-against-dhami",
-    "dhami-cabinet-clears-26-proposals-rs-20-000-for-hill-women",
-    "hemant-soren-cabinet-clears-32-proposals-revised-pay-for-180",
-    "mohan-yadav-cabinet-clears-rs-45-300-crore-of-projects-an",
-    "bihar-s-first-forestry-university-will-come-up-in-munger",
-    "uttarakhand-board-exams-2027-to-begin-on-february-22-and-end",
-    "cold-wave-shuts-schools-in-bareilly-lakhimpur-kheri-and",
-    "delhi-cabinet-to-go-paperless-rekha-gupta-approves-rs-29-20",
-    "wholesale-inflation-eases-to-11-92-in-november-as-food-and",
-    "us-supreme-court-refuses-to-hear-ten-commandments-cases",
-    "us-senate-democrats-turn-to-the-defence-bill-to-curb-trump-s",
-    "ajay-devgn-and-sanjay-dutt-s-ranger-moves-to-may-14-2027-for",
-    "must-win-in-bengaluru-india-need-victory-over-sri-lanka-at"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-15T16:22:58+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T16:35:56+00:00",
    "headlines": 260,
@@ -2205,6 +2166,48 @@
   },
   {
    "at": "2026-12-24T10:54:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T11:37:36+00:00",
+   "mode": "manual",
+   "written": [
+    "three-uppsc-results-are-back-high-court-bench-cancels-order",
+    "up-liquor-shops-to-stay-open-till-11-pm-on-four-days-lucknow",
+    "shot-dead-while-eating-at-a-temple-feast-in-2018-azamgarh",
+    "yogi-s-prayagraj-visit-is-on-friday-not-thursday-1-584-girls",
+    "president-murmu-prays-at-vindhyachal-with-family-lalita-ghat",
+    "fair-enough-we-have-different-opinions-priyanka-gandhi",
+    "17-sixes-in-one-innings-up-s-sameer-rizvi-hits-159-off-82",
+    "no-arrest-by-gst-officers-court-case-only-above-rs-5-crore",
+    "hyderabad-to-vijayawada-in-three-hours-cabinet-clears-six",
+    "two-new-rail-lines-to-bring-out-odisha-s-coal-cabinet-clears",
+    "all-ten-named-in-asansol-mine-blast-case-now-arrested",
+    "no-new-buildings-on-shimla-s-mall-ridge-and-green-belts",
+    "stop-forcing-schemes-on-states-soren-ends-jharkhand-session",
+    "congress-to-surround-indore-police-chief-s-office-on",
+    "no-christmas-cheer-on-dalal-street-sensex-ends-786-points",
+    "christmas-truce-under-strain-on-day-one-russia-counts-346",
+    "will-india-get-a-separate-law-for-ai-government-points-to",
+    "decide-on-new-drug-trials-within-30-working-days-regulator",
+    "anil-kapoor-turns-70-shah-rukh-salman-and-the-bachchans-at"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T11:40:55+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T11:48:52+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
