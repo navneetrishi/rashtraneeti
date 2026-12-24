@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T00:29:44+00:00",
-   "mode": "manual",
-   "written": [
-    "india-and-the-us-sign-interim-trade-deal-at-doral-as-modi",
-    "modi-tells-g20-that-growth-must-deliver-for-people-proposes",
-    "supreme-court-tells-centre-and-states-to-set-up-more-special",
-    "bengal-assembly-passes-new-prisons-law-to-break-jail-run",
-    "after-three-postponements-sukhu-marks-four-years-of-his",
-    "amit-shah-in-varanasi-today-addresses-5-506-bjp-shakti",
-    "gujarat-gurdwara-row-aap-protests-outside-bjp-mp-tarun-chugh",
-    "bihar-fall-four-runs-short-of-423-as-tamil-nadu-hold-on",
-    "tie-global-summit-in-indore-draws-rs-5-800-crore-of",
-    "cisf-seizes-408-tonnes-of-illegally-stored-coal-near-ccl-s",
-    "bhajanlal-sharma-marks-three-years-in-office-with-a",
-    "delhi-braces-for-cold-days-and-very-dense-fog-till-wednesday",
-    "one-down-to-sri-lanka-india-head-to-chinnaswamy-for",
-    "whatsapp-instagram-and-facebook-went-down-for-three-hours-in",
-    "atomberg-ipo-closes-today-after-about-16-times-subscription"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T00:30:41+00:00",
    "headlines": 260,
@@ -2192,6 +2168,13 @@
   },
   {
    "at": "2026-12-23T21:35:58+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T01:21:37+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
