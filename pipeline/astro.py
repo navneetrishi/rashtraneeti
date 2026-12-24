@@ -46,7 +46,7 @@ def _utc(t):
 def sunrise(date):
     """Sunrise in New Delhi (upper edge of the Sun, with refraction), as an IST datetime."""
     o = ephem.Observer()
-    o.lat, o.lon, o.pressure, o.horizon = "28.6139", "77.2090", 0, "-0:50"
+    o.lat, o.lon, o.pressure, o.horizon = "28.6139", "77.2090", 0, "-0:34"  # ephem adds the Sun's radius itself
     o.date = _utc(dt.datetime(date.year, date.month, date.day, tzinfo=IST))
     return o.next_rising(ephem.Sun()).datetime().replace(tzinfo=dt.timezone.utc).astimezone(IST)
 

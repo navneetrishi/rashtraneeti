@@ -1,6 +1,8 @@
 """The day panel on the home page: panchang and weather. build() writes site/today.js, read by todayPanel() in site/index.html.
 
-    python pipeline/today.py 2026-12-24     prints that day's panchang
+    python pipeline/today.py 2026-12-24         prints that day's panchang
+    python pipeline/today.py years 1950 2050    writes site/panchang/<year>.json, for the date picker in the panel. These files do
+                                                not change from day to day: run it again only after changing the sums below.
 
 Panchang: tithi, nakshatra and yoga at sunrise in New Delhi with the time each one ends, from the Sun and Moon positions in
 astro.py. Written 45 days ahead, so the panel stays right even if no edition is published for a while. Sunrise, sunset and
@@ -21,6 +23,7 @@ from astro import IST
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site", "today.js")
+YEARS = os.path.join(ROOT, "site", "panchang")
 
 # key, English, Hindi, latitude, longitude, state (the state's first city is shown to readers who chose that state)
 CITIES = [
@@ -86,7 +89,7 @@ def _end(f, t):
     hi = lo + dt.timedelta(hours=1)
     while int(f(hi)) == now:
         lo, hi = hi, hi + dt.timedelta(hours=1)
-    while hi - lo > dt.timedelta(seconds=20):
+    while hi - lo > dt.timedelta(seconds=5):
         mid = lo + (hi - lo) / 2
         lo, hi = (mid, hi) if int(f(mid)) == now else (lo, mid)
     return hi
@@ -107,25 +110,43 @@ def _new_moon(t, step):
 
 
 def month(rise):
-    """(Hindi, English) lunar month as reckoned in north India (the month ends at the full moon), and the Vikram Samvat year."""
+    """The lunar month as reckoned in north India (it ends at the full moon) as a place in MONTHS, plus 12 for an extra (adhik)
+    month, and the Vikram Samvat year."""
     a, b = (int(astro.longitudes(_new_moon(rise, s))[0] // 30) for s in (-1, 1))
     m, extra = (a + 1) % 12, a == b  # the Sun enters no new sign: an extra (adhik) month
     year = rise.year + (56 if rise.month <= 4 and m >= 6 else 57)  # the year turns at the new moon that starts Chaitra
     if _tithi(rise) >= 15 and not extra:
         m = (m + 1) % 12
-    en, hi = MONTHS[m]
-    return ("अधिक " if extra else "") + hi, ("Adhik " if extra else "") + en, year
+    return m + 12 * extra, year
+
+
+PARTS = {"t": (_tithi, [tithi_name(n) for n in range(30)]), "n": (_nakshatra, [x[::-1] for x in astro.NAKSHATRAS]), "y": (_yoga, [x[::-1] for x in YOGAS])}
+
+
+def numbers(date):
+    """[tithi, end, nakshatra, end, yoga, end, month, Vikram Samvat]: places in PARTS and MONTHS, ends in minutes after midnight IST."""
+    rise, midnight, out = astro.sunrise(date), dt.datetime(date.year, date.month, date.day, tzinfo=IST), []
+    for f, _ in PARTS.values():
+        out += [int(f(rise)), round((_end(f, rise) - midnight).total_seconds() / 60)]
+    return [*out, *month(rise)]
 
 
 def panchang(date):
-    """{"t"/"n"/"y": [Hindi, English, end (minutes since 1970), next in Hindi, next in English], "m": [Hindi, English month], "vs": year}"""
-    rise = astro.sunrise(date)
-    out = {}
-    for key, f, count, name in (("t", _tithi, 30, tithi_name), ("n", _nakshatra, 27, lambda i: astro.NAKSHATRAS[i][::-1]), ("y", _yoga, 27, lambda i: YOGAS[i][::-1])):
-        i, end = int(f(rise)), _end(f, rise)
-        out[key] = [*name(i), round(end.timestamp() / 60), *name((i + 1) % count)]
-    hi, en, vs = month(rise)
-    return {**out, "m": [hi, en], "vs": vs}
+    """{"t"/"n"/"y": [Hindi, English, end (minutes since 1970), next in Hindi, next in English], "m": [Hindi, English month], "vs": year}
+    The same as dayFrom() in site/index.html makes from a year file."""
+    x = numbers(date)
+    base = round(dt.datetime(date.year, date.month, date.day, tzinfo=IST).timestamp() / 60)
+    out = {k: [*names[x[2 * i]], base + x[2 * i + 1], *names[(x[2 * i] + 1) % len(names)]] for i, (k, (_, names)) in enumerate(PARTS.items())}
+    en, hi = MONTHS[x[6] % 12]
+    return {**out, "m": ["अधिक " + hi, "Adhik " + en] if x[6] > 11 else [hi, en], "vs": x[7]}
+
+
+def write_year(year):
+    """site/panchang/<year>.json: numbers() for each day from 1 January."""
+    first = dt.date(year, 1, 1)
+    days = [numbers(first + dt.timedelta(days=n)) for n in range((dt.date(year + 1, 1, 1) - first).days)]
+    os.makedirs(YEARS, exist_ok=True)
+    json.dump(days, open(os.path.join(YEARS, f"{year}.json"), "w", encoding="utf-8"), separators=(",", ":"))
 
 
 # ---------------------------------------------------------------- weather
@@ -196,12 +217,17 @@ def build(cfg):
     for n in range(-1, 45):
         d = now.date() + dt.timedelta(days=n)
         days[d.isoformat()] = panchang(d)
-    out = {"cities": CITIES, "days": days, "weather": weather(str(cfg.get("weather_user_agent") or "").strip(), now)}
+    names = {**{k: v[1] for k, v in PARTS.items()}, "m": [x[::-1] for x in MONTHS]}
+    out = {"cities": CITIES, "names": names, "days": days, "weather": weather(str(cfg.get("weather_user_agent") or "").strip(), now)}
     open(OUT, "w", encoding="utf-8").write("/* Generated by pipeline/today.py. Weather: MET Norway, CC BY 4.0 */\n"
                                            f"window.TODAY={json.dumps(out, ensure_ascii=False, separators=(',', ':'))};\n")
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["years"]:
+        with concurrent.futures.ProcessPoolExecutor() as pool:
+            list(pool.map(write_year, range(int(sys.argv[2]), int(sys.argv[3]) + 1)))
+        sys.exit()
     for a in sys.argv[1:] or [dt.datetime.now(IST).date().isoformat()]:
         p = panchang(dt.date.fromisoformat(a))
         print(a, p["m"][1], p["vs"], *(f"| {p[k][1]} until {dt.datetime.fromtimestamp(p[k][2] * 60, IST):%d %b %H:%M}" for k in "tny"))
