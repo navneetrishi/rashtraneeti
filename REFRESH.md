@@ -74,11 +74,18 @@ Format: docstring of `pipeline/publish_inbox.py`. Put them in `inbox/refresh-<YY
   2. The photo must be about *this* story: the person who speaks or acts in the headline, or the place it happened.
      A story where the RJD attacks Congress needs the RJD leader, not Rahul Gandhi. A photo whose caption names another
      state's event (Goa, Raigad) does not belong on an Uttar Pradesh story when a neutral or local one exists.
+     **Never use a photo that puts another politician beside the story's leader.** Navneet (24 Dec): a story on Rahul
+     Gandhi and Akhilesh Yadav carried a photo of Rahul with a Haryana Congress leader. A story about two leaders shows
+     those two. When no free photo has them together, the runner puts one photo of each side by side; it does this by
+     itself when the headline names two leaders from the bank (leave `file` empty). For other pairs set
+     `"pair": ["left file.jpg", "right file.jpg"]` with a caption that says who is left and right and that these are
+     two separate file photos.
   3. Before pushing run `python3 pipeline/photo_search.py --check inbox/refresh-*.json`: it lists drafts whose photo is
-     missing, or already on the site. Change every one you can. Courts, assemblies and stock exchanges count too: vary
+     missing, already on the site, or not of the leaders in the headline. Change every one you can. Courts, assemblies and stock exchanges count too: vary
      the picture, or show the person or place in the story instead.
   4. If a draft still names a bank photo that the site already shows, the runner swaps in a less used one of the same
-     person. New good photos of leaders go in `pipeline/photo_bank.json`, but only after you have looked at the picture:
+     person. New good photos of leaders go in `pipeline/photo_bank.json`, but only after you have looked at the picture
+     (put everyone else you can name in `"with"`, and `"face": "only"`, `"left"` or `"right"` for where the leader is):
      push `photo-review/request.json` with `{"bank": {"name": ["search", ...]}}` to list candidates (with addresses in
      `picks.json`), then `{"sheets": [{"file", "url"}, ...]}` for numbered preview sheets.
 - **A photo Navneet sends** goes to `inbox/uploads/<name>.jpg`, with `"photo": {"upload": "<name>.jpg", "caption": "...", "credit": "..."}`

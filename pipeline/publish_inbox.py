@@ -12,6 +12,9 @@ Drafts are JSON files in inbox/: either one story object or a list of them, in t
    "photo": {"file": "Exact Wikimedia Commons file name.jpg" or "", "queries": [{"person": "Full name as on Wikipedia", "caption": "..."},
              "Search words" or {"q": "...", "caption": "..."}, ...],   # person entries are tried first: the photo on
                                                                          # that person's Wikipedia page (best for people)
+             "pair": ["left file.jpg", "right file.jpg"],   # optional: two photos side by side, for two people who have
+                                                            # no free photo together (the runner does this by itself
+                                                            # when the headline names two leaders in photo_bank.json)
              "caption": "...", "crop": ""},   # if file is missing or not free, the first query whose
                                               # top free result has every query word in its file name wins
    # A photo the editor sent: push it to inbox/uploads/ and give "photo": {"upload": "name.jpg", "caption": "...",
@@ -96,13 +99,37 @@ def from_bank(d, avoid=()):
     """{file: meta} for a checked photo (photo_bank.json) of a person the draft's queries name, or {}."""
     for q in d["photo"].get("queries", []):
         who = re.sub(r"\s*\(.*\)$", "", q.get("person") or "") if isinstance(q, dict) else ""
-        for r in photos.bank_options(who, used(), f"{d.get('headline')} {d.get('dek')}", avoid)[:2]:
+        for r in photos.bank_options(who, used(), d, avoid)[:2]:
             meta = U.commons_file(r["file"])
             if meta:
                 d["photo"].update(file=r["file"], caption=r["caption"], crop="")
                 U.log(f"  bank photo of {who}: {r['file']}")
                 return {r["file"]: meta}
     return {}
+
+
+def both_leaders(d):
+    """{file: meta} when the picture should show the two leaders in the headline: one file of them together, or two
+    files that update.save_photo puts side by side ("pair" in the draft names the two files itself). {} otherwise."""
+    p = d["photo"]
+    if p.get("pair"):
+        rows = [photos.bank_row(f) or {"file": f} for f in p["pair"]]
+    else:
+        rows = photos.together(d, used())
+    metas = [U.commons_file(r["file"]) for r in rows or []]
+    if not metas or None in metas:
+        p.pop("pair", None)
+        return {}
+    if len(rows) == 1:
+        p.update(file=rows[0]["file"], caption=rows[0]["caption"], crop="")
+        U.log(f"  photo of both leaders in the headline: {p['file']}")
+        return {p["file"]: metas[0]}
+    if not p.get("pair") or not p.get("caption"):
+        p["caption"] = "{} (left) and {} (right). Two separate file photos.".format(*[photos.bank_subject(r["file"]) for r in rows])
+    p.update(pair=[r["file"] for r in rows], faces=[r.get("face", "only") for r in rows], crop="",
+             file=rows[0]["file"], alone=rows[0].get("caption") or p["caption"])
+    U.log("  two leaders in the headline, side by side: " + " | ".join(p["pair"]))
+    return {r["file"]: m for r, m in zip(rows, metas)}
 
 
 def photo_for(d, avoid=(), exact=False):
@@ -112,11 +139,16 @@ def photo_for(d, avoid=(), exact=False):
     if d["photo"].get("upload"):
         return {}  # a supplied photo: update.save_photo reads it from inbox/uploads/
     cache, region = {}, d.get("region", "national")
+    if d["photo"].get("pair") or not exact:
+        cache = both_leaders(d)
+    if cache:
+        used().add("|".join(cache), region)
+        return cache
     if d["photo"].get("file") and not exact:
         other = photos.fresher(d, used())
         meta = U.commons_file(other["file"]) if other else None
         if meta:
-            U.log(f"  {d['photo']['file']} is already on the site, using {other['file']}")
+            U.log(f"  {d['photo']['file']} is already on the site or shows someone else, using {other['file']}")
             d["photo"].update(file=other["file"], caption=other["caption"], crop="")
             cache[other["file"]] = meta
         elif used().count(d["photo"]["file"]) >= 3:
@@ -178,7 +210,7 @@ def drop_uploads(names):
 
 
 def fix_photos(stories):
-    """inbox/photos.json: {"story-id": {"queries": [...], "file": "", "caption": "", "crop": ""}, ...}
+    """inbox/photos.json: {"story-id": {"queries": [...], "file": "", "pair": [], "caption": "", "crop": ""}, ...}
     finds a new photo for a published story (to fill a missing one or replace a poor one)."""
     f = os.path.join(INBOX, "photos.json")
     if not os.path.exists(f):
@@ -196,14 +228,14 @@ def fix_photos(stories):
             U.log("  ! photo fix: no story", sid)
             continue
         region = s.get("st") or "national"
-        d = {"region": region, "headline": s["h"], "dek": s.get("d", ""),
+        d = {"region": region, "headline": s["h"], "dek": s.get("d", ""), "body": s.get("b", []),
              "photo": {"file": ph.get("file", ""), "queries": ph.get("queries", []),
                        "caption": ph.get("caption", ""), "crop": ph.get("crop", ""),
-                       "upload": ph.get("upload", ""), "credit": ph.get("credit", "")}}
+                       "upload": ph.get("upload", ""), "credit": ph.get("credit", ""), "pair": ph.get("pair", [])}}
         old = s["ph"][4].replace("_", " ") if s.get("ph") else None
         if old:
             used().remove(old, region)  # replacing it: don't count the story's own photo against the new one
-        cache = photo_for(d, avoid=(old,) if old and not ph.get("file") else (), exact=True)
+        cache = photo_for(d, avoid=tuple(old.split("|")) if old and not ph.get("file") else (), exact=bool(ph.get("file")) or bool(ph.get("pair")))
         new = U.save_photo(sid, d, cache)
         if new:
             s["ph"] = new

@@ -1,6 +1,7 @@
 """Choose an event-specific, freely licensed photo for a story, without reusing the site's photos.
 
 How a photo is chosen (publish_inbox.photo_for calls pick()):
+  0. A headline about two leaders gets both: a photo of them together, or one of each side by side (together()).
   1. photo.file named in the draft: used as is, if Commons confirms it is free (the writer looked at it).
   2. Otherwise every query is searched on Wikimedia Commons: the draft's own queries ({"q"} and {"person"}),
      then queries made from the names in the headline (places, events, schemes, institutions).
@@ -66,14 +67,14 @@ class Used:
         return name.replace("_", " ").strip()
 
     def add(self, name, region):
-        k = self.key(name)
-        self.all[k] += 1
-        self.region[region][k] += 1
+        for k in map(self.key, name.split("|")):  # "a.jpg|b.jpg": two photos side by side
+            self.all[k] += 1
+            self.region[region][k] += 1
 
     def remove(self, name, region):
-        k = self.key(name)
-        self.all[k] -= 1
-        self.region[region][k] -= 1
+        for k in map(self.key, name.split("|")):
+            self.all[k] -= 1
+            self.region[region][k] -= 1
 
     def count(self, name):
         return self.all[self.key(name)]
@@ -88,8 +89,10 @@ _bank = None
 
 
 def bank():
-    """photo_bank.json: {"Rahul Gandhi": [{"file", "caption", "for": "words"}, ...]}. Free photos of the people, parties
-    and institutions we write about most. Each one was looked at before it was added, so it shows who it says it shows."""
+    """photo_bank.json: {"Rahul Gandhi": [{"file", "caption", "for", "with", "face"}, ...]}. Free photos of the people,
+    parties and institutions we write about most. Each one was looked at before it was added. "for": words of the
+    stories it suits. "with": other well-known people in it. "face": where the leader is among the main faces ("only",
+    "left" or "right"), so the leader can be cut out for a side-by-side picture."""
     global _bank
     if _bank is None:
         _bank = json.load(open(BANK_FILE, encoding="utf-8")) if os.path.exists(BANK_FILE) else {}
@@ -102,22 +105,97 @@ def bank_subject(file_name):
     return next((who for who, rows in bank().items() if any(Used.key(r["file"]) == k for r in rows)), None)
 
 
-def bank_options(subject, used, story="", avoid=()):
-    """The subject's photos, best first: least used on the site, then most words in common with the story."""
-    skip, story_w = {Used.key(a) for a in avoid if a}, words(story)
+# How headlines name the people in the bank. A short form only counts when the story also gives the full name.
+SHORT = {"Rahul Gandhi": ["Rahul"], "Priyanka Gandhi": ["Priyanka"], "Sonia Gandhi": ["Sonia"], "Mallikarjun Kharge": ["Kharge"],
+         "K. C. Venugopal": ["Venugopal"], "Sachin Pilot": ["Pilot"], "Jairam Ramesh": ["Jairam"], "Akhilesh Yadav": ["Akhilesh"],
+         "Yogi Adityanath": ["Yogi", "Adityanath"], "Amit Shah": ["Shah"], "Narendra Modi": ["Modi"], "Pushkar Singh Dhami": ["Dhami"],
+         "Vishnu Deo Sai": ["Sai"], "Bhagwant Mann": ["Mann"], "Nitin Nabin": ["Nabin"], "Nayab Singh Saini": ["Saini", "Nayab Saini"],
+         "Sukhvinder Singh Sukhu": ["Sukhu"], "Bhajan Lal Sharma": ["Bhajanlal", "Bhajan Lal"], "Samrat Choudhary": ["Samrat"],
+         "Hemant Soren": ["Hemant Soren", "Soren"], "Suvendu Adhikari": ["Suvendu"], "Jayant Chaudhary": ["Jayant"],
+         "Devendra Fadnavis": ["Fadnavis"], "Kumari Selja": ["Selja"], "Rajnath Singh": ["Rajnath"], "Mamata Banerjee": ["Mamata"],
+         "Nitish Kumar": ["Nitish"], "Droupadi Murmu": ["Murmu"], "Mark Carney": ["Carney"], "Shivraj Singh Chouhan": ["Shivraj"],
+         "Nitin Gadkari": ["Gadkari"], "C. P. Radhakrishnan": ["Radhakrishnan", "Vice President"]}
+
+
+def person_at(who, text, full=""):
+    """Where text (a headline) names a person, by full name or short form, or None. A short form is only that person
+    when full (the whole story) has the full name, and is not part of another name ('Shah' in 'Shah Rukh Khan')."""
+    m = re.search(r"\b" + re.escape(who) + r"\b", text)
+    if m:
+        return m.start()
+    whole = norm(f"{text} {full}")
+    if norm(who) not in whole and not (who == "Priyanka Gandhi" and " priyanka " in whole):
+        return None
+    for short in SHORT.get(who, []):
+        for m in re.finditer(r"\b" + re.escape(short) + r"\b", text):
+            after = re.match(r"\s+(Rukh|Khan|Singh|Yadav|Kumar|Sharma|Baba)\b", text[m.end():])
+            before = re.search(r"\b(Balendra|Kalpana|Lalit|Om|Shivraj|Azam)\s+$", text[:m.start()])
+            if not before and (not after or after.group(1) in who):
+                return m.start()
+    return None
+
+
+def body_text(d):
+    b = d.get("body") or ""
+    return f"{d.get('headline')}. {d.get('dek')}. " + (" ".join(b) if isinstance(b, list) else str(b))
+
+
+def headline_people(d):
+    """The leaders in the bank that a draft's headline names, in the order it names them."""
+    head, full = d.get("headline") or "", body_text(d)
+    found = [(person_at(who, head, full), who) for who, rows in bank().items() if any(r.get("face") or r.get("with") for r in rows)]
+    return [who for at, who in sorted((at, who) for at, who in found if at is not None)]
+
+
+def outsiders(row, d):
+    """Other well-known people in a bank photo ("with") whom the story's headline and dek do not name."""
+    text = f"{d.get('headline')}. {d.get('dek')}"
+    return [w for w in row.get("with", []) if person_at(w, text, body_text(d)) is None]
+
+
+def bank_options(subject, used, d, avoid=()):
+    """The subject's photos, best first: least used on the site, then most words in common with the story. A photo with
+    someone else the story does not mention only comes after the subject's own photos have been used twice."""
+    skip, story_w = {Used.key(a) for a in avoid if a}, words(f"{d.get('headline')} {d.get('dek')}")
     rows = [r for r in bank().get(subject, []) if Used.key(r["file"]) not in skip]
-    return sorted(rows, key=lambda r: used.count(r["file"]) - 0.6 * min(3, len(words(r["caption"] + " " + r.get("for", "")) & story_w)))
+    return sorted(rows, key=lambda r: used.count(r["file"]) + (2 if outsiders(r, d) else 0)
+                  - 0.6 * min(3, len(words(r["caption"] + " " + r.get("for", "")) & story_w)))
+
+
+def bank_row(file_name):
+    k = Used.key(file_name)
+    return next((r for rows in bank().values() for r in rows if Used.key(r["file"]) == k), None)
 
 
 def fresher(d, used):
-    """When a draft names a bank photo the site already shows, a less used bank photo of the same subject, or None.
-    (The same Rahul Gandhi photo ran on six stories because every draft named the file that worked last time.)"""
+    """When a draft names a bank photo that the site already shows, or that has someone in it the story is not about,
+    a better bank photo of the same subject, or None."""
     name = d["photo"].get("file") or ""
     subject = bank_subject(name)
-    if not subject or not used.count(name):
+    if not subject:
         return None
-    options = bank_options(subject, used, f"{d.get('headline')} {d.get('dek')}", avoid=(name,))
-    return next((r for r in options if used.count(r["file"]) < used.count(name)), None)
+    wrong = lambda r: 2 if outsiders(r, d) else 0
+    now = used.count(name) + wrong(bank_row(name))
+    options = bank_options(subject, used, d, avoid=(name,))
+    return next((r for r in options if used.count(r["file"]) + wrong(r) < now), None)
+
+
+def together(d, used):
+    """For a headline about two leaders: a bank photo of both ([row]), or one photo of each to be shown side by side
+    ([row, row], see pair.py). None when the headline names fewer than two, or the draft has its own photo of the
+    event (a file that is not in the bank)."""
+    who = headline_people(d)[:2]
+    if len(who) < 2 or (d["photo"].get("file") and not bank_subject(d["photo"]["file"])):
+        return None
+    a, b = who
+    both = [r for x, y in ((a, b), (b, a)) for r in bank().get(x, []) if y in r.get("with", []) and not outsiders(r, d)]
+    both = [r for r in both if used.count(r["file"]) < 2]
+    if both:
+        return [min(both, key=lambda r: used.count(r["file"]))]
+    # a photo of the leader alone, before one the leader has to be cut out of
+    one = lambda x: min((r for r in bank()[x] if r.get("face")), key=lambda r: (r["face"] != "only", used.count(r["file"])), default=None)
+    rows = [one(a), one(b)]
+    return None if None in rows else rows
 
 
 _cache = {}

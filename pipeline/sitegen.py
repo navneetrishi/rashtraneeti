@@ -572,7 +572,8 @@ def policy_page(key, cfg, stories, photos):
         items = "".join(
             f'<li>{esc(photos[s["id"]][0])} Photo: {esc(photos[s["id"]][1])}.</li>' if not photos[s["id"]][2] else  # supplied photo
             f'<li>{esc(photos[s["id"]][0])} Photo: {esc(photos[s["id"]][1])}, <a href="{esc(photos[s["id"]][3])}" rel="noopener">{esc(photos[s["id"]][2])}</a>, '
-            f'<a href="https://commons.wikimedia.org/wiki/File:{esc(photos[s["id"]][4].replace(" ", "_"))}" rel="noopener">source</a>.</li>'
+            + ", ".join(f'<a href="https://commons.wikimedia.org/wiki/File:{esc(f.replace(" ", "_"))}" rel="noopener">source</a>'
+                        for f in photos[s["id"]][4].split("|")) + ".</li>"  # two files when photos stand side by side
             for s in stories if photos.get(s["id"]))
         inner = ("<h1>फ़ोटो साभार</h1><p>तस्वीरें विकिमीडिया कॉमन्स और भारत सरकार की जारी की गई फ़ोटो से ली गई हैं, "
                  "जिन्हें खुले लाइसेंस (क्रिएटिव कॉमन्स और गवर्नमेंट ओपन डेटा लाइसेंस – इंडिया) के तहत इस्तेमाल किया जा सकता है।</p><h2 lang=\"en\">Photo credits</h2>"
