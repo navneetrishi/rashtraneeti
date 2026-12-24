@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T06:29:29+00:00",
-   "mode": "manual",
-   "written": [
-    "inside-the-modi-trump-meeting-at-doral-a-500-billion-trade",
-    "nifty-crosses-26-000-at-the-open-as-markets-cheer-the-india",
-    "g20-at-doral-may-end-without-a-joint-declaration-for-the",
-    "asansol-mine-rescuers-still-have-not-reached-a-single",
-    "five-chhattisgarh-miners-trapped-in-asansol-blast-sai-calls",
-    "outrage-over-jassu-khan-s-killing-grows-film-workers-write",
-    "bhagwat-s-bihar-tour-india-is-a-hindu-nation-message-to-25",
-    "khan-sir-s-plea-for-security-comes-up-in-patna-high-court",
-    "ujjain-gets-30-ac-electric-city-buses-with-fares-from-rs-5",
-    "yogi-to-hand-out-tablets-in-bareilly-on-wednesday-1-300",
-    "dhami-clears-rs-438-crore-for-projects-from-dhari-devi-ghats",
-    "india-s-immunisation-coverage-reaches-98-this-year-says",
-    "ramayana-part-1-heads-to-jiohotstar-on-december-17-as-an",
-    "khelo-india-youth-games-maharashtra-race-to-26-golds-and-a",
-    "punjab-assembly-meets-in-special-session-on-wednesday-over"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T06:30:46+00:00",
    "headlines": 260,
@@ -2218,6 +2194,13 @@
   },
   {
    "at": "2026-12-24T05:34:57+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T05:41:49+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
