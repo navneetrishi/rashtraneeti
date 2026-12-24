@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T06:30:46+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-15T06:37:34+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T06:39:56+00:00",
    "headlines": 260,
@@ -2201,6 +2187,41 @@
   },
   {
    "at": "2026-12-24T05:41:49+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T08:35:37+00:00",
+   "mode": "manual",
+   "written": [
+    "if-someone-doesn-t-like-it-i-don-t-care-rahul-says-he-will",
+    "two-month-old-snatched-in-varanasi-for-a-rs-3-lakh-deal-is",
+    "bsc-student-who-delivered-groceries-shot-dead-outside-kanpur",
+    "seven-years-unfinished-now-15-days-to-open-high-court-s",
+    "food-plaza-and-parking-near-assi-ghat-green-tribunal-closes",
+    "fake-medicine-cases-are-not-for-the-police-lucknow-high",
+    "rats-and-expired-milk-powder-up-suspends-licences-of-four",
+    "phones-fibre-and-6g-gear-made-in-gwalior-shah-to-lay",
+    "himachal-clears-562-school-teacher-posts-and-100-more-mbbs",
+    "opposition-brings-rahul-s-stopped-asansol-trip-into-lok",
+    "slow-slide-turns-into-a-tumble-sensex-down-about-700-points",
+    "tuborg-maker-s-happy-hour-carlsberg-india-lists-20-above",
+    "king-collects-rs-15-crore-by-1-pm-evening-shows-will-decide",
+    "relief-in-one-case-prison-in-others-south-korea-s-top-court",
+    "hyderabad-bishop-gets-his-office-back-for-now-supreme-court",
+    "eight-days-after-mohali-congress-chief-was-shot-outside",
+    "did-doval-meet-bangladesh-s-army-chief-in-singapore-foreign",
+    "hundred-off-95-balls-bengal-captain-porel-s-fine-run-in",
+    "after-gurugram-fire-death-every-high-rise-society-in-haryana"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T08:36:01+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
