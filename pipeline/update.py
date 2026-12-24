@@ -532,7 +532,7 @@ def build_site(stories, briefs):
     import timeline  # archive of past events: archive.js and archive.html
     arc_photos, arc_stories = timeline.build()
     cfg = sitegen.build(stories, photos, NOW, arc_photos, arc_stories)  # config.js, ads.txt, robots.txt, sitemap.xml, policy and story pages
-    idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour (read after build, which sets the analytics tag)
+    idx = os.path.join(SITE, "index.html")  # bust browser caches of news.js each hour (read after build, which sets the Google tags)
     page = open(idx, encoding="utf-8").read()
     page = re.sub(r'(news|config|today|archive)\.js\?v=[^"]*"', lambda m: f'{m.group(1)}.js?v={NOW:%Y%m%d%H%M}"', page)
     page = re.sub(r'<meta name="google-adsense-account" content="[^"]*">',

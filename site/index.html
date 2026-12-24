@@ -487,11 +487,7 @@ function ad(pos){
   if(g.client&&slot) return `<aside class="ad ad-${pos}" aria-label="${esc(T("ad"))}">${lab}<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(g.client)}" data-ad-slot="${esc(slot)}" ${pos==="article"?'data-ad-layout="in-article" data-ad-format="fluid"':'data-ad-format="auto" data-full-width-responsive="true"'}></ins></aside>`;
   return "";
 }
-function fillAds(){document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}
-if(window.SITE&&SITE.adsense&&SITE.adsense.client){
-  const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";
-  sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+encodeURIComponent(SITE.adsense.client);document.head.appendChild(sc);
-}
+function fillAds(){document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}  // the AdSense script itself is put in <head> by pipeline/sitegen.py
 function consent(){
   if(!(window.SITE&&SITE.adsense&&SITE.adsense.client)||store.get("rn-consent")||$("#consent")) return;
   const c=document.createElement("div");c.id="consent";c.setAttribute("role","region");c.setAttribute("aria-label",T("privacy"));
