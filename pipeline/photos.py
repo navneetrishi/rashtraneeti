@@ -112,7 +112,8 @@ SHORT = {"Rahul Gandhi": ["Rahul"], "Priyanka Gandhi": ["Priyanka"], "Sonia Gand
          "Vishnu Deo Sai": ["Sai"], "Bhagwant Mann": ["Mann"], "Nitin Nabin": ["Nabin"], "Nayab Singh Saini": ["Saini", "Nayab Saini"],
          "Sukhvinder Singh Sukhu": ["Sukhu"], "Bhajan Lal Sharma": ["Bhajanlal", "Bhajan Lal"], "Samrat Choudhary": ["Samrat"],
          "Hemant Soren": ["Hemant Soren", "Soren"], "Suvendu Adhikari": ["Suvendu"], "Jayant Chaudhary": ["Jayant"],
-         "Devendra Fadnavis": ["Fadnavis"], "Kumari Selja": ["Selja"], "Rajnath Singh": ["Rajnath"], "Mamata Banerjee": ["Mamata"],
+         "Devendra Fadnavis": ["Fadnavis"], "Kumari Selja": ["Selja"], "Tejashwi Yadav": ["Tejashwi"], "Mayawati": ["Mayawati"],
+         "Arvind Kejriwal": ["Kejriwal"], "Asaduddin Owaisi": ["Owaisi"], "Rajnath Singh": ["Rajnath"], "Mamata Banerjee": ["Mamata"],
          "Nitish Kumar": ["Nitish"], "Droupadi Murmu": ["Murmu"], "Mark Carney": ["Carney"], "Shivraj Singh Chouhan": ["Shivraj"],
          "Nitin Gadkari": ["Gadkari"], "C. P. Radhakrishnan": ["Radhakrishnan", "Vice President"]}
 

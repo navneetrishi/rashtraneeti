@@ -790,5 +790,106 @@
    "caption": "Samajwadi Party flags at a rally in 2009. File photo.",
    "for": "rally campaign"
   }
+ ],
+ "Tejashwi Yadav": [
+  {
+   "file": "TejashwiYadavDarbhanga.jpg",
+   "caption": "RJD leader Tejashwi Yadav at a rally in Darbhanga, Bihar, before the 2025 Assembly election. File photo.",
+   "for": "rally speech election",
+   "face": "only"
+  },
+  {
+   "file": "Nitish_Kumar_and_Tejaswi_Yadav_inaugurating_Bihar_Police_office.jpg",
+   "caption": "Tejashwi Yadav and Nitish Kumar at the opening of a Bihar Police building in May 2023. File photo.",
+   "for": "police patna",
+   "with": [
+    "Nitish Kumar"
+   ]
+  }
+ ],
+ "Arvind Kejriwal": [
+  {
+   "file": "Arvind_Kejriwal_2022_Official_Portrait.jpg",
+   "caption": "AAP national convenor Arvind Kejriwal in 2022. File photo.",
+   "face": "only"
+  },
+  {
+   "file": "Arvind_Kejriwal_smiling.jpg",
+   "caption": "AAP national convenor Arvind Kejriwal. File photo.",
+   "face": "only"
+  },
+  {
+   "file": "Arvind_Kejriwal_calls_on_Vice_President_of_India_2022.jpg",
+   "caption": "Arvind Kejriwal with then Vice President Jagdeep Dhankhar in August 2022. File photo.",
+   "with": [
+    "Jagdeep Dhankhar"
+   ],
+   "face": "left"
+  },
+  {
+   "file": "The_Chief_Minister_of_Delhi,_Shri_Arvind_Kejriwal_calling_on_the_Vice_President,_Shri_M._Venkaiah_Naidu,_in_New_Delhi_on_September_02,_2017.jpg",
+   "caption": "Arvind Kejriwal with then Vice President M. Venkaiah Naidu in September 2017. File photo.",
+   "with": [
+    "Venkaiah Naidu"
+   ],
+   "face": "left"
+  },
+  {
+   "file": "The_Delhi_Chief_Minister-designate,_Shri_Arvind_Kejriwal_calls_on_the_Prime_Minister,_Shri_Narendra_Modi,_in_New_Delhi_on_February_12,_2015_(2).jpg",
+   "caption": "Arvind Kejriwal with Prime Minister Narendra Modi in New Delhi in February 2015. File photo.",
+   "with": [
+    "Narendra Modi"
+   ],
+   "face": "left"
+  },
+  {
+   "file": "The_Chief_Minister_of_Delhi,_Shri_Arvind_Kejriwal_calling_on_the_Union_Home_Minister,_Shri_Rajnath_Singh,_in_New_Delhi_on_June_15,_2015.jpg",
+   "caption": "Arvind Kejriwal with Rajnath Singh in New Delhi in June 2015. File photo.",
+   "with": [
+    "Rajnath Singh"
+   ],
+   "face": "left"
+  }
+ ],
+ "Asaduddin Owaisi": [
+  {
+   "file": "Asaduddin.jpg",
+   "caption": "AIMIM chief Asaduddin Owaisi in 2015. File photo.",
+   "face": "only"
+  },
+  {
+   "file": "Asaduddin_Owaisi_(24_December_2006).jpg",
+   "caption": "AIMIM chief Asaduddin Owaisi speaking in December 2006. File photo.",
+   "for": "speech",
+   "face": "only"
+  },
+  {
+   "file": "Asaduddin_Md.jpg",
+   "caption": "AIMIM chief Asaduddin Owaisi in 2015. File photo.",
+   "face": "only"
+  }
+ ],
+ "Mayawati": [
+  {
+   "file": "The_Member_of_Parliament,_Km._Mayawati_casting_her_vote_in_the_Vice_Presidential_election_at_Parliament_House,_in_New_Delhi_on_August_07,_2012.jpg",
+   "caption": "BSP chief Mayawati votes at Parliament House in August 2012. File photo.",
+   "for": "vote election parliament"
+  },
+  {
+   "file": "The_Chief_Minister_of_Uttar_Pradesh,_Ms._Mayawati_calling_on_the_Prime_Minister,_Dr._Manmohan_Singh,_in_New_Delhi_on_July_20,_2007.jpg",
+   "caption": "Mayawati, then Uttar Pradesh Chief Minister, with then Prime Minister Manmohan Singh in July 2007. File photo.",
+   "with": [
+    "Manmohan Singh"
+   ],
+   "face": "right"
+  },
+  {
+   "file": "The_Chief_Minister_of_Uttar_Pradesh,_Ms._Mayawati_calling_on_the_Prime_Minister,_Dr._Manmohan_Singh,_in_New_Delhi_on_May_26,_2007.jpg",
+   "caption": "Mayawati, then Uttar Pradesh Chief Minister, with then Prime Minister Manmohan Singh in May 2007. File photo.",
+   "with": [
+    "Manmohan Singh"
+   ],
+   "face": "left"
+  }
  ]
 }
