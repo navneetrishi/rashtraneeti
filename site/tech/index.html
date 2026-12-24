@@ -158,17 +158,20 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{
 @media(max-width:1100px){.today .in{flex-direction:column}.today .wx{border:0;padding:0}.today dl{grid-template-columns:repeat(3,minmax(0,1fr));justify-content:stretch}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 20px;border:0;border-radius:999px;background:var(--hal);color:#24160c;font:800 17px/1.2 Mukta,sans-serif;text-decoration:none;cursor:pointer}
 .btn svg{width:20px;height:20px;fill:currentColor;flex:none}.btn:hover{filter:brightness(1.06)}.btn.wa{background:#157a43;color:#fff}
-/* Listen: a transistor radio */
-.radio{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 32px;align-items:center;background:var(--navy);color:#fff;border-radius:20px;padding:26px;margin:36px 0}
-.radio h2{font:800 clamp(26px,3.4vw,36px)/1.25 Poppins,Mukta,sans-serif;margin:0 0 4px}.radio p{margin:0 0 14px;color:#cfd6e8;font-size:16px}
-.rset{background:#7a3b1d;border-radius:20px;padding:16px;box-shadow:inset 0 0 0 3px #8f4b28,0 8px 0 #4a200c}
-.rset .gr{height:44px;border-radius:10px;background:radial-gradient(circle,#2f1407 2px,transparent 2.6px) 0 0/11px 11px,#a35a31}
-.rset .scr{background:#17240f;color:#c5f5a4;border-radius:10px;padding:12px 14px;margin:12px 0;min-height:98px;font-size:17px;line-height:1.4;font-weight:600}.rset .scr small{display:block;font-size:13px;color:#93d572}
-.rset .kn{display:flex;align-items:center;justify-content:center;gap:18px}.rset .kn button{width:50px;height:50px;border:0;border-radius:50%;background:#e9c063;color:#3a1a08;display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:0 3px 0 #7c5a12}.rset .kn .pp{width:66px;height:66px;background:var(--hal)}.rset .kn svg{width:24px;height:24px;fill:currentColor}
-.radio :focus-visible{outline-color:#fff}
+/* Listen: a real transistor radio (brand/radio.webp, from a photo Navneet supplied) on a sunburst. The buttons sit on its speaker, the dial lights up while it plays. */
+.radio{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 32px;align-items:center;background:radial-gradient(circle at 76% 46%,rgba(255,240,200,.9),transparent 34%),repeating-conic-gradient(from 0deg at 76% 46%,#f0c469 0 7.5deg,#f6d78f 7.5deg 15deg);color:#3a1a08;border-radius:20px;padding:26px;margin:36px 0;box-shadow:inset 0 0 0 3px #7a3b1d,inset 0 0 0 7px #f9e4b2,inset 0 0 0 9px #7a3b1d}
+.radio>div:first-child{background:#fbeccb;border-radius:14px;padding:18px 20px;min-width:0}
+.radio h2{font:800 clamp(26px,3.4vw,36px)/1.25 Poppins,Mukta,sans-serif;margin:0 0 4px;color:#8a2f12}.radio p{margin:0 0 14px;color:#4a2a14;font-size:16px}
+.rset{width:100%;max-width:440px;margin:0 auto}
+.rset .set{position:relative}.rset img{display:block;width:100%;height:auto;filter:sepia(.32) saturate(1.15) drop-shadow(0 9px 7px rgba(58,26,8,.45))}
+.rset .set::before{content:"";position:absolute;z-index:1;left:3.4%;top:23%;width:93.4%;height:17%;background:radial-gradient(ellipse at 50% 60%,#ffc34d,#ff9a1f);mix-blend-mode:multiply;opacity:0;transition:opacity .5s}.rset.on .set::before{opacity:.85}
+.rset .kn{position:absolute;z-index:2;left:9.5%;top:49.5%;width:59.5%;height:47%;display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,16px)}
+.rset .kn button{flex:none;width:46px;height:46px;border:2px solid #6b4a1c;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fffbea,#f0dcae 55%,#c9a765);color:#3a1a08;display:grid;place-items:center;cursor:pointer;padding:0;box-shadow:0 3px 5px rgba(0,0,0,.5)}.rset .kn .pp{width:66px;height:66px;border-color:#5a1c08;background:radial-gradient(circle at 35% 28%,#f0703d,#c23c12 60%,#8f2608);color:#fff}.rset .kn button:active{transform:translateY(2px);box-shadow:0 1px 2px rgba(0,0,0,.5)}.rset .kn svg{width:24px;height:24px;fill:currentColor}.rset .kn .pp svg{width:30px;height:30px}
+.rset .scr{background:#2a1408;color:#ffd27a;border:3px solid #7a3b1d;border-radius:10px;padding:10px 14px;margin:14px 0 0;min-height:92px;font-size:17px;line-height:1.4;font-weight:600;box-shadow:inset 0 2px 10px #000}.rset .scr small{display:block;font-size:13px;color:#f0a848}
+.radio :focus-visible{outline:3px solid #091b44;outline-offset:2px}
 .hscroll{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
 .chipb{flex:none;min-height:44px;padding:6px 16px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);font:600 16px/1.2 Mukta,sans-serif;cursor:pointer}.chipb[aria-pressed=true]{background:var(--hal);border-color:var(--hal);color:#24160c}
-.radio .hscroll{flex-wrap:wrap}.radio .chipb{background:none;color:#fff;border-color:rgba(255,255,255,.4)}.radio .chipb[aria-pressed=true]{background:var(--hal);color:#24160c}
+.radio .hscroll{flex-wrap:wrap}.radio .chipb{background:#fff8e6;color:#3a1a08;border-color:#a8703a}.radio .chipb[aria-pressed=true]{background:#8a2f12;border-color:#8a2f12;color:#fff}
 /* News cards: a strip on the home page, one a screen at /reels/ */
 .c-politics{--c:#a63a1e}.c-india{--c:#86480a}.c-world{--c:#1d5480}.c-business{--c:#2a6248}.c-sports{--c:#35702f}.c-entertainment{--c:#7f2a62}.c-tech{--c:#2a3a80}.c-health{--c:#17686f}.c-education{--c:#7a5500}
 .rstrip{gap:14px;scroll-snap-type:x proximity;padding-bottom:4px}
@@ -207,7 +210,7 @@ body.v-reels footer{display:none}body.v-reels main.wrap{padding-block:12px 0}
 .bnav{display:none}
 @media(max-width:760px){.bnav{position:fixed;inset:auto 0 0;z-index:55;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#091b44;border-top:3px solid #ffb52e;padding-bottom:env(safe-area-inset-bottom)}.bnav :is(a,button){display:grid;justify-items:center;align-content:center;gap:2px;height:60px;padding:0;border:0;background:none;color:#dbe1f0;font:600 13px/1.25 Mukta,"Noto Sans Devanagari",system-ui,sans-serif;text-decoration:none;cursor:pointer}.bnav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.bnav .on{color:#ffb52e}.bnav :focus-visible{outline:3px solid #fff;outline-offset:-4px}body{padding-bottom:calc(63px + env(safe-area-inset-bottom))}}
 body.big:not(.v-reels) main{zoom:1.16}body.big .reel h2{font-size:28px;-webkit-line-clamp:4}body.big .reel .rd{font-size:20px}
-@media(max-width:860px){.lead,.radio,.studio,.calw{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.lead,.radio,.studio,.calw{grid-template-columns:minmax(0,1fr)}.radio{background:radial-gradient(circle at 50% 62%,rgba(255,240,200,.9),transparent 46%),repeating-conic-gradient(from 0deg at 50% 62%,#f0c469 0 7.5deg,#f6d78f 7.5deg 15deg)}}
 @media(max-width:760px){
 .strip,.logo small{display:none}.flogo small{display:block}
 header.mast .wrap{flex-wrap:wrap;gap:6px;padding-block:8px}.mast .logo .lm{height:24px;padding:4px 5px}.mast .logo .lw{height:auto;width:min(140px,33vw)}.mast .logo b{gap:7px}#sb{display:inline-grid}.search{display:none;order:9;width:100%}.mast.find .search{display:flex}.search input{width:100%}
@@ -223,7 +226,7 @@ main.wrap{padding-block:14px 28px}.sec{margin:30px 0 12px}
 .grid .card:nth-child(n+2)>div{display:grid;grid-template-columns:minmax(0,1fr) 112px;column-gap:14px;align-items:start}.grid .card:nth-child(n+2) .art{grid-area:1/2/span 3;aspect-ratio:1}.grid .card:nth-child(n+2) :is(.kick,h3,.meta){grid-column:1}.grid .card:nth-child(n+2) p:not(.kick){display:none}
 .card h3{font-size:19px;margin:2px 0 4px;text-wrap:pretty}.grid .card:nth-child(n+2) .art+.kick{margin-top:0}.side .card{grid-template-columns:minmax(0,1fr) 112px}.side .card .art{aspect-ratio:1}
 .blocks{grid-template-columns:minmax(0,1fr)}
-.radio{padding:18px 16px;margin:28px -16px;border-radius:0;gap:16px}.radio .hscroll{flex-wrap:nowrap;margin-inline:-16px;padding-inline:16px}.rset .gr{height:26px}
+.radio{padding:18px 16px;margin:28px -16px;border-radius:0;gap:16px}.radio .hscroll{flex-wrap:nowrap;margin-inline:-16px;padding-inline:16px}.radio>div:first-child{padding:14px 16px}
 .rstrip{margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}
 .mine{margin:28px -16px 0;border-radius:0;padding:16px}.mine .side{grid-template-columns:minmax(0,1fr)}
 .board{margin:28px -16px 0;border-width:8px 0;border-radius:0;padding:14px 16px 18px}.board .briefs{display:flex;overflow-x:auto;margin-inline:-16px;padding:10px 16px;scrollbar-width:none}.board .briefs li{flex:0 0 76vw}.board .sec{margin-bottom:6px}
@@ -520,12 +523,13 @@ function radio(){
   if(!L||!L.ok) return "";
   const has=SECTIONS.filter(([k])=>NEWS.some(n=>secOf(n)===k));
   return `<section class="radio" id="radio"><div><h2>${esc(T("radioH"))}</h2><p>${esc(T("radioP"))}</p><div class="hscroll" role="group" aria-label="${esc(T("sections"))}">${[["",T("stAll")]].concat(has.map(([k])=>[k,secName(k)])).map(([k,l])=>`<button type="button" class="chipb" data-station="${k}" aria-pressed="${k===station}">${esc(l)}</button>`).join("")}</div></div>
-  <div class="rset"><div class="gr"></div><div class="scr" id="scr"></div><div class="kn"><button type="button" data-radio="prev" aria-label="${esc(T("prevS"))}">${ic("prev")}</button><button type="button" class="pp" data-radio="play" id="rpp"></button><button type="button" data-radio="next" aria-label="${esc(T("nextS"))}">${ic("next")}</button></div></div></section>`;
+  <div class="rset"><div class="set"><img src="/brand/radio.webp" alt="" width="922" height="694" loading="lazy"><div class="kn"><button type="button" data-radio="prev" aria-label="${esc(T("prevS"))}">${ic("prev")}</button><button type="button" class="pp" data-radio="play" id="rpp"></button><button type="button" data-radio="next" aria-label="${esc(T("nextS"))}">${ic("next")}</button></div></div><div class="scr" id="scr"></div></div></section>`;
 }
 function paintRadio(){
   if(!$("#scr")) return;
   const s=L.state(), n=s.list[s.at];
   $("#scr").innerHTML=n?`<small>${esc(n.label)} · ${s.at+1}/${s.list.length}</small>${esc(n.h)}`:`<small>${esc(station?secName(station):T("stAll"))}</small>${esc(T("radioGo"))}`;
+  $("#radio .rset").classList.toggle("on",s.on);
   $("#rpp").innerHTML=ic(s.on?"pause":"play");$("#rpp").setAttribute("aria-label",s.on?"Pause":T("listen"));
 }
 if(L){L.on(paintRadio);
