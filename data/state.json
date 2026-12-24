@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-15T00:30:41+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-15T00:40:45+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-15T00:44:49+00:00",
    "headlines": 260,
@@ -2175,6 +2161,41 @@
   },
   {
    "at": "2026-12-24T01:21:37+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T02:34:29+00:00",
+   "mode": "manual",
+   "written": [
+    "bail-for-all-in-noida-workers-protest-cases-high-court-lets",
+    "patients-sent-back-without-treatment-in-ayodhya-as-doctors",
+    "yogi-in-prayagraj-today-scooters-for-624-bright-girls",
+    "rs-100-a-packet-against-a-cost-of-rs-400-kanpur-dehat",
+    "gorakhpur-loses-its-no-1-cleanliness-spot-in-up-to-bareilly",
+    "fir-against-100-teacher-job-aspirants-in-lucknow-police-to",
+    "a-locket-gave-the-dead-woman-back-her-name-hamirpur-police",
+    "aap-fills-all-117-seats-in-punjab-mann-s-aide-gets-sangrur",
+    "voting-ends-fighting-starts-bjp-and-congress-workers-clash",
+    "four-campaign-vehicles-about-2-500-km-dhami-sends-bjp-s",
+    "gaganyaan-s-first-test-flight-slips-to-2027-indians-will-go",
+    "red-alert-for-fog-in-delhi-this-morning-check-your-flight",
+    "railway-je-result-63-174-clear-first-round-for-4-487-posts",
+    "king-is-here-shah-rukh-khan-s-film-opens-today-with-8-56",
+    "cuttack-locked-down-for-tonight-s-t20-100-police-platoons",
+    "shimla-nearly-full-before-christmas-hotels-90-booked-as",
+    "nepal-says-goodbye-to-four-peacekeepers-killed-by-israeli",
+    "finish-on-time-or-face-action-rajasthan-cm-checks-60-day",
+    "gold-down-for-the-third-day-running-futures-at-rs-1-24-lakh"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-24T02:35:45+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
