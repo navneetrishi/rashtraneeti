@@ -33,6 +33,7 @@ DEFAULTS = {
     "base_url": "https://www.newswalas.com/",
     "publisher_name": "Newswalas",
     "contact_email": "",
+    "contact_phone": "",
     "grievance_officer": {"name": "", "email": ""},
     "postal_address": "",
     "adsense": {"client": "", "slots": {}},
@@ -448,10 +449,12 @@ POLICY = {
 """),
 "contact": ("संपर्क", "Contact", """
 <p>ख़बरों, सुधार, विज्ञापन या किसी और बात के लिए: {email_or_soon}।</p>
+{phone_hi}
 <p>शिकायत निवारण अधिकारी: {go}।</p>
 {address_hi}
 """, """
 <p>For news tips, corrections, advertising or anything else: {email_or_soon_en}.</p>
+{phone_en}
 <p>Grievance officer: {go_en}.</p>
 {address_en}
 """),
@@ -475,6 +478,8 @@ def _fill(cfg):
     email = (cfg.get("contact_email") or "").strip()
     go = cfg.get("grievance_officer") or {}
     addr = (cfg.get("postal_address") or "").strip()
+    phone = str(cfg.get("contact_phone") or "").strip()
+    tel = f'<a href="tel:{esc(re.sub(r"[^+0-9]", "", phone))}">{esc(phone)}</a>' if phone else ""
     mail = f'<a href="mailto:{esc(email)}">{esc(email)}</a>' if email else ""
     go_mail = (go.get("email") or email or "").strip()
     go_line = ", ".join(x for x in [esc(go.get("name", "")), f'<a href="mailto:{esc(go_mail)}">{esc(go_mail)}</a>' if go_mail else ""] if x)
@@ -505,6 +510,8 @@ def _fill(cfg):
         "contact_line_en": f"Contact: {mail}" if mail else "",
         "go": go_line or "विवरण जल्द यहां दिया जाएगा",
         "go_en": go_line or "details to be listed here shortly",
+        "phone_hi": f"<p>फ़ोन: {tel}</p>" if tel else "",
+        "phone_en": f"<p>Phone: {tel}</p>" if tel else "",
         "address_hi": f"<p>पता: {esc(addr)}</p>" if addr else "",
         "address_en": f"<p>Address: {esc(addr)}</p>" if addr else "",
     }

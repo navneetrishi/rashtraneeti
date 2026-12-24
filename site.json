@@ -3,7 +3,8 @@
   "base_url": "https://www.newswalas.com/",
   "publisher_name": "Newswalas",
   "contact_email": "connect@newswalas.com",
-  "grievance_officer": {"name": "", "email": ""},
+  "contact_phone": "+91 83685 73680",
+  "grievance_officer": {"name": "Navneet", "email": "connect@newswalas.com"},
   "postal_address": "",
   "adsense": {
     "client": "ca-pub-7442533821620700",

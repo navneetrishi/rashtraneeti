@@ -34,6 +34,7 @@ Local test without calling Claude: `pip install -r requirements.txt && python pi
 
 All ad and contact settings live in `site.json`. Edit it and push; the workflow rebuilds the site in about 2 minutes. Nothing ad-related shows on the site until these are filled in.
 
+- `contact_phone`: shown on the Contact page only.
 - `contact_email`, `grievance_officer` (name, email), `postal_address`: shown on the Contact, Corrections and Privacy pages. The IT Rules 2021 require digital news publishers to name a grievance officer.
 - `base_url`: change to `https://yourdomain.in/` once the custom domain is live.
 - `adsense.client`: the AdSense publisher ID (`ca-pub-…`). Setting it adds the AdSense verification meta tag, puts the AdSense script in the `<head>` of every page in `site/` (old story pages included), writes `ads.txt` and shows a cookie notice.
