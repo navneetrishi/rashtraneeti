@@ -1,0 +1,345 @@
+[
+ {
+  "region": "haryana",
+  "section": "india",
+  "category": "Crime",
+  "importance": 3,
+  "headline": "Bikers open fire at BJP leader's office in Rohtak; 22-year-old hit in the face, he may not have been the target",
+  "dek": "Former councillor Rajesh Pradhan is said to have ducked and escaped. Police are checking CCTV and have set up checkpoints across the district",
+  "body": [
+   "Men on motorcycles opened fire on the office of BJP leader and former councillor Rajesh Pradhan in Rohtak, and a 22-year-old man who was there was hit in the face. He is in the trauma centre of Rohtak's PGI hospital in a serious condition.",
+   "The injured man is Sonu, son of Balbir, from Baliana village. It is not clear why he was at the spot. He does not appear to be the person the attackers had come for.",
+   "Three or four young men came on bikes, according to accounts from the area. Pradhan is said to have been sitting outside the office playing cards. When he heard the shots he bent down, and the bullets missed him. But another version says it is not certain that he was there at that moment. Police have not settled this point yet.",
+   "A senior police officer said two people can be seen so far in the footage, and there could be more. Whether Pradhan was the target is part of the investigation, the officer said.",
+   "A team from IMT police station reached the spot and called forensic experts, who collected evidence from the office. Checkpoints were set up across the district to look for the attackers. No arrest had been reported till Friday evening.",
+   "Pradhan is said to have received threats earlier. Who sent them, and whether he had told the police about them, is not known. Police have not named any gang or given a motive.",
+   "Such attacks are a sensitive subject in Haryana. In recent years, traders, contractors and politicians in the state have faced extortion calls, often from gangs run by men sitting abroad or in jail. Shots fired at a house or an office are sometimes only meant to scare. There is no proof so far that this is one of those cases.",
+   "The attack is uncomfortable for the BJP government of Chief Minister Nayab Singh Saini, since the office belongs to a leader of his own party. For now, the first question is the health of a young man who was simply in the wrong place."
+  ],
+  "sources": [
+   {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/national/general-news/haryana-firing-at-bjp-leader-rajesh-pradhans-office-in-rohtak-22-year-old-youth-injured20261225185612/"
+   },
+   {
+    "name": "Haribhoomi",
+    "url": "https://www.haribhoomi.com/state-local/haryana/news/rohtak-men-motorcycle-opened-fire-outside-office-bjp-leader-and-former-councillor-rajesh-pradhan-127591"
+   },
+   {
+    "name": "Punjab Kesari",
+    "url": "https://haryana.punjabkesari.in/haryana/news/firing-at-bjp-leader-office-in-rohtak-2412847"
+   },
+   {
+    "name": "Prabhat Khabar",
+    "url": "https://www.prabhatkhabar.com/national/haryana-rohtak-bjp-leader-office-firing-22-year-old-youth-injured-cctv-suspects-captured"
+   }
+  ],
+  "photo": {
+   "file": "IMT_Chowk_Rohtak.jpg",
+   "caption": "IMT Chowk in Rohtak. File photo.",
+   "queries": [
+    {
+     "q": "Rohtak IMT chowk",
+     "caption": "IMT Chowk in Rohtak. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 25
+  },
+  "hindi": {
+   "headline": "रोहतक में भाजपा नेता के दफ़्तर पर फ़ायरिंग, 22 साल के युवक के चेहरे पर लगी गोली",
+   "dek": "पूर्व पार्षद राजेश प्रधान झुककर बचे, ऐसा बताया गया। पुलिस CCTV देख रही है, पूरे ज़िले में नाकेबंदी",
+   "body": [
+    "रोहतक में भाजपा नेता और पूर्व पार्षद राजेश प्रधान के दफ़्तर पर बाइक सवार बदमाशों ने गोलियां चला दीं। वहां मौजूद 22 साल के एक युवक के चेहरे पर गोली लगी। उसे गंभीर हालत में रोहतक PGI के ट्रॉमा सेंटर में भर्ती कराया गया है।",
+    "घायल युवक का नाम सोनू है। वह बलियाना गांव के बलबीर का बेटा है। वह वहां क्यों था, यह साफ़ नहीं है। लगता नहीं कि हमलावर उसे मारने आए थे।",
+    "इलाक़े से मिली जानकारी के मुताबिक़ तीन-चार युवक बाइक पर आए थे। बताया गया कि प्रधान दफ़्तर के बाहर ताश खेल रहे थे। गोली की आवाज़ सुनते ही वे झुक गए और बच गए। लेकिन एक दूसरी जानकारी में कहा गया है कि उस वक़्त उनका वहां होना पक्का नहीं है। पुलिस ने इस पर अभी कुछ साफ़ नहीं कहा है।",
+    "एक बड़े पुलिस अफ़सर ने बताया कि फ़ुटेज में अभी दो लोग दिख रहे हैं, लेकिन संख्या ज़्यादा भी हो सकती है। निशाना प्रधान ही थे या नहीं, इसकी जांच चल रही है।",
+    "IMT थाने की पुलिस मौक़े पर पहुंची और फ़ोरेंसिक टीम ने सबूत जुटाए। हमलावरों को पकड़ने के लिए पूरे ज़िले में नाके लगाए गए हैं। शुक्रवार शाम तक किसी के पकड़े जाने की ख़बर नहीं थी।",
+    "बताया जाता है कि प्रधान को पहले भी धमकियां मिली थीं। धमकी किसने दी और क्या उन्होंने पुलिस को बताया था, यह पता नहीं है। पुलिस ने न किसी गैंग का नाम लिया है, न हमले की वजह बताई है।",
+    "हरियाणा में ऐसे हमले नाज़ुक मुद्दा हैं। पिछले कुछ सालों में व्यापारियों, ठेकेदारों और नेताओं को रंगदारी के फ़ोन आते रहे हैं। अक्सर इनके पीछे विदेश या जेल में बैठे गैंगस्टर होते हैं। कई बार घर या दफ़्तर पर गोली सिर्फ़ डराने के लिए चलाई जाती है। यह मामला भी ऐसा ही है, इसका अभी कोई सबूत नहीं है।",
+    "हमला मुख्यमंत्री नायब सिंह सैनी की भाजपा सरकार के लिए परेशानी वाली बात है, क्योंकि दफ़्तर उन्हीं की पार्टी के नेता का है। फ़िलहाल सबसे बड़ी चिंता उस युवक की सेहत है, जो बस ग़लत वक़्त पर ग़लत जगह था।"
+   ]
+  }
+ },
+ {
+  "region": "bihar",
+  "section": "politics",
+  "category": "Government",
+  "importance": 3,
+  "headline": "Call 112 and police in 6 to 7 minutes: Bihar CM sets new target, 1,000 more vehicles to join",
+  "dek": "Villages are promised help within 10 minutes. Teams in cities now take about nine minutes, and up to 20 in rural areas",
+  "body": [
+   "Bihar Chief Minister Samrat Choudhary has told the police to reach people faster. Anyone who dials 112 in a city should get help within six to seven minutes, he said on Friday, and in far-off villages it should not take more than 10 minutes.",
+   "The present figures show how big the jump is. Teams in cities reach in about nine minutes on average, down from 14 to 15 minutes earlier. In villages it still takes 15 to 20 minutes. To close this gap, the state plans to add 1,000 new vehicles to the 112 fleet.",
+   "The number 112 is a single line for police, fire and ambulance. It works from any phone. The caller's location can be picked up by the control room, which then sends the nearest vehicle.",
+   "The Chief Minister was speaking on Good Governance Day, which is marked every year on Atal Bihari Vajpayee's birth anniversary. He said there would be zero tolerance on law and order, and that officers who are careless about public safety or public services would face strict action. Action has already been taken against 15 officials for ignoring people's complaints, he said.",
+   "The announcement came with several others on the same day. The state will allow buildings of up to 100 storeys if every flat has parking. It has received investment proposals worth Rs 5 lakh crore, and 30% of government purchases will be made from within Bihar. The government also wants the state to produce at least 30,000 megawatts of power by 2030.",
+   "A faster police response is easy to promise and hard to deliver. New vehicles need drivers, trained staff and fuel in every shift. Narrow lanes, broken village roads and winter fog slow them down too. Last December, the state's goal was to reach callers in 8 to 10 minutes.",
+   "The test will be whether the government publishes the response time of each district every month. Without that, a woman calling at midnight from a village in Araria will have no way to know if the promise covers her as well."
+  ],
+  "sources": [
+   {
+    "name": "UNI",
+    "url": "https://www.uniindia.com/east-india/admin-bihar-law-andamp-order-cm/289304"
+   },
+   {
+    "name": "Patna Press",
+    "url": "https://patnapress.com/bihar-dial-112-emergency-response-time-samrat-choudhary/"
+   },
+   {
+    "name": "Swatantra Prabhat",
+    "url": "https://swatantraprabhat.com/article/198899/dial-112-help-to-reach-within-6-7-minutes-in-bihar--1-000-new-vehicles-to-be-added"
+   }
+  ],
+  "photo": {
+   "file": "Samrat_Chaudhary_taking_oath_as_Chief_Minister_of_Bihar.jpg",
+   "caption": "Samrat Choudhary signs the register after taking oath as Bihar Chief Minister in April 2026. File photo.",
+   "queries": [
+    {
+     "q": "Bihar Police vehicle",
+     "caption": "A Bihar Police vehicle. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 25
+  },
+  "hindi": {
+   "headline": "112 पर कॉल करो, 6-7 मिनट में पहुंचेगी पुलिस: बिहार CM का नया लक्ष्य, 1,000 नई गाड़ियां आएंगी",
+   "dek": "गांवों में 10 मिनट के अंदर मदद का वादा। अभी शहरों में क़रीब नौ और गांवों में 20 मिनट तक लगते हैं",
+   "body": [
+    "बिहार के मुख्यमंत्री सम्राट चौधरी ने पुलिस से कहा है कि लोगों तक और जल्दी पहुंचे। शुक्रवार को उन्होंने कहा कि शहर में 112 पर फ़ोन करने वाले को छह से सात मिनट में मदद मिलनी चाहिए। दूर के गांवों में भी 10 मिनट से ज़्यादा नहीं लगने चाहिए।",
+    "आज के आंकड़े देखें तो लक्ष्य बड़ा है। शहरों में टीम औसतन क़रीब नौ मिनट में पहुंचती है। पहले 14 से 15 मिनट लगते थे। गांवों में अब भी 15 से 20 मिनट लग जाते हैं। इसे कम करने के लिए 112 के बेड़े में 1,000 नई गाड़ियां जोड़ी जाएंगी।",
+    "112 पुलिस, फ़ायर ब्रिगेड और एंबुलेंस, तीनों का एक ही नंबर है। यह किसी भी फ़ोन से मिलता है। कंट्रोल रूम फ़ोन करने वाले की जगह देखकर सबसे पास की गाड़ी भेजता है।",
+    "मुख्यमंत्री सुशासन दिवस पर बोल रहे थे, जो हर साल अटल बिहारी वाजपेयी की जयंती पर मनाया जाता है। उन्होंने कहा कि क़ानून-व्यवस्था पर कोई ढिलाई नहीं चलेगी। सुरक्षा या जनता के काम में लापरवाही करने वाले अफ़सरों पर सख़्त कार्रवाई होगी। उनके मुताबिक़ लोगों की शिकायतों को नज़रअंदाज़ करने पर 15 अफ़सरों पर कार्रवाई हो चुकी है।",
+    "उसी दिन कई और ऐलान भी हुए। हर फ़्लैट के लिए पार्किंग हो तो 100 मंज़िल तक की इमारत बन सकेगी। राज्य को 5 लाख करोड़ रुपये के निवेश के प्रस्ताव मिले हैं और सरकारी ख़रीद का 30% हिस्सा बिहार से ही लिया जाएगा। 2030 तक कम से कम 30,000 मेगावाट बिजली बनाने का भी लक्ष्य है।",
+    "जल्दी पहुंचने का वादा करना आसान है, निभाना मुश्किल। नई गाड़ियों के लिए हर शिफ़्ट में ड्राइवर, ट्रेंड स्टाफ़ और ईंधन चाहिए। तंग गलियां, टूटी सड़कें और सर्दी का कोहरा भी रफ़्तार घटाते हैं। पिछले दिसंबर में राज्य ने 8 से 10 मिनट में पहुंचने का लक्ष्य रखा था।",
+    "असली कसौटी यह होगी कि सरकार हर महीने हर ज़िले का समय बताती है या नहीं। वरना अररिया के किसी गांव से आधी रात को फ़ोन करने वाली महिला कैसे जानेगी कि यह वादा उसके लिए भी है।"
+   ]
+  }
+ },
+ {
+  "region": "west-bengal",
+  "section": "politics",
+  "category": "Courts",
+  "importance": 4,
+  "headline": "'How much security does he need?': BJP targets Abhishek Banerjee after High Court gives him Y category cover for now",
+  "dek": "The Calcutta High Court said the state did not review the TMC MP's safety properly, even after an attack on him. He wants his Z-plus cover back",
+  "body": [
+   "A court order on Abhishek Banerjee's security has started a new round of sparring in West Bengal. The Calcutta High Court on Thursday told the state to review the threat to the Trinamool Congress MP afresh, and to give him Y category security until that is done. BJP leaders replied on Friday.",
+   "'How much security does he need?' asked minister Dilip Ghosh, who said the MP does not step out of his house. State BJP president Samik Bhattacharya was more measured. 'People will judge it,' he said, asking them to look at what they themselves had gone through.",
+   "Security for leaders in India comes in grades. Z-plus is among the highest, with a large team of armed guards all day. Y is a much smaller team and X is the lowest, usually with only a few personnel. Abhishek had Z-plus when his party ruled the state. It was cut to X in May this year, after the BJP came to power.",
+   "So the court has moved him one step up from X, but it has not given him Z-plus. That request will depend on the new review.",
+   "Justice Krishna Rao was critical of how the state had handled the matter. The authorities did not consider the MP's request in a proper manner, the court noted, despite its earlier direction and despite an attack on him in the presence of police. That refers to the attack on his car at Joka on December 12.",
+   "The case has travelled a long way. In November the High Court asked a state committee to look at his security again. Abhishek was not satisfied and went to the Supreme Court. On December 17, the state told the top court that it would review the threat, and the Supreme Court sent the matter back to the High Court.",
+   "Abhishek has said that he moved court to protect his constitutional right, and that his cover may never have been withdrawn if he had sided with the BJP. The BJP says security is given for a real threat and not as a mark of status.",
+   "The state can change the cover after the review, in line with the rules. Until then, the Y category guards will stay with him."
+  ],
+  "sources": [
+   {
+    "name": "Bar and Bench",
+    "url": "https://www.barandbench.com/news/calcutta-high-court-orders-fresh-security-review-for-tmc-mp-abhishek-banerjee-orders-y-category-security-for-now"
+   },
+   {
+    "name": "ANI: Ghosh",
+    "url": "https://www.aninews.in/news/national/politics/8220how-much-security-does-he-need8221-bjps-dilip-ghosh-slams-abhishek-banerjees-demand-for-z-security-cover20261225095046/"
+   },
+   {
+    "name": "ANI: Bhattacharya",
+    "url": "https://www.aninews.in/news/national/general-news/8220people-will-judge-it8221-wb-bjp-president-samik-bhattacharya-on-downgrade-of-abhishek-banerjees-security-cover-from-x-to-y-category20261225172649/"
+   },
+   {
+    "name": "The Week",
+    "url": "https://www.theweek.in/news/india/2026/12/24/abhishek-banerjee-security-row-calcutta-high-court-asks-west-bengal-government-to-consider-y-category-cover.html"
+   }
+  ],
+  "photo": {
+   "file": "",
+   "queries": [
+    {
+     "person": "Abhishek Banerjee (politician)",
+     "caption": "Trinamool Congress MP Abhishek Banerjee. File photo."
+    },
+    {
+     "q": "Calcutta High Court building",
+     "caption": "The Calcutta High Court. File photo."
+    }
+   ],
+   "caption": "",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 25
+  },
+  "hindi": {
+   "headline": "'कितनी सुरक्षा चाहिए उन्हें?': अभिषेक बनर्जी को Y कैटेगरी मिलने पर भाजपा का निशाना",
+   "dek": "कलकत्ता हाईकोर्ट ने कहा- राज्य ने हमले के बाद भी TMC सांसद की सुरक्षा की ठीक से समीक्षा नहीं की। अभिषेक Z प्लस वापस चाहते हैं",
+   "body": [
+    "अभिषेक बनर्जी की सुरक्षा पर कोर्ट के आदेश के बाद पश्चिम बंगाल में फिर सियासी बहस छिड़ गई है। कलकत्ता हाईकोर्ट ने गुरुवार को राज्य सरकार से कहा कि तृणमूल कांग्रेस सांसद को ख़तरे की नए सिरे से समीक्षा करे। तब तक उन्हें Y कैटेगरी की सुरक्षा दी जाए। शुक्रवार को भाजपा नेताओं ने इस पर जवाब दिया।",
+    "मंत्री दिलीप घोष ने पूछा कि उन्हें आख़िर कितनी सुरक्षा चाहिए। उन्होंने कहा कि सांसद तो घर से निकलते ही नहीं। प्रदेश भाजपा अध्यक्ष समिक भट्टाचार्य ने संभलकर बात की। उन्होंने कहा कि फ़ैसला लोग करेंगे, अपने अनुभव के हिसाब से।",
+    "देश में नेताओं की सुरक्षा के अलग-अलग दर्जे हैं। Z प्लस सबसे ऊंचे दर्जों में है, जिसमें हथियारबंद जवानों की बड़ी टीम रहती है। Y में टीम काफ़ी छोटी होती है और X सबसे नीचे है। राज्य में अपनी पार्टी की सरकार के समय अभिषेक के पास Z प्लस थी। भाजपा के सत्ता में आने के बाद इस साल मई में इसे घटाकर X कर दिया गया।",
+    "यानी कोर्ट ने उन्हें X से एक दर्जा ऊपर किया है, Z प्लस नहीं दी है। उस पर फ़ैसला नई समीक्षा के बाद होगा।",
+    "जस्टिस कृष्णा राव ने राज्य के रवैये पर सवाल उठाए। कोर्ट ने कहा कि पहले के निर्देश और पुलिस की मौजूदगी में हुए हमले के बाद भी सांसद की मांग पर ठीक से विचार नहीं हुआ। इशारा 12 दिसंबर को जोका में उनकी कार पर हुए हमले की तरफ़ था।",
+    "मामला लंबा चला है। नवंबर में हाईकोर्ट ने राज्य की कमेटी से सुरक्षा पर दोबारा विचार करने को कहा था। अभिषेक संतुष्ट नहीं हुए और सुप्रीम कोर्ट गए। 17 दिसंबर को राज्य ने सुप्रीम कोर्ट में कहा कि वह ख़तरे की समीक्षा करेगा। इसके बाद मामला वापस हाईकोर्ट आ गया।",
+    "अभिषेक का कहना है कि वे अपने संवैधानिक हक़ के लिए कोर्ट गए। उनके मुताबिक़ वे भाजपा के साथ होते तो शायद सुरक्षा कभी नहीं हटती। भाजपा का कहना है कि सुरक्षा असली ख़तरे पर मिलती है, रुतबे के लिए नहीं।",
+    "समीक्षा के बाद राज्य नियमों के मुताबिक़ सुरक्षा बदल सकता है। तब तक Y कैटेगरी के जवान उनके साथ रहेंगे।"
+   ]
+  },
+  "translation": {
+   "headline": "'কত নিরাপত্তা চাই ওঁর?': হাই কোর্টের নির্দেশে অভিষেকের ওয়াই ক্যাটেগরি, কটাক্ষ বিজেপির",
+   "dek": "হামলার পরেও তৃণমূল সাংসদের নিরাপত্তা ঠিকমতো খতিয়ে দেখেনি রাজ্য, বলল কলকাতা হাই কোর্ট। জেড প্লাস ফেরত চান অভিষেক",
+   "body": [
+    "অভিষেক বন্দ্যোপাধ্যায়ের নিরাপত্তা নিয়ে আদালতের নির্দেশের পর রাজ্য রাজনীতিতে নতুন তরজা শুরু হয়েছে। বৃহস্পতিবার কলকাতা হাই কোর্ট রাজ্যকে বলেছে, তৃণমূল সাংসদের ঝুঁকি নতুন করে খতিয়ে দেখতে হবে। তত দিন তাঁকে ওয়াই ক্যাটেগরির নিরাপত্তা দিতে হবে। শুক্রবার এ নিয়ে মুখ খুললেন বিজেপি নেতারা।",
+    "মন্ত্রী দিলীপ ঘোষের প্রশ্ন, 'কত নিরাপত্তা চাই ওঁর?' তাঁর দাবি, সাংসদ তো বাড়ি থেকেই বেরোন না। রাজ্য বিজেপি সভাপতি শমীক ভট্টাচার্য বলেন, মানুষই এর বিচার করবেন, নিজেদের অভিজ্ঞতা দিয়ে।",
+    "দেশে নেতাদের নিরাপত্তার নানা স্তর আছে। জেড প্লাস সবচেয়ে উঁচু স্তরগুলির একটি, সঙ্গে থাকে সশস্ত্র রক্ষীদের বড় দল। ওয়াই স্তরে রক্ষী অনেক কম, এক্স সবচেয়ে নীচে। রাজ্যে তৃণমূল সরকার থাকার সময় অভিষেক জেড প্লাস পেতেন। বিজেপি ক্ষমতায় আসার পর এ বছর মে মাসে তা কমিয়ে এক্স করা হয়।",
+    "অর্থাৎ আদালত তাঁকে এক্স থেকে এক ধাপ উপরে তুলেছে, জেড প্লাস দেয়নি। সেই সিদ্ধান্ত নতুন পর্যালোচনার উপর নির্ভর করবে।",
+    "বিচারপতি কৃষ্ণা রাও রাজ্যের ভূমিকার সমালোচনা করেছেন। আদালত বলেছে, আগের নির্দেশ এবং পুলিশের সামনে হামলার ঘটনার পরেও সাংসদের আবেদন ঠিকভাবে বিবেচনা করা হয়নি। ১২ ডিসেম্বর জোকায় তাঁর গাড়িতে হামলার কথাই এখানে বলা হয়েছে।",
+    "নভেম্বরে হাই কোর্ট রাজ্যের কমিটিকে নিরাপত্তার বিষয়টি আবার দেখতে বলেছিল। অভিষেক সন্তুষ্ট না হয়ে সুপ্রিম কোর্টে যান। ১৭ ডিসেম্বর রাজ্য সুপ্রিম কোর্টে জানায়, ঝুঁকি আবার খতিয়ে দেখা হবে। এর পর মামলা ফেরে হাই কোর্টে।",
+    "অভিষেকের বক্তব্য, সাংবিধানিক অধিকার রক্ষার জন্যই তিনি আদালতে গিয়েছেন। বিজেপির সঙ্গে থাকলে হয়তো তাঁর নিরাপত্তা কখনও তোলা হত না। বিজেপির কথা, নিরাপত্তা দেওয়া হয় সত্যিকারের ঝুঁকি দেখে, মর্যাদার চিহ্ন হিসেবে নয়।",
+    "পর্যালোচনার পরে রাজ্য নিয়ম মেনে নিরাপত্তার স্তর বদলাতে পারে। তত দিন ওয়াই ক্যাটেগরির রক্ষীরাই তাঁর সঙ্গে থাকবেন।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "business",
+  "category": "Economy",
+  "importance": 3,
+  "headline": "Small businesses need Rs 29.2 lakh crore more than banks are giving them, and medium firms are the worst hit",
+  "dek": "SIDBI's yearly report says banks and other formal lenders meet Rs 67.6 lakh crore of the demand. It surveyed 2,136 firms in 26 states",
+  "body": [
+   "Ask the owner of a small factory what holds the business back and the answer is often the same: money that comes late, or does not come at all. A new report puts a number on this problem. India's micro, small and medium enterprises are short of Rs 29.2 lakh crore in loans.",
+   "The figure is from the yearly MSME report of the Small Industries Development Bank of India, or SIDBI, the government-backed bank for small industry.",
+   "This is how the sum works. All the money that these firms could want to borrow comes to Rs 127 lakh crore. Of this, about Rs 96.8 lakh crore is demand that banks and other formal lenders could realistically serve. They have given Rs 67.6 lakh crore. The remaining Rs 29.2 lakh crore is the gap.",
+   "Medium-sized firms have the biggest hole, at Rs 11.7 lakh crore. Small firms are short of Rs 10.2 lakh crore and micro firms, the tiniest ones, of Rs 7.3 lakh crore. This is unusual, because most talk about loans is about the smallest shops and units.",
+   "What happens when a bank says no? Many owners turn to moneylenders, relatives or suppliers who give goods on credit at a higher price. That eats up profit, and the plan to buy a new machine or hire two more people is dropped.",
+   "The report also has better news. SIDBI spoke to 2,136 firms in 26 states. Of the manufacturers, 45% were rated high on capability, 49% were in the middle and only 6% were low. More firms are using digital tools and newer technology than before.",
+   "The firms said they need three things to grow: buyers, skilled workers and money on time.",
+   "The gap has not moved much. A SIDBI study in May 2025 had put it at about Rs 30 lakh crore, or 24% of the demand, though the two studies are not strictly comparable.",
+   "For an owner looking for a loan now, clean GST returns and regular digital payments help, since many lenders look at these instead of asking only for property papers. Registration on the government's Udyam portal is free and is needed for most schemes meant for small firms."
+  ],
+  "sources": [
+   {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/business/indias-msmes-face-rs-292-lakh-crore-credit-gap-despite-growing-digital-and-technological-capabilities-sidbi20261225185038/"
+   },
+   {
+    "name": "BW Businessworld",
+    "url": "https://www.businessworld.in/article/msme-credit-gap-at-rs-29-2-lakh-cr-medium-firms-face-biggest-shortfall-sidbi-639949"
+   },
+   {
+    "name": "SME Street",
+    "url": "https://smestreet.in/msme-opportunities/sidbi-msme-report-2025-26-credit-gap-competitiveness-12947265"
+   }
+  ],
+  "photo": {
+   "file": "Wooden_toy-making_workshop,_Sawantwadi,_Maharashtra.jpg",
+   "caption": "A small workshop making wooden toys in Sawantwadi, Maharashtra. File photo.",
+   "queries": [
+    {
+     "q": "workshop India small industry",
+     "caption": "A small workshop in India. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 25
+  },
+  "hindi": {
+   "headline": "छोटे कारोबारों को 29.2 लाख करोड़ का क़र्ज़ नहीं मिल रहा, सबसे ज़्यादा परेशान मझोली कंपनियां",
+   "dek": "सिडबी की सालाना रिपोर्ट: बैंक और दूसरी संस्थाएं 67.6 लाख करोड़ ही दे रही हैं। 26 राज्यों की 2,136 कंपनियों से हुई बात",
+   "body": [
+    "किसी छोटे कारख़ाने के मालिक से पूछिए कि काम क्यों नहीं बढ़ रहा, तो जवाब अक्सर एक ही होता है: पैसा देर से मिलता है या मिलता ही नहीं। एक नई रिपोर्ट ने इस परेशानी का हिसाब लगाया है। देश के छोटे और मझोले कारोबारों को 29.2 लाख करोड़ रुपये का क़र्ज़ कम मिल रहा है।",
+    "यह आंकड़ा भारतीय लघु उद्योग विकास बैंक, यानी सिडबी की सालाना MSME रिपोर्ट का है। सिडबी छोटे उद्योगों के लिए बना सरकारी मदद वाला बैंक है।",
+    "हिसाब कुछ ऐसे है। ये कारोबार कुल 127 लाख करोड़ रुपये तक का क़र्ज़ लेना चाह सकते हैं। इसमें से क़रीब 96.8 लाख करोड़ की मांग बैंक और दूसरी संस्थाएं पूरी कर सकती हैं। लेकिन दिए हैं 67.6 लाख करोड़। बाक़ी 29.2 लाख करोड़ की कमी है।",
+    "सबसे बड़ी कमी मझोली कंपनियों के लिए है, 11.7 लाख करोड़ रुपये। छोटी कंपनियों के लिए यह 10.2 लाख करोड़ और सबसे छोटी यानी माइक्रो इकाइयों के लिए 7.3 लाख करोड़ है। यह बात थोड़ी चौंकाती है, क्योंकि क़र्ज़ की चर्चा अक्सर सबसे छोटी दुकानों और इकाइयों की होती है।",
+    "बैंक मना कर दे तो क्या होता है? कई मालिक साहूकार या रिश्तेदारों के पास जाते हैं। कुछ सप्लायर से महंगे दाम पर उधार माल लेते हैं। इससे मुनाफ़ा घटता है और नई मशीन लेने या दो लोग और रखने का इरादा टल जाता है।",
+    "रिपोर्ट में अच्छी बात भी है। सिडबी ने 26 राज्यों की 2,136 कंपनियों से बात की। सामान बनाने वाली इकाइयों में 45% की क्षमता ऊंची, 49% की बीच की और सिर्फ़ 6% की कम पाई गई। डिजिटल तरीक़े और नई तकनीक का इस्तेमाल भी बढ़ा है।",
+    "कंपनियों ने कहा कि बढ़ने के लिए उन्हें तीन चीज़ें चाहिए: ख़रीदार, हुनरमंद लोग और समय पर पैसा।",
+    "कमी में ज़्यादा फ़र्क़ नहीं आया है। मई 2025 की सिडबी की एक रिपोर्ट में यह क़रीब 30 लाख करोड़, यानी मांग का 24% थी। हालांकि दोनों रिपोर्टों का तरीक़ा अलग है।",
+    "अभी क़र्ज़ चाहिए तो GST रिटर्न समय पर भरें और डिजिटल पेमेंट का रिकॉर्ड रखें। कई संस्थाएं अब सिर्फ़ ज़मीन के काग़ज़ नहीं, ये चीज़ें भी देखती हैं। सरकार के उद्यम पोर्टल पर रजिस्ट्रेशन मुफ़्त है और छोटे कारोबार की ज़्यादातर योजनाओं के लिए ज़रूरी है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "tech",
+  "category": "Artificial intelligence",
+  "importance": 3,
+  "headline": "Your AI assistant pays the wrong person. Who is to blame? Government puts 26 questions to the public",
+  "dek": "The IT Ministry's paper asks if India needs a separate AI law and suggests an 'off switch' for AI agents. Comments are open till January 31",
+  "body": [
+   "Imagine telling an AI assistant on your phone to book a train ticket, and it books ten, or sends money to a cheat. Who should pay for that mistake: you, the app, or the company that made the AI? The government has said it does not have a final answer yet, and wants yours.",
+   "The Ministry of Electronics and Information Technology has put out a 20-page paper on how artificial intelligence should be regulated in India. It has 26 questions in six parts. People, companies and researchers can send replies up to January 31, 2027.",
+   "The part on 'AI agents' is the most interesting for ordinary users. These are programmes that do not just answer questions but act for you. They can make payments, share your data and even say 'I agree' on your behalf. The paper asks how blame should be divided when an agent goes beyond what it was allowed to do, or is tricked by somebody else.",
+   "It lists some safeguards. Every agent could have an identity that can be checked. The user could give it limited permission and take it back at any time. A record of each action would be kept. A human would have to approve big steps, and there would be a way to shut the agent down.",
+   "The paper also looks at deepfakes, fraud by impersonation, fake intimate images and unfair decisions by machines in important matters. It asks if powerful models should be tested before release, and if India should have an AI safety institute.",
+   "Does this mean a new law is coming? Not necessarily. The options run from using existing laws more strictly, to small changes, to rules for each sector, to a full AI law. The paper warns against holding companies responsible for every harmful output, whatever the reason.",
+   "India already changed its IT rules in February this year to deal with deepfakes and AI-made content.",
+   "Replies can be sent through the MyGov portal. Until there are clear rules, a simple habit is useful: do not link an AI app to your main bank account, set a low payment limit, and never let it approve a payment on its own."
+  ],
+  "sources": [
+   {
+    "name": "PPC Land",
+    "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+   },
+   {
+    "name": "Inc42",
+    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+   },
+   {
+    "name": "The Hans India",
+    "url": "https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376"
+   },
+   {
+    "name": "eGov",
+    "url": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/"
+   }
+  ],
+  "photo": {
+   "file": "",
+   "queries": [
+    {
+     "q": "UPI payment QR code India",
+     "caption": "A UPI payment in India. File photo."
+    },
+    {
+     "q": "smartphone payment India shop",
+     "caption": "A phone payment at a shop in India. File photo."
+    },
+    {
+     "q": "Electronics Niketan New Delhi",
+     "caption": "Electronics Niketan, the IT Ministry's office in New Delhi. File photo."
+    }
+   ],
+   "caption": "",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 25
+  },
+  "hindi": {
+   "headline": "AI असिस्टेंट ने ग़लत आदमी को पैसे भेज दिए तो ज़िम्मेदार कौन? सरकार ने जनता से पूछे 26 सवाल",
+   "dek": "IT मंत्रालय के पेपर में सवाल- क्या AI के लिए अलग क़ानून चाहिए? AI एजेंट बंद करने के तरीक़े का भी सुझाव, 31 जनवरी तक दें राय",
+   "body": [
+    "सोचिए, आपने फ़ोन के AI असिस्टेंट से एक ट्रेन टिकट बुक करने को कहा और उसने दस कर दिए। या किसी ठग को पैसे भेज दिए। नुक़सान कौन भरेगा: आप, ऐप या AI बनाने वाली कंपनी? सरकार के पास अभी इसका पक्का जवाब नहीं है और वह आपकी राय चाहती है।",
+    "इलेक्ट्रॉनिक्स और IT मंत्रालय ने 20 पन्नों का एक पेपर जारी किया है। इसमें पूछा गया है कि देश में आर्टिफ़िशियल इंटेलिजेंस पर नियम कैसे बनें। छह हिस्सों में 26 सवाल हैं। आम लोग, कंपनियां और रिसर्चर 31 जनवरी 2027 तक जवाब भेज सकते हैं।",
+    "आम यूज़र के लिए सबसे काम का हिस्सा 'AI एजेंट' वाला है। ये ऐसे प्रोग्राम हैं जो सिर्फ़ जवाब नहीं देते, आपकी तरफ़ से काम भी करते हैं। ये पेमेंट कर सकते हैं, आपका डेटा शेयर कर सकते हैं और आपकी जगह 'मंज़ूर है' भी कह सकते हैं। सवाल यह है कि एजेंट अपनी हद से आगे बढ़ जाए या कोई उसे बहका दे तो ज़िम्मेदारी किसकी होगी।",
+    "पेपर में बचाव के कुछ तरीक़े सुझाए गए हैं। हर एजेंट की ऐसी पहचान हो जिसे जांचा जा सके। यूज़र सीमित इजाज़त दे और जब चाहे वापस ले ले। हर काम का रिकॉर्ड रहे। बड़े क़दम से पहले इंसान की मंज़ूरी ज़रूरी हो और एजेंट को बंद करने का तरीक़ा भी हो।",
+    "इसमें डीपफ़ेक, किसी और का रूप धरकर ठगी, फ़र्ज़ी अश्लील तस्वीरें और मशीनों के भेदभाव वाले फ़ैसलों की भी बात है। यह भी पूछा गया है कि क्या ताक़तवर AI मॉडल को बाज़ार में लाने से पहले जांचा जाए और क्या देश में AI सेफ़्टी इंस्टीट्यूट बने।",
+    "तो क्या नया क़ानून आ रहा है? ज़रूरी नहीं। रास्ते कई हैं: मौजूदा क़ानूनों को सख़्ती से लागू करना, छोटे बदलाव, हर सेक्टर के अलग नियम या पूरा AI क़ानून। पेपर यह भी कहता है कि हर ग़लत नतीजे के लिए कंपनी को ज़िम्मेदार ठहराना ठीक नहीं होगा।",
+    "डीपफ़ेक और AI से बने कंटेंट को लेकर सरकार इसी साल फ़रवरी में IT नियम बदल चुकी है।",
+    "राय MyGov पोर्टल पर भेजी जा सकती है। जब तक साफ़ नियम नहीं बनते, एक आदत काम आएगी: AI ऐप को अपने मुख्य बैंक खाते से न जोड़ें, पेमेंट की लिमिट कम रखें और उसे अपने आप पेमेंट करने की इजाज़त न दें।"
+   ]
+  }
+ }
+]
