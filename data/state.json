@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-16T00:49:48+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-16T06:31:10+00:00",
-   "mode": "manual",
-   "written": [
-    "punjab-assembly-s-special-session-on-gujarat-gurdwara",
-    "sanjay-nishad-meets-yogi-for-15-minutes-and-says-we-are-with",
-    "hemant-soren-calls-india-bloc-legislators-to-plan",
-    "chhattisgarh-assembly-vandalism-sarva-adivasi-samaj-leaders",
-    "yogi-s-three-district-day-rs-1-050-crore-of-projects-and-a",
-    "41-424-new-home-guards-get-appointment-letters-in-lucknow-as",
-    "no-reply-in-30-days-means-approval-on-day-31-samrat",
-    "asansol-mine-toll-jumps-to-18-as-rescuers-find-10-more",
-    "modi-in-brussels-to-sign-india-eu-trade-deal-zero-duty-on",
-    "sensex-slides-nearly-490-points-in-morning-trade-as-global",
-    "bought-a-car-or-bike-policy-this-week-irdai-s-new-four-part",
-    "meta-launches-its-ai-agent-muse-in-india-days-after-pushing",
-    "ipl-auction-under-way-in-goa-hetmyer-goes-to-sunrisers-at",
-    "after-a-hard-fought-test-draw-mandhana-s-india-open-three",
-    "iran-offers-to-reopen-strait-of-hormuz-within-two-days-if"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-16T06:32:08+00:00",
    "headlines": 260,
@@ -2217,6 +2186,41 @@
   },
   {
    "at": "2026-12-25T02:25:22+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T02:36:14+00:00",
+   "mode": "manual",
+   "written": [
+    "midnight-intro-of-juniors-at-lucknow-university-hostel-four",
+    "free-seats-in-private-schools-up-forms-open-january-1-5-40",
+    "ghaziabad-meerut-and-muzaffarnagar-to-get-a-direct-train-to",
+    "nine-floating-bridges-are-ready-at-magh-mela-but-closed",
+    "no-garbage-van-in-50-of-kanpur-s-110-wards-city-climbs-to",
+    "promised-to-double-people-s-money-man-wanted-in-27-cheating",
+    "woman-constable-in-budaun-accuses-her-own-station-chief-of",
+    "foreign-investors-may-own-up-to-49-of-government-banks",
+    "trafficking-survivors-plan-can-t-remain-on-paper-supreme",
+    "message-a-whatsapp-user-from-arattai-government-wants-chat",
+    "cummins-and-hazlewood-are-back-as-australia-fight-to-save",
+    "may-this-peace-of-christmas-grow-pope-leo-prays-for-a",
+    "dead-crows-at-two-dhanbad-campuses-had-bird-flu-poultry",
+    "two-patients-die-as-doctors-strike-hits-patna-s-igims",
+    "mp-government-offices-to-open-half-an-hour-early-from",
+    "attack-on-delhi-cm-rekha-gupta-two-accused-to-stay-in-jail",
+    "snow-for-uttarakhand-s-hills-from-today-orange-alert-in-all",
+    "people-should-not-have-to-keep-coming-back-rajasthan-cm",
+    "they-have-done-wonders-on-tv-saini-attacks-aap-government-in"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T02:36:40+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
