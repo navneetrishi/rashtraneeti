@@ -1,41 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-16T23:57:45+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-17T00:30:55+00:00",
-   "mode": "manual",
-   "written": [
-    "election-commission-sets-january-7-poll-for-12-up",
-    "amit-shah-meets-5-506-shakti-kendra-workers-in-varanasi-sets",
-    "chhattisgarh-assembly-vandalism-intelligence-chief-raipur",
-    "kamal-kishore-sharma-murder-chandigarh-police-identify-two",
-    "j-k-lg-manoj-sinha-nominates-five-members-to-the-assembly",
-    "himachal-spends-rs-1-000-crore-a-year-on-treatment-outside",
-    "delhi-to-host-the-world-robot-olympiad-international-final",
-    "bhajan-lal-sharma-tours-mewar-reviews-haldighati-memorial",
-    "ayushman-row-in-haryana-assembly-saini-says-no-poor-family",
-    "silkyara-hero-arnold-dix-joins-chinakuri-mine-rescue-as-toll",
-    "ipl-auction-ends-with-68-players-sold-for-rs-223-25-crore",
-    "rupee-slips-12-paise-to-92-11-a-dollar-as-oil-climbs-and-the",
-    "nvidia-buys-a-14-04-stake-in-l-t-s-ai-infrastructure-arm-ltn",
-    "avengers-doomsday-opens-in-india-today-with-about-rs-225",
-    "miami-g20-ends-with-a-doral-declaration-that-leaves-out",
-    "health-ministry-year-end-review-full-immunisation-at-98-for"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-17T00:31:50+00:00",
    "headlines": 260,
@@ -2247,6 +2215,40 @@
   },
   {
    "at": "2026-12-25T11:44:43+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T14:35:05+00:00",
+   "mode": "manual",
+   "written": [
+    "two-new-floating-bridges-to-arail-37-000-toilets-450-ai",
+    "make-your-own-pm-take-the-regiment-too-akhilesh-s-line-in",
+    "rahul-and-priyanka-gandhi-ask-modi-why-the-silence-after-up",
+    "taking-a-train-to-delhi-on-saturday-tejas-gomti-among-dozens",
+    "she-kept-saying-no-to-her-husband-s-demand-and-was-strangled",
+    "kidnapped-on-her-way-to-a-shop-held-for-36-hours-kanpur",
+    "we-met-the-commissioner-the-envoy-the-cm-sister-of-kanpur",
+    "delhi-to-haridwar-in-2-5-hours-new-six-lane-haridwar-spur",
+    "not-one-crpf-jawan-killed-in-2026-shah-in-neemuch-force-s",
+    "blast-at-illegal-coal-mine-in-meghalaya-workers-from-assam",
+    "bikers-open-fire-at-bjp-leader-s-office-in-rohtak-22-year",
+    "call-112-and-police-in-6-to-7-minutes-bihar-cm-sets-new",
+    "how-much-security-does-he-need-bjp-targets-abhishek-banerjee",
+    "small-businesses-need-rs-29-2-lakh-crore-more-than-banks-are",
+    "your-ai-assistant-pays-the-wrong-person-who-is-to-blame",
+    "series-won-so-will-siraj-finally-get-a-game-agarkar-wants",
+    "wake-up-pope-leo-s-christmas-message-names-the-children-of",
+    "4-5-crore-students-now-in-india-s-colleges-phd-numbers"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T14:43:54+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
