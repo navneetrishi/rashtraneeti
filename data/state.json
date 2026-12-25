@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-16T18:35:49+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-16T18:38:22+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-16T18:41:00+00:00",
    "headlines": 260,
@@ -2228,6 +2214,39 @@
   },
   {
    "at": "2026-12-25T10:16:11+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T11:33:54+00:00",
+   "mode": "manual",
+   "written": [
+    "those-who-fired-on-ram-devotees-now-come-in-disguise-yogi-s",
+    "not-a-pistol-a-tablet-yogi-gives-scooters-to-1-584-girls-and",
+    "not-an-election-tactic-our-faith-rekha-gupta-in-mathura",
+    "was-it-a-tiger-cctv-clip-from-outside-a-lucknow-shop-sends",
+    "taken-from-beside-her-sleeping-parents-at-kashi-station-man",
+    "late-night-checking-workers-taken-to-police-station",
+    "bus-into-a-sugarcane-truck-then-a-car-into-another-21-hurt",
+    "special-session-ordinance-or-supreme-court-kejriwal-lists",
+    "bihar-opens-the-door-to-100-storey-buildings-but-every-flat",
+    "15-km-jam-in-manali-20-000-vehicles-in-shimla-in-a-day",
+    "bunkers-at-benapole-48-hour-shutdown-from-saturday",
+    "rs-77-crore-for-three-years-and-more-time-at-home-mitchell",
+    "70-off-on-what-price-from-january-1-shopping-sites-must-show",
+    "rs-88-153-crore-lost-in-eight-months-on-petrol-and-diesel",
+    "7-53-lakh-took-ugc-net-this-december-over-2-lakh-stayed-away",
+    "king-grabs-three-of-every-four-shows-from-marvel-avengers",
+    "vajpayee-s-birthplace-in-gwalior-to-become-a-pilgrimage-site"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T11:34:13+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
