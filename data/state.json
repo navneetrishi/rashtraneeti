@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-16T12:33:05+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-16T17:54:02+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-16T18:31:33+00:00",
    "mode": "manual",
@@ -2224,6 +2210,41 @@
   },
   {
    "at": "2026-12-25T05:41:33+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T08:37:57+00:00",
+   "mode": "manual",
+   "written": [
+    "hanumangarhi-first-then-ram-lalla-yogi-starts-bjp-s-awadh",
+    "took-baba-s-blessing-now-i-am-here-for-the-people-s-fadnavis",
+    "up-congress-chief-ajay-rai-stands-by-rahul-s-gaddar-line",
+    "brought-to-court-from-jail-treated-to-liquor-and-chicken",
+    "famous-for-its-tamatar-chaat-now-facing-a-police-case-kashi",
+    "theft-at-a-village-panchayat-office-ends-in-a-night-time",
+    "schools-up-to-class-8-in-up-to-shut-from-december-31-for-15",
+    "india-will-be-drug-free-by-2029-shah-sets-the-date-again-in",
+    "from-cgpsc-probe-to-pucca-houses-chhattisgarh-cm-sai-gives",
+    "511-new-buses-for-rajasthan-roadways-cm-sharma-flags-them",
+    "go-to-your-district-and-stay-the-night-bihar-cm-s-order-to",
+    "it-is-not-a-meeting-shivakumar-accepts-vijay-s-invitation-to",
+    "will-tamil-nadu-get-its-own-flag-ministers-raise-demand-in",
+    "eight-goods-trains-stuck-at-the-border-bangladesh-stops-rail",
+    "king-goes-past-rs-100-crore-worldwide-on-christmas-nearly-7",
+    "ai-could-be-the-smartphone-of-this-era-anand-mahindra-tells",
+    "two-tech-firms-line-up-ipos-worth-over-rs-13-700-crore-quest",
+    "mers-cases-in-china-put-india-s-airports-on-alert-no-case",
+    "only-15-points-given-away-in-the-final-anmol-kharb-beats-top"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T08:38:19+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
