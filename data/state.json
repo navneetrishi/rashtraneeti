@@ -1,34 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-16T12:32:07+00:00",
-   "mode": "manual",
-   "written": [
-    "punjab-assembly-unanimously-condemns-visnagar-gurdwara",
-    "saini-announces-rs-5-001-an-acre-bonus-for-sugarcane-farmers",
-    "jharkhand-assembly-to-hold-a-special-two-hour-debate-on-the",
-    "sukhu-accuses-high-court-of-judicial-overreach-over-the-hrtc",
-    "chhattisgarh-assembly-vandalism-two-firs-filed-police-to-use",
-    "mohan-yadav-suspends-morena-and-shivpuri-school-project",
-    "chief-election-commissioner-gyanesh-kumar-reaches-dehradun",
-    "dhami-holds-roadshow-in-uttarkashi-opens-13-works-worth-rs",
-    "pathirana-breaks-ipl-auction-record-as-mumbai-indians-pay-rs",
-    "harmanpreet-kaur-rescues-india-with-110-at-paarl-after-slide",
-    "sensex-crashes-923-points-to-83-537-and-nifty-ends-at-25-667",
-    "sara-duterte-trial-ends-with-final-pitches-prosecutors-cite",
-    "iran-s-military-threatens-preemptive-operations-against-us",
-    "telangana-eases-nipah-curbs-on-palm-sap-collection-as-no-new",
-    "delhi-s-air-turns-poor-again-with-aqi-at-263-punjabi-bagh",
-    "isro-opens-registration-for-free-online-start-2027-course-on"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-16T12:33:05+00:00",
    "headlines": 260,
@@ -2242,6 +2217,13 @@
   },
   {
    "at": "2026-12-25T05:38:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T05:41:33+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
