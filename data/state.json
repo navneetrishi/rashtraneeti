@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-16T06:37:13+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-16T06:57:17+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-16T12:32:07+00:00",
    "mode": "manual",
@@ -2221,6 +2207,41 @@
   },
   {
    "at": "2026-12-25T02:43:17+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T05:37:46+00:00",
+   "mode": "manual",
+   "written": [
+    "agra-acts-after-attack-on-woman-sub-inspector-one-policeman",
+    "saharanpur-mosque-demolition-high-court-finishes-hearing",
+    "he-walked-in-and-asked-why-are-you-upset-then-opened-fire",
+    "visa-over-still-living-in-a-greater-noida-society-eight",
+    "son-sat-for-his-father-s-teacher-exam-fingerprints-gave-him",
+    "25-km-on-foot-75-shrines-women-finish-kashi-s-antargrihi",
+    "moradabad-lawyer-found-dead-by-the-road-near-kaliyar-his-car",
+    "leaders-gather-at-sadaiv-atal-on-vajpayee-s-102nd-birth",
+    "modi-and-nepal-s-balendra-shah-talk-on-phone-ask-officials",
+    "phones-off-since-the-fire-builder-and-son-caught-in-amritsar",
+    "double-murder-inside-ajmer-court-alleged-planner-with-rs-1",
+    "christmas-morning-fire-on-srinagar-s-dal-lake-seven",
+    "truck-driver-held-for-nadia-school-van-crash-shot-dead-by",
+    "delhi-wakes-up-to-a-foggy-christmas-at-13-c-air-still-very",
+    "it-was-tough-on-surya-agarkar-says-replacing-a-world-cup",
+    "one-order-worth-rs-5-601-crore-and-shares-jump-17-bondada-to",
+    "icmr-gets-rs-4-000-crore-this-year-big-studies-on-tb-cancer",
+    "ssc-stenographer-result-is-out-24-410-clear-the-first-stage",
+    "felt-like-a-proud-parent-karan-johar-calls-suhana-a-worthy"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-25T05:38:05+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
