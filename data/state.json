@@ -1,41 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-17T22:44:41+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T00:30:45+00:00",
-   "mode": "manual",
-   "written": [
-    "no-dharnas-posters-or-pujas-in-parliament-complex-lok-sabha",
-    "punjab-cabinet-clears-prosecution-of-akali-leader-bikram",
-    "prashant-kishor-calls-delimitation-bill-the-biggest-betrayal",
-    "a-true-nishad-stands-with-pda-akhilesh-yadav-welcomes-sanjay",
-    "keys-to-1-60-lakh-houses-handed-over-saini-tells-haryana",
-    "himachal-to-raise-turmeric-support-price-to-rs-170-a-kg-from",
-    "punjab-nearly-doubles-mid-day-meal-cooks-pay-to-rs-5-500-a",
-    "bihar-food-safety-raids-in-eight-districts-68-480-kg-of",
-    "seven-newborns-die-in-17-days-in-hamirpur-as-cold-and",
-    "delhi-s-air-slips-back-to-very-poor-at-aqi-322-as-fog-traps",
-    "iran-s-guards-declare-a-new-phase-of-control-over-hormuz-as",
-    "oyo-parent-prism-lists-on-bse-and-nse-today-after-a-rs-3-350",
-    "avengers-doomsday-s-india-opening-revised-to-about-rs-131-5",
-    "isro-s-year-in-review-first-geosynchronous-imaging-satellite",
-    "no-paper-was-compromised-nta-warns-ugc-net-candidates",
-    "big-cricket-saturday-india-and-sri-lanka-meet-in-ahmedabad"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T00:31:33+00:00",
    "headlines": 260,
@@ -2278,6 +2246,42 @@
   },
   {
    "at": "2026-12-26T09:43:53+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T11:37:40+00:00",
+   "mode": "manual",
+   "written": [
+    "pooja-pal-in-swatantra-dev-singh-out-bjp-names-nine-for-up",
+    "one-district-one-mafia-or-bjp-again-nitin-nabin-s-pitch-from",
+    "no-migration-only-placement-yogi-sells-gorakhpur-s-makeover",
+    "shivraj-counts-sp-s-riots-in-saharanpur-akhilesh-takes-away",
+    "it-is-b-versus-b-now-akhilesh-says-bjp-and-brahmins-are",
+    "thirteen-days-on-a-video-call-with-a-fake-nia-officer-rs-1",
+    "wrote-the-up-tgt-exam-answer-key-is-out-rs-100-per-objection",
+    "money-for-a-power-connection-lucknow-electricity-worker",
+    "bjp-akali-alliance-touches-18-in-chandigarh-as-last-wards",
+    "laxmi-11-drowned-saving-others-her-award-came-today",
+    "brought-back-from-dubai-now-10-days-with-cbi-mahadev-betting",
+    "farmers-call-off-jaipur-march-on-day-five-talks-with-cm",
+    "sahibzadas-story-to-be-taught-in-mp-schools-says-cm-mohan",
+    "don-t-throw-away-old-clothes-delhi-has-collected-569-tonnes",
+    "five-unpaid-challans-and-your-licence-could-go-patna-police",
+    "swap-your-gold-for-a-digital-receipt-and-get-the-3-gst-back",
+    "road-buried-vehicles-left-behind-passengers-stuck-between",
+    "first-shot-since-world-war-ii-finland-brings-down-a-likely",
+    "ebola-deaths-cross-7-000-in-congo-about-one-in-two-patients",
+    "seven-premier-league-matches-in-one-night-when-to-watch-in"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T11:38:06+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
