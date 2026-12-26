@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T00:36:25+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T00:39:10+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T00:42:28+00:00",
    "headlines": 260,
@@ -2282,6 +2268,40 @@
   },
   {
    "at": "2026-12-26T11:41:32+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T14:35:22+00:00",
+   "mode": "manual",
+   "written": [
+    "nishad-party-calls-off-december-31-lucknow-show-new-date",
+    "keep-the-money-give-us-the-vote-chandrashekhar-azad-s-appeal",
+    "farmers-marching-to-ntpc-dadri-stopped-at-the-gate-pushing",
+    "don-t-walk-don-t-ride-a-two-wheeler-leopard-seen-again",
+    "take-the-jcbs-and-bulldozers-away-at-once-allahabad-high",
+    "old-electricity-bill-pending-in-up-pay-in-january-and-the",
+    "rain-hail-and-lightning-over-up-on-sunday-and-monday-western",
+    "gaddar-is-the-right-word-says-khera-in-patna-but-congress",
+    "what-are-police-so-desperate-to-hide-adhir-chowdhury-sits-on",
+    "mandsaur-police-inspector-dies-after-fall-at-indore-hospital",
+    "hole-in-a-bathroom-wall-23-boys-gone-korba-observation-home",
+    "taxis-off-the-road-ambulance-stuck-in-mussoorie-uttarakhand",
+    "10-1-kg-heroin-pistols-and-stolen-jewellery-amritsar-police",
+    "wheat-sown-on-24-lakh-hectares-less-this-winter-will-your",
+    "iran-says-tankers-are-hitting-mines-in-hormuz-us-says-lying",
+    "50-days-rs-1-955-crore-and-one-record-still-ahead-can",
+    "3-0-on-the-cards-in-pune-on-sunday-india-may-rest-seniors",
+    "ask-an-ai-about-chest-pain-then-argue-with-it-chatbots"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T14:40:01+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
