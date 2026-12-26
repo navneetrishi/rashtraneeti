@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-17T18:31:20+00:00",
-   "mode": "manual",
-   "written": [
-    "up-assembly-passes-rs-80-447-crore-supplementary-budget-on",
-    "sanjay-nishad-calls-off-assembly-gherao-after-yogi",
-    "supreme-court-refuses-to-stay-azam-khan-s-conviction-in-dual",
-    "kamal-kishore-sharma-murder-bishnoi-gang-operatives-claim",
-    "congress-burns-bjp-effigies-across-chhattisgarh-over",
-    "bihar-daroga-recruitment-bpssc-chairman-says-viral-notice",
-    "over-8-lakh-tonnes-of-paddy-bought-in-madhya-pradesh-so-far",
-    "rajasthan-tourism-conclave-in-jaipur-bhajan-lal-sharma",
-    "modi-heads-home-after-eight-day-four-nation-tour-india-and",
-    "construction-bans-cannot-be-a-permanent-fix-for-delhi-s",
-    "asansol-mine-blast-33-bodies-recovered-as-rescue-enters-most",
-    "srinagar-and-the-kashmir-plains-get-the-season-s-first",
-    "two-indian-seafarers-missing-after-tanker-mt-lilac-sinks-off",
-    "avengers-doomsday-takes-about-rs-118-crore-net-on-day-one-in",
-    "nia-raids-11-places-in-bihar-and-up-in-case-of-19-250-live"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-17T18:32:10+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-17T18:45:54+00:00",
    "headlines": 260,
@@ -2275,6 +2244,40 @@
   },
   {
    "at": "2026-12-26T07:01:56+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T08:36:27+00:00",
+   "mode": "manual",
+   "written": [
+    "school-libraries-in-up-to-carry-the-name-of-guru-gobind",
+    "do-you-want-a-republic-of-ahirs-rajbhar-and-maurya-go-after",
+    "86-names-out-317-to-go-mayawati-calls-bsp-s-senior-leaders",
+    "married-to-someone-else-and-living-together-no-protection",
+    "census-work-under-40-done-greater-noida-orders-fir-against",
+    "three-year-wait-for-a-bridge-ends-second-rail-line-on",
+    "117-days-on-the-road-candidates-of-up-s-68-500-teacher",
+    "theft-at-a-scrap-shop-on-christmas-two-men-caught-by-night",
+    "bjp-is-the-biggest-party-in-chandigarh-but-short-of-18",
+    "seven-friends-went-out-for-tea-in-bhopal-four-did-not-come",
+    "after-seven-decades-at-gandhi-maidan-patna-s-ravan-dahan-may",
+    "himachal-trip-this-weekend-heavy-snow-alert-in-five",
+    "christmas-truce-over-missiles-over-kyiv-within-an-hour-water",
+    "china-warns-of-resolute-reply-if-trump-signs-ai-chip-bill",
+    "banks-lose-rs-2-86-lakh-crore-of-deposits-in-a-fortnight",
+    "king-crosses-rs-100-crore-in-india-by-saturday-noon-its",
+    "only-29-overs-three-wickets-and-83-620-fans-in-the-rain",
+    "one-rabies-vaccine-batch-suspected-fake-305-medicine-samples"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T08:36:52+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
