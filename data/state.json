@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T00:47:51+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T00:51:28+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T02:07:10+00:00",
    "headlines": 260,
@@ -2302,6 +2288,41 @@
   },
   {
    "at": "2026-12-26T20:47:02+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T21:35:23+00:00",
+   "mode": "manual",
+   "written": [
+    "two-days-thermal-drones-nine-cameras-still-no-clear",
+    "13-shops-one-night-a-police-post-500-metres-away-gorakhpur",
+    "she-was-found-dead-at-the-house-they-were-building-kanpur-ex",
+    "accounts-asleep-for-years-are-waking-up-20-000-reopened-in",
+    "rs-5-000-a-month-for-junior-lawyers-if-sp-wins-party-takes",
+    "new-year-in-kashi-hotels-90-full-easy-darshan-tickets-gone",
+    "bridge-is-standing-road-is-not-farmers-sit-for-11th-day-near",
+    "12-645-convicted-four-sentenced-to-death-what-courts-in-up-s",
+    "rs-1-700-crore-sent-to-82-lakh-mp-farmers-did-your-rs-2-000",
+    "sent-to-samastipur-jail-in-a-liquor-case-dead-four-days",
+    "chased-for-5-km-rammed-again-and-again-man-killed-in-delhi-s",
+    "three-new-voters-every-booth-every-day-modi-s-january-1",
+    "bjp-leaders-on-congress-tickets-aap-s-sanjay-singh-warns-goa",
+    "one-shot-dead-highways-cut-21-districts-disrupted-bangladesh",
+    "shafali-s-61-not-out-richa-s-26-in-10-balls-india-women",
+    "arjun-and-pragg-lose-a-game-each-humpy-stunned-by-98th-seed",
+    "fill-your-details-once-use-them-for-neet-jee-and-cuet-nta",
+    "no-loan-calls-before-8-am-or-after-7-pm-rbi-s-fuller",
+    "skipping-your-walk-eating-more-gajak-winter-can-quietly-push"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T21:35:49+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
