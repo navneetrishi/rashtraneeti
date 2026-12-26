@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-17T06:50:53+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-17T12:33:01+00:00",
-   "mode": "manual",
-   "written": [
-    "yogi-government-tables-rs-80-447-crore-supplementary-budget",
-    "at-saharanpur-rally-rahul-gandhi-says-he-is-looking-for",
-    "chhattisgarh-assembly-vandalism-two-aap-leaders-held-along",
-    "jharkhand-assembly-winter-session-opens-with-bjp-protest",
-    "rekha-gupta-sets-up-task-force-under-kapil-mishra-to-speed",
-    "samrat-choudhary-orders-steps-to-restore-the-closed-motihari",
-    "bhajan-lal-sharma-pitches-rajasthan-as-a-global-stone-hub-at",
-    "sensex-ends-49-points-higher-at-83-586-after-a-weak-start-it",
-    "philippine-senate-convicts-vice-president-sara-duterte-on",
-    "four-nepalese-un-peacekeepers-killed-as-israeli-shell-hits",
-    "eu-fines-tiktok-a-record-eur-1-91-billion-over-addictive",
-    "bengaluru-start-up-vyomic-raises-usd-11-5-million-in",
-    "ailet-2027-results-out-nlu-delhi-releases-scorecards-and",
-    "does-practice-in-high-courts-and-the-supreme-court-count-for",
-    "dense-fog-delays-119-flights-and-cancels-33-at-delhi-airport"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-17T12:33:58+00:00",
    "headlines": 260,
@@ -2250,6 +2219,41 @@
   },
   {
    "at": "2026-12-25T22:45:13+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T02:39:46+00:00",
+   "mode": "manual",
+   "written": [
+    "bareilly-s-shut-kesar-sugar-mill-finds-a-new-buyer-at-rs-395",
+    "72-roadways-buses-fined-four-pulled-away-by-crane-kanpur-s",
+    "a-drunken-quarrel-12-blows-to-the-head-lucknow-police-arrest",
+    "bjp-s-mathura-yatra-enters-agra-today-public-meeting-in",
+    "new-name-new-date-of-birth-same-face-aligarh-catches-two-tgt",
+    "you-shoot-i-am-making-a-video-fourth-man-held-in-gorakhpur",
+    "model-planes-robots-and-a-hackathon-gorakhpur-s-mmmut-opens",
+    "his-job-was-to-track-drones-from-pakistan-now-a-punjab",
+    "srinagar-gets-its-first-big-snow-and-loses-all-its-flights",
+    "no-flights-till-december-31-now-no-airport-offices-either",
+    "modi-meets-top-officers-of-every-state-in-delhi-today-mining",
+    "22-children-16-states-and-uts-one-big-stage-president-murmu",
+    "fight-your-land-case-from-your-phone-bihar-opens-online",
+    "naive-mughal-mp-cm-mohan-yadav-s-new-name-for-rahul-gandhi",
+    "boos-for-smith-a-doubtful-no-ball-and-then-rain-australia-50",
+    "salman-khan-turns-61-on-sunday-and-his-next-film-finally",
+    "space-station-s-cooling-pump-has-failed-and-one-clamp-is",
+    "we-re-going-to-get-them-some-patriots-trump-promises",
+    "71-of-76-people-who-caught-nipah-from-a-patient-in-india-got"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T02:40:15+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
