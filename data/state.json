@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-17T12:50:01+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-17T12:51:32+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-17T12:53:39+00:00",
    "headlines": 260,
@@ -2254,6 +2240,41 @@
   },
   {
    "at": "2026-12-26T02:54:26+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T05:35:30+00:00",
+   "mode": "manual",
+   "written": [
+    "free-treatment-but-patients-made-to-pay-up-fines-40-ayushman",
+    "drums-kept-bursting-in-the-flames-agra-shoe-chemical-factory",
+    "police-came-looking-for-robbery-suspects-elderly-man-dead-by",
+    "google-maps-said-go-so-he-went-truck-rams-into-the-gate-of",
+    "they-came-to-make-a-key-for-the-almirah-and-left-with-the",
+    "not-picked-up-december-s-free-ration-yet-up-gives-you-till",
+    "a-true-friend-shows-you-your-mistakes-akhilesh-s-gita-lesson",
+    "two-cages-eight-cameras-a-goat-as-bait-but-no-leopard",
+    "311-voters-on-the-list-350-votes-in-the-machine-bhilai-votes",
+    "drums-notices-then-bulldozers-bihar-police-reach-homes-of",
+    "bjp-takes-early-lead-in-chandigarh-civic-poll-aap-yet-to-win",
+    "he-helped-lift-millions-out-of-poverty-congress-remembers",
+    "rock-falls-on-a-moving-car-on-the-jammu-srinagar-highway",
+    "avalanche-hits-sleeping-village-in-kashmir-s-gurez-at-1-40",
+    "mandhana-s-first-overseas-test-as-t20-captain-tonight-india",
+    "kendriya-vidyalaya-forms-from-january-4-almost-two-months",
+    "one-login-for-every-pension-job-centre-plans-a-single-portal",
+    "drone-hits-a-kherson-tower-block-on-christmas-ukraine-truce",
+    "delhi-s-warmest-december-morning-in-days-and-its-dirtiest"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-26T05:36:01+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
