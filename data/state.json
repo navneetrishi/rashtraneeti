@@ -1,16 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T16:10:41+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T18:32:47+00:00",
    "mode": "manual",
@@ -2369,6 +2362,13 @@
   },
   {
    "at": "2026-12-27T11:35:37+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T11:40:44+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
