@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T06:44:46+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T09:25:14+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T12:32:36+00:00",
    "mode": "manual",
@@ -2323,6 +2309,41 @@
   },
   {
    "at": "2026-12-27T02:38:02+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T05:39:27+00:00",
+   "mode": "manual",
+   "written": [
+    "up-gets-a-new-lokayukta-months-before-polls-retired-supreme",
+    "12-seats-12-names-akhilesh-fields-a-cleric-and-two-obc",
+    "as-if-writing-a-private-letter-high-court-pulls-up-top-up",
+    "land-taken-in-1946-challenged-in-2026-high-court-sends",
+    "65-kg-of-silver-looted-in-mathura-55-kg-back-three-men-shot",
+    "next-to-delhi-but-no-hospital-no-ganga-water-no-permanent",
+    "attacked-in-a-train-toilet-on-december-14-still-waiting-to",
+    "bjp-takes-seven-of-first-eight-town-councils-in-chhattisgarh",
+    "he-was-taken-to-show-where-the-gun-was-then-shots-rang-out",
+    "four-teachers-stop-eating-in-bhopal-mp-s-guest-teachers-want",
+    "american-couple-arrested-in-jaipur-on-child-abuse-charges",
+    "he-was-dropping-passengers-when-two-men-came-with-a-knife-e",
+    "congress-moves-first-in-goa-all-three-mlas-get-tickets-again",
+    "christmas-night-fire-kills-14-in-a-brazil-old-age-home-most",
+    "worst-week-in-two-months-for-your-mutual-fund-foreign",
+    "part-time-spinner-takes-4-for-14-ravindra-wraps-up-australia",
+    "results-were-due-on-december-4-doctors-are-still-waiting",
+    "king-slows-a-little-but-stays-huge-rs-130-crore-in-india-in",
+    "india-s-ai-year-a-home-made-model-in-22-languages-a-chip"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T05:39:50+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
