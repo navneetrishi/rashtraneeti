@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T12:45:40+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T12:48:05+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T16:10:41+00:00",
    "headlines": 260,
@@ -2348,6 +2334,41 @@
   },
   {
    "at": "2026-12-27T08:46:26+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T11:35:13+00:00",
+   "mode": "manual",
+   "written": [
+    "posters-that-generations-will-remember-yogi-s-warning-to",
+    "he-left-his-old-party-in-2022-now-he-has-picked-a-side",
+    "we-stay-with-nda-sanjay-nishad-meets-bjp-s-bhupender-yadav",
+    "toll-booth-pulled-out-cars-let-through-for-free-sp-protest",
+    "king-scene-cut-but-the-anger-is-not-posters-torn-in",
+    "he-asked-for-his-rs-20-000-back-a-phone-call-took-him-to-a",
+    "prayagraj-may-get-back-its-flights-to-kolkata-dehradun-and",
+    "port-shut-army-on-the-road-drones-on-the-border-bangladesh",
+    "from-2-6-lakh-visitors-to-over-8-lakh-andaman-opens-its-five",
+    "they-sat-with-his-family-and-called-it-an-accident-patna",
+    "cheated-online-for-a-small-amount-from-january-1-you-can-get",
+    "rs-20-000-a-month-for-your-parents-evening-club-delhi-s-new",
+    "give-us-a-third-term-nadda-and-dhami-start-bjp-s-kumaon",
+    "a-wedding-a-42-year-friendship-and-an-angry-party-kerala-cm",
+    "guns-inside-a-courtroom-two-dead-rajasthan-high-court-now",
+    "he-was-attacked-with-an-axe-in-his-own-cockpit-and-still",
+    "no-glowing-back-lower-price-nothing-s-phone-4c-comes-to",
+    "jee-main-in-january-your-exam-city-is-due-on-wednesday",
+    "arsenal-can-go-six-points-clear-tonight-palace-away-at-12-30"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T11:35:37+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],

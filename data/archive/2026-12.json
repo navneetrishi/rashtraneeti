@@ -72537,5 +72537,1234 @@
    "Bengal_Tiger_India.jpg",
    ""
   ]
+ },
+ {
+  "id": "planning-a-night-bus-in-up-fewer-are-running-gorakhpur-cuts",
+  "cat": "Travel",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Planning a night bus in UP? Fewer are running: Gorakhpur cuts from 100 to 60, Agra to trim trips too",
+  "d": "Buses will not leave the depot in thick fog, and some depots want at least 20 passengers. Rain is also likely in the west till December 29",
+  "b": [
+   "If you were counting on a late-night roadways bus this weekend, check before you leave home. Depots across Uttar Pradesh are running fewer buses after dark because of fog.",
+   "Agra is the latest. The regional manager there has said that instructions from headquarters will be followed at every depot and the number of night trips will come down. Experienced drivers will be put on the night buses that do run.",
+   "Gorakhpur has already made its cut. On the routes to Lucknow, Delhi, Varanasi, Prayagraj and Kanpur, 60 buses now run at night in place of 100. Drivers there have been told to go slow, and to pull over at a safe place if they cannot see the road.",
+   "In Budaun, buses will not leave the depot at all when the fog is heavy. A night bus there will run only if there are at least 20 to 25 passengers. In Kushinagar, a supervisor at the depot has to clear each bus after a 13-point check that includes fog lights and brakes.",
+   "The reason is plain. On Friday itself, 21 people were hurt within an hour in fog crashes on the Ganga Expressway in Sambhal. Large vehicles are hard to stop, and at night a parked truck without lights may be seen only when it is too late.",
+   "The weather is about to change as well. The Met department has warned of rain, thunder and lightning in parts of the state from December 26 to 29, with hail possible at some places in the west. Agra and the Meerut side are among the areas where rain is expected. Fog may continue in between.",
+   "So what should a passenger do? Choose a morning or afternoon bus if you can. Call the depot or check the roadways website before leaving. If you must travel at night, carry warm clothes, water and some food, because a bus may stop midway for an hour or more. Do not press the driver to go faster.",
+   "Train travellers going to Delhi should be careful too. A long block on the line today has led to dozens of cancellations.",
+   "And if you are driving yourself in fog, keep the lights on low beam and never stop on the road itself."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/agra/number-of-trips-by-state-transport-buses-to-be-reduced-at-night-agra-news-c-25-agr1067-1247433-2026-12-26"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/gorakhpur/number-of-night-buses-reduced-due-to-fog-buses-to-operate-at-slower-speeds-gorakhpur-news-c-7-gkp1038-1555775-2026-12-22"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/budaun/roadways-buses-will-not-operate-at-night-when-fog-is-heavy-badaun-news-c-123-1-ba11032-180531-2026-12-22"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/kushinagar/roadways-bus-operations-will-be-suspended-during-periods-of-low-visibility-caused-by-fog-kushinagar-news-c-205-1-deo1003-174914-2026-12-23"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/agra/day-and-night-temperatures-have-risen-rain-is-expected-over-the-next-four-days-agra-news-c-25-agr1067-1247831-2026-12-26"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "यूपी में रात की बस पकड़नी है? फेरे घट गए हैं: गोरखपुर में 100 की जगह 60, आगरा में भी कम होंगे",
+   "d": "घने कोहरे में बस डिपो से नहीं निकलेगी, कहीं 20 सवारी होने की शर्त भी. पश्चिम में 29 दिसंबर तक बारिश के आसार",
+   "b": [
+    "इस वीकेंड देर रात की रोडवेज बस के भरोसे हैं तो घर से निकलने से पहले पता कर लें. कोहरे की वजह से यूपी के कई डिपो रात में कम बसें चला रहे हैं.",
+    "सबसे नया नाम आगरा का है. वहां के क्षेत्रीय प्रबंधक ने कहा है कि मुख्यालय के निर्देश सभी डिपो में लागू होंगे और रात के फेरे कम किए जाएंगे. रात में जो बसें चलेंगी, उन पर अनुभवी ड्राइवर रखे जाएंगे.",
+    "गोरखपुर में कटौती पहले ही हो चुकी है. लखनऊ, दिल्ली, वाराणसी, प्रयागराज और कानपुर रूट पर अब रात में 100 की जगह 60 बसें चल रही हैं. ड्राइवरों से कहा गया है कि धीरे चलें. सड़क न दिखे तो बस किसी सुरक्षित जगह रोक दें.",
+    "बदायूं में कोहरा ज़्यादा होने पर बस डिपो से निकलेगी ही नहीं. वहां रात की बस तभी चलेगी जब कम से कम 20 से 25 सवारियां हों. कुशीनगर में डिपो के सुपरवाइज़र हर बस की 13 बातों की जांच करेंगे, जिसमें फ़ॉग लाइट और ब्रेक भी हैं. इसके बाद ही बस को जाने दिया जाएगा.",
+    "वजह साफ़ है. शुक्रवार को ही संभल में गंगा एक्सप्रेसवे पर कोहरे में एक घंटे के भीतर हुए हादसों में 21 लोग घायल हुए. बड़ी गाड़ी को रोकना मुश्किल होता है. रात में बिना लाइट खड़ा ट्रक अक्सर तब दिखता है जब देर हो चुकी होती है.",
+    "मौसम भी बदलने वाला है. मौसम विभाग ने 26 से 29 दिसंबर तक राज्य के कुछ हिस्सों में बारिश, गरज और बिजली की चेतावनी दी है. पश्चिम में कुछ जगह ओले भी पड़ सकते हैं. आगरा और मेरठ की तरफ़ बारिश के आसार हैं. बीच-बीच में कोहरा भी रह सकता है.",
+    "तो यात्री क्या करें? हो सके तो सुबह या दोपहर की बस लें. निकलने से पहले डिपो में फ़ोन कर लें या रोडवेज की वेबसाइट देख लें. रात में जाना ज़रूरी हो तो गर्म कपड़े, पानी और कुछ खाने का सामान साथ रखें. बस रास्ते में घंटे भर या उससे ज़्यादा रुक सकती है. ड्राइवर पर तेज़ चलाने का दबाव न डालें.",
+    "ट्रेन से दिल्ली जाने वाले भी ध्यान रखें. आज लाइन पर लंबे ब्लॉक की वजह से दर्जनों ट्रेनें रद्द हैं.",
+    "और अगर कोहरे में ख़ुद गाड़ी चला रहे हैं तो लाइट लो बीम पर रखें और सड़क के बीच कभी न रुकें."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The UP roadways bus depot at Kaushambi, Ghaziabad. File photo.",
+   "Kool Nerd 123",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "The_Kaushambi_Bus_Depot_of_UPSRTC_01.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "guest-house-owner-and-aide-held-for-kanpur-man-s-killing",
+  "cat": "Crime",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Guest house owner and aide held for Kanpur man's killing; family asks why police let the son go",
+  "d": "Vibhor Dixit was beaten after a dispute in Barra and died in hospital. Police say a blood-stained brick and a plastic pipe have been found",
+  "b": [
+   "Kanpur police have made the first arrests in the killing of Vibhor Dixit, the medical equipment supplier who was beaten on the street in Barra this week. But his family is not satisfied. They say police caught the main accused's son and then let him go.",
+   "The two men arrested are Ashutosh Yadav, also known as Anshu, who runs a guest house in the area, and his associate Sonu Verma. Police say the two led them to a plastic pipe and a brick stained with blood, which they believe were used in the attack.",
+   "Vibhor lived in Barra-7. On the night of December 22 he was driving home when he was stopped near a guest house in Barra-4. The fight is said to have begun after two vehicles touched.",
+   "According to the account that has now come out, Ashutosh, his son Priyanshu, Sonu, Sonu's brother Shivam and two others beat him with sticks and rods. He was then taken to the guest house and hit with a brick. He died later at Hallet hospital.",
+   "When the first case was filed, it was against unknown men. The family's complaint now is about what police did after that. They allege that Priyanshu was picked up and then released.",
+   "Inspector Kshitij Singh has said that raids are on to catch the other accused.",
+   "People in the neighbourhood have made more charges. They say Ashutosh had opened the guest house in a residential area and used to threaten people. They also allege that police did not reach in time although an outpost is close by, and that the complaint was changed so that no one was named in it. Police have not confirmed any of this.",
+   "Those questions need an answer. If a man was beaten near a police outpost and nobody came, the city should know why. If someone named by the family was let off, police should say on what grounds.",
+   "The accused have not yet been tried, and the charges against them will have to be proved in court.",
+   "For now, two men are in custody and at least four people named or described in the family's account are still to be found."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/kanpur/two-arrested-for-murder-of-medical-supplier-accused-of-letting-the-son-go-kanpur-news-c-362-1-ka11025-163819-2026-12-26"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/kanpur/crime/kanpur-man-beaten-to-death-with-sticks-clubs-and-stones-incident-stemmed-from-dispute-over-vehicle-collision-2026-12-24"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "कानपुर हत्याकांड में गेस्ट हाउस संचालक और साथी गिरफ़्तार, परिवार का सवाल- बेटे को पुलिस ने क्यों छोड़ा?",
+   "d": "बर्रा में विवाद के बाद विभोर दीक्षित को पीटा गया था, अस्पताल में मौत हुई. पुलिस को ख़ून लगी ईंट और प्लास्टिक का पाइप मिला",
+   "b": [
+    "कानपुर के बर्रा में इसी हफ़्ते सड़क पर पीटे गए विभोर दीक्षित की हत्या में पुलिस ने पहली गिरफ़्तारियां की हैं. विभोर मेडिकल उपकरणों के सप्लायर थे. लेकिन परिवार संतुष्ट नहीं है. उसका आरोप है कि पुलिस ने मुख्य आरोपी के बेटे को पकड़ा और फिर छोड़ दिया.",
+    "गिरफ़्तार लोगों में आशुतोष यादव उर्फ़ अंशु और उसका साथी सोनू वर्मा हैं. आशुतोष इलाक़े में गेस्ट हाउस चलाता है. पुलिस के मुताबिक़ दोनों की निशानदेही पर एक प्लास्टिक का पाइप और ख़ून से सनी ईंट मिली है. माना जा रहा है कि हमले में इन्हीं का इस्तेमाल हुआ.",
+    "विभोर बर्रा-7 में रहते थे. 22 दिसंबर की रात वे कार से घर लौट रहे थे. बर्रा-4 में एक गेस्ट हाउस के पास उन्हें रोका गया. बताया गया था कि झगड़ा दो गाड़ियों के टकराने से शुरू हुआ.",
+    "अब जो बात सामने आई है, उसके मुताबिक़ आशुतोष, उसके बेटे प्रियांशु, सोनू, सोनू के भाई शिवम और दो और लोगों ने उन्हें लाठी और रॉड से पीटा. फिर उन्हें गेस्ट हाउस ले जाकर ईंट से मारा गया. बाद में हैलट अस्पताल में उनकी मौत हो गई.",
+    "पहली रिपोर्ट अज्ञात लोगों के ख़िलाफ़ दर्ज हुई थी. परिवार की शिकायत उसके बाद की कार्रवाई पर है. उसका आरोप है कि प्रियांशु को पकड़कर छोड़ दिया गया.",
+    "इंस्पेक्टर क्षितिज सिंह ने कहा है कि बाक़ी आरोपियों को पकड़ने के लिए दबिश दी जा रही है.",
+    "आसपास के लोगों ने और भी आरोप लगाए हैं. उनका कहना है कि आशुतोष ने रिहायशी इलाक़े में गेस्ट हाउस खोल रखा था और लोगों को धमकाता था. उनका यह भी आरोप है कि चौकी पास होने पर भी पुलिस समय पर नहीं पहुंची. साथ ही तहरीर बदलवाई गई, ताकि उसमें किसी का नाम न रहे. पुलिस ने इन बातों की पुष्टि नहीं की है.",
+    "इन सवालों का जवाब मिलना चाहिए. अगर चौकी के पास किसी को पीटा गया और कोई नहीं आया, तो शहर को वजह पता होनी चाहिए. अगर परिवार के बताए किसी शख़्स को छोड़ा गया, तो पुलिस को आधार बताना चाहिए.",
+    "आरोपियों पर अभी मुक़दमा नहीं चला है. आरोप अदालत में साबित होने बाक़ी हैं.",
+    "फ़िलहाल दो लोग गिरफ़्त में हैं. परिवार के बयान में जिन बाक़ी कम से कम चार लोगों का ज़िक्र है, उनकी तलाश जारी है."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Kotwali police station building in Kanpur. File photo.",
+   "Anil sindoor",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Kotwali_kanpur_UP_India.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "silver-last-year-gold-this-time-iit-kanpur-named-overall",
+  "cat": "Campus",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Silver last year, gold this time: IIT Kanpur named overall champion of the IITs' big tech contest",
+  "d": "The team scored 3,150.26 points in Guwahati and finished more than 300 ahead of the second-placed institute",
+  "b": [
+   "IIT Kanpur has come home from Guwahati with the prize it missed last year. The institute has won the overall gold at Inter IIT Tech Meet 15.0, the yearly contest in which students from the IITs solve hard technology problems against the clock.",
+   "IIT Kanpur's team scored 3,150.26 points and finished more than 300 points ahead of the institute in second place. IIT Roorkee was second with 2,822.19 points in the final tally that has been shared.",
+   "A note of caution on the numbers. The scoreboard on the event's own website has also shown a different order, with IIT Kharagpur in front. It is not clear whether that page was showing an earlier stage of the scoring. The result given here is the one announced for IIT Kanpur.",
+   "Last year, at the 14th edition hosted by IIT Patna, IIT Kanpur had finished with the overall silver. This time the meet was held at IIT Guwahati.",
+   "The Tech Meet is not a quiz. Teams get problem statements, many of them close to what companies and research labs deal with, and have to build something that works. That means code, machines, models and a presentation in front of judges. Work on it usually starts weeks before the final event.",
+   "The Kanpur group was led by the Science and Technology Council of the Students' Gymkhana. This is the students' own body that runs technical clubs on the campus, from robotics to programming.",
+   "There was good news from the younger IITs too. IIT Indore has also reported its best showing yet at the meet.",
+   "Why does a contest like this matter outside the campus? One reason is jobs. Recruiters look for students who have built something, not only passed exams. Another is that some of these solutions go on to become start-ups or research projects.",
+   "For Uttar Pradesh it is a feather in the cap in a year when the state has been trying to draw electronics and defence factories. IIT Kanpur already works with the government on drones, cyber security and air quality.",
+   "For schoolchildren in Kanpur and nearby towns who dream of an IIT seat, the message is a cheerful one. The rank gets you in. What you build after that is what people remember."
+  ],
+  "s": [
+   {
+    "n": "The Statesman",
+    "u": "https://www.thestatesman.com/cities/lucknow/iit-kanpur-clinches-first-position-at-inter-iit-tech-meet-15-0-1503678531.html"
+   },
+   {
+    "n": "UNI",
+    "u": "https://www.uniindia.com/north-india/education-up-iit-kanpur/289182"
+   },
+   {
+    "n": "Mediawala",
+    "u": "https://mediawala.in/inter-iit-tech-meet-15-0-iit-indore/"
+   },
+   {
+    "n": "Inter IIT Tech Meet leaderboard",
+    "u": "https://interiit-techmeet.com/leaderboard"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "पिछले साल चांदी, इस बार सोना: IIT कानपुर बना IIT के सबसे बड़े टेक मुक़ाबले का ओवरऑल चैंपियन",
+   "d": "गुवाहाटी में टीम ने 3,150.26 अंक जुटाए. दूसरे नंबर के संस्थान से 300 से ज़्यादा अंक आगे रही",
+   "b": [
+    "IIT कानपुर ने पिछले साल जो इनाम हाथ नहीं आया था, इस बार वह गुवाहाटी से जीत लाया है. संस्थान ने इंटर IIT टेक मीट 15.0 में ओवरऑल गोल्ड जीता है. हर साल होने वाले इस मुक़ाबले में IIT के छात्र तय समय में टेक्नोलॉजी की मुश्किल समस्याएं सुलझाते हैं.",
+    "IIT कानपुर की टीम ने 3,150.26 अंक बनाए. वह दूसरे नंबर के संस्थान से 300 से ज़्यादा अंक आगे रही. सामने आई आख़िरी अंक तालिका में IIT रुड़की 2,822.19 अंकों के साथ दूसरे नंबर पर है.",
+    "अंकों को लेकर एक बात ध्यान रखने की है. मुक़ाबले की अपनी वेबसाइट के स्कोरबोर्ड पर एक अलग क्रम भी दिखा है, जिसमें IIT खड़गपुर आगे था. साफ़ नहीं है कि वह पेज स्कोरिंग के किसी पुराने दौर का था या नहीं. यहां वही नतीजा दिया गया है जो IIT कानपुर के लिए घोषित हुआ है.",
+    "पिछले साल IIT पटना में हुए 14वें टेक मीट में IIT कानपुर को ओवरऑल सिल्वर मिला था. इस बार मेज़बान IIT गुवाहाटी था.",
+    "टेक मीट कोई क्विज़ नहीं है. टीमों को ऐसी समस्याएं दी जाती हैं जिनसे कंपनियां और रिसर्च लैब सच में जूझती हैं. फिर उन्हें कुछ ऐसा बनाना होता है जो काम करे. यानी कोड, मशीन, मॉडल और जजों के सामने प्रेज़ेंटेशन. इसकी तैयारी आम तौर पर हफ़्तों पहले शुरू हो जाती है.",
+    "कानपुर की टीम की कमान स्टूडेंट्स जिमख़ाना की साइंस एंड टेक्नोलॉजी काउंसिल के पास थी. यह छात्रों की अपनी संस्था है, जो कैंपस में रोबोटिक्स से लेकर प्रोग्रामिंग तक के क्लब चलाती है.",
+    "नए IIT के लिए भी अच्छी ख़बर रही. IIT इंदौर ने भी इस मीट में अपना अब तक का सबसे अच्छा प्रदर्शन बताया है.",
+    "कैंपस के बाहर ऐसे मुक़ाबले का क्या मतलब है? एक वजह नौकरी है. कंपनियां ऐसे छात्र चाहती हैं जिन्होंने सिर्फ़ परीक्षा पास न की हो, कुछ बनाया भी हो. दूसरी वजह यह कि ऐसे कुछ हल आगे चलकर स्टार्टअप या रिसर्च प्रोजेक्ट बन जाते हैं.",
+    "यूपी के लिए भी यह ख़ुशी की बात है. राज्य इन दिनों इलेक्ट्रॉनिक्स और डिफ़ेंस की फ़ैक्ट्रियां लाने में लगा है. IIT कानपुर पहले से ड्रोन, साइबर सुरक्षा और हवा की क्वालिटी पर सरकार के साथ काम करता है.",
+    "कानपुर और आसपास के जो बच्चे IIT का सपना देखते हैं, उनके लिए संदेश अच्छा है. रैंक से दाख़िला मिलता है. लेकिन लोग याद वह रखते हैं जो आप उसके बाद बनाते हैं."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Faculty Building at IIT Kanpur. File photo.",
+   "Bhaskhem (talk)",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:IIT_Kanpur_Faculty_Building.JPG",
+   "IIT_Kanpur_Faculty_Building.JPG",
+   ""
+  ]
+ },
+ {
+  "id": "38-of-gorakhpur-s-57-health-atms-are-not-working-repairs",
+  "cat": "Health",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "38 of Gorakhpur's 57 health ATMs are not working; repairs promised, 11 more centres to get machines",
+  "d": "In the whole division 70 of 123 are out of order. A repair centre is being set up in Lucknow for the state's broken machines",
+  "b": [
+   "A health ATM is meant to save a patient a long wait. You stand at a machine, get several basic tests done and walk away with a printed report. In Gorakhpur, two out of three such machines are not doing that.",
+   "Of the 57 health ATMs in the district, 38 are out of order. The picture is not much better around it. In the Gorakhpur division as a whole, 70 of 123 machines have stopped working.",
+   "The health department now says they will be repaired. The state government has asked for details of every broken machine, and a repair centre is being set up in Lucknow. No date has been given for when the machines will be running again.",
+   "At the same time, new ones are coming. In the first phase, 11 additional primary health centres in the district are to get health ATMs.",
+   "The machines were put in hospitals and health centres so that people could get quick checks without going to a private lab. For a daily-wage worker, that can mean a saved day and saved money. When the machine is dead, the patient either joins the queue at the hospital lab or pays outside.",
+   "Gorakhpur is not the only place with this trouble. Complaints about dead machines have come this year from Basti, Maharajganj and Amroha as well. At the Gola community health centre in Gorakhpur, the machine had become little more than a showpiece. The officer in charge there had said that a trained operator and the chemicals needed for the tests were not available, though letters had been sent several times.",
+   "That last point matters. A repaired machine will still sit idle if there is nobody to run it, or if the test kits run out. So the question for the department is not only how many machines are fixed, but how many are still working three months later.",
+   "Eleven new machines will help only if the same mistake is not repeated with them.",
+   "For patients, the advice for now is simple. Before travelling to a health centre only for a test, ask the ASHA worker or call the centre to find out if the machine is working. If it is not, ask for the test at the hospital's own lab, and do not put off a sugar or blood pressure check because a machine is down."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/gorakhpur/38-out-of-57-health-atms-in-the-district-are-out-of-order-they-will-now-undergo-repairs-gorakhpur-news-c-7-gkp1038-1560619-2026-12-26"
+   },
+   {
+    "n": "Dynamite News",
+    "u": "https://hindi.dynamitenews.com/uttar-pradesh/health-atm-of-gorakhpur-gola-chc-has-become-a-showpiece-patients-are-unable-to-get-the-facility"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/basti/headmaster-in-charge-suspended-over-irregularities-in-repair-work-basti-news-c-207-1-bst1005-171603-2026-11-13"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "गोरखपुर में 57 में से 38 हेल्थ एटीएम ख़राब, अब मरम्मत का वादा; 11 और सेंटरों पर लगेंगी मशीनें",
+   "d": "पूरे मंडल में 123 में से 70 मशीनें बंद पड़ी हैं. ख़राब मशीनें ठीक करने के लिए लखनऊ में मरम्मत केंद्र बन रहा है",
+   "b": [
+    "हेल्थ एटीएम का मक़सद मरीज़ को लंबे इंतज़ार से बचाना है. मशीन पर खड़े होइए, कई ज़रूरी जांच कराइए और छपी हुई रिपोर्ट लेकर जाइए. लेकिन गोरखपुर में हर तीन में से दो मशीनें यह काम नहीं कर रहीं.",
+    "ज़िले में 57 हेल्थ एटीएम हैं, जिनमें 38 ख़राब पड़े हैं. आसपास का हाल भी बहुत अलग नहीं है. पूरे गोरखपुर मंडल में 123 में से 70 मशीनें बंद हैं.",
+    "अब स्वास्थ्य विभाग ने इन्हें ठीक कराने की तैयारी शुरू की है. सरकार ने हर ख़राब मशीन का ब्योरा मांगा है. लखनऊ में एक मरम्मत केंद्र बनाया जा रहा है. मशीनें कब तक चालू होंगी, इसकी कोई तारीख़ नहीं बताई गई है.",
+    "साथ ही नई मशीनें भी आ रही हैं. पहले चरण में ज़िले के 11 अतिरिक्त प्राथमिक स्वास्थ्य केंद्रों पर हेल्थ एटीएम लगेंगे.",
+    "ये मशीनें अस्पतालों और स्वास्थ्य केंद्रों में इसलिए लगी थीं कि लोगों को जल्दी जांच मिले और प्राइवेट लैब न जाना पड़े. दिहाड़ी मज़दूर के लिए इसका मतलब है एक दिन की कमाई और जेब का पैसा बचना. मशीन बंद हो तो मरीज़ या तो अस्पताल की लैब में लाइन लगाता है या बाहर पैसे देता है.",
+    "यह दिक़्क़त अकेले गोरखपुर की नहीं है. इस साल बस्ती, महराजगंज और अमरोहा से भी बंद मशीनों की शिकायतें आई हैं. गोरखपुर के गोला सीएचसी में तो मशीन बस दिखाने की चीज़ बन गई थी. वहां के अधीक्षक ने बताया था कि मशीन चलाने वाला ट्रेंड कर्मचारी और जांच के केमिकल नहीं हैं, जबकि कई बार चिट्ठी भेजी जा चुकी है.",
+    "यही बात सबसे अहम है. चलाने वाला न हो या जांच का सामान ख़त्म हो जाए, तो ठीक हुई मशीन भी खड़ी रहेगी. इसलिए सवाल सिर्फ़ यह नहीं है कि कितनी मशीनें सुधरीं. सवाल यह भी है कि तीन महीने बाद कितनी चल रही होंगी.",
+    "11 नई मशीनों का फ़ायदा भी तभी होगा जब उनके साथ वही ग़लती न दोहराई जाए.",
+    "मरीज़ों के लिए फ़िलहाल सीधी सलाह है. सिर्फ़ जांच के लिए सेंटर जा रहे हों तो पहले आशा कार्यकर्ता से या सेंटर पर फ़ोन करके पूछ लें कि मशीन चल रही है या नहीं. बंद हो तो अस्पताल की लैब में जांच के लिए कहें. मशीन के चक्कर में शुगर या बीपी की जांच टालें नहीं."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "BRD Medical College, Gorakhpur. File photo.",
+   "SONUKURIAN",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "BRD_MEDICAL_COLLEGE,GORAKHPUR.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "they-are-holding-my-daughter-in-law-and-grandsons-varanasi",
+  "cat": "Crime",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "'They are holding my daughter-in-law and grandsons': Varanasi mother's charge after brick kiln worker's death",
+  "d": "His body was found by a railway track after he went missing for four days. Villagers blocked the road until police stepped in",
+  "b": [
+   "A mother in Varanasi has lost her son and says she cannot reach what is left of his family. Dhantira Devi has accused a brick kiln operator of keeping her daughter-in-law and two grandsons captive after her son's death.",
+   "Her son, Melhu Banwasi, was from Kudi village in the Baragaon police area. He worked at a brick kiln in the Chaubepur area and lived there with his wife and two children, as many kiln workers do.",
+   "Four days before he was found, he suddenly went missing. On Thursday morning his body was found beside a railway track. Police had a post-mortem done, and the family has carried out his last rites.",
+   "Then the anger spilled on to the road. Villagers say Melhu's wife and children were not being allowed to come home. They blocked the road in protest. Police reached the spot, talked to them, and the road was cleared after about half an hour.",
+   "It is important to separate what is known from what is alleged. That Melhu died and that his body was found near the track is known. That his wife and sons are being held is the family's charge. The kiln operator's side has not come out so far, and police have not said publicly what they found when they looked into it. How he died is also not clear yet.",
+   "The answers should not be hard to get. The kiln's location is known. The woman and children can be met, and asked whether they are free to leave.",
+   "Such complaints touch a raw nerve in this district. In August, a labourer in the Cholapur area of Varanasi was tied to a tree and beaten to death on suspicion of theft. The kiln owner and his friend were arrested in that case. The two cases are not connected.",
+   "Many kiln families move in with the work for the whole season, often after taking an advance. That advance can tie them to the owner until the money is worked off. Indian law has banned bonded labour since 1976, and the district magistrate has the power to free and help workers who are held this way.",
+   "Anyone who knows of a worker being held can call the police on 112, or 1098 if children are involved."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/varanasi/crime/varanasi-allegations-wife-and-two-children-held-captive-following-laborer-death-villagers-stage-road-blockade-2026-12-25"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/varanasi/allegations-of-holding-a-laborers-wife-and-children-captive-following-his-death-varanasi-news-c-20-gkp1008-1663407-2026-12-26"
+   },
+   {
+    "n": "Banaras Now",
+    "u": "https://banarasnow.com/varanasi-brick-owner-arrested-laborer-beaten-to-death/"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "'बहू और पोतों को बंधक बना रखा है': वाराणसी में भट्ठा मज़दूर की मौत के बाद मां का आरोप",
+   "d": "चार दिन लापता रहने के बाद रेलवे ट्रैक के किनारे मिला था शव. गांव वालों ने सड़क जाम की, पुलिस ने समझाकर खुलवाई",
+   "b": [
+    "वाराणसी में एक मां ने अपना बेटा खो दिया है. अब उसका कहना है कि बेटे का परिवार भी उसके पास नहीं पहुंच पा रहा. धनतीरा देवी ने एक ईंट-भट्ठा संचालक पर बहू और दो पोतों को बंधक बनाने का आरोप लगाया है.",
+    "उनका बेटा मेल्हू बनवासी बड़ागांव थाना इलाक़े के कुड़ी गांव का रहने वाला था. वह चौबेपुर इलाक़े के एक ईंट-भट्ठे पर मज़दूरी करता था. पत्नी और दो बच्चों के साथ वहीं रहता भी था.",
+    "शव मिलने से चार दिन पहले वह अचानक लापता हो गया था. गुरुवार सुबह उसका शव रेलवे ट्रैक के किनारे मिला. पुलिस ने पोस्टमार्टम कराया. परिवार ने अंतिम संस्कार कर दिया है.",
+    "इसके बाद ग़ुस्सा सड़क पर आ गया. गांव वालों का कहना है कि मेल्हू की पत्नी और बच्चों को घर नहीं आने दिया जा रहा. विरोध में उन्होंने सड़क जाम कर दी. पुलिस पहुंची, लोगों को समझाया और क़रीब आधे घंटे बाद जाम खुला.",
+    "यहां पक्की बात और आरोप को अलग-अलग देखना ज़रूरी है. मेल्हू की मौत और ट्रैक के पास शव मिलना पक्का है. पत्नी और बेटों को बंधक बनाने की बात परिवार का आरोप है. भट्ठा संचालक का पक्ष अब तक सामने नहीं आया है. पुलिस ने भी नहीं बताया कि जांच में क्या मिला. मौत कैसे हुई, यह भी अभी साफ़ नहीं है.",
+    "जवाब ढूंढना मुश्किल नहीं होना चाहिए. भट्ठे का पता मालूम है. महिला और बच्चों से मिलकर पूछा जा सकता है कि वे अपनी मर्ज़ी से आ-जा सकते हैं या नहीं.",
+    "इस ज़िले में ऐसी शिकायत पुराना ज़ख़्म कुरेदती है. अगस्त में वाराणसी के चोलापुर इलाक़े में चोरी के शक में एक मज़दूर को पेड़ से बांधकर पीटा गया था और उसकी मौत हो गई थी. उस केस में भट्ठा मालिक और उसका दोस्त गिरफ़्तार हुए थे. दोनों मामलों का आपस में कोई संबंध नहीं है.",
+    "भट्ठों पर काम करने वाले कई परिवार पूरे सीज़न वहीं रहते हैं. अक्सर वे पहले से एडवांस ले चुके होते हैं. जब तक पैसा चुकता न हो, वे मालिक से बंधे रह जाते हैं. देश में बंधुआ मज़दूरी 1976 से क़ानूनन बंद है. ऐसे मज़दूरों को छुड़ाने और मदद देने का अधिकार ज़िलाधिकारी के पास है.",
+    "किसी मज़दूर को रोके जाने की जानकारी हो तो 112 पर पुलिस को बताएं. बच्चे भी साथ हों तो 1098 पर फ़ोन करें."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "A pile of bricks. File photo.",
+   "Wojciech Kocot",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "BirG070-Dharamsala.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "talk-to-the-couple-first-allahabad-high-court-tells-family",
+  "cat": "Courts",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 3,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "'Talk to the couple first': Allahabad High Court tells family courts how to catch false claims early",
+  "d": "Lawyers will have to say in writing that they checked the facts with their client. Hiding income can now cost a party the case",
+  "b": [
+   "Family courts in Uttar Pradesh have been told to change how they begin a case. Before the lawyers start arguing, the judge should sit with the husband and wife and ask them directly whether what is written in their papers is true.",
+   "The directions come from Justice Lakshmi Kant Shukla of the Allahabad High Court. The court was hearing a petition by a woman from Meerut. Her request for maintenance had been turned down by the Meerut family court on September 24, 2024.",
+   "The High Court dismissed her petition too. It found she had enough means to support herself and had not been open about her real financial position. It also said she could not answer the point that she was living apart from her husband without a good enough reason.",
+   "But the judge went beyond the one case. He said parties in marriage disputes sometimes make false and insulting charges against each other. At times this is done at the urging of people who have nothing to do with the marriage. Such charges make it harder for the court to decide, and harder for the couple to patch things up.",
+   "The family is the basic unit of society, the court said, and courts must not become a means of breaking it.",
+   "Three things should change on the ground. First, the judge will speak to both sides personally when the papers are first filed, to spot needless or insulting charges and hidden facts. Second, a lawyer who wants to appear in a family court will have to give an undertaking. It must say that the lawyer has personally checked the facts and charges with the client. Third, a false affidavit or wrong information on income can lead to penal action, contempt proceedings or a finding against that person.",
+   "The guidelines also cover trial courts and magistrates who hear marriage disputes.",
+   "What does this mean for ordinary people? If you are filing a maintenance case, or fighting one, be ready to show your real income, property and expenses. A wrong figure may hurt you more than an inconvenient one.",
+   "The order does not take away anyone's right to complain of cruelty or violence, or to seek maintenance. It asks that what is put on paper be true, and that it be checked at the start and not years later."
+  ],
+  "s": [
+   {
+    "n": "LiveLaw",
+    "u": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-family-courts-personal-interaction-false-allegations-matrimonial-disputes-563652"
+   },
+   {
+    "n": "LawBeat",
+    "u": "https://lawbeat.in/news-updates/protect-the-family-to-protect-society-allahabad-hc-issues-guidelines-to-curb-false-allegations-in-matrimonial-cases-1663829"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/allahabad/high-courts-should-not-become-instruments-of-social-disintegration-through-false-allegations-and-misleading-2026-12-25"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "'पहले पति-पत्नी से बात करें': झूठे आरोप शुरू में पकड़ने के लिए हाईकोर्ट के फ़ैमिली कोर्ट को निर्देश",
+   "d": "वकीलों को लिखकर देना होगा कि तथ्य मुवक्किल से जांच लिए हैं. कमाई छिपाई तो केस पर उल्टा असर पड़ सकता है",
+   "b": [
+    "उत्तर प्रदेश के फ़ैमिली कोर्ट में अब केस की शुरुआत का तरीक़ा बदलेगा. वकीलों की बहस से पहले जज पति-पत्नी से सीधे बात करेंगे. वे पूछेंगे कि काग़ज़ों में जो लिखा है, वह सच है या नहीं.",
+    "ये निर्देश इलाहाबाद हाईकोर्ट के जस्टिस लक्ष्मीकांत शुक्ल ने दिए हैं. मामला मेरठ की एक महिला की याचिका का था. मेरठ के फ़ैमिली कोर्ट ने 24 सितंबर 2024 को उनकी गुज़ारा भत्ते की अर्ज़ी ख़ारिज कर दी थी.",
+    "हाईकोर्ट ने भी उनकी याचिका ख़ारिज कर दी. कोर्ट ने पाया कि उनके पास अपना ख़र्च चलाने के लिए काफ़ी साधन हैं. उन्होंने अपनी असली माली हालत भी साफ़ नहीं बताई थी. बिना ठोस वजह पति से अलग रहने की दलील का भी वे जवाब नहीं दे सकीं.",
+    "लेकिन जज इस एक केस पर नहीं रुके. उन्होंने कहा कि शादी के झगड़ों में कई बार दोनों तरफ़ से झूठे और अपमानजनक आरोप लगाए जाते हैं. कभी-कभी ऐसा उन लोगों के कहने पर होता है जिनका इस रिश्ते से कोई लेना-देना नहीं. इससे फ़ैसला करना भी मुश्किल होता है और सुलह की गुंजाइश भी घटती है.",
+    "कोर्ट ने कहा कि परिवार समाज की बुनियादी इकाई है और अदालत इसे तोड़ने का ज़रिया नहीं बननी चाहिए.",
+    "अब तीन चीज़ें बदलनी चाहिए. पहली, काग़ज़ दाख़िल होते ही जज दोनों पक्षों से ख़ुद बात करेंगे, ताकि बेवजह के आरोप और छिपाई गई बातें पकड़ी जा सकें. दूसरी, फ़ैमिली कोर्ट में पेश होने वाले वकील को लिखकर देना होगा कि उसने तथ्य और आरोप अपने मुवक्किल से ख़ुद जांच लिए हैं. तीसरी, झूठा हलफ़नामा या कमाई की ग़लत जानकारी देने पर सज़ा वाली कार्रवाई या अवमानना का केस हो सकता है. कोर्ट उस पक्ष के ख़िलाफ़ नतीजा भी निकाल सकता है.",
+    "ये निर्देश शादी के झगड़े सुनने वाले ट्रायल कोर्ट और मजिस्ट्रेट पर भी लागू होंगे.",
+    "आम लोगों के लिए इसका क्या मतलब है? अगर आप गुज़ारा भत्ते का केस कर रहे हैं या लड़ रहे हैं, तो अपनी असली कमाई, संपत्ति और ख़र्च का हिसाब तैयार रखें. असुविधाजनक सच से ज़्यादा नुक़सान ग़लत आंकड़ा कर सकता है.",
+    "इस आदेश से क्रूरता या हिंसा की शिकायत करने का हक़ नहीं छिनता. गुज़ारा भत्ता मांगने का हक़ भी बना हुआ है. कोर्ट बस यह चाहता है कि काग़ज़ पर सच लिखा जाए और उसकी जांच सालों बाद नहीं, शुरू में ही हो."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Allahabad High Court building in Prayagraj. File photo.",
+   "Vroomtrapit at English Wikipedia",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Allahabad_high_court.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "nabin-in-jhansi-yogi-in-gorakhpur-shivraj-in-saharanpur-bjp",
+  "cat": "Elections",
+  "t": "26 Dec, 3:04 AM",
+  "ts": "2026-12-26T03:04:55+05:30",
+  "imp": 4,
+  "art": [
+   "parliament",
+   28
+  ],
+  "h": "Nabin in Jhansi, Yogi in Gorakhpur, Shivraj in Saharanpur: BJP's other three UP yatras set off today",
+  "d": "With these three, all six Jan Ashirwad Yatras will be on the road. The plan is 9,500 km and 350 Assembly seats before the 2027 election",
+  "b": [
+   "The second half of the BJP's big Uttar Pradesh campaign begins this Saturday. Three yatras left Ayodhya, Kashi and Mathura on Friday. Three more are to start today, from Jhansi, Gorakhpur and Saharanpur.",
+   "BJP national president Nitin Nabin will be in Jhansi with Deputy Chief Minister Keshav Prasad Maurya to flag off the yatra for the Kanpur-Bundelkhand region. Chief Minister Yogi Adityanath will send off the Gorakhpur yatra from the Gorakhnath temple, with Deputy Chief Minister Brajesh Pathak. In Saharanpur, Union Agriculture Minister Shivraj Singh Chouhan and state BJP chief Pankaj Chaudhary will start the western UP yatra from the Maa Shakumbhari Devi temple.",
+   "Union minister Bhupender Yadav, who is in charge of the party's UP election work, is also due in Gorakhpur today.",
+   "The Jhansi yatra is planned to run for 13 days. It will go through 49 Assembly seats in 14 districts and cover about 1,664 km. All six together are meant to travel about 9,500 km and reach 350 of the state's 403 seats.",
+   "The party calls it a journey to seek people's blessings. The choice of places tells its own story. Five of the six starting points are linked to a major temple or a place of pilgrimage, and Jhansi carries the memory of Rani Lakshmibai.",
+   "Friday's start gave the party both kinds of pictures. In Ayodhya, Yogi attacked the Samajwadi Party over the firing on Ram devotees and called 2027 an important year. In Mathura, part of the crowd began leaving when Pankaj Chaudhary stood up to speak.",
+   "Bundelkhand and western UP are different tests. In Bundelkhand, water, farming and jobs outside the region are old worries. In the west, cane prices and farmers' groups matter in every election.",
+   "The opposition has its own problem to solve. The Samajwadi Party and the Congress have not yet announced how they will share seats, and the two have been arguing in public over Rahul Gandhi's use of the word 'gaddar'.",
+   "The yatras are expected to end around January 7. Party sources have said Prime Minister Narendra Modi may speak at a big rally in Lucknow at the close, but accounts differ on the date and it has not been formally announced.",
+   "If you are travelling in Jhansi, Gorakhpur or Saharanpur today, keep some extra time in hand, as roads near the meeting places may be crowded."
+  ],
+  "s": [
+   {
+    "n": "Haribhoomi",
+    "u": "https://www.haribhoomi.com/state-local/uttar-pradesh/news/up-bjp-jan-ashirwad-yatra-2026-2027-full-route-schedule-raths-features-127523"
+   },
+   {
+    "n": "Patrika",
+    "u": "https://www.patrika.com/jhansi-news/up-bjp-jan-ashirwad-yatra-launch-jhansi-gorakhpur-saharanpur-21312006"
+   },
+   {
+    "n": "India TV Hindi",
+    "u": "https://www.indiatv.in/uttar-pradesh/uttar-pradesh-assembly-election-2027-bjp-jan-ashirwad-yatra-full-route-schedule-2026-12-25-1261486"
+   },
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/gorakhpur/bjp-state-election-in-charge-bhupender-yadav-to-visit-gorakhpur-tomorrow-2026-12-25"
+   }
+  ],
+  "hi": {
+   "h": "झांसी में नितिन नवीन, गोरखपुर में योगी, सहारनपुर में शिवराज: यूपी में भाजपा की बाक़ी तीन यात्राएं आज से",
+   "d": "इनके निकलते ही सभी छह जन आशीर्वाद यात्राएं सड़क पर होंगी. 2027 चुनाव से पहले 9,500 किमी और 350 सीटों तक पहुंचने की तैयारी",
+   "b": [
+    "उत्तर प्रदेश में भाजपा के बड़े चुनावी अभियान का दूसरा हिस्सा आज, शनिवार से शुरू हो रहा है. शुक्रवार को अयोध्या, काशी और मथुरा से तीन यात्राएं निकली थीं. आज झांसी, गोरखपुर और सहारनपुर से तीन और यात्राएं निकलनी हैं.",
+    "भाजपा के राष्ट्रीय अध्यक्ष नितिन नवीन झांसी में होंगे. वे उपमुख्यमंत्री केशव प्रसाद मौर्य के साथ कानपुर-बुंदेलखंड की यात्रा को हरी झंडी दिखाएंगे. मुख्यमंत्री योगी आदित्यनाथ गोरखनाथ मंदिर से गोरखपुर की यात्रा रवाना करेंगे. उनके साथ उपमुख्यमंत्री ब्रजेश पाठक रहेंगे. सहारनपुर में केंद्रीय कृषि मंत्री शिवराज सिंह चौहान और प्रदेश अध्यक्ष पंकज चौधरी मां शाकंभरी देवी मंदिर से पश्चिमी यूपी की यात्रा शुरू करेंगे.",
+    "यूपी चुनाव के प्रभारी और केंद्रीय मंत्री भूपेंद्र यादव भी आज गोरखपुर पहुंचने वाले हैं.",
+    "झांसी वाली यात्रा 13 दिन चलेगी. यह 14 ज़िलों की 49 विधानसभा सीटों से गुज़रेगी और क़रीब 1,664 किलोमीटर चलेगी. छहों यात्राएं मिलाकर क़रीब 9,500 किलोमीटर का सफ़र होगा. लक्ष्य 403 में से 350 सीटों तक पहुंचने का है.",
+    "पार्टी इसे जनता का आशीर्वाद लेने की यात्रा बता रही है. जगहों का चुनाव भी बहुत कुछ कहता है. छह में से पांच जगहें किसी बड़े मंदिर या तीर्थ से जुड़ी हैं. झांसी के साथ रानी लक्ष्मीबाई की याद जुड़ी है.",
+    "शुक्रवार को पार्टी को दोनों तरह की तस्वीरें मिलीं. अयोध्या में योगी ने रामभक्तों पर गोली चलने की बात उठाकर सपा पर निशाना साधा और 2027 को अहम साल बताया. उधर मथुरा में पंकज चौधरी बोलने खड़े हुए तो भीड़ का एक हिस्सा उठकर जाने लगा.",
+    "बुंदेलखंड और पश्चिमी यूपी के इम्तिहान अलग हैं. बुंदेलखंड में पानी, खेती और रोज़गार के लिए बाहर जाने की मजबूरी पुराने मुद्दे हैं. पश्चिम में हर चुनाव में गन्ने का दाम और किसान संगठन असर डालते हैं.",
+    "विपक्ष की अपनी उलझन है. सपा और कांग्रेस ने अब तक सीटों के बंटवारे का एलान नहीं किया है. राहुल गांधी के 'गद्दार' वाले बयान पर दोनों में खुलकर बहस भी हो चुकी है.",
+    "यात्राएं 7 जनवरी के आसपास ख़त्म होने की उम्मीद है. पार्टी सूत्रों का कहना है कि आख़िर में लखनऊ की बड़ी रैली में प्रधानमंत्री नरेंद्र मोदी आ सकते हैं. तारीख़ पर अलग-अलग बातें हैं और औपचारिक एलान अभी नहीं हुआ है.",
+    "आज झांसी, गोरखपुर या सहारनपुर में निकलना हो तो थोड़ा समय हाथ में रखें. सभा वाली जगहों के पास भीड़ हो सकती है."
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The fort at Jhansi, one of the three cities from where BJP yatras start on Saturday. File photo.",
+   "Jain.rahul.iitr",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "Fort_of_JHANSI.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "4-5-crore-students-now-in-india-s-colleges-phd-numbers",
+  "cat": "Higher education",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "4.5 crore students now in India's colleges, PhD numbers nearly triple in ten years; girls add 67 lakh",
+  "d": "The Education Ministry's year-end review counts 1,442 universities and 54,620 colleges. The student figures are for 2023-24",
+  "b": [
+   "More Indians are going to college than ever before. The number of students in higher education has reached 4.50 crore, up from 3.42 crore in 2014-15, the Education Ministry has said in its review of the year.",
+   "Women have gained a great deal. There were 1.57 crore of them in higher education ten years ago and there are 2.24 crore now, a rise of 67 lakh. That means almost every second student in the country is a woman.",
+   "The number of students from Scheduled Castes, Scheduled Tribes and other backward classes has also gone up in this period, the ministry said.",
+   "At the top end, the change is even sharper. Enrolment for PhD has nearly tripled, from 1.17 lakh to 3.44 lakh. About 1.02 crore students are studying science, technology, engineering and maths subjects.",
+   "The country now has 1,442 universities, 54,620 colleges and 17,169 other institutions that work on their own.",
+   "One detail is easy to miss. The student numbers are not from this year. They come from the government's All India Survey on Higher Education for 2023-24, the latest one available. So the real figure today could be different.",
+   "What the numbers do not show is just as important. They count how many students joined, not how many got good teaching or a job afterwards. Many state universities still run with a large number of teaching posts empty, and students in small towns often travel long distances for a science or commerce degree. Employers complain that graduates do not have the skills they need.",
+   "The government's National Education Policy of 2020 wants half of all young people aged 18 to 23 to be in higher education by 2035. To reach that, growth will have to be faster than it has been in the last ten years.",
+   "For students of Class 12, the coming weeks matter. Forms and dates for the big entrance tests of 2027 are being announced one after another. The testing agency's new single profile lets candidates fill in their details once and use them for JEE Main, NEET, CUET and UGC-NET."
+  ],
+  "s": [
+   {
+    "n": "The Statesman",
+    "u": "https://www.thestatesman.com/india/year-ender-higher-education-enrolment-rises-to-4-5-crore-women-and-disadvantaged-groups-record-significant-gains-education-ministry-1503678548.html"
+   },
+   {
+    "n": "UNI",
+    "u": "https://www.uniindia.com/national/yearender-higher-education/288118"
+   },
+   {
+    "n": "Skill Outlook",
+    "u": "https://skilloutlook.com/education/year-end-review-2026-department-of-higher-education-union-ministry-of-education"
+   },
+   {
+    "n": "Deccan Herald",
+    "u": "https://www.deccanherald.com/education/nta-introduces-single-candidate-profile-for-jee-neet-cuet-and-other-exams-4267474"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "कॉलेजों में अब 4.5 करोड़ छात्र, दस साल में 67 लाख लड़कियां बढ़ीं, PhD करने वाले क़रीब तीन गुना",
+   "d": "शिक्षा मंत्रालय की सालाना समीक्षा: देश में 1,442 यूनिवर्सिटी और 54,620 कॉलेज। छात्रों के आंकड़े 2023-24 के हैं",
+   "b": [
+    "देश में कॉलेज जाने वाले छात्र पहले से कहीं ज़्यादा हो गए हैं। शिक्षा मंत्रालय ने साल की समीक्षा में बताया कि उच्च शिक्षा में छात्रों की संख्या 4.50 करोड़ हो गई है। 2014-15 में यह 3.42 करोड़ थी।",
+    "सबसे अच्छी ख़बर लड़कियों की है। दस साल पहले उच्च शिक्षा में 1.57 करोड़ महिलाएं थीं, अब 2.24 करोड़ हैं, यानी 67 लाख ज़्यादा। मतलब देश में क़रीब-क़रीब हर दूसरा छात्र अब महिला है।",
+    "मंत्रालय के मुताबिक़ इस दौरान अनुसूचित जाति, अनुसूचित जनजाति और पिछड़े वर्ग के छात्रों की संख्या भी बढ़ी है।",
+    "PhD में बदलाव और भी बड़ा है। PhD करने वाले 1.17 लाख से बढ़कर 3.44 लाख हो गए, यानी क़रीब तीन गुना। साइंस, टेक्नोलॉजी, इंजीनियरिंग और गणित के विषयों में क़रीब 1.02 करोड़ छात्र हैं।",
+    "देश में अब 1,442 यूनिवर्सिटी, 54,620 कॉलेज और 17,169 दूसरे संस्थान हैं।",
+    "एक बात ध्यान रखने वाली है। छात्रों के ये आंकड़े इस साल के नहीं हैं। ये सरकार के 2023-24 के उच्च शिक्षा सर्वे से लिए गए हैं, जो अब तक का सबसे नया सर्वे है। आज की असली संख्या अलग हो सकती है।",
+    "जो बात आंकड़ों में नहीं दिखती, वह भी उतनी ही अहम है। इनसे पता चलता है कि कितने छात्रों ने दाख़िला लिया, यह नहीं कि पढ़ाई कैसी मिली या नौकरी लगी या नहीं। कई राज्यों की यूनिवर्सिटी में शिक्षकों के बहुत से पद ख़ाली हैं। छोटे शहरों के छात्र साइंस या कॉमर्स की डिग्री के लिए दूर जाते हैं। कंपनियों की शिकायत है कि ग्रेजुएट के पास काम का हुनर नहीं होता।",
+    "2020 की राष्ट्रीय शिक्षा नीति का लक्ष्य है कि 2035 तक 18 से 23 साल के आधे युवा उच्च शिक्षा में हों। इसके लिए रफ़्तार पिछले दस साल से तेज़ करनी होगी।",
+    "12वीं के छात्रों के लिए अगले कुछ हफ़्ते अहम हैं। 2027 की बड़ी प्रवेश परीक्षाओं के फ़ॉर्म और तारीख़ें एक-एक कर आ रही हैं। परीक्षा एजेंसी NTA की नई 'My NTA Profile' में एक बार जानकारी भरकर उसे JEE Main, NEET, CUET और UGC-NET में इस्तेमाल किया जा सकता है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The College of Vocational Studies in New Delhi, a Delhi University college. File photo.",
+   "Arihantjain2001",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "College_of_Vocational_Studies_Main_Building.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "wake-up-pope-leo-s-christmas-message-names-the-children-of",
+  "cat": "Vatican",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "'Wake up': Pope Leo's Christmas message names the children of Gaza, Ukraine and Sudan, and warns about AI",
+  "d": "Speaking from St Peter's Basilica on Friday, he asked for an 'awakening of conscience'. A short truce in Ukraine gave his words extra meaning",
+  "b": [
+   "Pope Leo XIV used his biggest speech of the year to speak about children in the cold. In his Christmas Day message at the Vatican on Friday, he named only three places from a world full of wars: Gaza, Ukraine and Sudan.",
+   "The message is called 'Urbi et Orbi', which is Latin for 'to the city and to the world'. The Pope gives it from St Peter's Basilica every Christmas and Easter, and it is heard by Catholics across the world, including lakhs in Kerala, Goa, the North-East and Jharkhand.",
+   "In Gaza, he said, children are living in cold and darkness. Not enough aid is reaching them and the rains of recent months have made things worse. In Ukraine, children face the same cold and dark while more and more civilians are killed. Sudan, he said, is being destroyed by a war that seems to have no end.",
+   "Popes usually go through a long list of conflicts in this speech. This time he kept it short. He prayed for an end to the 'darkness of humanity' and called for an 'awakening of conscience'. He also spoke strongly against serious violations of international humanitarian law, the rules that protect civilians, hospitals and aid workers in a war.",
+   "Then came a warning of a different kind. The world, he said, must 'wake up' to the risks of artificial intelligence. Leo has spoken on this subject often since he became Pope in May 2025.",
+   "The speech came during a rare quiet spell in Ukraine. Moscow and Kyiv have agreed to three short holiday truces, and the first of them was in force on Friday. Both sides have accused each other of breaking it, but Ukraine's President Volodymyr Zelenskyy said Russia had not fired missiles or long-range drones. The next truce is planned around New Year and the third around Orthodox Christmas in January.",
+   "This was Leo's second Christmas as Pope. On Thursday night, at the midnight service, he had prayed that the peace of the day should grow, and said that today's divided world reminds him of the Cold War."
+  ],
+  "s": [
+   {
+    "n": "Vatican",
+    "u": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html"
+   },
+   {
+    "n": "Euronews",
+    "u": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing"
+   },
+   {
+    "n": "France 24",
+    "u": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+   },
+   {
+    "n": "EWTN",
+    "u": "https://www.ewtnnews.com/vatican/urbi-et-orbi-pope-leo-xiv-condemns-grave-violations-of-international-humanitarian-law"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "'जागो': क्रिसमस पर पोप लियो ने लिया गज़ा, यूक्रेन और सूडान के बच्चों का नाम, AI पर भी चेताया",
+   "d": "सेंट पीटर्स बेसिलिका से शुक्रवार को बोले- दुनिया का ज़मीर जागना चाहिए। यूक्रेन में छोटे युद्धविराम के बीच आया संदेश",
+   "b": [
+    "पोप लियो 14वें ने साल के अपने सबसे बड़े भाषण में ठंड में जी रहे बच्चों की बात की। शुक्रवार को वेटिकन में क्रिसमस के संदेश में उन्होंने जंग झेल रही सिर्फ़ तीन जगहों का नाम लिया: गज़ा, यूक्रेन और सूडान।",
+    "इस संदेश को 'उर्बी एत ओर्बी' कहते हैं। यह लैटिन है और मतलब है 'शहर और दुनिया के नाम'। पोप हर क्रिसमस और ईस्टर पर सेंट पीटर्स बेसिलिका से यह संदेश देते हैं। दुनिया भर के कैथोलिक इसे सुनते हैं। इनमें केरल, गोवा, पूर्वोत्तर और झारखंड के लाखों लोग भी हैं।",
+    "उन्होंने कहा कि गज़ा में बच्चे ठंड और अंधेरे में जी रहे हैं। मदद कम पहुंच रही है और पिछले महीनों की बारिश ने हालत और बिगाड़ दी है। यूक्रेन में भी बच्चे ऐसी ही ठंड और अंधेरा झेल रहे हैं और आम लोगों की मौतें बढ़ रही हैं। सूडान को उन्होंने ऐसी जंग से तबाह देश बताया, जो ख़त्म होती नहीं दिखती।",
+    "आमतौर पर पोप इस भाषण में कई देशों की जंग का ज़िक्र करते हैं। इस बार बात छोटी रखी। उन्होंने 'इंसानियत के अंधेरे' के ख़त्म होने की प्रार्थना की और कहा कि ज़मीर जागना चाहिए। उन्होंने युद्ध के अंतरराष्ट्रीय नियम तोड़ने की भी कड़ी निंदा की। ये नियम जंग में आम लोगों, अस्पतालों और राहतकर्मियों को बचाते हैं।",
+    "फिर एक अलग तरह की चेतावनी आई। पोप ने कहा कि दुनिया को आर्टिफ़िशियल इंटेलिजेंस के ख़तरों के प्रति भी जागना होगा। मई 2025 में पोप बनने के बाद से वे इस पर कई बार बोल चुके हैं।",
+    "यह संदेश ऐसे दिन आया, जब यूक्रेन में थोड़ी शांति थी। रूस और यूक्रेन त्योहारों पर तीन छोटे युद्धविराम के लिए राज़ी हुए हैं और शुक्रवार को पहला लागू था। दोनों ने एक-दूसरे पर इसे तोड़ने का आरोप लगाया है। फिर भी यूक्रेन के राष्ट्रपति वोलोदिमीर ज़ेलेंस्की ने कहा कि रूस ने मिसाइल या लंबी दूरी के ड्रोन नहीं दागे। अगला युद्धविराम नए साल के आसपास और तीसरा जनवरी में ऑर्थोडॉक्स क्रिसमस पर होना है।",
+    "पोप के तौर पर यह लियो का दूसरा क्रिसमस है। गुरुवार रात की प्रार्थना में उन्होंने कहा था कि इस दिन की शांति और बढ़े। उन्होंने यह भी कहा था कि आज की बंटी हुई दुनिया उन्हें शीत युद्ध की याद दिलाती है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Pope Leo XIV in October 2025. File photo.",
+   "Ricardo Stuckert",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Leo_XIV_(13_October_2025).jpg",
+   "50% 15%"
+  ]
+ },
+ {
+  "id": "series-won-so-will-siraj-finally-get-a-game-agarkar-wants",
+  "cat": "Cricket",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Series won, so will Siraj finally get a game? Agarkar wants three changes for Sunday's last T20I in Pune",
+  "d": "The former chief selector says bench players deserve match time. India lead Sri Lanka 2-0 and this is their last T20I before the IPL",
+  "b": [
+   "India have already won the T20 series against Sri Lanka. So what is Sunday's match in Pune for? Former chief selector Ajit Agarkar has a clear answer: give a game to those who have been sitting outside.",
+   "Agarkar wants three men to come in for the third and last T20I. They are fast bowlers Mohammed Siraj and Gurnoor Brar, and left-arm spinner Shahbaz Ahmed. He said of Siraj that the team should give him a chance.",
+   "Siraj's case is an interesting one. He has been a regular in Test cricket and bowled long spells for India, but his place in the T20 side has never been fixed. He was picked in the squad for this series but did not play in the win in Cuttack. If he misses out in Pune too, he will have to wait a long time, because India do not play another T20I series until after the 2027 IPL.",
+   "Shahbaz could take the place of Axar Patel, who does the same job of left-arm spin and batting lower down. Another suggestion is that he plays instead of Naman Dhir.",
+   "The team is led by Shreyas Iyer, with Tilak Varma as his deputy. They won the second match in Cuttack on Thursday by 30 runs, thanks to Ishan Kishan's 82, and took a 2-0 lead. The final decision on the playing eleven will be made by Iyer and the coaches. The team management has not said anything yet.",
+   "There is an argument on the other side too. A winning team likes to keep winning, and a 3-0 result looks better than 2-1. Young players who have just come into the side also want a longer run.",
+   "Sri Lanka will want something to take home. They have beaten India only nine times in this format, against 25 defeats before this match, according to the ICC's count.",
+   "The match starts at 7 pm on Sunday, December 27, at the Maharashtra Cricket Association Stadium. After this India turn to one-day cricket, with Zimbabwe coming for three matches in January. Rohit Sharma and Virat Kohli are in that squad."
+  ],
+  "s": [
+   {
+    "n": "NewsX",
+    "u": "https://www.newsx.com/sports/give-him-a-chance-former-india-chief-selector-backs-mohammed-sirajs-return-for-ind-vs-sl-3rd-t20i-names-two-more-players-301133/"
+   },
+   {
+    "n": "CricketNews",
+    "u": "https://www.cricketnews.com/en/cricket/news/agarkar-changes-india-xi-3rd-t20i-vedict-siraj-gurnoor-brar/1ffa9d7776aa342f286a7e39"
+   },
+   {
+    "n": "CricToday",
+    "u": "https://crictoday.com/feature/3-changes-india-could-make-for-final-t20i-vs-sri-lanka-12946777"
+   },
+   {
+    "n": "ICC",
+    "u": "https://www.icc-cricket.com/matches/270286/india-vs-sri-lanka"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "सीरीज़ जीत ली, अब सिराज को मिलेगा मौक़ा? पुणे टी20 के लिए अगरकर ने सुझाए तीन बदलाव",
+   "d": "पूर्व चीफ़ सेलेक्टर बोले- बाहर बैठे खिलाड़ियों को मैच मिलना चाहिए। IPL से पहले यह भारत का आख़िरी टी20 इंटरनेशनल है",
+   "b": [
+    "श्रीलंका के ख़िलाफ़ टी20 सीरीज़ भारत जीत चुका है। तो रविवार को पुणे का मैच किस काम का? पूर्व चीफ़ सेलेक्टर अजीत अगरकर का जवाब साफ़ है: जो खिलाड़ी बाहर बैठे हैं, उन्हें खिलाओ।",
+    "अगरकर चाहते हैं कि तीसरे और आख़िरी टी20 में तीन खिलाड़ी आएं। ये हैं तेज़ गेंदबाज़ मोहम्मद सिराज और गुरनूर बराड़, और बाएं हाथ के स्पिनर शाहबाज़ अहमद। सिराज के लिए उन्होंने कहा कि उन्हें मौक़ा दिया जाना चाहिए।",
+    "सिराज का मामला दिलचस्प है। टेस्ट में वे भारत के भरोसेमंद गेंदबाज़ रहे हैं, लेकिन टी20 टीम में उनकी जगह कभी पक्की नहीं हुई। इस सीरीज़ के लिए वे टीम में चुने गए, पर कटक की जीत में नहीं खेले। पुणे में भी नहीं खेले तो लंबा इंतज़ार करना होगा, क्योंकि भारत की अगली टी20 सीरीज़ 2027 के IPL के बाद ही है।",
+    "शाहबाज़ को अक्षर पटेल की जगह आज़माया जा सकता है। दोनों का काम एक जैसा है: बाएं हाथ की स्पिन और नीचे आकर बल्लेबाज़ी। एक और सुझाव है कि उन्हें नमन धीर की जगह खिलाया जाए।",
+    "टीम के कप्तान श्रेयस अय्यर हैं और उप-कप्तान तिलक वर्मा। गुरुवार को कटक में ईशान किशन के 82 रनों की मदद से भारत ने दूसरा मैच 30 रन से जीता और 2-0 की बढ़त ली। आख़िरी ग्यारह का फ़ैसला अय्यर और कोच करेंगे। टीम मैनेजमेंट ने अभी कुछ नहीं कहा है।",
+    "दूसरी तरफ़ का तर्क भी है। जीतती टीम लय बनाए रखना चाहती है और 3-0 का नतीजा 2-1 से बेहतर दिखता है। टीम में नए आए खिलाड़ियों को भी लगातार मैच चाहिए।",
+    "श्रीलंका ख़ाली हाथ नहीं लौटना चाहेगा। ICC के हिसाब से इस मैच से पहले उसने टी20 में भारत को सिर्फ़ नौ बार हराया है और 25 बार हारा है।",
+    "मैच रविवार, 27 दिसंबर को शाम 7 बजे महाराष्ट्र क्रिकेट एसोसिएशन स्टेडियम में शुरू होगा। इसके बाद वनडे की बारी है। जनवरी में ज़िम्बाब्वे तीन मैच खेलने आएगा और उस टीम में रोहित शर्मा और विराट कोहली भी हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "India fast bowler Mohammed Siraj in New Delhi. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Mohammad_Siraj_in_PMO_New_Delhi.jpg",
+   "50% 28%"
+  ]
+ },
+ {
+  "id": "your-ai-assistant-pays-the-wrong-person-who-is-to-blame",
+  "cat": "Artificial intelligence",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Your AI assistant pays the wrong person. Who is to blame? Government puts 26 questions to the public",
+  "d": "The IT Ministry's paper asks if India needs a separate AI law and suggests an 'off switch' for AI agents. Comments are open till January 31",
+  "b": [
+   "Imagine telling an AI assistant on your phone to book a train ticket, and it books ten, or sends money to a cheat. Who should pay for that mistake: you, the app, or the company that made the AI? The government has said it does not have a final answer yet, and wants yours.",
+   "The Ministry of Electronics and Information Technology has put out a 20-page paper on how artificial intelligence should be regulated in India. It has 26 questions in six parts. People, companies and researchers can send replies up to January 31, 2027.",
+   "The part on 'AI agents' is the most interesting for ordinary users. These are programmes that do not just answer questions but act for you. They can make payments, share your data and even say 'I agree' on your behalf. The paper asks how blame should be divided when an agent goes beyond what it was allowed to do, or is tricked by somebody else.",
+   "It lists some safeguards. Every agent could have an identity that can be checked. The user could give it limited permission and take it back at any time. A record of each action would be kept. A human would have to approve big steps, and there would be a way to shut the agent down.",
+   "The paper also looks at deepfakes, fraud by impersonation, fake intimate images and unfair decisions by machines in important matters. It asks if powerful models should be tested before release, and if India should have an AI safety institute.",
+   "Does this mean a new law is coming? Not necessarily. The options run from using existing laws more strictly, to small changes, to rules for each sector, to a full AI law. The paper warns against holding companies responsible for every harmful output, whatever the reason.",
+   "India already changed its IT rules in February this year to deal with deepfakes and AI-made content.",
+   "Replies can be sent through the MyGov portal. Until there are clear rules, a simple habit is useful: do not link an AI app to your main bank account, set a low payment limit, and never let it approve a payment on its own."
+  ],
+  "s": [
+   {
+    "n": "PPC Land",
+    "u": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+   },
+   {
+    "n": "Inc42",
+    "u": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+   },
+   {
+    "n": "The Hans India",
+    "u": "https://www.thehansindia.com/business/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-1155376"
+   },
+   {
+    "n": "eGov",
+    "u": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "AI असिस्टेंट ने ग़लत आदमी को पैसे भेज दिए तो ज़िम्मेदार कौन? सरकार ने जनता से पूछे 26 सवाल",
+   "d": "IT मंत्रालय के पेपर में सवाल- क्या AI के लिए अलग क़ानून चाहिए? AI एजेंट बंद करने के तरीक़े का भी सुझाव, 31 जनवरी तक दें राय",
+   "b": [
+    "सोचिए, आपने फ़ोन के AI असिस्टेंट से एक ट्रेन टिकट बुक करने को कहा और उसने दस कर दिए। या किसी ठग को पैसे भेज दिए। नुक़सान कौन भरेगा: आप, ऐप या AI बनाने वाली कंपनी? सरकार के पास अभी इसका पक्का जवाब नहीं है और वह आपकी राय चाहती है।",
+    "इलेक्ट्रॉनिक्स और IT मंत्रालय ने 20 पन्नों का एक पेपर जारी किया है। इसमें पूछा गया है कि देश में आर्टिफ़िशियल इंटेलिजेंस पर नियम कैसे बनें। छह हिस्सों में 26 सवाल हैं। आम लोग, कंपनियां और रिसर्चर 31 जनवरी 2027 तक जवाब भेज सकते हैं।",
+    "आम यूज़र के लिए सबसे काम का हिस्सा 'AI एजेंट' वाला है। ये ऐसे प्रोग्राम हैं जो सिर्फ़ जवाब नहीं देते, आपकी तरफ़ से काम भी करते हैं। ये पेमेंट कर सकते हैं, आपका डेटा शेयर कर सकते हैं और आपकी जगह 'मंज़ूर है' भी कह सकते हैं। सवाल यह है कि एजेंट अपनी हद से आगे बढ़ जाए या कोई उसे बहका दे तो ज़िम्मेदारी किसकी होगी।",
+    "पेपर में बचाव के कुछ तरीक़े सुझाए गए हैं। हर एजेंट की ऐसी पहचान हो जिसे जांचा जा सके। यूज़र सीमित इजाज़त दे और जब चाहे वापस ले ले। हर काम का रिकॉर्ड रहे। बड़े क़दम से पहले इंसान की मंज़ूरी ज़रूरी हो और एजेंट को बंद करने का तरीक़ा भी हो।",
+    "इसमें डीपफ़ेक, किसी और का रूप धरकर ठगी, फ़र्ज़ी अश्लील तस्वीरें और मशीनों के भेदभाव वाले फ़ैसलों की भी बात है। यह भी पूछा गया है कि क्या ताक़तवर AI मॉडल को बाज़ार में लाने से पहले जांचा जाए और क्या देश में AI सेफ़्टी इंस्टीट्यूट बने।",
+    "तो क्या नया क़ानून आ रहा है? ज़रूरी नहीं। रास्ते कई हैं: मौजूदा क़ानूनों को सख़्ती से लागू करना, छोटे बदलाव, हर सेक्टर के अलग नियम या पूरा AI क़ानून। पेपर यह भी कहता है कि हर ग़लत नतीजे के लिए कंपनी को ज़िम्मेदार ठहराना ठीक नहीं होगा।",
+    "डीपफ़ेक और AI से बने कंटेंट को लेकर सरकार इसी साल फ़रवरी में IT नियम बदल चुकी है।",
+    "राय MyGov पोर्टल पर भेजी जा सकती है। जब तक साफ़ नियम नहीं बनते, एक आदत काम आएगी: AI ऐप को अपने मुख्य बैंक खाते से न जोड़ें, पेमेंट की लिमिट कम रखें और उसे अपने आप पेमेंट करने की इजाज़त न दें।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "A sweet shop in North 24 Parganas, West Bengal. File photo.",
+   "Yooktashree barai",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Local_Sweet_Shop_-_North_24_Parganas.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "small-businesses-need-rs-29-2-lakh-crore-more-than-banks-are",
+  "cat": "Economy",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Small businesses need Rs 29.2 lakh crore more than banks are giving them, and medium firms are the worst hit",
+  "d": "SIDBI's yearly report says banks and other formal lenders meet Rs 67.6 lakh crore of the demand. It surveyed 2,136 firms in 26 states",
+  "b": [
+   "Ask the owner of a small factory what holds the business back and the answer is often the same: money that comes late, or does not come at all. A new report puts a number on this problem. India's micro, small and medium enterprises are short of Rs 29.2 lakh crore in loans.",
+   "The figure is from the yearly MSME report of the Small Industries Development Bank of India, or SIDBI, the government-backed bank for small industry.",
+   "This is how the sum works. All the money that these firms could want to borrow comes to Rs 127 lakh crore. Of this, about Rs 96.8 lakh crore is demand that banks and other formal lenders could realistically serve. They have given Rs 67.6 lakh crore. The remaining Rs 29.2 lakh crore is the gap.",
+   "Medium-sized firms have the biggest hole, at Rs 11.7 lakh crore. Small firms are short of Rs 10.2 lakh crore and micro firms, the tiniest ones, of Rs 7.3 lakh crore. This is unusual, because most talk about loans is about the smallest shops and units.",
+   "What happens when a bank says no? Many owners turn to moneylenders, relatives or suppliers who give goods on credit at a higher price. That eats up profit, and the plan to buy a new machine or hire two more people is dropped.",
+   "The report also has better news. SIDBI spoke to 2,136 firms in 26 states. Of the manufacturers, 45% were rated high on capability, 49% were in the middle and only 6% were low. More firms are using digital tools and newer technology than before.",
+   "The firms said they need three things to grow: buyers, skilled workers and money on time.",
+   "The gap has not moved much. A SIDBI study in May 2025 had put it at about Rs 30 lakh crore, or 24% of the demand, though the two studies are not strictly comparable.",
+   "For an owner looking for a loan now, clean GST returns and regular digital payments help, since many lenders look at these instead of asking only for property papers. Registration on the government's Udyam portal is free and is needed for most schemes meant for small firms."
+  ],
+  "s": [
+   {
+    "n": "ANI",
+    "u": "https://www.aninews.in/news/business/indias-msmes-face-rs-292-lakh-crore-credit-gap-despite-growing-digital-and-technological-capabilities-sidbi20261225185038/"
+   },
+   {
+    "n": "BW Businessworld",
+    "u": "https://www.businessworld.in/article/msme-credit-gap-at-rs-29-2-lakh-cr-medium-firms-face-biggest-shortfall-sidbi-639949"
+   },
+   {
+    "n": "SME Street",
+    "u": "https://smestreet.in/msme-opportunities/sidbi-msme-report-2025-26-credit-gap-competitiveness-12947265"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "छोटे कारोबारों को 29.2 लाख करोड़ का क़र्ज़ नहीं मिल रहा, सबसे ज़्यादा परेशान मझोली कंपनियां",
+   "d": "सिडबी की सालाना रिपोर्ट: बैंक और दूसरी संस्थाएं 67.6 लाख करोड़ ही दे रही हैं। 26 राज्यों की 2,136 कंपनियों से हुई बात",
+   "b": [
+    "किसी छोटे कारख़ाने के मालिक से पूछिए कि काम क्यों नहीं बढ़ रहा, तो जवाब अक्सर एक ही होता है: पैसा देर से मिलता है या मिलता ही नहीं। एक नई रिपोर्ट ने इस परेशानी का हिसाब लगाया है। देश के छोटे और मझोले कारोबारों को 29.2 लाख करोड़ रुपये का क़र्ज़ कम मिल रहा है।",
+    "यह आंकड़ा भारतीय लघु उद्योग विकास बैंक, यानी सिडबी की सालाना MSME रिपोर्ट का है। सिडबी छोटे उद्योगों के लिए बना सरकारी मदद वाला बैंक है।",
+    "हिसाब कुछ ऐसे है। ये कारोबार कुल 127 लाख करोड़ रुपये तक का क़र्ज़ लेना चाह सकते हैं। इसमें से क़रीब 96.8 लाख करोड़ की मांग बैंक और दूसरी संस्थाएं पूरी कर सकती हैं। लेकिन दिए हैं 67.6 लाख करोड़। बाक़ी 29.2 लाख करोड़ की कमी है।",
+    "सबसे बड़ी कमी मझोली कंपनियों के लिए है, 11.7 लाख करोड़ रुपये। छोटी कंपनियों के लिए यह 10.2 लाख करोड़ और सबसे छोटी यानी माइक्रो इकाइयों के लिए 7.3 लाख करोड़ है। यह बात थोड़ी चौंकाती है, क्योंकि क़र्ज़ की चर्चा अक्सर सबसे छोटी दुकानों और इकाइयों की होती है।",
+    "बैंक मना कर दे तो क्या होता है? कई मालिक साहूकार या रिश्तेदारों के पास जाते हैं। कुछ सप्लायर से महंगे दाम पर उधार माल लेते हैं। इससे मुनाफ़ा घटता है और नई मशीन लेने या दो लोग और रखने का इरादा टल जाता है।",
+    "रिपोर्ट में अच्छी बात भी है। सिडबी ने 26 राज्यों की 2,136 कंपनियों से बात की। सामान बनाने वाली इकाइयों में 45% की क्षमता ऊंची, 49% की बीच की और सिर्फ़ 6% की कम पाई गई। डिजिटल तरीक़े और नई तकनीक का इस्तेमाल भी बढ़ा है।",
+    "कंपनियों ने कहा कि बढ़ने के लिए उन्हें तीन चीज़ें चाहिए: ख़रीदार, हुनरमंद लोग और समय पर पैसा।",
+    "कमी में ज़्यादा फ़र्क़ नहीं आया है। मई 2025 की सिडबी की एक रिपोर्ट में यह क़रीब 30 लाख करोड़, यानी मांग का 24% थी। हालांकि दोनों रिपोर्टों का तरीक़ा अलग है।",
+    "अभी क़र्ज़ चाहिए तो GST रिटर्न समय पर भरें और डिजिटल पेमेंट का रिकॉर्ड रखें। कई संस्थाएं अब सिर्फ़ ज़मीन के काग़ज़ नहीं, ये चीज़ें भी देखती हैं। सरकार के उद्यम पोर्टल पर रजिस्ट्रेशन मुफ़्त है और छोटे कारोबार की ज़्यादातर योजनाओं के लिए ज़रूरी है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The painting section of a wooden toy unit in Sawantwadi, Maharashtra. File photo.",
+   "Art Projects MKCL KF",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Toy_painting_section,_Sawantwadi,_Maharashtra.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "how-much-security-does-he-need-bjp-targets-abhishek-banerjee",
+  "cat": "West Bengal",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "'How much security does he need?': BJP targets Abhishek Banerjee after High Court gives him Y category cover for now",
+  "d": "The Calcutta High Court said the state did not review the TMC MP's safety properly, even after an attack on him. He wants his Z-plus cover back",
+  "b": [
+   "A court order on Abhishek Banerjee's security has started a new round of sparring in West Bengal. The Calcutta High Court on Thursday told the state to review the threat to the Trinamool Congress MP afresh, and to give him Y category security until that is done. BJP leaders replied on Friday.",
+   "'How much security does he need?' asked minister Dilip Ghosh, who said the MP does not step out of his house. State BJP president Samik Bhattacharya was more measured. 'People will judge it,' he said, asking them to look at what they themselves had gone through.",
+   "Security for leaders in India comes in grades. Z-plus is among the highest, with a large team of armed guards all day. Y is a much smaller team and X is the lowest, usually with only a few personnel. Abhishek had Z-plus when his party ruled the state. It was cut to X in May this year, after the BJP came to power.",
+   "So the court has moved him one step up from X, but it has not given him Z-plus. That request will depend on the new review.",
+   "Justice Krishna Rao was critical of how the state had handled the matter. The authorities did not consider the MP's request in a proper manner, the court noted, despite its earlier direction and despite an attack on him in the presence of police. That refers to the attack on his car at Joka on December 12.",
+   "The case has travelled a long way. In November the High Court asked a state committee to look at his security again. Abhishek was not satisfied and went to the Supreme Court. On December 17, the state told the top court that it would review the threat, and the Supreme Court sent the matter back to the High Court.",
+   "Abhishek has said that he moved court to protect his constitutional right, and that his cover may never have been withdrawn if he had sided with the BJP. The BJP says security is given for a real threat and not as a mark of status.",
+   "The state can change the cover after the review, in line with the rules. Until then, the Y category guards will stay with him."
+  ],
+  "s": [
+   {
+    "n": "Bar and Bench",
+    "u": "https://www.barandbench.com/news/calcutta-high-court-orders-fresh-security-review-for-tmc-mp-abhishek-banerjee-orders-y-category-security-for-now"
+   },
+   {
+    "n": "ANI: Ghosh",
+    "u": "https://www.aninews.in/news/national/politics/8220how-much-security-does-he-need8221-bjps-dilip-ghosh-slams-abhishek-banerjees-demand-for-z-security-cover20261225095046/"
+   },
+   {
+    "n": "ANI: Bhattacharya",
+    "u": "https://www.aninews.in/news/national/general-news/8220people-will-judge-it8221-wb-bjp-president-samik-bhattacharya-on-downgrade-of-abhishek-banerjees-security-cover-from-x-to-y-category20261225172649/"
+   },
+   {
+    "n": "The Week",
+    "u": "https://www.theweek.in/news/india/2026/12/24/abhishek-banerjee-security-row-calcutta-high-court-asks-west-bengal-government-to-consider-y-category-cover.html"
+   }
+  ],
+  "hi": {
+   "h": "'कितनी सुरक्षा चाहिए उन्हें?': अभिषेक बनर्जी को Y कैटेगरी मिलने पर भाजपा का निशाना",
+   "d": "कलकत्ता हाईकोर्ट ने कहा- राज्य ने हमले के बाद भी TMC सांसद की सुरक्षा की ठीक से समीक्षा नहीं की। अभिषेक Z प्लस वापस चाहते हैं",
+   "b": [
+    "अभिषेक बनर्जी की सुरक्षा पर कोर्ट के आदेश के बाद पश्चिम बंगाल में फिर सियासी बहस छिड़ गई है। कलकत्ता हाईकोर्ट ने गुरुवार को राज्य सरकार से कहा कि तृणमूल कांग्रेस सांसद को ख़तरे की नए सिरे से समीक्षा करे। तब तक उन्हें Y कैटेगरी की सुरक्षा दी जाए। शुक्रवार को भाजपा नेताओं ने इस पर जवाब दिया।",
+    "मंत्री दिलीप घोष ने पूछा कि उन्हें आख़िर कितनी सुरक्षा चाहिए। उन्होंने कहा कि सांसद तो घर से निकलते ही नहीं। प्रदेश भाजपा अध्यक्ष समिक भट्टाचार्य ने संभलकर बात की। उन्होंने कहा कि फ़ैसला लोग करेंगे, अपने अनुभव के हिसाब से।",
+    "देश में नेताओं की सुरक्षा के अलग-अलग दर्जे हैं। Z प्लस सबसे ऊंचे दर्जों में है, जिसमें हथियारबंद जवानों की बड़ी टीम रहती है। Y में टीम काफ़ी छोटी होती है और X सबसे नीचे है। राज्य में अपनी पार्टी की सरकार के समय अभिषेक के पास Z प्लस थी। भाजपा के सत्ता में आने के बाद इस साल मई में इसे घटाकर X कर दिया गया।",
+    "यानी कोर्ट ने उन्हें X से एक दर्जा ऊपर किया है, Z प्लस नहीं दी है। उस पर फ़ैसला नई समीक्षा के बाद होगा।",
+    "जस्टिस कृष्णा राव ने राज्य के रवैये पर सवाल उठाए। कोर्ट ने कहा कि पहले के निर्देश और पुलिस की मौजूदगी में हुए हमले के बाद भी सांसद की मांग पर ठीक से विचार नहीं हुआ। इशारा 12 दिसंबर को जोका में उनकी कार पर हुए हमले की तरफ़ था।",
+    "मामला लंबा चला है। नवंबर में हाईकोर्ट ने राज्य की कमेटी से सुरक्षा पर दोबारा विचार करने को कहा था। अभिषेक संतुष्ट नहीं हुए और सुप्रीम कोर्ट गए। 17 दिसंबर को राज्य ने सुप्रीम कोर्ट में कहा कि वह ख़तरे की समीक्षा करेगा। इसके बाद मामला वापस हाईकोर्ट आ गया।",
+    "अभिषेक का कहना है कि वे अपने संवैधानिक हक़ के लिए कोर्ट गए। उनके मुताबिक़ वे भाजपा के साथ होते तो शायद सुरक्षा कभी नहीं हटती। भाजपा का कहना है कि सुरक्षा असली ख़तरे पर मिलती है, रुतबे के लिए नहीं।",
+    "समीक्षा के बाद राज्य नियमों के मुताबिक़ सुरक्षा बदल सकता है। तब तक Y कैटेगरी के जवान उनके साथ रहेंगे।"
+   ]
+  },
+  "st": "west-bengal",
+  "tr": {
+   "h": "'কত নিরাপত্তা চাই ওঁর?': হাই কোর্টের নির্দেশে অভিষেকের ওয়াই ক্যাটেগরি, কটাক্ষ বিজেপির",
+   "d": "হামলার পরেও তৃণমূল সাংসদের নিরাপত্তা ঠিকমতো খতিয়ে দেখেনি রাজ্য, বলল কলকাতা হাই কোর্ট। জেড প্লাস ফেরত চান অভিষেক",
+   "b": [
+    "অভিষেক বন্দ্যোপাধ্যায়ের নিরাপত্তা নিয়ে আদালতের নির্দেশের পর রাজ্য রাজনীতিতে নতুন তরজা শুরু হয়েছে। বৃহস্পতিবার কলকাতা হাই কোর্ট রাজ্যকে বলেছে, তৃণমূল সাংসদের ঝুঁকি নতুন করে খতিয়ে দেখতে হবে। তত দিন তাঁকে ওয়াই ক্যাটেগরির নিরাপত্তা দিতে হবে। শুক্রবার এ নিয়ে মুখ খুললেন বিজেপি নেতারা।",
+    "মন্ত্রী দিলীপ ঘোষের প্রশ্ন, 'কত নিরাপত্তা চাই ওঁর?' তাঁর দাবি, সাংসদ তো বাড়ি থেকেই বেরোন না। রাজ্য বিজেপি সভাপতি শমীক ভট্টাচার্য বলেন, মানুষই এর বিচার করবেন, নিজেদের অভিজ্ঞতা দিয়ে।",
+    "দেশে নেতাদের নিরাপত্তার নানা স্তর আছে। জেড প্লাস সবচেয়ে উঁচু স্তরগুলির একটি, সঙ্গে থাকে সশস্ত্র রক্ষীদের বড় দল। ওয়াই স্তরে রক্ষী অনেক কম, এক্স সবচেয়ে নীচে। রাজ্যে তৃণমূল সরকার থাকার সময় অভিষেক জেড প্লাস পেতেন। বিজেপি ক্ষমতায় আসার পর এ বছর মে মাসে তা কমিয়ে এক্স করা হয়।",
+    "অর্থাৎ আদালত তাঁকে এক্স থেকে এক ধাপ উপরে তুলেছে, জেড প্লাস দেয়নি। সেই সিদ্ধান্ত নতুন পর্যালোচনার উপর নির্ভর করবে।",
+    "বিচারপতি কৃষ্ণা রাও রাজ্যের ভূমিকার সমালোচনা করেছেন। আদালত বলেছে, আগের নির্দেশ এবং পুলিশের সামনে হামলার ঘটনার পরেও সাংসদের আবেদন ঠিকভাবে বিবেচনা করা হয়নি। ১২ ডিসেম্বর জোকায় তাঁর গাড়িতে হামলার কথাই এখানে বলা হয়েছে।",
+    "নভেম্বরে হাই কোর্ট রাজ্যের কমিটিকে নিরাপত্তার বিষয়টি আবার দেখতে বলেছিল। অভিষেক সন্তুষ্ট না হয়ে সুপ্রিম কোর্টে যান। ১৭ ডিসেম্বর রাজ্য সুপ্রিম কোর্টে জানায়, ঝুঁকি আবার খতিয়ে দেখা হবে। এর পর মামলা ফেরে হাই কোর্টে।",
+    "অভিষেকের বক্তব্য, সাংবিধানিক অধিকার রক্ষার জন্যই তিনি আদালতে গিয়েছেন। বিজেপির সঙ্গে থাকলে হয়তো তাঁর নিরাপত্তা কখনও তোলা হত না। বিজেপির কথা, নিরাপত্তা দেওয়া হয় সত্যিকারের ঝুঁকি দেখে, মর্যাদার চিহ্ন হিসেবে নয়।",
+    "পর্যালোচনার পরে রাজ্য নিয়ম মেনে নিরাপত্তার স্তর বদলাতে পারে। তত দিন ওয়াই ক্যাটেগরির রক্ষীরাই তাঁর সঙ্গে থাকবেন।"
+   ]
+  },
+  "ph": [
+   "Trinamool Congress MP Abhishek Banerjee. File photo.",
+   "Mainakchatterjee.tech",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Abhishek_Banerjee_Photo.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "call-112-and-police-in-6-to-7-minutes-bihar-cm-sets-new",
+  "cat": "Bihar",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Call 112 and police in 6 to 7 minutes: Bihar CM sets new target, 1,000 more vehicles to join",
+  "d": "Villages are promised help within 10 minutes. Teams in cities now take about nine minutes, and up to 20 in rural areas",
+  "b": [
+   "Bihar Chief Minister Samrat Choudhary has told the police to reach people faster. Anyone who dials 112 in a city should get help within six to seven minutes, he said on Friday, and in far-off villages it should not take more than 10 minutes.",
+   "The present figures show how big the jump is. Teams in cities reach in about nine minutes on average, down from 14 to 15 minutes earlier. In villages it still takes 15 to 20 minutes. To close this gap, the state plans to add 1,000 new vehicles to the 112 fleet.",
+   "The number 112 is a single line for police, fire and ambulance. It works from any phone. The caller's location can be picked up by the control room, which then sends the nearest vehicle.",
+   "The Chief Minister was speaking on Good Governance Day, which is marked every year on Atal Bihari Vajpayee's birth anniversary. He said there would be zero tolerance on law and order, and that officers who are careless about public safety or public services would face strict action. Action has already been taken against 15 officials for ignoring people's complaints, he said.",
+   "The announcement came with several others on the same day. The state will allow buildings of up to 100 storeys if every flat has parking. It has received investment proposals worth Rs 5 lakh crore, and 30% of government purchases will be made from within Bihar. The government also wants the state to produce at least 30,000 megawatts of power by 2030.",
+   "A faster police response is easy to promise and hard to deliver. New vehicles need drivers, trained staff and fuel in every shift. Narrow lanes, broken village roads and winter fog slow them down too. Last December, the state's goal was to reach callers in 8 to 10 minutes.",
+   "The test will be whether the government publishes the response time of each district every month. Without that, a woman calling at midnight from a village in Araria will have no way to know if the promise covers her as well."
+  ],
+  "s": [
+   {
+    "n": "UNI",
+    "u": "https://www.uniindia.com/east-india/admin-bihar-law-andamp-order-cm/289304"
+   },
+   {
+    "n": "Patna Press",
+    "u": "https://patnapress.com/bihar-dial-112-emergency-response-time-samrat-choudhary/"
+   },
+   {
+    "n": "Swatantra Prabhat",
+    "u": "https://swatantraprabhat.com/article/198899/dial-112-help-to-reach-within-6-7-minutes-in-bihar--1-000-new-vehicles-to-be-added"
+   }
+  ],
+  "hi": {
+   "h": "112 पर कॉल करो, 6-7 मिनट में पहुंचेगी पुलिस: बिहार CM का नया लक्ष्य, 1,000 नई गाड़ियां आएंगी",
+   "d": "गांवों में 10 मिनट के अंदर मदद का वादा। अभी शहरों में क़रीब नौ और गांवों में 20 मिनट तक लगते हैं",
+   "b": [
+    "बिहार के मुख्यमंत्री सम्राट चौधरी ने पुलिस से कहा है कि लोगों तक और जल्दी पहुंचे। शुक्रवार को उन्होंने कहा कि शहर में 112 पर फ़ोन करने वाले को छह से सात मिनट में मदद मिलनी चाहिए। दूर के गांवों में भी 10 मिनट से ज़्यादा नहीं लगने चाहिए।",
+    "आज के आंकड़े देखें तो लक्ष्य बड़ा है। शहरों में टीम औसतन क़रीब नौ मिनट में पहुंचती है। पहले 14 से 15 मिनट लगते थे। गांवों में अब भी 15 से 20 मिनट लग जाते हैं। इसे कम करने के लिए 112 के बेड़े में 1,000 नई गाड़ियां जोड़ी जाएंगी।",
+    "112 पुलिस, फ़ायर ब्रिगेड और एंबुलेंस, तीनों का एक ही नंबर है। यह किसी भी फ़ोन से मिलता है। कंट्रोल रूम फ़ोन करने वाले की जगह देखकर सबसे पास की गाड़ी भेजता है।",
+    "मुख्यमंत्री सुशासन दिवस पर बोल रहे थे, जो हर साल अटल बिहारी वाजपेयी की जयंती पर मनाया जाता है। उन्होंने कहा कि क़ानून-व्यवस्था पर कोई ढिलाई नहीं चलेगी। सुरक्षा या जनता के काम में लापरवाही करने वाले अफ़सरों पर सख़्त कार्रवाई होगी। उनके मुताबिक़ लोगों की शिकायतों को नज़रअंदाज़ करने पर 15 अफ़सरों पर कार्रवाई हो चुकी है।",
+    "उसी दिन कई और ऐलान भी हुए। हर फ़्लैट के लिए पार्किंग हो तो 100 मंज़िल तक की इमारत बन सकेगी। राज्य को 5 लाख करोड़ रुपये के निवेश के प्रस्ताव मिले हैं और सरकारी ख़रीद का 30% हिस्सा बिहार से ही लिया जाएगा। 2030 तक कम से कम 30,000 मेगावाट बिजली बनाने का भी लक्ष्य है।",
+    "जल्दी पहुंचने का वादा करना आसान है, निभाना मुश्किल। नई गाड़ियों के लिए हर शिफ़्ट में ड्राइवर, ट्रेंड स्टाफ़ और ईंधन चाहिए। तंग गलियां, टूटी सड़कें और सर्दी का कोहरा भी रफ़्तार घटाते हैं। पिछले दिसंबर में राज्य ने 8 से 10 मिनट में पहुंचने का लक्ष्य रखा था।",
+    "असली कसौटी यह होगी कि सरकार हर महीने हर ज़िले का समय बताती है या नहीं। वरना अररिया के किसी गांव से आधी रात को फ़ोन करने वाली महिला कैसे जानेगी कि यह वादा उसके लिए भी है।"
+   ]
+  },
+  "st": "bihar",
+  "ph": [
+   "Samrat Choudhary signs the register after taking oath as Bihar Chief Minister in April 2026. File photo.",
+   "Information and public relations department Government of Bihar.",
+   "Attribution",
+   "https://commons.wikimedia.org/wiki/File:Samrat_Chaudhary_taking_oath_as_Chief_Minister_of_Bihar.jpg",
+   "Samrat_Chaudhary_taking_oath_as_Chief_Minister_of_Bihar.jpg",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "bikers-open-fire-at-bjp-leader-s-office-in-rohtak-22-year",
+  "cat": "Crime",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Bikers open fire at BJP leader's office in Rohtak; 22-year-old hit in the face, he may not have been the target",
+  "d": "Former councillor Rajesh Pradhan is said to have ducked and escaped. Police are checking CCTV and have set up checkpoints across the district",
+  "b": [
+   "Men on motorcycles opened fire on the office of BJP leader and former councillor Rajesh Pradhan in Rohtak, and a 22-year-old man who was there was hit in the face. He is in the trauma centre of Rohtak's PGI hospital in a serious condition.",
+   "The injured man is Sonu, son of Balbir, from Baliana village. It is not clear why he was at the spot. He does not appear to be the person the attackers had come for.",
+   "Three or four young men came on bikes, according to accounts from the area. Pradhan is said to have been sitting outside the office playing cards. When he heard the shots he bent down, and the bullets missed him. But another version says it is not certain that he was there at that moment. Police have not settled this point yet.",
+   "A senior police officer said two people can be seen so far in the footage, and there could be more. Whether Pradhan was the target is part of the investigation, the officer said.",
+   "A team from IMT police station reached the spot and called forensic experts, who collected evidence from the office. Checkpoints were set up across the district to look for the attackers. No arrest had been reported till Friday evening.",
+   "Pradhan is said to have received threats earlier. Who sent them, and whether he had told the police about them, is not known. Police have not named any gang or given a motive.",
+   "Such attacks are a sensitive subject in Haryana. In recent years, traders, contractors and politicians in the state have faced extortion calls, often from gangs run by men sitting abroad or in jail. Shots fired at a house or an office are sometimes only meant to scare. There is no proof so far that this is one of those cases.",
+   "The attack is uncomfortable for the BJP government of Chief Minister Nayab Singh Saini, since the office belongs to a leader of his own party. For now, the first question is the health of a young man who was simply in the wrong place."
+  ],
+  "s": [
+   {
+    "n": "ANI",
+    "u": "https://www.aninews.in/news/national/general-news/haryana-firing-at-bjp-leader-rajesh-pradhans-office-in-rohtak-22-year-old-youth-injured20261225185612/"
+   },
+   {
+    "n": "Haribhoomi",
+    "u": "https://www.haribhoomi.com/state-local/haryana/news/rohtak-men-motorcycle-opened-fire-outside-office-bjp-leader-and-former-councillor-rajesh-pradhan-127591"
+   },
+   {
+    "n": "Punjab Kesari",
+    "u": "https://haryana.punjabkesari.in/haryana/news/firing-at-bjp-leader-office-in-rohtak-2412847"
+   },
+   {
+    "n": "Prabhat Khabar",
+    "u": "https://www.prabhatkhabar.com/national/haryana-rohtak-bjp-leader-office-firing-22-year-old-youth-injured-cctv-suspects-captured"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "रोहतक में भाजपा नेता के दफ़्तर पर फ़ायरिंग, 22 साल के युवक के चेहरे पर लगी गोली",
+   "d": "पूर्व पार्षद राजेश प्रधान झुककर बचे, ऐसा बताया गया। पुलिस CCTV देख रही है, पूरे ज़िले में नाकेबंदी",
+   "b": [
+    "रोहतक में भाजपा नेता और पूर्व पार्षद राजेश प्रधान के दफ़्तर पर बाइक सवार बदमाशों ने गोलियां चला दीं। वहां मौजूद 22 साल के एक युवक के चेहरे पर गोली लगी। उसे गंभीर हालत में रोहतक PGI के ट्रॉमा सेंटर में भर्ती कराया गया है।",
+    "घायल युवक का नाम सोनू है। वह बलियाना गांव के बलबीर का बेटा है। वह वहां क्यों था, यह साफ़ नहीं है। लगता नहीं कि हमलावर उसे मारने आए थे।",
+    "इलाक़े से मिली जानकारी के मुताबिक़ तीन-चार युवक बाइक पर आए थे। बताया गया कि प्रधान दफ़्तर के बाहर ताश खेल रहे थे। गोली की आवाज़ सुनते ही वे झुक गए और बच गए। लेकिन एक दूसरी जानकारी में कहा गया है कि उस वक़्त उनका वहां होना पक्का नहीं है। पुलिस ने इस पर अभी कुछ साफ़ नहीं कहा है।",
+    "एक बड़े पुलिस अफ़सर ने बताया कि फ़ुटेज में अभी दो लोग दिख रहे हैं, लेकिन संख्या ज़्यादा भी हो सकती है। निशाना प्रधान ही थे या नहीं, इसकी जांच चल रही है।",
+    "IMT थाने की पुलिस मौक़े पर पहुंची और फ़ोरेंसिक टीम ने सबूत जुटाए। हमलावरों को पकड़ने के लिए पूरे ज़िले में नाके लगाए गए हैं। शुक्रवार शाम तक किसी के पकड़े जाने की ख़बर नहीं थी।",
+    "बताया जाता है कि प्रधान को पहले भी धमकियां मिली थीं। धमकी किसने दी और क्या उन्होंने पुलिस को बताया था, यह पता नहीं है। पुलिस ने न किसी गैंग का नाम लिया है, न हमले की वजह बताई है।",
+    "हरियाणा में ऐसे हमले नाज़ुक मुद्दा हैं। पिछले कुछ सालों में व्यापारियों, ठेकेदारों और नेताओं को रंगदारी के फ़ोन आते रहे हैं। अक्सर इनके पीछे विदेश या जेल में बैठे गैंगस्टर होते हैं। कई बार घर या दफ़्तर पर गोली सिर्फ़ डराने के लिए चलाई जाती है। यह मामला भी ऐसा ही है, इसका अभी कोई सबूत नहीं है।",
+    "हमला मुख्यमंत्री नायब सिंह सैनी की भाजपा सरकार के लिए परेशानी वाली बात है, क्योंकि दफ़्तर उन्हीं की पार्टी के नेता का है। फ़िलहाल सबसे बड़ी चिंता उस युवक की सेहत है, जो बस ग़लत वक़्त पर ग़लत जगह था।"
+   ]
+  },
+  "st": "haryana",
+  "ph": [
+   "IMT Chowk in Rohtak. File photo.",
+   "Kooolxcv",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "IMT_Chowk_Rohtak.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "blast-at-illegal-coal-mine-in-meghalaya-workers-from-assam",
+  "cat": "Accident",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 5,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Blast at illegal coal mine in Meghalaya, workers from Assam feared trapped; officials say toll not yet known",
+  "d": "The explosion was near Thangsko in East Jaintia Hills, where another illegal mine blast killed labourers in February. Police to file an FIR",
+  "b": [
+   "Several workers are feared trapped after an explosion at an illegal coal mine near Thangsko village in Meghalaya's East Jaintia Hills district. Officials have confirmed the blast but not the number of dead or missing.",
+   "'It is confirmed that a blast happened at an illegal coal mine. Police will lodge an FIR. Casualty figures cannot be confirmed yet,' Deputy Commissioner Manish Kumar said. A team had gone to the remote spot to see the situation. Most accounts say the blast took place on Thursday, December 24. One account puts it on Friday.",
+   "Many of those feared trapped are from Assam. One count says five labourers are from Darrang district and three from Goalpara. Others are said to be from the Barak Valley. The Assam Chief Minister's office said it was checking reports about people from Darrang. One report spoke of 15 people feared dead, but no official has confirmed this.",
+   "It was a rat-hole mine. In such mines, workers dig a narrow pit and then crawl through side tunnels only a few feet high to cut the coal by hand. There is little air, no proper support for the roof and no second way out. If gas catches fire or explosives go wrong, the people inside have almost no chance to run.",
+   "The National Green Tribunal banned this kind of mining in Meghalaya in 2014. It did not stop. Thangsko itself saw a blast in February this year. The death toll given for it differs, from 18 in the first reports to more than 30 later, and the state ordered an inquiry at that time.",
+   "The new blast has come less than two weeks after a coal mine disaster in West Bengal's Paschim Bardhaman district on December 13, which also killed many workers.",
+   "Two questions will now be asked in Shillong. How was a banned mine running in the same area where so many died ten months ago? And who was buying the coal? Labourers' families, most of them poor and living in another state, usually learn about such accidents late, because illegal mines keep no list of who went down."
+  ],
+  "s": [
+   {
+    "n": "ANI",
+    "u": "https://www.aninews.in/news/national/general-news/blast-happened-at-an-illegal-coal-mine-several-feared-trapped-in-meghalaya-mine-explosion20261225183335/"
+   },
+   {
+    "n": "Deccan Herald",
+    "u": "https://www.deccanherald.com/india/meghalaya/several-feared-trapped-after-blast-at-illegal-rat-hole-coal-mine-in-meghalaya-report-4267534"
+   },
+   {
+    "n": "Millennium Post",
+    "u": "https://www.millenniumpost.in/big-stories/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalayas-thangsko-village-688315"
+   },
+   {
+    "n": "DY365",
+    "u": "https://dy365live.com/meghalaya/explosion-reported-at-illegal-coal-mine-in-meghalayas-thangsko-several-workers-feared-trapped-12947176"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "मेघालय की अवैध कोयला खदान में धमाका, असम के मज़दूरों के फंसे होने का डर",
+   "d": "हादसा ईस्ट जयंतिया हिल्स के थांगस्को के पास हुआ। फ़रवरी में भी यहीं ऐसे धमाके में मज़दूर मारे गए थे। अफ़सर बोले- मौतों की संख्या अभी नहीं बता सकते",
+   "b": [
+    "मेघालय के ईस्ट जयंतिया हिल्स ज़िले में थांगस्को गांव के पास एक अवैध कोयला खदान में धमाका हुआ है। कई मज़दूरों के अंदर फंसे होने का डर है। अफ़सरों ने धमाके की पुष्टि की है, लेकिन कितने लोग मरे या लापता हैं, यह नहीं बताया।",
+    "डिप्टी कमिश्नर मनीष कुमार ने कहा कि अवैध खदान में धमाका हुआ है, यह पक्का है। पुलिस FIR दर्ज करेगी, लेकिन मौतों का आंकड़ा अभी पक्का नहीं है। एक टीम हालात देखने दूर-दराज़ की उस जगह तक गई थी। ज़्यादातर जानकारी के मुताबिक़ धमाका गुरुवार, 24 दिसंबर को हुआ। एक जगह शुक्रवार बताया गया है।",
+    "जिनके फंसे होने का डर है, उनमें कई असम के हैं। एक जानकारी के मुताबिक़ पांच मज़दूर दरांग और तीन गोलपाड़ा ज़िले के हैं। कुछ बराक घाटी के बताए गए हैं। असम के मुख्यमंत्री कार्यालय ने कहा कि दरांग के लोगों के फंसे होने की ख़बर की जांच की जा रही है। एक रिपोर्ट में 15 लोगों की मौत की आशंका जताई गई, लेकिन किसी अफ़सर ने इसे सही नहीं बताया है।",
+    "यह 'रैट-होल' खदान थी। ऐसी खदान में मज़दूर पहले संकरा गड्ढा खोदते हैं। फिर कुछ फ़ुट ऊंची सुरंगों में रेंगकर हाथ से कोयला काटते हैं। अंदर हवा कम होती है, छत को सहारा नहीं होता और निकलने का दूसरा रास्ता भी नहीं। गैस में आग लगे या विस्फोटक फट जाए तो भागने का मौक़ा नहीं मिलता।",
+    "राष्ट्रीय हरित अधिकरण (NGT) ने 2014 में मेघालय में ऐसी खुदाई पर रोक लगाई थी, लेकिन काम रुका नहीं। थांगस्को में इसी साल फ़रवरी में भी धमाका हुआ था। उसमें मौतों का आंकड़ा शुरुआत में 18 था, बाद में 30 से ज़्यादा बताया गया। राज्य सरकार ने तब जांच के आदेश दिए थे।",
+    "दो हफ़्ते के अंदर यह दूसरा बड़ा खदान हादसा है। 13 दिसंबर को पश्चिम बंगाल के पश्चिम बर्धमान ज़िले की कोयला खदान में भी कई मज़दूरों की जान गई थी।",
+    "अब शिलॉन्ग में दो सवाल उठेंगे। जहां दस महीने पहले इतने लोग मरे, वहीं रोक के बाद भी खदान कैसे चल रही थी? और यह कोयला ख़रीद कौन रहा था? मज़दूरों के परिवार अक्सर ग़रीब हैं और दूसरे राज्य में रहते हैं। उन्हें ऐसे हादसों की ख़बर देर से मिलती है, क्योंकि अवैध खदानों में नीचे उतरने वालों की कोई लिस्ट नहीं होती।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Lukha river in East Jaintia Hills, Meghalaya. File photo.",
+   "Arnab Ganguly",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Lukha_River_The_Green_Reflection_(187603153).jpeg",
+   ""
+  ]
+ },
+ {
+  "id": "not-one-crpf-jawan-killed-in-2026-shah-in-neemuch-force-s",
+  "cat": "Madhya Pradesh",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "'Not one CRPF jawan killed in 2026': Shah in Neemuch, force's birthplace to carry Ahom hero Lachit Borphukan's name",
+  "d": "The Home Minister unveiled a statue of the general who stopped the Mughals at Saraighat, and called 2026 the first such year in nearly four decades",
+  "b": [
+   "Union Home Minister Amit Shah on Friday said that not a single CRPF jawan was killed in 2026, and that this has happened for the first time in nearly 35 to 40 years. He was speaking at the force's Group Centre in Neemuch, Madhya Pradesh, where he also announced a new name for the campus.",
+   "The centre will now be named after Lachit Borphukan, the Ahom general from Assam. Shah unveiled a bronze statue of him there. The event began with a traditional Ahom prayer. Assam Chief Minister Himanta Biswa Sarma and Madhya Pradesh Chief Minister Mohan Yadav were both present.",
+   "The place matters to the force. The CRPF was set up in Neemuch in 1939, during British rule, and was then called the Crown Representative Police. Many of its men still see the town as their home.",
+   "Borphukan's story is taught in every school in Assam but is less known in the rest of the country. In 1671, his smaller army of boats defeated the Mughal forces in the Battle of Saraighat, on the Brahmaputra near Guwahati. Shah asked the Madhya Pradesh government to put his biography in Hindi in the libraries of all government schools in the state.",
+   "On security, the Home Minister said terrorism in Kashmir is now under control and Naxalism has been wiped out. He linked the zero figure to this peace. CRPF men have for years been the main target in both places. In April 2010, 76 security men, most of them from the CRPF, were killed in one Maoist attack in Dantewada. In February 2019, 40 CRPF men died in the Pulwama bombing.",
+   "The claim on casualties is the Home Minister's own. The year has a few days left and detailed official figures usually come out later.",
+   "Shah had started the day in Bhopal with the raising day of the Sashastra Seema Bal, the force that guards the borders with Nepal and Bhutan. There he repeated the government's target of a drug-free India by 2029."
+  ],
+  "s": [
+   {
+    "n": "ANI",
+    "u": "https://www.aninews.in/news/national/politics/amit-shah-announces-neemuch-crpf-campus-to-be-named-after-lachit-borphukan-unveils-warriors-statue20261225182755/"
+   },
+   {
+    "n": "Free Press Journal",
+    "u": "https://www.freepressjournal.in/india/no-crpf-personnel-killed-in-2026-for-first-time-in-nearly-4-decades-says-hm-amit-shah-announces-renaming-of-neemuch-group-centre-video"
+   },
+   {
+    "n": "INVC",
+    "u": "https://www.internationalnewsandviews.com/amit-shah-says-crpf-centre-in-neemuch-will-be-named-after-lachit-borphukan-7f467d30e827883bd187/"
+   }
+  ],
+  "hi": {
+   "h": "'2026 में एक भी CRPF जवान शहीद नहीं हुआ': नीमच में शाह, सेंटर को मिलेगा लाचित बोरफुकन का नाम",
+   "d": "गृह मंत्री ने मुग़लों को सराईघाट में रोकने वाले अहोम सेनापति की मूर्ति का अनावरण किया, कहा- क़रीब चार दशक में पहली बार ऐसा साल",
+   "b": [
+    "केंद्रीय गृह मंत्री अमित शाह ने शुक्रवार को कहा कि 2026 में CRPF का एक भी जवान शहीद नहीं हुआ। उनके मुताबिक़ क़रीब 35 से 40 साल में ऐसा पहली बार हुआ है। वे मध्य प्रदेश के नीमच में CRPF के ग्रुप सेंटर में बोल रहे थे।",
+    "शाह ने ऐलान किया कि इस सेंटर का नाम अब असम के अहोम सेनापति लाचित बोरफुकन के नाम पर होगा। उन्होंने वहां लाचित की कांसे की मूर्ति का अनावरण किया। कार्यक्रम पारंपरिक अहोम पूजा से शुरू हुआ। असम के मुख्यमंत्री हिमंता बिस्वा सरमा और मध्य प्रदेश के मुख्यमंत्री मोहन यादव भी मौजूद थे।",
+    "नीमच CRPF के लिए ख़ास जगह है। अंग्रेज़ों के समय 1939 में यह बल यहीं बना था। तब इसका नाम क्राउन रिप्रेज़ेंटेटिव पुलिस था।",
+    "लाचित की कहानी असम का हर बच्चा जानता है, लेकिन बाक़ी देश में कम लोगों को पता है। 1671 में गुवाहाटी के पास ब्रह्मपुत्र पर सराईघाट की लड़ाई हुई। इसमें लाचित की छोटी सेना ने नावों के सहारे मुग़ल फ़ौज को हरा दिया। शाह ने मध्य प्रदेश सरकार से कहा कि उनकी हिंदी जीवनी राज्य के सभी सरकारी स्कूलों की लाइब्रेरी में रखी जाए।",
+    "सुरक्षा पर गृह मंत्री ने कहा कि कश्मीर में आतंकवाद अब क़ाबू में है और नक्सलवाद ख़त्म हो चुका है। जवानों की शहादत शून्य होने को उन्होंने इसी शांति से जोड़ा। दोनों जगह सबसे ज़्यादा निशाना CRPF ही बनती रही है। अप्रैल 2010 में दंतेवाड़ा के नक्सली हमले में 76 जवान मारे गए थे, जिनमें ज़्यादातर CRPF के थे। फ़रवरी 2019 के पुलवामा हमले में CRPF के 40 जवान शहीद हुए थे।",
+    "शहादत का यह आंकड़ा गृह मंत्री का बताया हुआ है। साल ख़त्म होने में कुछ दिन बाक़ी हैं और विस्तृत सरकारी आंकड़े आमतौर पर बाद में आते हैं।",
+    "शाह ने दिन की शुरुआत भोपाल में सशस्त्र सीमा बल के स्थापना दिवस से की थी। यह बल नेपाल और भूटान की सीमा की रखवाली करता है। वहां उन्होंने 2029 तक देश को नशामुक्त बनाने का लक्ष्य दोहराया।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "The CRPF gate in Neemuch, Madhya Pradesh. File photo.",
+   "Rahultalreja11",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "CRPF_Gate_of_Neemuch.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "delhi-to-haridwar-in-2-5-hours-new-six-lane-haridwar-spur",
+  "cat": "Roads",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "Delhi to Haridwar in 2.5 hours? New six-lane Haridwar Spur opens for trial, a year of Kumbh rush ahead",
+  "d": "The 50.7-km road starts from Saharanpur in Uttar Pradesh and joins the Delhi-Dehradun corridor to Haridwar. It opened for trial runs on Friday",
+  "b": [
+   "Pilgrims going to Haridwar have a new road to look forward to. The National Highways Authority of India on Friday opened the Haridwar Spur for trial runs. This six-lane road links the Delhi-Dehradun highway corridor directly to the holy city.",
+   "The road is 50.7 km long and is access-controlled, which means vehicles can enter and leave only at fixed points. It has been built on new land instead of widening an old road. It begins at Halgoya village in Saharanpur district of Uttar Pradesh and ends at Badheri Rajputana in Haridwar district.",
+   "There are five flyovers, six major bridges and two railway overbridges on the way. One report puts the cost at around Rs 1,500 crore.",
+   "The big promise is time. Once the road is fully open, the drive from Delhi to Haridwar is expected to take about two and a half hours. It takes around four hours now, and far longer on weekends and festival days when the old highway is jammed. This is an estimate and not a timed result from the trial.",
+   "A trial opening is not the same as a full opening. Such runs are used to check the surface, signs, lights and safety barriers with real traffic. The date for the formal opening has not been announced. Drivers should follow the signs on the spot and not assume that every entry point is open.",
+   "The timing is linked to the Ardh Kumbh, which Haridwar will host in 2027. Crores of people are expected, and the biggest headache in every such fair is the traffic on the last stretch. A separate road that does not pass through the towns on the old highway can take away a part of that load.",
+   "Western Uttar Pradesh will gain as well. People from Saharanpur and nearby areas get a faster way to Haridwar, and farmers and small factories get one more fast road for goods.",
+   "A word of caution for this week: fog is thick on the plains in the mornings, and rain and snow are forecast in the hills till Monday. A new, wide road invites speed, but in fog that is the last thing to try."
+  ],
+  "s": [
+   {
+    "n": "India TV",
+    "u": "https://www.indiatvnews.com/business/news/delhi-to-haridwar-in-just-2-5-hours-new-50-7-km-expressway-link-opens-for-trials-tomorrow-2026-12-24-1062738"
+   },
+   {
+    "n": "Daily Jagran",
+    "u": "https://www.thedailyjagran.com/india/news/delhi-to-haridwar-in-2-5-hrs-as-new-six-lane-spur-begins-trials-ahead-of-ardh-kumbh-2027-check-route-connectivity-10341286"
+   },
+   {
+    "n": "Newsminimalist",
+    "u": "https://www.newsminimalist.com/articles/new-haridwar-spur-cuts-delhi-haridwar-travel-to-25-hours-1f3c0909"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "दिल्ली से हरिद्वार ढाई घंटे में? छह लेन का नया हरिद्वार स्पर ट्रायल के लिए खुला",
+   "d": "50.7 किमी की सड़क सहारनपुर से शुरू होकर दिल्ली-देहरादून कॉरिडोर को हरिद्वार से जोड़ती है। 2027 के अर्धकुंभ से पहले बड़ी राहत की उम्मीद",
+   "b": [
+    "हरिद्वार जाने वालों के लिए अच्छी ख़बर है। राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) ने शुक्रवार को हरिद्वार स्पर को ट्रायल के लिए खोल दिया। छह लेन की यह सड़क दिल्ली-देहरादून कॉरिडोर को सीधे हरिद्वार से जोड़ती है।",
+    "सड़क 50.7 किलोमीटर लंबी है। इस पर गाड़ियां सिर्फ़ तय जगहों से चढ़ और उतर सकती हैं। इसे पुरानी सड़क चौड़ी करके नहीं, बल्कि नई ज़मीन पर बनाया गया है। यह यूपी के सहारनपुर ज़िले के हलगोया गांव से शुरू होकर हरिद्वार ज़िले के बढेड़ी राजपूताना तक जाती है।",
+    "रास्ते में पांच फ़्लाईओवर, छह बड़े पुल और दो रेलवे ओवरब्रिज हैं। एक रिपोर्ट के मुताबिक़ लागत क़रीब 1,500 करोड़ रुपये है।",
+    "सबसे बड़ा फ़ायदा समय का है। सड़क पूरी तरह खुलने पर दिल्ली से हरिद्वार क़रीब ढाई घंटे में पहुंचने की उम्मीद है। अभी क़रीब चार घंटे लगते हैं, और छुट्टी या त्योहार पर जाम में इससे कहीं ज़्यादा। ढाई घंटे का आंकड़ा अभी अनुमान है, ट्रायल में नापा गया समय नहीं।",
+    "ट्रायल का मतलब पूरी तरह खुलना नहीं है। इस दौरान असली ट्रैफ़िक के साथ सड़क, साइन बोर्ड, लाइट और सुरक्षा रेलिंग जांची जाती है। औपचारिक उद्घाटन की तारीख़ अभी नहीं आई है। ड्राइवर मौक़े पर लगे बोर्ड देखें और यह न मान लें कि हर एंट्री खुली होगी।",
+    "इसका सीधा रिश्ता 2027 में हरिद्वार में होने वाले अर्धकुंभ से है। करोड़ों लोगों के आने की उम्मीद है और ऐसे हर मेले में सबसे बड़ी परेशानी आख़िरी हिस्से का जाम होता है। नई सड़क पुराने हाईवे के क़स्बों से होकर नहीं जाती, इसलिए कुछ बोझ कम हो सकता है।",
+    "पश्चिमी यूपी को भी फ़ायदा होगा। सहारनपुर और आसपास के लोग जल्दी हरिद्वार पहुंचेंगे। किसानों और छोटे कारख़ानों को माल भेजने के लिए एक और तेज़ सड़क मिलेगी।",
+    "इस हफ़्ते सफ़र में सावधानी ज़रूरी है। मैदानी इलाक़ों में सुबह घना कोहरा है और पहाड़ों पर सोमवार तक बारिश-बर्फ़बारी का अनुमान है। नई चौड़ी सड़क पर रफ़्तार बढ़ाने का मन करता है, लेकिन कोहरे में ऐसा बिल्कुल न करें।"
+   ]
+  },
+  "st": "uttarakhand",
+  "ph": [
+   "Haridwar seen from the Mansa Devi temple. File photo.",
+   "Erdeepakjangra",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Haridwar_from_Mansa_Devi_temple.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "we-met-the-commissioner-the-envoy-the-cm-sister-of-kanpur",
+  "cat": "People",
+  "t": "25 Dec, 8:05 PM",
+  "ts": "2026-12-25T20:05:05+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   25
+  ],
+  "h": "'We met the commissioner, the envoy, the CM': sister of Kanpur man missing in Russia now asks community for help",
+  "d": "Sohan Pal left for a driver's job in October. His family says it got a ransom message and has heard nothing from him since",
+  "b": [
+   "Khushbu Pal has knocked on many doors in the last two months. On Friday she stood before a gathering of her own community in Kanpur and asked for help in finding her brother, Sohan Pal, who went to Russia for work in October and has not been traced since.",
+   "She was speaking at the 34th annual conference of the Akhil Bharatiya Pal Mahasabha. She said the family has met the police commissioner, the ambassador and the Chief Minister, but there is still no news of him. Khushbu is a women's cricket coach.",
+   "Sohan is from Ratanpur in the Panki area of Kanpur. He ran his own garage and vehicle washing centre there. His sister says friends convinced him that he would get a good job as a driver in Russia. He left on October 11, according to the family. Another account says he reached Russia on October 15. Police found that he had travelled on a tourist visa, not a work visa.",
+   "The family then lost contact with him. His sister says a message came on Telegram asking for money for his release. The amount is not clear: one account puts it at 4,000 dollars, another at 4 lakh dollars.",
+   "An FIR has been registered and police have been in touch with the Indian embassy. But the family is not happy with the pace of the work. It says it is getting threats, and that police are not acting against those behind them.",
+   "His mother has been praying in front of his photograph, waiting for a phone call. In November, the family sent a video appeal to Prime Minister Narendra Modi.",
+   "It is not known where Sohan is or who sent the message. The worry in the family is greater because Russia is at war with Ukraine, and in recent years several Indians who went there for ordinary jobs ended up near the front. There is no proof so far that this has happened to him.",
+   "For anyone who gets a job offer abroad, the first check is simple. A tourist visa does not allow you to work. The government's eMigrate website lists registered recruiting agents, and an offer that comes only through friends or a chat app should be checked there before any money is paid."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala",
+    "u": "https://www.amarujala.com/uttar-pradesh/kanpur/crime/kanpur-no-trace-yet-of-sohan-pal-who-went-missing-in-russia-sister-expresses-her-anguish-at-a-grand-convention-2026-12-25"
+   },
+   {
+    "n": "ETV Bharat",
+    "u": "https://www.etvbharat.com/en/state/contact-lost-young-man-from-kanpur-who-sent-to-russia-after-being-lured-of-job-enn26112005506"
+   },
+   {
+    "n": "Navbharat Live",
+    "u": "https://navbharatlive.com/uttar-pradesh/kanpur/kanpur-youth-sohan-pal-missing-russia-sister-appeals-pm-narendra-modi-npp09"
+   },
+   {
+    "n": "Aaj Tak",
+    "u": "https://www.aajtak.in/uttar-pradesh/story/youth-sohan-pal-missing-in-russia-4-lakh-extortion-threat-russia-ukraine-war-kanpur-news-lcly-strc-2703064-2026-11-22"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "'कमिश्नर, राजदूत, CM सबसे मिले': रूस में लापता कानपुर के सोहन की बहन ने समाज से मांगी मदद",
+   "d": "अक्टूबर में ड्राइवर की नौकरी के लिए गए थे सोहन पाल। परिवार के मुताबिक़ फिरौती का मैसेज आया, फिर कोई ख़बर नहीं",
+   "b": [
+    "खुशबू पाल दो महीने से दफ़्तरों के चक्कर काट रही हैं। शुक्रवार को वे कानपुर में अपने समाज के सम्मेलन में पहुंचीं और भाई सोहन पाल को ढूंढने में मदद मांगी। सोहन अक्टूबर में काम के लिए रूस गए थे और अब तक उनका कोई पता नहीं है।",
+    "मौक़ा अखिल भारतीय पाल महासभा के 34वें सालाना महासम्मेलन का था। खुशबू ने बताया कि परिवार पुलिस कमिश्नर, राजदूत और मुख्यमंत्री से मिल चुका है, फिर भी कोई सुराग नहीं मिला। खुशबू महिला क्रिकेट कोच हैं।",
+    "सोहन कानपुर के पनकी इलाक़े के रतनपुर के रहने वाले हैं। वहां उनका अपना गैराज और गाड़ियों का धुलाई सेंटर था। बहन के मुताबिक़ दोस्तों ने उन्हें रूस में ड्राइवर की अच्छी नौकरी का भरोसा दिया। परिवार कहता है कि वे 11 अक्टूबर को गए। एक दूसरी जानकारी में रूस पहुंचने की तारीख़ 15 अक्टूबर है। पुलिस जांच में पता चला कि वे वर्क वीज़ा पर नहीं, टूरिस्ट वीज़ा पर गए थे।",
+    "इसके बाद उनसे संपर्क टूट गया। बहन का कहना है कि टेलीग्राम पर रिहाई के बदले पैसे मांगने का मैसेज आया। रक़म साफ़ नहीं है। एक जगह 4 हज़ार डॉलर और दूसरी जगह 4 लाख डॉलर बताई गई है।",
+    "मामले में FIR दर्ज है और पुलिस ने भारतीय दूतावास से संपर्क किया है। लेकिन परिवार जांच की रफ़्तार से ख़ुश नहीं है। उसका आरोप है कि उसे धमकियां मिल रही हैं और पुलिस धमकाने वालों पर कार्रवाई नहीं कर रही।",
+    "मां बेटे की तस्वीर के सामने बैठकर पूजा करती हैं और फ़ोन का इंतज़ार करती हैं। नवंबर में परिवार ने प्रधानमंत्री नरेंद्र मोदी को वीडियो भेजकर भी गुहार लगाई थी।",
+    "सोहन कहां हैं और मैसेज किसने भेजा, यह अभी पता नहीं है। परिवार की चिंता इसलिए भी ज़्यादा है कि रूस और यूक्रेन में जंग चल रही है। पिछले कुछ सालों में आम नौकरी के लिए गए कई भारतीय मोर्चे के पास पहुंच गए थे। सोहन के साथ ऐसा हुआ है, इसका अब तक कोई सबूत नहीं है।",
+    "विदेश में नौकरी का ऑफ़र मिले तो पहली जांच आसान है। टूरिस्ट वीज़ा पर काम नहीं कर सकते। सरकार की eMigrate वेबसाइट पर रजिस्टर्ड एजेंटों की लिस्ट है। दोस्तों या चैट ऐप से आया ऑफ़र पैसा देने से पहले वहां ज़रूर जांच लें।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Kanpur city. File photo.",
+   "Imsaransh12",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Kanpur_City.jpg",
+   ""
+  ]
  }
 ]
