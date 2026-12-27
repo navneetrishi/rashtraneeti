@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T06:35:51+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T06:41:20+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T06:44:46+00:00",
    "headlines": 260,
@@ -2303,6 +2289,40 @@
   },
   {
    "at": "2026-12-27T00:35:05+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T02:37:43+00:00",
+   "mode": "manual",
+   "written": [
+    "two-rallies-in-one-day-yogi-goes-to-khalilabad-and-barabanki",
+    "even-experts-can-t-finish-this-paper-in-two-hours-up-teacher",
+    "going-to-magh-mela-in-january-72-special-trains-up-to-3-000",
+    "36-new-names-on-bareilly-police-s-watch-list-one-of-them-a",
+    "fire-at-6-am-220-children-were-still-at-home-gorakhpur",
+    "he-asked-for-his-rs-2-000-back-and-a-gun-came-out-meerut",
+    "he-only-went-to-stop-a-father-and-sons-from-fighting-70-year",
+    "23-years-in-uniform-last-post-on-the-china-border-prayagraj",
+    "nine-dead-a-girl-still-missing-a-second-avalanche-in-gurez",
+    "two-men-shot-dead-at-a-coal-trader-s-office-in-ramgarh-bjp",
+    "who-will-be-bhilai-s-next-mayor-counting-starts-at-9-am-in",
+    "land-registry-stuck-websites-dark-for-a-third-day-rajasthan",
+    "congress-names-51-for-punjab-but-not-channi-bajwa-or-its-own",
+    "113-for-3-to-195-for-7-jamieson-and-a-stunning-phillips",
+    "doku-s-curler-does-it-for-city-liverpool-slip-at-hull",
+    "3-000-buildings-in-kyiv-without-heat-and-zelensky-warns-of-a",
+    "free-trade-deals-are-signed-now-who-will-sell-what-modi-puts",
+    "no-panvel-party-this-year-salman-khan-turns-61-quietly-and"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T02:38:02+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
