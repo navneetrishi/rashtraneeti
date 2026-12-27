@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T12:33:30+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T12:38:46+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T12:41:33+00:00",
    "headlines": 260,
@@ -2326,6 +2312,42 @@
   },
   {
    "at": "2026-12-27T07:02:24+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T08:40:06+00:00",
+   "mode": "manual",
+   "written": [
+    "mayawati-says-bjp-has-picked-up-congress-s-old-habit-of-poll",
+    "first-it-was-december-17-now-two-more-days-congress-in",
+    "family-searched-drains-and-the-highway-all-night-she-was",
+    "a-dummy-was-thrown-from-the-sixth-floor-three-times-why",
+    "two-villages-two-days-two-broken-ambedkar-statues-mathura",
+    "vikas-26-went-to-work-and-never-came-home-tata-steel-unit-in",
+    "50-transformers-stripped-of-copper-travellers-robbed-on-the",
+    "sir-i-am-the-terrorist-you-are-looking-for-kanpur-contractor",
+    "desi-hot-sauce-a-village-empty-since-1962-and-8-growth-what",
+    "she-saw-money-in-dead-phones-and-old-tvs-patna-s-ranjana-raj",
+    "hand-her-over-or-she-can-t-come-in-dhaka-s-letter-to-delhi-a",
+    "broken-finger-one-great-catch-alex-carey-keeps-australia",
+    "cbi-at-13-doors-in-punjab-cm-s-aide-case-papers-and-devices",
+    "two-for-congress-two-for-bjp-chhattisgarh-s-four-big-cities",
+    "day-1-110-for-mohan-yadav-mp-chief-minister-goes-past",
+    "four-days-left-file-your-late-tax-return-by-december-31-or",
+    "rs-90-lakh-gone-in-11-transfers-himachal-bank-app-hacked",
+    "fog-bad-air-and-now-rain-delhi-flights-and-trains-run-late",
+    "it-is-monster-salman-khan-turns-61-with-a-machete-in-his",
+    "want-to-learn-sign-language-at-home-there-is-a-free-tv"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T08:42:44+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
