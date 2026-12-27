@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-18T18:33:55+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-18T18:37:57+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-18T18:40:47+00:00",
    "headlines": 260,
@@ -2349,6 +2335,41 @@
   },
   {
    "at": "2026-12-27T14:27:15+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T14:35:15+00:00",
+   "mode": "manual",
+   "written": [
+    "family-of-seven-or-eight-yogi-says-the-six-member-limit-on",
+    "who-made-the-first-ai-video-akhilesh-wants-bjp-s",
+    "voted-in-bihar-now-a-vote-in-up-too-rahul-gandhi-s-charge",
+    "she-ran-100-metres-in-a-sari-at-103-varanasi-s-kalavati-dies",
+    "11-5-lakh-in-one-week-at-kashi-vishwanath-no-touching-the",
+    "parents-living-alone-in-agra-police-will-knock-on-their-door",
+    "taj-mahal-free-on-three-days-in-january-real-graves-open-to",
+    "one-marriage-law-for-all-from-january-1-in-mp-what-changes",
+    "from-thimphu-to-delhi-on-a-bicycle-young-riders-of-india-and",
+    "33-runs-in-one-over-66-in-25-balls-vaibhav-sooryavanshi",
+    "prepare-big-job-notices-are-coming-haryana-cm-saini-s-new",
+    "three-ipos-open-on-monday-one-lot-costs-about-rs-15-000-read",
+    "they-slept-in-the-car-on-christmas-night-munsiyari-runs-out",
+    "nine-more-tests-nine-negative-telangana-sees-no-new-nipah",
+    "click-on-a-youtube-link-and-rs-4-53-lakh-is-gone-a-vietnam",
+    "ctet-answer-key-is-close-how-to-match-your-answers-and-when",
+    "hezbollah-s-military-chief-killed-near-beirut-third-man-in",
+    "ai-is-the-smartphone-of-this-era-what-anand-mahindra-s-new",
+    "too-cold-to-go-out-a-new-harry-potter-imran-khan-s-return"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-27T14:35:34+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
