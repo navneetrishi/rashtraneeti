@@ -1,21 +1,48 @@
-{"bank":{
-"pranav":["Pranav Venkatesh chess","V Pranav grandmaster","World Rapid Championship chess hall","Praggnanandhaa 2025"],
-"havana":["Port of Havana aerial","Havana harbor ship 2023","Havana bay Malecon"],
-"cubaindia":["Jaishankar Cuba","South Block New Delhi","Randhir Jaiswal briefing"],
-"oram":["Jual Oram Lok Sabha","Jual Oram 2024","Jual Oram"],
-"hasina":["Sheikh Hasina 2024","Tarique Rahman 2026","Bangladesh Secretariat Dhaka"],
-"king":["Shah Rukh Khan 2025","Shah Rukh Khan 2024","cinema multiplex India audience"],
-"minerals":["Geological Survey of India Kolkata","lithium ore","rare earth oxides"],
-"udyan":["Rashtrapati Niketan Dehradun","Rashtrapati Udyan Dehradun","Rajpur Road Dehradun","President Murmu Dehradun"],
-"bhajan":["Bhajan Lal Sharma 2026","Bhajan Lal Sharma 2025","Rajasthan Secretariat Jaipur"],
-"bhopal":["Bhopal road night","Bhopal old city street","Hamidia Road Bhopal"],
-"drought":["drought Karnataka field","dry lake Karnataka","D K Shivakumar 2026"],
-"patna":["Patna Junction subway","Patna Junction 2025"],
-"ayodhya":["Ayodhya airport","Yogi Adityanath students tablet","girl scooter Uttar Pradesh"],
-"water":["Amrit Sarovar Uttar Pradesh","National Water Awards President Murmu","village pond Uttar Pradesh"],
-"ias":["Lok Bhavan Lucknow","Lucknow secretariat building","Bapu Bhawan Lucknow"],
-"agra":["Achhnera Junction","Kasganj passenger train","WDM diesel locomotive Mathura Kasganj","railway track Agra"],
-"bus":["Anandiben Patel 2025","mobile classroom bus India","slum school children Lucknow"],
-"kanpur":["Kanpur police","Uttar Pradesh women police","drone camera police India"],
-"varanasi":["Godowlia crossing Varanasi","Maidagin Varanasi","Chowk Varanasi market"]
-}}
+{
+ "sheets": [
+  {
+   "file": "Jual_Oram_Tribal_Affairs_Minister.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jual_Oram_Tribal_Affairs_Minister.jpg/330px-Jual_Oram_Tribal_Affairs_Minister.jpg"
+  },
+  {
+   "file": "King_of_Bollywood.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/King_of_Bollywood.jpg/330px-King_of_Bollywood.jpg"
+  },
+  {
+   "file": "Ayodhya_International_Airport.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Ayodhya_International_Airport.jpg/330px-Ayodhya_International_Airport.jpg"
+  },
+  {
+   "file": "Varanasi_Godowlia.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Varanasi_Godowlia.jpg/330px-Varanasi_Godowlia.jpg"
+  },
+  {
+   "file": "Boats_in_Havana_Harbor,_Cuba.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Boats_in_Havana_Harbor%2C_Cuba.jpg/330px-Boats_in_Havana_Harbor%2C_Cuba.jpg"
+  },
+  {
+   "file": "Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_with_the_President_of_Cuba,_Mr._Miguel_Díaz-Canel.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_with_the_President_of_Cuba%2C_Mr._Miguel_D%C3%ADaz-Canel.jpg/330px-Prime_Minister_of_Bharat%2C_Shri_Narendra_Damodardas_Modi_with_the_President_of_Cuba%2C_Mr._Miguel_D%C3%ADaz-Canel.jpg"
+  },
+  {
+   "file": "Geological_Survey_of_India_office_in_Vizag.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Geological_Survey_of_India_office_in_Vizag.jpg/330px-Geological_Survey_of_India_office_in_Vizag.jpg"
+  },
+  {
+   "file": "Dehradun_local_view.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Dehradun_local_view.jpg/330px-Dehradun_local_view.jpg"
+  },
+  {
+   "file": "Link_Road_1,Bhopal.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Link_Road_1%2CBhopal.jpg/330px-Link_Road_1%2CBhopal.jpg"
+  },
+  {
+   "file": "Bhajan_Lal_Sharma_performing_shila_puja_at_Gupt_Vrindavan_Dham,_10_August_2026.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Bhajan_Lal_Sharma_performing_shila_puja_at_Gupt_Vrindavan_Dham%2C_10_August_2026.jpg/330px-Bhajan_Lal_Sharma_performing_shila_puja_at_Gupt_Vrindavan_Dham%2C_10_August_2026.jpg"
+  },
+  {
+   "file": "Agra_Fort_railway_station_-_5.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Agra_Fort_railway_station_-_5.jpg/330px-Agra_Fort_railway_station_-_5.jpg"
+  }
+ ]
+}
