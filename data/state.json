@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-19T12:33:09+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T12:36:00+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-19T12:38:25+00:00",
    "headlines": 260,
@@ -2374,6 +2360,40 @@
   {
    "at": "2026-12-28T06:00:01+00:00",
    "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T08:35:11+00:00",
+   "mode": "manual",
+   "written": [
+    "nine-bjp-names-filed-with-yogi-in-the-room-pooja-pal-among",
+    "they-took-their-18-month-old-to-a-kanpur-hospital-and-say",
+    "going-to-gorakhpur-for-the-khichdi-mela-get-off-at-nakaha",
+    "60-958-posts-are-empty-give-us-the-advertisement-deled",
+    "one-call-about-a-pension-card-six-withdrawals-rs-11-lakh",
+    "going-to-kgmu-or-lohia-this-week-half-the-doctors-are-on",
+    "two-crashes-on-one-foggy-road-before-sunrise-biker-and-a",
+    "this-is-my-country-i-will-try-again-gates-locked-trucks",
+    "bjp-mps-come-in-adivasi-dress-priyanka-calls-it-a-show-lok",
+    "take-the-train-blanket-home-and-pay-rs-2-000-throw-a-stone",
+    "take-tuition-from-me-on-how-to-oppose-nadda-s-jibe-as",
+    "12-parties-in-one-hall-one-demand-vijay-moves-resolution-to",
+    "dropped-on-75-and-87-blundell-makes-australia-pay-unbeaten",
+    "rs-23-999-no-lights-no-see-through-back-nothing-s-cheapest",
+    "11-held-in-ramgarh-double-murder-main-accused-among-them-on",
+    "13-cases-a-rs-50-000-reward-man-known-as-ghazni-killed-in",
+    "saas-is-the-constable-bahu-is-the-boss-taapsee-and-sakshi",
+    "your-e-way-bill-number-gets-two-digits-longer-on-january-1"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T08:35:36+00:00",
+   "headlines": 0,
    "written": [],
    "errors": [],
    "cost": 0.0
