@@ -1,43 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-19T06:05:16+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T06:32:51+00:00",
-   "mode": "manual",
-   "written": [
-    "nitin-nabin-holds-first-office-bearers-meeting-with-all",
-    "yogi-government-readies-rs-4-000-a-year-extra-for-farmers-on",
-    "hardoi-freezes-at-2-6-degrees-its-coldest-december-night",
-    "three-shot-dead-at-a-contractor-s-house-in-vaishali-s",
-    "bihar-s-government-schools-hold-a-state-wide-mega-parent",
-    "kharge-s-parivartan-udghosh-rally-in-roorkee-opens-congress",
-    "mohan-yadav-opens-madhya-pradesh-pavilion-at-india-biennale",
-    "kishau-dam-will-bring-himachal-about-rs-1-500-crore-a-year",
-    "threat-email-naming-bhagwant-mann-puts-punjab-assembly-and",
-    "jharkhand-assembly-sets-december-22-for-a-special-debate-and",
-    "delhi-puts-the-new-traffic-challan-system-on-hold-after",
-    "asansol-mine-blast-11-more-bodies-brought-out-overnight",
-    "clat-2027-results-spark-a-row-candidates-report-rank-drops",
-    "centre-to-bring-a-bill-raising-the-foreign-investment-cap-in",
-    "accenture-beats-estimates-but-softens-its-outlook-brokerages",
-    "india-s-men-win-their-first-ever-medal-at-the-world-squash",
-    "magnitude-7-1-earthquake-strikes-off-hokkaido-tsunami-threat",
-    "avengers-doomsday-crosses-rs-200-crore-net-in-india-on-day"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-19T06:33:57+00:00",
    "headlines": 260,
@@ -2371,6 +2337,40 @@
   },
   {
    "at": "2026-12-27T23:43:33+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T02:32:18+00:00",
+   "mode": "manual",
+   "written": [
+    "1-100-scooters-50-000-tablets-and-a-poll-yatra-yogi-is-in",
+    "coaching-centres-are-behind-this-says-the-commission-chief",
+    "sending-goods-or-expecting-a-parcel-up-truckers-stop-work",
+    "who-killed-the-naga-sadhu-and-martand-dubey-prayagraj-police",
+    "cameras-a-thermal-drone-a-cage-and-still-no-tiger-lucknow-s",
+    "headmaster-exam-on-january-7-your-exam-district-is-out-today",
+    "nobody-came-to-count-your-family-bareilly-gives-two-numbers",
+    "lok-sabha-gives-the-day-to-india-s-tribal-people-bjp-tells",
+    "markets-shut-a-helipad-ready-a-convoy-on-the-road-petrapole",
+    "shops-down-in-ramgarh-today-two-office-workers-shot-dead-no",
+    "all-parties-at-one-table-at-11-am-vijay-tests-tamil-nadu-s",
+    "one-went-in-then-another-and-neither-came-out-two-young",
+    "run-out-in-the-first-over-ravindra-gone-soon-after-australia",
+    "nine-minutes-from-a-six-point-lead-arsenal-let-it-slip",
+    "1-750-drones-in-a-week-that-had-a-christmas-truce-four",
+    "last-week-of-the-year-and-your-portfolio-is-bruised-the-four",
+    "new-phone-new-whatsapp-from-january-1-your-sim-must-be",
+    "no-stars-no-gunfights-just-a-village-child-and-a-swimming"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T02:32:45+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
