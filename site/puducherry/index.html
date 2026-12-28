@@ -214,8 +214,12 @@ body.v-reels footer{display:none}body.v-reels main.wrap{padding-block:12px 0}
 .home .mine .sec{margin-top:0}
 .hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:20px}
 .cover{position:relative;border-radius:14px;overflow:hidden;min-height:430px;background:var(--navy)}.cover .art{position:absolute;inset:0;height:100%;aspect-ratio:auto;border-radius:0}
-.cover>div{position:absolute;inset:auto 0 0;padding:110px 26px 24px;background:linear-gradient(transparent,rgba(6,12,32,.72) 45%,rgba(6,12,32,.92));color:#fff;pointer-events:none}.cover p{display:inline-block;margin:0 0 8px;background:var(--hal);color:#24160c;font-weight:800;font-size:14px;line-height:1.4;padding:3px 10px;border-radius:6px}
-.cover h1{font:800 clamp(26px,2.7vw,35px)/1.32 Mukta,"Noto Sans",sans-serif;margin:0;text-wrap:balance}.cover h1:lang(en){line-height:1.18}.cover h1 a{text-decoration:none;pointer-events:auto}.cover h1 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.cover :focus-visible{outline-color:#fff}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden}.slide.on{opacity:1;visibility:visible}@media(prefers-reduced-motion:no-preference){.slide{transition:opacity .6s,visibility .6s}}
+.cover .ct{position:absolute;inset:auto 0 0;padding:110px 26px 54px;background:linear-gradient(transparent,rgba(6,12,32,.72) 45%,rgba(6,12,32,.92));color:#fff;pointer-events:none}.cover p{display:inline-block;margin:0 0 8px;background:var(--hal);color:#24160c;font-weight:800;font-size:14px;line-height:1.4;padding:3px 10px;border-radius:6px}
+.cover :is(h1,h2){font:800 clamp(26px,2.7vw,35px)/1.32 Mukta,"Noto Sans",sans-serif;margin:0;text-wrap:balance}.cover :is(h1,h2):lang(en){line-height:1.18}.cover :is(h1,h2) a{text-decoration:none;pointer-events:auto}.cover :is(h1,h2) a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.cover :focus-visible{outline-color:#fff}
+.cover button{border:0;color:#fff;cursor:pointer;padding:0;display:grid;place-items:center}.cover button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cv{position:absolute;top:36%;width:44px;height:44px;border-radius:50%;background:rgba(6,12,32,.55)}.cv:hover{background:rgba(6,12,32,.85)}.cv.prev{left:12px}.cv.next{right:12px}
+.dots{position:absolute;left:20px;right:14px;bottom:6px;display:flex;align-items:center}.dots button{background:none;width:32px;height:44px}.dots button:not(.hold)::before{content:"";width:22px;height:4px;border-radius:2px;background:rgba(255,255,255,.45)}.dots [aria-current]::before{background:var(--hal)!important}.dots .hold{width:44px;margin-left:auto}.dots .hold svg{width:18px;height:18px}
 .panel{background:var(--card);border-radius:14px;padding:16px 20px 20px}.home .panel>.sec{margin:0 0 14px}.panel .sec h2{font-size:22px}
 .panel .side{align-content:start}.panel .side .card{grid-template-columns:minmax(0,1fr) 96px}.panel .side h3{font-size:17px;line-height:1.4;margin:0}.panel .side .art{border-radius:8px}
 .hero .panel{padding:14px 16px 16px}.hero .panel .sec h2{font-size:20px}.hero .side .card{grid-template-columns:78px minmax(0,1fr);gap:12px}.hero .side .art{order:-1;aspect-ratio:1}.hero .side .kick{display:none}.hero .side h3{font-size:16px;text-wrap:pretty}
@@ -257,7 +261,7 @@ body.v-reels :is(header.mast,nav.rail){display:none}body.v-reels main.wrap{paddi
 .home .mine{margin:12px 0 0;border-radius:14px}.mine.none h2{font-size:17px;white-space:nowrap;flex:none}.mine.none select{flex:0 1 auto}
 .tick{margin:-14px -16px 0;border-radius:0}.tick b{font-size:14px;padding:0 12px}.tick .st{display:none}.tick a{font-size:15px;line-height:1.4;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.tick div{height:52px;display:flex;align-items:center;padding:0 4px 0 12px}
 .hero,.duo,.more{grid-template-columns:minmax(0,1fr);gap:12px;margin-inline:-16px}.hero>*,.more>.panel.panel{grid-column:1/-1}.duo,.more,.tools{margin-top:12px}.tools{gap:12px}.home .panel{border-radius:0;padding:16px}.panel .sec h2,.hero .panel .sec h2{font-size:22px}
-.cover{border-radius:0;min-height:0;aspect-ratio:1/1.06}.cover>div{padding:90px 16px 18px}.cover h1{font-size:27px}
+.cover{border-radius:0;min-height:0;aspect-ratio:1/1.06}.cover .ct{padding:90px 16px 50px}.cover .cv{display:none}.dots{left:10px;right:8px}.cover :is(h1,h2){font-size:27px}
 .panel .side .card.card,.panel .grid .card:nth-child(n+2)>div{grid-template-columns:minmax(0,1fr) 100px}.panel .side .art.art{order:0;aspect-ratio:4/3}.panel .grid .card:nth-child(n+2) .art.art{aspect-ratio:4/3}.hero .side h3,.panel .side h3,.panel .grid h3{font-size:18px}
 .duo .feat,.more>.panel.panel.panel .feat{grid-template-columns:minmax(0,1fr)}.home .panel .feat>.card .art.art{aspect-ratio:16/9}.home .feat .side .card:nth-child(n+3){display:none}.home .wide .feat .side .card:nth-child(3){display:grid}.home .feat .side .card:nth-child(2):not(.wide *){border:0;padding-bottom:0}.home .wide .feat .side .card:nth-child(3){border:0;padding-bottom:0}.home .panel .grid .card:nth-child(n+6){display:none}.home .panel .grid .card:nth-child(5){border:0;padding-bottom:0}.panel .grid .card:first-child .art{aspect-ratio:16/9}.feat>.card h3,.wide .feat>.card h3{font-size:22px}
 .home .signs{margin-inline:-16px;padding-inline:16px}.home .board{margin:36px -16px 0;border-width:6px 0;border-radius:0;padding:14px 16px}
@@ -740,7 +744,31 @@ document.addEventListener("click",e=>{
   if(b.dataset.tick==="hold"){tickOn=!tickOn;b.outerHTML=tickBtn("hold",T(tickOn?"tickStop":"tickGo"));$("[data-tick=hold]").focus()}
   else tickGo(b.dataset.tick==="next"?1:-1);
 });
-/* The front page, top to bottom: latest line; cover story with the country's and Uttar Pradesh's news beside it; reels; Uttar Pradesh
+/* The cover: up to five big stories that take turns. Arrows, dots, a swipe or the pause button put the reader in charge; hover and
+   focus hold it, and it stays still for readers who ask for less motion. */
+let covN=0, covAt=0, covOn=tickOn, covT=0;
+function cover(l){
+  covN=l.length;covAt=0;covT=Date.now();
+  const btn=(d,k)=>`<button type="button" class="cv ${d}" data-cov="${d}" aria-label="${esc(T(k))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${TI[d]}"/></svg></button>`;
+  return `<section class="cover" id="cover" aria-label="${esc(T("top"))}" aria-live="off">${l.map((n,i)=>{const [v,g]=V(n),h=i?"h2":"h1";return `<div class="slide${i?"":" on"}"><a class="art" href="${href(n)}" tabindex="-1" aria-hidden="true">${pic(n)}</a><div class="ct"><p>${esc(kick(n))}</p><${h} lang="${g}"><a href="${href(n)}">${esc(v.h)}</a></${h}></div></div>`}).join("")}
+  ${covN>1?btn("prev","prevS")+btn("next","nextS")+`<div class="dots">${l.map((n,i)=>`<button type="button" data-cov="${i}" aria-label="${i+1}/${covN}"${i?"":' aria-current="true"'}></button>`).join("")}${covHold()}</div>`:""}</section>`;
+}
+const covHold=()=>`<button type="button" class="hold" data-cov="hold" aria-label="${esc(T(covOn?"tickStop":"tickGo"))}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${TI[covOn?"pause":"play"]}"/></svg></button>`;
+function covGo(i){
+  const c=$("#cover");if(!c||covN<2)return;covAt=(i+covN)%covN;covT=Date.now();
+  c.querySelectorAll(".slide").forEach((x,k)=>x.classList.toggle("on",k===covAt));
+  c.querySelectorAll(".dots button:not(.hold)").forEach((x,k)=>k===covAt?x.setAttribute("aria-current","true"):x.removeAttribute("aria-current"));
+}
+setInterval(()=>{const c=$("#cover");if(c&&covOn&&!document.hidden&&Date.now()-covT>=6000&&!c.matches(":hover,:focus-within")&&c.getBoundingClientRect().bottom>0)covGo(covAt+1)},500);
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-cov]");if(!b)return;const k=b.dataset.cov;
+  if(k==="hold"){covOn=!covOn;covT=Date.now();b.outerHTML=covHold();$(".cover .hold").focus()}
+  else covGo(k==="next"?covAt+1:k==="prev"?covAt-1:+k);
+});
+{let x=0,y=0;
+document.addEventListener("touchstart",e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+document.addEventListener("touchend",e=>{if(!e.target.closest||!e.target.closest("#cover"))return;const t=e.changedTouches[0],dx=t.clientX-x;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(t.clientY-y)*1.5)covGo(covAt+(dx<0?1:-1))},{passive:true})}
+/* The front page, top to bottom: latest line; cover stories with the country's and Uttar Pradesh's news beside it; reels; Uttar Pradesh
    and politics in the wide column with world and business in the narrow one; radio; the day and my state; the other sections; horoscope; briefs.
    Kept light on purpose: photo and headline only, and no story twice. */
 const UPK="uttar-pradesh";
@@ -749,6 +777,11 @@ function home(){
   const used=new Set([lead]);
   const take=(f,c)=>{const l=NEWS.filter(n=>!used.has(n)&&f(n)).slice(0,c);l.forEach(n=>used.add(n));return l};
   const sec=(k,c)=>take(n=>secOf(n)===k&&n.st!==UPK,c);
+  /* With the lead story: one from Uttar Pradesh, then the biggest of other sections among the newest, each with a real photo */
+  const covers=[lead], big=NEWS.slice(0,60).filter(n=>PHOTOS[n.id]).sort((a,b)=>(b.imp||0)-(a.imp||0));
+  const addCover=n=>{if(n&&covers.length<5){covers.push(n);used.add(n)}};
+  if(lead.st!==UPK) addCover(big.find(n=>n.st===UPK&&!used.has(n)));
+  big.forEach(n=>{if(!used.has(n)&&!covers.some(c=>secOf(c)===secOf(n))) addCover(n)});
   const nat=sec("india",3), upTop=take(n=>n.st===UPK,3), up=take(n=>n.st===UPK,6);
   const pol=sec("politics",6), world=sec("world",4), biz=sec("business",4);
   /* Few stories from elsewhere in a section: Uttar Pradesh's fill it */
@@ -758,9 +791,9 @@ function home(){
   const secHead=k=>head("/"+secPath(k)+"/",secName(k)), rows=(l,c)=>l.length?`<div class="side">${l.map(n=>sideCard(n,c,1)).join("")}</div>`:"";
   const panel=(h,l,c,cls)=>l.length?`<section class="panel ${cls||""}">${h}<div class="feat">${card(l[0],c,1)}${rows(l.slice(1),c)}</div></section>`:"";
   const list=(h,l,c)=>l.length?`<section class="panel">${h}${rows(l,c)}</section>`:"";
-  const upHead=head(`/${UPK}/`,stName(UPK)), [lv,ll]=V(lead);
+  const upHead=head(`/${UPK}/`,stName(UPK));
   return `<div class="home">${ticker()}
-  <div class="hero"><section class="cover"><a class="art" href="${href(lead)}" tabindex="-1" aria-hidden="true">${pic(lead)}</a><div><p>${esc(kick(lead))}</p><h1 lang="${ll}"><a href="${href(lead)}">${esc(lv.h)}</a></h1></div></section>${list(secHead("india"),nat,"india")}${list(upHead,upTop,UPK)}</div>
+  <div class="hero">${cover(covers)}${list(secHead("india"),nat,"india")}${list(upHead,upTop,UPK)}</div>
   ${ad("top")}
   ${reelStrip(used)}
   <div class="duo">${panel(upHead,up,UPK,"wide")}${panel(secHead("world"),world,"world")}</div>
