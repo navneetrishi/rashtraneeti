@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-19T16:55:45+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T18:31:27+00:00",
-   "mode": "manual",
-   "written": [
-    "delhi-court-orders-fir-against-sonia-gandhi-over-1980-voter",
-    "be-like-the-lotus-leaf-nitin-nabin-quotes-the-gita-at-bjp",
-    "supreme-court-collegium-recommends-asg-km-nataraj-as-judge",
-    "india-accepted-the-17-us-tariff-because-of-prevailing",
-    "congress-demands-yogi-s-resignation-over-mahakumbh-stampede",
-    "mohan-yadav-slams-rahul-gandhi-over-calfskin-shoes-jibe-at",
-    "bihar-government-will-buy-40-of-what-new-factories-in-the",
-    "vishnu-deo-sai-calls-modi-s-12-years-a-golden-era-for-tribal",
-    "umar-khalid-gets-four-days-interim-bail-to-be-with-his",
-    "delhi-high-court-lets-centre-start-steps-to-remove-race",
-    "harmanpreet-misses-a-second-straight-hundred-by-two-runs-as",
-    "iran-hits-a-record-eight-ships-in-a-day-in-the-strait-of",
-    "dhami-lays-foundation-for-107-projects-worth-rs-985-crore-73",
-    "aiims-delhi-confers-558-degrees-at-its-52nd-convocation",
-    "chip-design-push-under-semicon-2-0-meity-issues-rules-for"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-19T18:32:19+00:00",
    "headlines": 260,
@@ -2393,6 +2362,40 @@
   },
   {
    "at": "2026-12-28T08:48:06+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T11:35:43+00:00",
+   "mode": "manual",
+   "written": [
+    "you-won-t-have-to-go-to-bengaluru-or-america-for-work-yogi",
+    "remove-toofani-save-kerakat-sp-s-own-workers-stop-akhilesh",
+    "stage-ready-chief-guest-missing-mohan-yadav-s-jasrana-visit",
+    "eight-ips-officers-moved-in-up-noida-gets-a-new-dcp-and-the",
+    "santa-chased-with-sticks-in-agra-and-police-say-it-was-all",
+    "police-chargesheet-over-a-small-quarrel-high-court-says-it",
+    "a-dupatta-a-car-wheel-a-few-seconds-domestic-worker-dies-in",
+    "only-three-or-four-in-your-family-up-s-rs-5-lakh-health-card",
+    "this-is-seat-theft-kharge-turns-congress-s-birthday-into-an",
+    "your-child-studying-in-bangladesh-india-says-stay-inside-the",
+    "sensex-ends-340-points-up-but-most-shares-fell-why-your",
+    "send-a-whatsapp-and-it-lands-on-arattai-what-the-centre-s",
+    "a-kickboxer-with-an-olympic-dream-a-young-climber-what-22",
+    "the-party-weekend-is-over-for-king-morning-shows-nearly-90",
+    "one-goal-22-nervous-minutes-one-player-short-punjab-s-women",
+    "room-food-and-coaching-under-one-roof-for-500-upsc-aspirants",
+    "hanuman-chalisa-on-tuesdays-and-saturdays-to-beat-drugs",
+    "even-the-bjp-was-in-the-room-tamil-nadu-parties-pass"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T11:36:21+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
