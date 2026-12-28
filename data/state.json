@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-19T06:38:17+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T06:48:53+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-19T11:55:55+00:00",
    "headlines": 260,
@@ -2371,6 +2357,40 @@
   },
   {
    "at": "2026-12-28T02:38:11+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T05:35:35+00:00",
+   "mode": "manual",
+   "written": [
+    "mayawati-crosses-100-bsp-names-15-more-for-up-from",
+    "police-opened-the-boot-in-agra-60-kg-of-silver-then-rs-1-42",
+    "a-yadav-chief-minister-in-mulayam-s-land-bjp-sends-mohan",
+    "thunder-over-lucknow-at-dawn-hail-warning-in-seven-western",
+    "lawyers-on-strike-your-land-case-stuck-high-court-says",
+    "five-lakh-people-in-three-days-at-ram-mandir-hours-in-the",
+    "seven-days-into-the-job-shot-in-the-head-a-five-second-video",
+    "two-more-days-of-school-then-15-days-off-up-primary-schools",
+    "guns-15-bullets-and-photos-of-a-hotel-three-held-near-the",
+    "this-plan-can-t-stay-on-paper-supreme-court-gives-states-a",
+    "trump-won-t-sign-the-ai-chip-bill-but-won-t-stop-it-either",
+    "a-chemistry-professor-picked-by-students-is-serbia-s-next",
+    "gold-slips-by-over-rs-1-100-silver-by-nearly-rs-2-000-and",
+    "cities-must-stand-with-the-villages-fadnavis-asks-mumbai-for",
+    "if-an-officer-doesn-t-listen-write-down-the-name-bhajan-lal",
+    "dehradun-s-garbage-strike-is-over-and-there-s-a-race-to",
+    "rashmika-as-an-angry-gond-woman-in-uniform-mysaa-opens-on",
+    "five-down-and-in-trouble-then-blundell-and-mitchell-dig-in"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T05:37:13+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
