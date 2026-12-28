@@ -1,0 +1,390 @@
+[
+ {
+  "region": "uttar-pradesh",
+  "section": "health",
+  "category": "Hospitals",
+  "importance": 3,
+  "headline": "Going to KGMU or Lohia this week? Half the doctors are on leave, and the wait for surgery is growing",
+  "dek": "The winter break runs in two rounds until January 24 at KGMU and January 10 at Lohia. Serious patients are being seen first, says the university.",
+  "body": [
+   "If you have an appointment at one of Lucknow's two big government medical institutes in the coming days, call before you travel. About half the doctors at King George's Medical University (KGMU) and the Ram Manohar Lohia institute are on winter leave.",
+   "KGMU has around 550 doctors and sees 7,000 to 8,000 patients a day in its outpatient department. Half of the doctors are off from December 26 to January 8. The other half will go from January 10 to 24. At Lohia, where about 5,000 patients come every day, the first round is from December 22 to 31 and the second from January 2 to 10.",
+   "The effect is already being felt. Patients are waiting longer for consultation, tests and operations. The waiting list has grown in several departments at KGMU, including cancer surgery, heart and chest surgery, nuclear medicine and endocrine surgery.",
+   "KGMU spokesperson Dr K.K. Singh says that serious patients are being given priority and that no one is being turned away.",
+   "These breaks happen every winter and are fixed in advance. But for a family that has come from Gonda or Ballia with a file full of reports, that is little comfort.",
+   "So plan the visit. Ask the department by phone whether your own doctor is on duty, and on which days. If it is a routine follow-up, ask if it can wait until your doctor is back. If your medicine is running out, a district hospital can usually repeat a prescription, so do not stop tablets for blood pressure, sugar, heart or epilepsy on your own. Chest pain, trouble breathing, signs of a stroke or heavy bleeding are emergencies: go straight to the trauma centre or the nearest hospital, or dial 108.",
+   "There is a second matter at KGMU that patients should know about. An inquiry has begun into a complaint that Rs 13,000 was taken from a heart attack patient at its Lari cardiology department even though he had an Ayushman card. The patient, Vinod Verma of Ayodhya, was referred there after chest pain on December 6. The family says an employee told them the approval would come only if they paid. The inquiry committee has recorded their statement. The family also alleges that they are being pushed to settle. The university says the matter is being investigated.",
+   "Treatment covered under Ayushman is cashless. If anyone asks you for money, get a receipt and complain on the helpline 14555."
+  ],
+  "sources": [
+   {
+    "name": "Amar Ujala: half of doctors at KGMU and Lohia on leave",
+    "url": "https://www.amarujala.com/lucknow/50-percent-of-doctors-at-kgmu-and-lohia-are-on-leave-lucknow-news-c-13-lko1070-2069006-2026-12-28"
+   },
+   {
+    "name": "Amar Ujala: inquiry begins in Lari case",
+    "url": "https://www.amarujala.com/lucknow/investigation-begins-into-extortion-case-at-lari-hospital-victim-statement-recorded-lucknow-news-c-13-lko1070-2069380-2026-12-28"
+   },
+   {
+    "name": "Amar Ujala: Rs 13,000 taken at Lari",
+    "url": "https://www.amarujala.com/lucknow/13000-rupees-were-extorted-under-the-pretext-of-securing-approval-for-treatment-under-the-ayushman-scheme-at-lari-lucknow-news-c-13-lko1096-2058542-2026-12-20"
+   }
+  ],
+  "photo": {
+   "file": "ROAD INSIDE KGMU.jpg",
+   "queries": [
+    {
+     "q": "KGMU Lucknow",
+     "caption": "King George's Medical University, Lucknow. File photo."
+    }
+   ],
+   "caption": "Inside the campus of King George's Medical University, Lucknow. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 170
+  },
+  "hindi": {
+   "headline": "KGMU या लोहिया जा रहे हैं? आधे डॉक्टर छुट्टी पर हैं, ऑपरेशन की वेटिंग बढ़ी",
+   "dek": "KGMU में छुट्टियां दो चरणों में 24 जनवरी तक और लोहिया में 10 जनवरी तक हैं। गंभीर मरीज़ों को पहले देखा जा रहा है।",
+   "body": [
+    "आने वाले दिनों में लखनऊ के KGMU या लोहिया संस्थान में दिखाना है तो घर से निकलने से पहले फ़ोन कर लें। दोनों जगह सर्दी की छुट्टियों की वजह से क़रीब आधे डॉक्टर नहीं हैं।",
+    "KGMU में लगभग 550 डॉक्टर हैं और रोज़ 7 से 8 हज़ार मरीज़ ओपीडी में आते हैं। आधे डॉक्टर 26 दिसंबर से 8 जनवरी तक छुट्टी पर हैं। बाक़ी आधे 10 से 24 जनवरी तक जाएंगे। लोहिया में रोज़ क़रीब 5 हज़ार मरीज़ आते हैं। वहां पहला चरण 22 से 31 दिसंबर और दूसरा 2 से 10 जनवरी तक है।",
+    "असर दिखने लगा है। डॉक्टर को दिखाने, जांच और ऑपरेशन, तीनों के लिए इंतज़ार लंबा हो गया है। KGMU में कैंसर सर्जरी, दिल और छाती की सर्जरी, न्यूक्लियर मेडिसिन और एंडोक्राइन सर्जरी जैसे विभागों में वेटिंग बढ़ी है।",
+    "KGMU के प्रवक्ता डॉ. केके सिंह का कहना है कि गंभीर मरीज़ों को पहले देखा जा रहा है और किसी को लौटाया नहीं जा रहा।",
+    "ये छुट्टियां हर सर्दी में होती हैं और पहले से तय रहती हैं। लेकिन जो परिवार गोंडा या बलिया से रिपोर्टों की फ़ाइल लेकर आया है, उसकी परेशानी इससे कम नहीं होती।",
+    "इसलिए तैयारी से जाएं। विभाग में फ़ोन करके पूछें कि आपके डॉक्टर ड्यूटी पर हैं या नहीं और किस दिन मिलेंगे। सिर्फ़ रूटीन जांच है तो पूछ लें कि डॉक्टर के लौटने तक रुक सकते हैं या नहीं। दवा ख़त्म हो रही हो तो ज़िला अस्पताल में पर्चा दिखाकर दवा लिखवाई जा सकती है। बीपी, शुगर, दिल या मिर्गी की दवा अपने मन से बंद न करें। सीने में दर्द, सांस की तकलीफ़, लकवे के लक्षण या ज़्यादा ख़ून बहना इमरजेंसी है। ऐसे में सीधे ट्रॉमा सेंटर या पास के अस्पताल जाएं या 108 पर फ़ोन करें।",
+    "KGMU से जुड़ी एक और बात मरीज़ों को पता होनी चाहिए। यहां के लारी कार्डियोलॉजी विभाग में दिल के दौरे के एक मरीज़ से 13 हज़ार रुपये लेने की शिकायत पर जांच शुरू हुई है। मरीज़ के पास आयुष्मान कार्ड था। अयोध्या के विनोद वर्मा को 6 दिसंबर को सीने में दर्द के बाद यहां भेजा गया था। परिवार का आरोप है कि कर्मचारी ने कहा, पैसे देने पर ही मंज़ूरी मिलेगी। जांच कमेटी ने परिवार के बयान दर्ज कर लिए हैं। परिवार का यह भी आरोप है कि उन पर समझौते का दबाव बनाया जा रहा है। यूनिवर्सिटी का कहना है कि मामले की जांच कराई जा रही है।",
+    "आयुष्मान योजना में शामिल इलाज कैशलेस होता है। कोई पैसे मांगे तो रसीद लें और हेल्पलाइन 14555 पर शिकायत करें।"
+   ]
+  }
+ },
+ {
+  "region": "uttar-pradesh",
+  "section": "india",
+  "category": "Road safety",
+  "importance": 3,
+  "headline": "Two crashes on one foggy road before sunrise: biker and a labourer killed in Lucknow's Mohanlalganj",
+  "dek": "An unknown vehicle hit a motorcycle around 5.30 am. A tractor-trolley and a pickup also overturned on the same Khujauli road.",
+  "body": [
+   "Two people were killed in two separate crashes on the same stretch of road in Lucknow early on Monday, when thick fog had cut down how far drivers could see. Both took place on the Khujauli-Nilmatha road in the Mohanlalganj area.",
+   "The first happened at about 5.30 am. An unidentified vehicle hit a man on a motorcycle, and he died on the spot. The driver did not stop.",
+   "In the other crash a tractor-trolley and a pickup collided so hard that both overturned. A labourer named Shyamlal was trapped under the trolley and died. The injured were taken to hospital. One count puts them at four and another at five, so the final figure may change.",
+   "The last days of the year are always busy on the roads around Lucknow, and the weather is not going to help. Lucknow woke up to thunder and a chance of rain on Monday, and colder nights with fog are expected once the clouds move away.",
+   "Between 4 am and 8 am, fog is usually at its thickest. That is also when milk vans, tractors carrying labourers, and trucks trying to beat the city's no-entry hours are all on the road together. Many trolleys have no light at the back at all. For someone behind them, they appear only when it is too late to brake.",
+   "If you must drive in fog, slow down to a speed at which you can stop within the distance you can see. Keep the headlights on low beam, because high beam reflects off the fog and blinds you. Follow the white line on the left edge, not the tail light of the vehicle ahead. Do not overtake. Do not stop on the road; if you have to halt, pull well off it and switch on the hazard lights.",
+   "For two-wheelers the best advice is to wait. An hour's delay on a foggy morning costs less than anything that can go wrong. If you cannot wait, wear a helmet and a light-coloured or reflective jacket.",
+   "And if you own a trolley, spend a few rupees on red reflective tape for its back and sides. It works even when the bulb does not.",
+   "If you see a crash, dial 112 or 108. The law protects people who help: police cannot force a good samaritan to give their name or stay at the hospital."
+  ],
+  "sources": [
+   {
+    "name": "Amar Ujala: two dead, five injured in Lucknow",
+    "url": "https://www.amarujala.com/lucknow/two-dead-five-injured-in-road-accidents-in-lucknow-2026-12-28"
+   },
+   {
+    "name": "Dynamite News: fog crashes in Mohanlalganj",
+    "url": "https://hindi.dynamitenews.com/uttar-pradesh/lucknow-mohanlalganj-fog-road-accidents-two-dead-four-injured"
+   }
+  ],
+  "photo": {
+   "file": "Foggy day in Noida (3248539836).jpg",
+   "queries": [
+    {
+     "q": "fog Uttar Pradesh road",
+     "caption": "Fog in Uttar Pradesh. File photo."
+    }
+   ],
+   "caption": "Thick fog in Noida on an earlier winter morning. Monday's crashes were in Lucknow. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "protest",
+   "hue": 220
+  },
+  "hindi": {
+   "headline": "घने कोहरे में एक ही सड़क पर दो हादसे, लखनऊ के मोहनलालगंज में बाइक सवार और मज़दूर की मौत",
+   "dek": "सुबह साढ़े पांच बजे अज्ञात गाड़ी ने बाइक को टक्कर मारी। इसी सड़क पर ट्रैक्टर-ट्रॉली और पिकअप भी पलट गए।",
+   "body": [
+    "लखनऊ में सोमवार तड़के घने कोहरे के बीच एक ही सड़क पर दो अलग-अलग हादसे हुए और दो लोगों की जान चली गई। दोनों हादसे मोहनलालगंज इलाक़े के खुजौली-नीलमथा मार्ग पर हुए।",
+    "पहला हादसा सुबह क़रीब साढ़े पांच बजे हुआ। किसी अज्ञात गाड़ी ने बाइक सवार को टक्कर मार दी। उसकी मौक़े पर ही मौत हो गई। गाड़ी वाला रुका नहीं।",
+    "दूसरे हादसे में ट्रैक्टर-ट्रॉली और पिकअप की टक्कर इतनी तेज़ थी कि दोनों पलट गए। मज़दूर श्यामलाल ट्रॉली के नीचे दब गए और उनकी मौत हो गई। घायलों को अस्पताल ले जाया गया। उनकी गिनती कहीं चार और कहीं पांच बताई गई है, इसलिए आख़िरी संख्या बदल सकती है।",
+    "नए साल से पहले के इन दिनों में लखनऊ के आसपास की सड़कों पर भीड़ रहती है और मौसम भी साथ नहीं देगा। सोमवार को बादल गरजे और बारिश के आसार रहे। बादल छंटने के बाद रातें और ठंडी होंगी और कोहरा बढ़ सकता है।",
+    "सुबह 4 से 8 बजे के बीच कोहरा अक्सर सबसे घना होता है। इसी समय दूध की गाड़ियां, मज़दूरों से भरे ट्रैक्टर और शहर की नो-एंट्री से पहले निकलने की जल्दी में ट्रक, सब एक साथ सड़क पर होते हैं। कई ट्रॉलियों के पीछे कोई लाइट नहीं होती। पीछे वाले को वे तब दिखती हैं, जब ब्रेक लगाने का वक़्त नहीं बचता।",
+    "कोहरे में गाड़ी चलानी ही पड़े तो रफ़्तार इतनी रखें कि जितना दिख रहा है, उतने में रुक सकें। हेडलाइट लो बीम पर रखें। हाई बीम कोहरे से टकराकर आपकी ही आंखों में लगती है। आगे वाली गाड़ी की लाल बत्ती के पीछे न चलें, सड़क के बाएं किनारे की सफ़ेद पट्टी देखें। ओवरटेक न करें। रुकना हो तो सड़क से पूरी तरह नीचे उतरें और इंडिकेटर की चारों बत्तियां जला दें।",
+    "बाइक और स्कूटर वालों के लिए सबसे अच्छी सलाह है कि थोड़ा रुक जाएं। एक घंटे की देरी किसी भी हादसे से सस्ती है। जाना ज़रूरी हो तो हेलमेट और हल्के रंग की या चमकने वाली जैकेट पहनें।",
+    "ट्रॉली आपकी है तो पीछे और किनारों पर लाल रिफ़्लेक्टर टेप लगा लें। बल्ब ख़राब हो तब भी यह काम करता है।",
+    "हादसा दिखे तो 112 या 108 पर फ़ोन करें। मदद करने वालों को क़ानून बचाता है। पुलिस उन्हें नाम बताने या अस्पताल में रुकने के लिए मजबूर नहीं कर सकती।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "world",
+  "category": "Bangladesh",
+  "importance": 5,
+  "headline": "'This is my country, I will try again': gates locked, trucks across the road, and Hasina is turned back at Petrapole",
+  "dek": "The former Bangladesh prime minister was seen in public for the first time in 28 months. Dhaka says the only way home for her is through extradition.",
+  "body": [
+   "Sheikh Hasina came to the last metres of Indian soil on Monday and could go no further. The former prime minister of Bangladesh reached the Petrapole border post in West Bengal, said she would go home that very day, and went inside the immigration centre. On the other side, at Benapole, the gates were locked and trucks and containers had been parked across the road.",
+   "She says she was refused entry. \"This is my country, I will try again,\" she said, and called the authorities in Dhaka illegal. She has spoken of making another attempt next month.",
+   "It was her first public appearance in 28 months. Hasina left Bangladesh in August 2024 as a student-led uprising brought down her government, and has lived in India since. A tribunal in Dhaka has sentenced her to death in her absence over the deaths in that uprising. She rejects the verdict. Before going in on Monday she told reporters she would return to her country, no matter what punishment she was given.",
+   "The scene at the border was tense. Stones were thrown and slogans shouted, and she changed her plan as the trouble grew. The crossing had been shut on both sides since Sunday. Local leaders of the ruling Bangladesh Nationalist Party said that the barricades were meant to stop Awami League workers from entering illegally.",
+   "Bangladesh's position is firm. State Minister for Foreign Affairs Shama Obaed said formal extradition was the only acceptable route for Hasina and others convicted with her. Officials have said she would be detained the moment she entered.",
+   "India is walking a careful line. The Ministry of External Affairs asked Indians in Bangladesh on Monday to limit their movement and keep away from protests. On extradition, its earlier stand is that this is a legal matter being examined under set procedures. Officials did not publicly confirm any plan for her to cross.",
+   "What does it mean for ordinary people here? Petrapole is the biggest land port between the two countries. While the gates stay shut, trucks wait, traders in Bongaon lose business, and patients who come to Kolkata for treatment are stuck. If you have travel booked through this route, check before leaving.",
+   "The larger question is now for Delhi. Hasina has shown the world that she wants to go back and cannot. Dhaka has shown that it wants her, but only in custody."
+  ],
+  "sources": [
+   {
+    "name": "ANI: Hasina denied entry, vows to try again",
+    "url": "https://www.aninews.in/news/world/asia/this-is-my-country-will-try-again-sheikh-hasina-denied-entry-to-bangladesh-vows-to-try-to-return-again20261228125610/"
+   },
+   {
+    "name": "The Week: denied entry into her home country",
+    "url": "https://www.theweek.in/news/india/2026/12/28/i-will-try-again-sheikh-hasina-says-she-was-denied-entry-into-her-home-country.html"
+   },
+   {
+    "name": "Arab News: Hasina says denied entry",
+    "url": "https://www.arabnews.pk/world/ousted-prime-minister-hasina-says-denied-entry-into-bangladesh-3011237"
+   },
+   {
+    "name": "ThePrint: live updates",
+    "url": "https://theprint.in/world/hasina-bangladesh-return-live-updates/3137927/"
+   },
+   {
+    "name": "NewsDrum: Hasina at Petrapole",
+    "url": "https://www.newsdrum.in/international/sheikh-hasina-petrapole-i-will-return-today-bangladesh-seals-benapole-12955969"
+   }
+  ],
+  "photo": {
+   "file": "2022-02-22 Prime Minister Sheikh Hasina addresses Bangladesh Awami League meeting via video conference (PID-0024644).jpg",
+   "queries": [
+    {
+     "person": "Sheikh Hasina",
+     "caption": "Sheikh Hasina. File photo."
+    }
+   ],
+   "caption": "Sheikh Hasina, then prime minister of Bangladesh, addresses an Awami League meeting in February 2022. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "protest",
+   "hue": 140
+  },
+  "hindi": {
+   "headline": "'यह मेरा देश है, फिर कोशिश करूंगी': पेट्रापोल से लौटाई गईं शेख़ हसीना, उस पार गेट पर ताला",
+   "dek": "28 महीने बाद पहली बार सबके सामने आईं बांग्लादेश की पूर्व प्रधानमंत्री। ढाका का कहना है कि वापसी सिर्फ़ प्रत्यर्पण से होगी।",
+   "body": [
+    "शेख़ हसीना सोमवार को भारत की ज़मीन के आख़िरी छोर तक पहुंचीं, लेकिन उससे आगे नहीं जा सकीं। बांग्लादेश की पूर्व प्रधानमंत्री पश्चिम बंगाल के पेट्रापोल बॉर्डर पर आईं। कहा कि आज ही घर लौटूंगी और इमिग्रेशन सेंटर के अंदर गईं। उस पार बेनापोल में गेट पर ताला था। सड़क पर ट्रक और कंटेनर आड़े खड़े कर दिए गए थे।",
+    "हसीना का कहना है कि उन्हें अंदर नहीं आने दिया गया। उन्होंने कहा, \"यह मेरा देश है, मैं फिर कोशिश करूंगी।\" उन्होंने ढाका की सरकार को ग़ैरक़ानूनी बताया। अगले महीने फिर कोशिश करने की बात भी कही है।",
+    "28 महीने में वे पहली बार सबके सामने आई हैं। अगस्त 2024 में छात्रों के आंदोलन के बाद उनकी सरकार गिर गई थी और वे बांग्लादेश छोड़कर भारत आ गई थीं। आंदोलन में हुई मौतों के मामले में ढाका का एक ट्रिब्यूनल उन्हें ग़ैरमौजूदगी में मौत की सज़ा सुना चुका है। वे इस फ़ैसले को नहीं मानतीं। सोमवार को अंदर जाने से पहले उन्होंने पत्रकारों से कहा कि कोई भी सज़ा दें, मैं अपने देश लौटूंगी।",
+    "बॉर्डर पर माहौल तनाव भरा था। पत्थर चले, नारे लगे। हालात बिगड़ते देख हसीना ने अपना प्लान बदला। रविवार से ही दोनों तरफ़ से आना-जाना बंद था। वहां की सत्ताधारी पार्टी BNP के स्थानीय नेताओं ने कहा कि रास्ता इसलिए रोका गया, ताकि अवामी लीग के कार्यकर्ता ग़ैरक़ानूनी तरीक़े से न घुसें।",
+    "बांग्लादेश का रुख़ सख़्त है। विदेश राज्य मंत्री शमा उबैद ने कहा कि हसीना और बाक़ी दोषियों की वापसी सिर्फ़ प्रत्यर्पण के रास्ते हो सकती है। अफ़सर कह चुके हैं कि क़दम रखते ही उन्हें हिरासत में लिया जाएगा।",
+    "भारत संभलकर चल रहा है। विदेश मंत्रालय ने सोमवार को बांग्लादेश में रह रहे भारतीयों से कहा कि कम बाहर निकलें और प्रदर्शनों से दूर रहें। प्रत्यर्पण पर उसका पहले से कहना है कि यह क़ानूनी मामला है और तय प्रक्रिया से देखा जा रहा है। हसीना के बॉर्डर पार करने के प्लान की अफ़सरों ने खुलकर पुष्टि नहीं की।",
+    "आम लोगों पर इसका असर भी है। पेट्रापोल दोनों देशों के बीच सबसे बड़ा ज़मीनी पोर्ट है। गेट बंद रहने से ट्रक खड़े हैं, बनगांव के व्यापारियों का नुक़सान हो रहा है और इलाज के लिए कोलकाता आने वाले मरीज़ फंसे हैं। इस रास्ते से जाना हो तो पहले पता कर लें।",
+    "अब बड़ा सवाल दिल्ली के सामने है। हसीना ने दुनिया को दिखा दिया कि वे लौटना चाहती हैं और लौट नहीं पा रहीं। ढाका ने दिखा दिया कि उसे हसीना चाहिए, लेकिन सिर्फ़ हिरासत में।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "politics",
+  "category": "Parliament",
+  "importance": 5,
+  "headline": "BJP MPs come in Adivasi dress, Priyanka calls it a show: Lok Sabha's big tribal debate opens with a fight over land",
+  "dek": "Faggan Singh Kulaste opened for the BJP. The Congress asked who is getting the land taken from Adivasis. The Rajya Sabha takes up the subject on Tuesday.",
+  "body": [
+   "The Lok Sabha spent Monday on a subject it does not often give a whole day to: the lives of India's tribal people. Before a word was spoken, the clothes had already made a statement. Several BJP members came to the House in traditional Adivasi dress.",
+   "Faggan Singh Kulaste, the BJP MP from Mandla in Madhya Pradesh, opened the discussion. He is himself a tribal leader and heads the parliamentary committee on the welfare of Scheduled Castes and Scheduled Tribes. Gaurav Gogoi, deputy leader of the Congress in the House, was listed as the other member to raise the debate.",
+   "The two sides do not even agree on what the debate is about. The government put it down as a discussion on the dignity, opportunities and inclusive development of tribals. The Opposition wanted the House to talk about \"jal, jungle, zameen\", the water, forest and land that it says are being taken away.",
+   "Outside, Congress MP Priyanka Gandhi Vadra said the government's talk was only for show, and the tribal dress too. She accused the BJP of taking land and resources from Adivasis and handing them to its industrialist friends, and asked who was getting the land.",
+   "The government hit back at the Opposition over disruption. Law Minister Arjun Ram Meghwal said it had asked for this very discussion and was now disturbing the House. The sitting was adjourned for a while during the day and then resumed.",
+   "How did this debate come about? Tribal protesters recently surrounded the Chhattisgarh Assembly complex. When the winter session opened last week, Rahul Gandhi and Mallikarjun Kharge gave notices asking both Houses to drop other work and take up tribal rights. Rahul Gandhi said that lands were being snatched, forests given to companies and laws weakened. The government agreed to a debate, but under a rule that does not end in a vote.",
+   "Three laws will keep coming up. The Forest Rights Act of 2006 recognises families living on forest land. PESA, passed in 1996, gives the gram sabha a say in tribal areas. And the land acquisition law asks for consent before land is taken in many cases. The Congress says these are being bypassed for mining. The BJP points to its own spending on tribal homes, roads and schools.",
+   "Both parties had issued whips telling their MPs to be present. The Rajya Sabha is to discuss the subject on Tuesday, and the session is due to end on Wednesday."
+  ],
+  "sources": [
+   {
+    "name": "The Federal: Lok Sabha begins tribal discussion",
+    "url": "https://thefederal.com/category/news/lok-sabha-begins-discussion-on-tribal-rights-bjp-mps-come-in-adivasi-outfits-267691"
+   },
+   {
+    "name": "ANI: Priyanka Gandhi accuses BJP",
+    "url": "https://www.aninews.in/news/national/politics/snatching-away-tribal-land-handing-it-to-industrialist-friends-priyanka-gandhi-accuses-bjp-of-exploiting-adivasis20261228121233/"
+   },
+   {
+    "name": "ETV Bharat: Parliament live",
+    "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-28-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-debate-bjp-congress-nda-india-alliance-enn26122801155"
+   },
+   {
+    "name": "Nation Press: tribal rights debate",
+    "url": "https://www.nationpress.com/national/lok-sabha-debates-tribal-rights-amid-protests"
+   }
+  ],
+  "photo": {
+   "file": "",
+   "queries": [
+    {
+     "person": "Faggan Singh Kulaste",
+     "caption": "BJP MP Faggan Singh Kulaste. File photo."
+    }
+   ],
+   "caption": "BJP MP Faggan Singh Kulaste (left) and Congress MP Priyanka Gandhi Vadra (right). Two separate file photos.",
+   "crop": "",
+   "pair": [
+    "Faggan Singh Kulaste addressing function at 7th Indian Organ Donation Day (cropped).jpg",
+    "Priyanka Gandhi Vadra (7).jpg"
+   ]
+  },
+  "illustration": {
+   "kind": "parliament",
+   "hue": 100
+  },
+  "hindi": {
+   "headline": "आदिवासी पोशाक में आए भाजपा सांसद, प्रियंका बोलीं- सब दिखावा: लोकसभा में ज़मीन पर छिड़ी बहस",
+   "dek": "भाजपा की तरफ़ से फग्गन सिंह कुलस्ते ने बहस शुरू की। कांग्रेस ने पूछा- आदिवासियों की ज़मीन जा किसके पास रही है? राज्यसभा में चर्चा मंगलवार को।",
+   "body": [
+    "लोकसभा ने सोमवार का दिन देश के आदिवासियों के नाम किया। ऐसा कम ही होता है। बहस शुरू होने से पहले ही कपड़ों ने अपनी बात कह दी। भाजपा के कई सांसद पारंपरिक आदिवासी पोशाक में सदन पहुंचे।",
+    "बहस की शुरुआत मध्य प्रदेश के मंडला से भाजपा सांसद फग्गन सिंह कुलस्ते ने की। वे ख़ुद आदिवासी नेता हैं और अनुसूचित जाति-जनजाति कल्याण पर संसद की समिति के अध्यक्ष हैं। दूसरी तरफ़ से लोकसभा में कांग्रेस के उपनेता गौरव गोगोई का नाम तय था।",
+    "दोनों पक्ष इस पर भी एकमत नहीं हैं कि बहस किस बात की है। सरकार ने इसे आदिवासियों के सम्मान, मौक़ों और विकास पर चर्चा बताया। विपक्ष चाहता था कि बात \"जल, जंगल, ज़मीन\" पर हो, जो उसके मुताबिक़ आदिवासियों से छीने जा रहे हैं।",
+    "सदन के बाहर कांग्रेस सांसद प्रियंका गांधी वाड्रा ने कहा कि सरकार की बातें और आदिवासी पोशाक, दोनों दिखावा हैं। उन्होंने आरोप लगाया कि भाजपा आदिवासियों की ज़मीन और संसाधन छीनकर अपने उद्योगपति दोस्तों को दे रही है। उन्होंने पूछा कि यह ज़मीन आख़िर किसे मिल रही है।",
+    "सरकार ने हंगामे पर विपक्ष को घेरा। क़ानून मंत्री अर्जुन राम मेघवाल ने कहा कि विपक्ष ने ख़ुद यह चर्चा मांगी थी और अब सदन नहीं चलने दे रहा। दिन में कुछ देर के लिए कार्यवाही रोकनी पड़ी, फिर दोबारा शुरू हुई।",
+    "यह बहस आई कहां से? कुछ दिन पहले आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा परिसर को घेर लिया था। पिछले हफ़्ते सत्र शुरू हुआ तो राहुल गांधी और मल्लिकार्जुन खरगे ने दोनों सदनों में नोटिस दिया। मांग थी कि बाक़ी काम रोककर आदिवासियों के हक़ पर बात हो। राहुल का कहना था कि ज़मीनें छीनी जा रही हैं, जंगल कंपनियों को दिए जा रहे हैं और क़ानून कमज़ोर किए जा रहे हैं। सरकार चर्चा को राज़ी हुई, लेकिन ऐसे नियम के तहत जिसमें आख़िर में वोटिंग नहीं होती।",
+    "इस बहस में तीन क़ानून बार-बार आएंगे। 2006 का वन अधिकार क़ानून जंगल की ज़मीन पर रह रहे परिवारों का हक़ मानता है। 1996 का PESA क़ानून आदिवासी इलाक़ों में ग्राम सभा को फ़ैसलों में हिस्सा देता है। ज़मीन अधिग्रहण क़ानून कई मामलों में पहले सहमति लेने को कहता है। कांग्रेस का आरोप है कि खनन के लिए इन्हें किनारे किया जा रहा है। भाजपा आदिवासियों के घर, सड़क और स्कूलों पर हुआ ख़र्च गिनाती है।",
+    "दोनों पार्टियों ने व्हिप जारी कर अपने सांसदों को मौजूद रहने को कहा था। राज्यसभा में इसी विषय पर मंगलवार को चर्चा होनी है। सत्र बुधवार को ख़त्म होना है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "india",
+  "category": "Railways",
+  "importance": 4,
+  "headline": "Take the train blanket home and pay Rs 2,000, throw a stone and pay Rs 3,000: what the new Railways Bill says",
+  "dek": "The Bill was listed for the Rajya Sabha on Monday. It would let the RPF fine you on the spot, bring in the NIA for train wrecking and give bullet trains a law of their own.",
+  "body": [
+   "That white bedsheet in the AC coach may soon become the costliest souvenir of your trip. A new Railways (Amendment) Bill proposes a fine of Rs 2,000 for stealing train linen. Railway Minister Ashwini Vaishnaw was to introduce it in the Rajya Sabha on Monday.",
+   "The Bill changes the Railways Act of 1989, and passengers will notice its list of fines first. Throwing stones at a train would mean Rs 3,000. So would damaging a seat, a berth or a fitting. Using an unsafe or unauthorised electrical appliance on board, which includes things like immersion rods and kettles that can start a fire, would cost Rs 10,000. Some penalties go up to Rs 50,000. A person who does it again and causes injury could face up to three years in jail.",
+   "The way fines are collected would change as well. The Railway Protection Force could impose them on the spot. At present, many such cases have to go before a magistrate, which takes time for both the railways and the passenger.",
+   "The second part is about safety. The Bill also amends the law on the National Investigation Agency, so that the NIA can probe attempts to wreck a train and such cases go to special courts. In the past few years, there have been several cases of objects like gas cylinders, logs and iron rods being found on tracks, including in Uttar Pradesh.",
+   "The third part looks ahead. High-speed trains, such as the Mumbai-Ahmedabad line now being built, run on rules written for ordinary trains. The Bill would give them their own legal framework, from construction and certification to safety, claims and finance. It is worded in a way that newer systems could be covered too.",
+   "Remember that this is a Bill and not yet a law. Both Houses have to pass it and the President has to sign it before any of these fines apply. With the session due to end on Wednesday, it may well be taken up only later. The amounts could change along the way.",
+   "Even so, some habits are worth dropping now. Stone throwing is already a crime that can lead to jail, and parents near railway lines should tell their children so. Carrying a kettle on a train is already not allowed. And if you see someone tampering with the track, call the railway helpline 139.",
+   "As for the blanket, leave it on the berth. When linen goes missing, it is often the coach attendant who is made to answer for it."
+  ],
+  "sources": [
+   {
+    "name": "ANI: Railways (Amendment) Bill, 2026",
+    "url": "https://www.aninews.in/news/national/general-news/ashwini-vaishnaw-to-introduce-railways-amendment-bill-2026-in-rajya-sabha-proposes-stricter-penalties-for-stone-pelting-coach-damage20261228080934/"
+   },
+   {
+    "name": "Millennium Post: fines in Railways Bill",
+    "url": "https://www.millenniumpost.in/business/rs-3k-fine-for-stone-pelting-rs-2k-for-linen-theft-vaishnaw-on-railways-amendment-bill-688444"
+   },
+   {
+    "name": "The Hawk: NIA probe powers",
+    "url": "https://www.thehawk.in/news/india/railways-amendment-bill-proposes-stiffer-fines-on-damage-stone-pelting-nia-probe-powers-to-be-tabled-today-in-rs"
+   },
+   {
+    "name": "Nation Press: fines and NIA role",
+    "url": "https://www.nationpress.com/national/rail-bill-indian-rupee3000-fine-for-stone-pelting-nia-role"
+   }
+  ],
+  "photo": {
+   "file": "Shri Ashwini Vaishnaw Minister of Railways.jpg",
+   "queries": [
+    {
+     "person": "Ashwini Vaishnaw",
+     "caption": "Railway Minister Ashwini Vaishnaw. File photo."
+    }
+   ],
+   "caption": "Railway Minister Ashwini Vaishnaw. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 30
+  },
+  "hindi": {
+   "headline": "ट्रेन की चादर घर ले गए तो 2,000 और पत्थर मारा तो 3,000 रुपये जुर्माना: नए रेलवे बिल में क्या है",
+   "dek": "बिल सोमवार को राज्यसभा में पेश होना था। इसमें RPF को मौक़े पर जुर्माना वसूलने और NIA को ट्रेन पलटाने की साज़िश की जांच का अधिकार देने की बात है।",
+   "body": [
+    "एसी कोच की वह सफ़ेद चादर जल्द ही सफ़र की सबसे महंगी निशानी बन सकती है। नए रेलवे (संशोधन) बिल में ट्रेन की चादर-कंबल चुराने पर 2,000 रुपये जुर्माने की बात है। रेल मंत्री अश्विनी वैष्णव इसे सोमवार को राज्यसभा में पेश करने वाले थे।",
+    "यह बिल 1989 के रेलवे क़ानून में बदलाव करता है। यात्रियों की नज़र सबसे पहले जुर्माने की लिस्ट पर जाएगी। ट्रेन पर पत्थर मारने पर 3,000 रुपये। सीट, बर्थ या कोई फ़िटिंग तोड़ने पर भी इतना ही। ट्रेन में ख़तरनाक या बिना इजाज़त वाला बिजली का सामान चलाने पर 10,000 रुपये। इमर्शन रॉड या केतली जैसी चीज़ों से आग लग सकती है। कुछ मामलों में जुर्माना 50,000 रुपये तक जाता है। दोबारा ऐसा करने और किसी को चोट पहुंचाने पर तीन साल तक की जेल हो सकती है।",
+    "जुर्माना वसूलने का तरीक़ा भी बदलेगा। रेलवे सुरक्षा बल यानी RPF मौक़े पर ही जुर्माना लगा सकेगा। अभी ऐसे कई मामले मजिस्ट्रेट के पास जाते हैं, जिसमें रेलवे और यात्री दोनों का समय लगता है।",
+    "बिल का दूसरा हिस्सा सुरक्षा का है। इसमें NIA के क़ानून में भी बदलाव है। इससे ट्रेन पलटाने की कोशिश की जांच NIA कर सकेगी और मामले विशेष अदालतों में चलेंगे। पिछले कुछ सालों में यूपी समेत कई जगह पटरियों पर गैस सिलेंडर, लकड़ी और लोहे की रॉड जैसी चीज़ें मिल चुकी हैं।",
+    "तीसरा हिस्सा आगे की सोच है। मुंबई-अहमदाबाद जैसी हाई-स्पीड लाइन बन रही है, लेकिन नियम आम ट्रेनों वाले हैं। बिल में हाई-स्पीड ट्रेनों के लिए अलग क़ानूनी ढांचा है। इसमें निर्माण, मंज़ूरी, सुरक्षा, मुआवज़ा और पैसे के इंतज़ाम तक सब शामिल है। भाषा ऐसी रखी गई है कि आगे आने वाली नई तकनीक भी इसमें आ सके।",
+    "याद रखें, यह अभी बिल है, क़ानून नहीं। दोनों सदनों से पास होने और राष्ट्रपति के दस्तख़त के बाद ही ये जुर्माने लागू होंगे। सत्र बुधवार को ख़त्म होना है, इसलिए इस पर चर्चा आगे भी टल सकती है। रक़म भी बदल सकती है।",
+    "फिर भी कुछ आदतें अभी छोड़ देना अच्छा है। ट्रेन पर पत्थर मारना आज भी अपराध है और इसमें जेल हो सकती है। पटरी के पास रहने वाले मां-बाप बच्चों को यह ज़रूर बताएं। ट्रेन में केतली चलाना अब भी मना है। कोई पटरी से छेड़छाड़ करता दिखे तो रेलवे हेल्पलाइन 139 पर फ़ोन करें।",
+    "और कंबल? उसे बर्थ पर ही छोड़ दें। सामान ग़ायब होने पर जवाब अक्सर कोच अटेंडेंट को देना पड़ता है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "politics",
+  "category": "Parliament",
+  "importance": 4,
+  "headline": "'Take tuition from me on how to oppose': Nadda's jibe as Opposition walks out of Rajya Sabha over Kharge",
+  "dek": "The row began while BJP's Ashok Mittal, who came from AAP, was speaking on law and order in Punjab. Kharge says his MPs need no lessons.",
+  "body": [
+   "The Rajya Sabha came back from its Christmas break on Monday and went straight into a fight. Leader of the House J.P. Nadda told the Congress to take tuition from him on how to be an Opposition. The Opposition walked out, saying that Leader of Opposition Mallikarjun Kharge had not been allowed to speak.",
+   "It started with Punjab. BJP member Ashok Kumar Mittal rose to speak on law and order in the state. He was an Aam Aadmi Party MP until he joined the BJP, and he blamed the policies of the AAP government for crime, drugs and unemployment. No one is safe in Punjab, he said, and he described the situation as worse than in the years of terrorism.",
+   "Opposition members began shouting slogans while he was on his feet. Chairman C.P. Radhakrishnan pulled them up for disturbing a member who had been given the floor.",
+   "The quarrel then turned to Kharge. The Opposition wanted him to be heard. Nadda rejected the charge that he had been stopped. He said that Kharge often makes long speeches when he is only meant to make a brief intervention, and that this is against the rules. He accused the Opposition of trying to hijack the House. Kharge answered that Congress members were well trained.",
+   "After walking out, Congress leader Pawan Khera gave the Opposition's side. He said that if law and order is to be discussed, then West Bengal must be discussed too. The state now has a BJP government, and he alleged 20 deaths in custody and 10 fake encounters there. These are his party's claims, and they have not been independently confirmed.",
+   "So behind the noise there is a simple contest. The BJP wants the spotlight on Punjab, where the AAP is in power and an Assembly election is due in early 2027. The Congress wants it on Bengal, where the BJP is in power. Each side is ready to talk about law and order, only not in the state it runs.",
+   "For Punjab, the timing is sharp. Raids by the CBI in a case linked to an aide of Chief Minister Bhagwant Mann were in the news at the weekend. On Sunday night the High Court stopped jailed MP Amritpal Singh from attending Parliament.",
+   "The Rajya Sabha has little time left. It is due to discuss the rights and welfare of tribal people on Tuesday, and the session is to end on Wednesday."
+  ],
+  "sources": [
+   {
+    "name": "The Hawk: Nadda accuses Opposition",
+    "url": "https://www.thehawk.in/news/india/jp-nadda-accuses-oppn-of-trying-to-hijack-rs-says-take-tuition-from-me-on-how-to-oppose"
+   },
+   {
+    "name": "Nation Press: Nadda to Opposition",
+    "url": "https://www.nationpress.com/national/nadda-to-opposition-take-tuition-from-me"
+   },
+   {
+    "name": "The Financial World: Mittal on Punjab",
+    "url": "https://www.thefinancialworld.com/no-one-is-safe-in-punjab-dr-ashok-mittal-says-situation-is-worse-than-terrorism-era-days/"
+   },
+   {
+    "name": "First India: Pawan Khera on walkout",
+    "url": "https://firstindia.co.in/news/delhi/20-custodial-deaths-10-fake-encounters-in-bengal-pawan-khera-alleges-breakdown-of-law-and-order-says-oppn-staged-rs-walkout-1798445181"
+   }
+  ],
+  "photo": {
+   "file": "J.P. Nadda addressing at the launch of the ‘India State-level Disease Burden Report and Technical Paper’.jpg",
+   "queries": [
+    {
+     "person": "J. P. Nadda",
+     "caption": "J.P. Nadda. File photo."
+    }
+   ],
+   "caption": "J.P. Nadda, Leader of the House in the Rajya Sabha, at an earlier event in New Delhi. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "parliament",
+   "hue": 12
+  },
+  "hindi": {
+   "headline": "'विरोध कैसे करते हैं, मुझसे ट्यूशन ले लो': राज्यसभा में नड्डा का तंज़, विपक्ष का वॉकआउट",
+   "dek": "झगड़ा पंजाब की क़ानून-व्यवस्था पर भाजपा के अशोक मित्तल के भाषण से शुरू हुआ। विपक्ष का आरोप- खरगे को बोलने नहीं दिया।",
+   "body": [
+    "क्रिसमस की छुट्टी के बाद सोमवार को राज्यसभा बैठी और आते ही भिड़ंत हो गई। सदन के नेता जेपी नड्डा ने कांग्रेस से कहा कि विपक्ष की भूमिका कैसे निभाते हैं, इसकी ट्यूशन मुझसे ले लो। विपक्ष यह कहकर बाहर चला गया कि नेता प्रतिपक्ष मल्लिकार्जुन खरगे को बोलने नहीं दिया गया।",
+    "बात पंजाब से शुरू हुई। भाजपा सांसद अशोक कुमार मित्तल राज्य की क़ानून-व्यवस्था पर बोलने खड़े हुए। वे पहले आम आदमी पार्टी के सांसद थे, फिर भाजपा में आ गए। उन्होंने अपराध, नशे और बेरोज़गारी के लिए आप सरकार की नीतियों को ज़िम्मेदार बताया। उन्होंने कहा कि पंजाब में कोई सुरक्षित नहीं है और हालात आतंकवाद के दौर से भी ख़राब हैं।",
+    "उनके बोलते समय ही विपक्ष ने नारे लगाने शुरू कर दिए। सभापति सीपी राधाकृष्णन ने इस पर विपक्षी सांसदों को टोका।",
+    "फिर झगड़ा खरगे पर आ गया। विपक्ष चाहता था कि उन्हें सुना जाए। नड्डा ने कहा कि उन्हें रोका नहीं गया। उनका कहना था कि खरगे को छोटी बात रखनी होती है, लेकिन वे लंबा भाषण देते हैं, जो नियम के ख़िलाफ़ है। उन्होंने विपक्ष पर सदन को हाईजैक करने की कोशिश का आरोप लगाया। खरगे ने जवाब दिया कि कांग्रेस के सांसद अच्छी तरह ट्रेंड हैं।",
+    "वॉकआउट के बाद कांग्रेस नेता पवन खेड़ा ने विपक्ष का पक्ष रखा। उन्होंने कहा कि क़ानून-व्यवस्था पर बात होनी है तो पश्चिम बंगाल पर भी हो। वहां अब भाजपा की सरकार है। खेड़ा ने वहां हिरासत में 20 मौतों और 10 फ़र्ज़ी एनकाउंटर का आरोप लगाया। यह उनकी पार्टी का दावा है, इसकी अलग से पुष्टि नहीं हुई है।",
+    "शोर के पीछे की लड़ाई सीधी है। भाजपा चाहती है कि बात पंजाब की हो, जहां आप की सरकार है और 2027 की शुरुआत में चुनाव होने हैं। कांग्रेस चाहती है कि बात बंगाल की हो, जहां भाजपा की सरकार है। क़ानून-व्यवस्था पर दोनों बोलने को तैयार हैं, बस अपने राज्य पर नहीं।",
+    "पंजाब के लिए यह समय नाज़ुक है। मुख्यमंत्री भगवंत मान के एक सहयोगी से जुड़े मामले में CBI के छापे इसी हफ़्ते के आख़िर में चर्चा में रहे। रविवार रात हाईकोर्ट ने जेल में बंद सांसद अमृतपाल सिंह को संसद जाने से रोक दिया।",
+    "राज्यसभा के पास अब कम समय बचा है। मंगलवार को यहां आदिवासियों के हक़ और कल्याण पर चर्चा होनी है। सत्र बुधवार को ख़त्म होना है।"
+   ]
+  }
+ }
+]
