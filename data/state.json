@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-19T18:32:19+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T18:36:06+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-19T20:12:21+00:00",
    "headlines": 260,
@@ -2396,6 +2382,41 @@
   },
   {
    "at": "2026-12-28T11:36:21+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T14:37:50+00:00",
+   "mode": "manual",
+   "written": [
+    "it-was-our-mistake-we-didn-t-open-it-akhilesh-answers",
+    "nobody-better-than-yogi-rajbhar-says-he-is-100-sure-who-nda",
+    "12-year-old-boy-killed-sister-critical-knife-attack-in",
+    "old-electricity-bill-pending-in-up-pay-in-january-and-the-2",
+    "55-000-tablets-and-1-501-scooters-on-new-year-s-eve-yogi",
+    "fire-on-the-second-floor-of-a-noida-garment-factory-under",
+    "one-week-left-for-1-668-sub-inspector-posts-in-up-police-the",
+    "adivasi-means-owner-vanvasi-means-forest-dweller-rahul",
+    "brother-21-and-sister-17-found-under-the-snow-in-gurez-six",
+    "shah-brings-two-chief-ministers-to-one-table-over-the",
+    "rs-1-34-lakh-crore-spent-rs-89-000-crore-to-go-in-three",
+    "a-drone-over-the-chief-minister-s-helicopter-21-police",
+    "india-s-factories-hit-the-brakes-in-november-growth-falls-to",
+    "a-small-rocket-with-a-big-job-isro-starts-2027-by-testing",
+    "six-people-hurt-in-shooting-at-a-gurdwara-in-california-one",
+    "iran-says-it-brought-down-a-us-drone-near-hormuz-trump-warns",
+    "dense-fog-in-delhi-right-up-to-new-year-s-eve-and-no-pass",
+    "shah-rukh-first-daughter-suhana-second-the-king-family-rules",
+    "kohli-and-rohit-at-eden-gardens-on-sunday-could-this-be"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T14:38:17+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
