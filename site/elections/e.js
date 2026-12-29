@@ -8,6 +8,20 @@ const redraw=[];
 function lang(k){root.classList.toggle("en",k==="en");root.lang=k;$$("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===k));redraw.forEach(f=>f())}
 $$("[data-lang]").forEach(b=>b.addEventListener("click",()=>{store.set("rn-lang",b.dataset.lang);lang(b.dataset.lang)}));
 
+/* ---- movement: bars grow, dots appear and numbers count up when they come on screen */
+const MO=root.classList.contains("mo");window.nwMove=1;
+const tween=(ms,f,done)=>{let t0;const go=t=>{t0??=t;const x=Math.min(1,(t-t0)/ms);f(1-(1-x)**3);x<1?requestAnimationFrame(go):done&&done()};requestAnimationFrame(go)};
+function countUp(b){
+  if(b.dataset.run||b.children.length) return;
+  const full=b.textContent, m=/^([\d,]+(?:\.\d+)?)(%?)$/.exec(full);if(!m) return;
+  const v=+m[1].replace(/,/g,""), d=(m[1].split(".")[1]||"").length;
+  b.dataset.run=1;b.style.minWidth=b.offsetWidth+"px";b.style.textAlign="right";
+  tween(1000,x=>{b.textContent=(v*x).toLocaleString("en-IN",{minimumFractionDigits:d,maximumFractionDigits:d})+m[2]},()=>{b.textContent=full;b.style.minWidth=b.style.textAlign="";delete b.dataset.run});
+}
+const io=MO&&new IntersectionObserver(l=>l.forEach(e=>{if(!e.isIntersecting) return;const t=e.target;io.unobserve(t);t.classList.add("in");if(t.matches(".bars.big,.score")) $$("b",t).forEach(countUp);t.dispatchEvent(new Event("seen"))}),{rootMargin:"0px 0px -8% 0px"});
+const watch=(r=document)=>{if(MO) $$(".bars,.stack,.ranges,.score,.strip,.verdict,#hemi svg,#flow svg",r).forEach(x=>{if(!x.classList.contains("in"))io.observe(x)})};
+watch();
+
 /* The law bars opinion polls on electronic media in the 48 hours before polling closes. Periods come from data/elections/elections.json. */
 let periods=[];try{periods=JSON.parse(B.silence||"[]")}catch(e){}
 const now=Date.now(), silent=periods.some(([a,b])=>Date.parse(a)<=now&&now<=Date.parse(b));
@@ -29,7 +43,7 @@ if(vote&&api){
     const t=counts?Object.values(counts).reduce((a,b)=>a+b,0):0;
     if(!t||!mine()){res.textContent=t?L(`${t} पाठक वोट दे चुके हैं। नतीजा देखने के लिए वोट दें।`,`${t} readers have voted. Vote to see the result.`):"";return}
     const top=Object.keys(CH).reduce((a,b)=>(counts[b]||0)>(counts[a]||0)?b:a), tie=Object.keys(CH).filter(k=>counts[k]===counts[top]).length>1;
-    res.innerHTML=`<h3>${tie?L("पाठकों की राय में बराबरी","Readers are split"):L("पाठकों की राय में "+CH[top][0]+" आगे",CH[top][1]+" ahead, say readers")}</h3><ul class="bars caste">${Object.keys(CH).map(k=>{const p=(counts[k]||0)/t*100;return `<li><span class="nm">${L(CH[k][0],CH[k][1])}</span><span class="tr"><i style="width:${p}%;background:${CH[k][2]}"></i></span><b>${p.toFixed(0)}%</b></li>`}).join("")}</ul><p class="fine">${L(`कुल ${t} वोट`,`${t} votes`)}</p>`;
+    res.innerHTML=`<h3>${tie?L("पाठकों की राय में बराबरी","Readers are split"):L("पाठकों की राय में "+CH[top][0]+" आगे",CH[top][1]+" ahead, say readers")}</h3><ul class="bars caste">${Object.keys(CH).map(k=>{const p=(counts[k]||0)/t*100;return `<li><span class="nm">${L(CH[k][0],CH[k][1])}</span><span class="tr"><i style="width:${p}%;background:${CH[k][2]}"></i></span><b>${p.toFixed(0)}%</b></li>`}).join("")}</ul><p class="fine">${L(`कुल ${t} वोट`,`${t} votes`)}</p>`;watch(res);
   };
   $$("[data-v]",vote).forEach(b=>b.addEventListener("click",async()=>{
     $$("[data-v]",vote).forEach(x=>x.disabled=true);
@@ -46,11 +60,15 @@ const mini=$("[data-map]");
 if(mini) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   const no=+mini.dataset.map, me=D.seats.find(s=>s.n===no), P=D.parties, C={NDA:P.BJP[2],PDA:P.SP[2],BSP:P.BSP[2]};
   const f=s=>{const k=s.s&&!silent?s.s[0]:P[s.a[0]][3];return `color-mix(in srgb,${C[k]||(P[k]||P.OTH)[2]} ${!s.s||silent?74:s.s[1]>10?100:s.s[1]>5?74:s.s[1]>3?50:28}%,var(--card))`};
+  /* keeps the target still on screen while the width shrinks evenly */
+  let zoomed=false; const zoomAt=(x,a,b)=>a===b?x:(a-a*(b/a)**x)/(a-b);
   const draw=()=>{
     const near=D.seats.filter(s=>s.d===me.d&&s!==me);
     mini.innerHTML=`<svg viewBox="0 0 ${M.w} ${M.h}" role="img" aria-label="${esc(L(me.h,me.e))}">${D.seats.filter(s=>s.d!==me.d).map(s=>`<path d="${M.p[s.n][0]}"/>`).join("")}<g>${near.map(s=>`<a href="${base+s.u}"><path class="d" style="--f:${f(s)}" d="${M.p[s.n][0]}"><title>${esc(L(s.h,s.e))}</title></path></a>`).join("")}<path class="on" style="--f:${f(me)}" d="${M.p[no][0]}"/></g></svg>`;
-    const sv=$("svg",mini), b=$("g",sv).getBBox(), w=Math.max(b.width,b.height*1.25)*1.12, h=w/1.25;
-    sv.setAttribute("viewBox",[b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h].join(" "));
+    const sv=$("svg",mini), b=$("g",sv).getBBox(), w=Math.max(b.width,b.height*1.25)*1.12, h=w/1.25, to=[b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h];
+    /* open on the whole state, then move in to this district */
+    const W=Math.max(M.w,M.h*1.25)*1.04, from=[M.w/2-W/2,M.h/2-W/2.5,W,W/1.25], box=x=>sv.setAttribute("viewBox",from.map((a,i)=>i<2?a+(to[i]-a)*zoomAt(x,from[2],to[2]):a*(to[i]/a)**x).join(" "));
+    if(MO&&!zoomed){zoomed=true;sv.classList.add("zoom");box(0);sv.addEventListener("seen",()=>setTimeout(()=>tween(1500,box,()=>sv.classList.remove("zoom")),350));io.observe(sv)}else box(1);
     [...near,me].forEach(s=>{const t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",M.p[s.n][1]);t.setAttribute("y",M.p[s.n][2]);t.style.fontSize=w/(s===me?24:32)+"px";t.style.strokeWidth=w/130;t.textContent=L(s.h,s.e);sv.append(t)});
   };
   redraw.push(draw);draw();
@@ -78,14 +96,15 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   const casteOf=s=>{const x=(s.c||[]).find(c=>c[0]===caste);return x?x[1]:s.c?0:null};
   const casteList=()=>{const t={};S.forEach(s=>(s.c||[]).forEach(([c,v])=>{if(c!=="Other")t[c]=(t[c]||0)+v}));return Object.keys(t).sort((a,b)=>t[b]-t[a]).slice(0,18)};
   const CL=casteList();
-  $("#bigmap").innerHTML=`<svg viewBox="0 0 ${M.w} ${M.h}" role="img">${S.map(s=>`<path data-n="${s.n}" d="${M.p[s.n][0]}"/>`).join("")}</svg>`;
+  $("#bigmap").innerHTML=`<svg viewBox="0 0 ${M.w} ${M.h}" role="img"><g>${S.map(s=>`<path data-n="${s.n}" style="--x:${(M.p[s.n][1]/M.w).toFixed(2)}" d="${M.p[s.n][0]}"/>`).join("")}</g></svg><div id="cap" aria-hidden="true"></div>`;
   const paths={};$$("#bigmap path").forEach(p=>paths[p.dataset.n]=p);
+  if(MO){const sv=$("#bigmap svg"),g=sv.firstChild;g.classList.add("enter");sv.addEventListener("seen",()=>setTimeout(()=>g.classList.remove("enter"),1600));io.observe(sv)}
   const fill=s=>{
     if(layer==="s") return tint(col(s.s[0]),call(s.s[1]));
     if(layer==="a") return col(grp(sideOf(s.a[0])));
     if(layer==="b") return col(grp(sideOf(s.b[0])));
     if(layer==="l") return col(s.l);
-    const v=casteOf(s), top=Math.max(...S.map(x=>casteOf(x)||0));return v===null?"var(--chip)":`color-mix(in srgb,light-dark(#1d3c8f,#9db4ff) ${Math.round(8+92*Math.min(1,v/top))}%,var(--card))`};
+    const v=casteOf(s), top=Math.max(...S.map(x=>casteOf(x)||0));return v===null?"var(--chip)":`color-mix(in srgb,#1d3c8f ${Math.round(8+92*Math.min(1,v/top))}%,var(--card))`};
   const says=s=>{
     if(layer==="s") return `${nm(s.s[0])} ${L("आगे","ahead")}, ${s.s[1].toFixed(1)} ${L("अंक","pts")}`;
     if(layer==="a") return `${L(P[s.a[0]][1],P[s.a[0]][0])} ${L("जीती","won")}`;
@@ -99,18 +118,33 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
     el.innerHTML=`<h3>${esc(name(s))}</h3><p class="fine">${esc(dist(s))}</p>
     ${hasS?`<p class="win">${sym(s.s[0])}<span>${esc(nm(s.s[0]))} ${L("आगे","ahead")} <em>${s.s[1].toFixed(1)} ${L("अंक","pts")}</em></span></p>${stack({NDA:s.s[3],PDA:s.s[4],BSP:s.s[5],OTH:Math.max(0,+(100-s.s[3]-s.s[4]-s.s[5]).toFixed(1))},["NDA","PDA","BSP","OTH"],100).replace(/>(\d+\.\d+)</g,(m,x)=>`>${Math.round(x)}%<`)}`:""}
     <p>2022: <b>${esc(L(P[s.a[0]][1],P[s.a[0]][0]))}</b> <em>${esc(s.a[2])}</em></p><p>2017: <b>${esc(L(P[s.b[0]][1],P[s.b[0]][0]))}</b> <em>${esc(s.b[1])}</em></p>
-    <a class="btn" href="${base+s.u}">${L("पूरा हाल देखें","See full details")} →</a>`;
+    <a class="btn" href="${base+s.u}">${L("पूरा हाल देखें","See full details")} →</a>`;watch(el);
+  }
+  /* the year and its tally beside the map; the numbers run from the last layer to this one */
+  let shown={NDA:0,PDA:0}, run=0;
+  function caption(){
+    const el=$("#cap"), k={s:s=>s.s[0],a:s=>sideOf(s.a[0]),b:s=>sideOf(s.b[0]),l:s=>s.l}[layer];el.hidden=!k;if(!k) return;
+    const c=count(s=>grp(k(s))), from=shown, me=++run;shown=c;
+    el.innerHTML=`<b>${{s:"2027",a:"2022",b:"2017",l:"2024"}[layer]}</b>${["NDA","PDA"].map(x=>`<span><i style="--p:${col(x)}"></i>${x} <u style="text-decoration:none">${c[x]||0}</u></span>`).join("")}`;
+    if(MO&&from!==c) $$("u",el).forEach((u,i)=>{const x=["NDA","PDA"][i],a=from[x]||0,b=c[x]||0;tween(700,t=>{if(me===run)u.textContent=Math.round(a+(b-a)*t)})});
+  }
+  const YEARS=["b","a","l",...(hasS?["s"]:[])];let timer=0;
+  const stop=()=>{clearInterval(timer);timer=0};
+  function play(){
+    if(timer){stop();paint();return}
+    let i=0;layer=YEARS[0];timer=1;paint();timer=setInterval(()=>{layer=YEARS[++i];if(i===YEARS.length-1)stop();paint()},2000);
   }
   function paint(){
     const ls=[...(hasS?[["s",L("2027 सर्वे","2027 survey")]]:[]),["l",L("2024 लोकसभा","2024 Lok Sabha")],["a","2022"],["b","2017"],["c",L("जाति","Caste")]];
-    $("#layers").innerHTML=ls.map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${k===layer}">${t}</button>`).join("")+(layer==="c"?`<select id="castes" aria-label="${L("जाति चुनें","Choose a community")}">${CL.map(c=>`<option value="${esc(c)}"${c===caste?" selected":""}>${esc(L(D.castes[c],c))}</option>`).join("")}</select>`:"");
-    S.forEach(s=>paths[s.n].style.setProperty("--f",fill(s)));
+    const held=document.activeElement?.matches?.("[data-play]");
+    $("#layers").innerHTML=ls.map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${k===layer}">${t}</button>`).join("")+`<button type="button" class="play" data-play>${timer?`<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z"/></svg>${L("रोकें","Pause")}`:`<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 .5 13 7 2 13.5z"/></svg>${L("2017 से अब तक","2017 to now")}`}</button>`+(layer==="c"?`<select id="castes" aria-label="${L("जाति चुनें","Choose a community")}">${CL.map(c=>`<option value="${esc(c)}"${c===caste?" selected":""}>${esc(L(D.castes[c],c))}</option>`).join("")}</select>`:"");if(held)$("[data-play]").focus({preventScroll:true});
+    S.forEach(s=>paths[s.n].style.setProperty("--f",fill(s)));caption();
     const lg=$("#legend");
     if(layer==="s") lg.innerHTML=legend([...new Set(S.map(s=>s.s[0]))].sort((a,b)=>ORD.indexOf(grp(a))-ORD.indexOf(grp(b))))+`<div class="lgd">${CALL().map((t,i)=>`<span><i style="background:linear-gradient(135deg,${tint(COL.NDA,i)} 50%,${tint(COL.PDA,i)} 50%)"></i>${t}</span>`).join("")}</div>`;
-    else if(layer==="c"){const top=Math.max(...S.map(x=>casteOf(x)||0));lg.innerHTML=`<div class="lgd"><span>0%<i class="grad" style="--g0:color-mix(in srgb,light-dark(#1d3c8f,#9db4ff) 8%,var(--card));--g1:light-dark(#1d3c8f,#9db4ff)"></i>${top.toFixed(0)}%</span></div><p class="fine">${L("अस्थायी प्रतिशत, फ़ीडबैक पर आधारित। असली मतदाताओं की तस्वीर अलग हो सकती है।","Tentative percentages based on feedback. The actual electorate may differ.")}</p>`}
+    else if(layer==="c"){const top=Math.max(...S.map(x=>casteOf(x)||0));lg.innerHTML=`<div class="lgd"><span>0%<i class="grad" style="--g0:color-mix(in srgb,#1d3c8f 8%,var(--card));--g1:#1d3c8f"></i>${top.toFixed(0)}%</span></div><p class="fine">${L("अस्थायी प्रतिशत, फ़ीडबैक पर आधारित। असली मतदाताओं की तस्वीर अलग हो सकती है।","Tentative percentages based on feedback. The actual electorate may differ.")}</p>`}
     else lg.innerHTML=legend(["NDA","PDA","BSP","OTH"])+(layer==="a"?`<p class="fine">${L("आज के गठबंधन के हिसाब से। 2022 में रालोद और सुभासपा सपा के साथ थे।","Coloured by today's alliances. In 2022 RLD and SBSP were with SP.")}</p>`:"");
   }
-  $("#layers").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(b){layer=b.dataset.k;paint()}});
+  $("#layers").addEventListener("click",e=>{if(e.target.closest("[data-play]")){play();$("[data-play]").focus({preventScroll:true});return}const b=e.target.closest("[data-k]");if(b){stop();layer=b.dataset.k;paint();$(`[data-k="${layer}"]`).focus({preventScroll:true})}});
   $("#layers").addEventListener("change",e=>{if(e.target.id==="castes"){caste=e.target.value;paint();$("#castes").focus()}});
   const bm=$("#bigmap");
   bm.addEventListener("pointermove",e=>{const p=e.target.closest("path");if(!p||e.pointerType==="touch"){tip.hidden=true;return}const s=by[p.dataset.n];tipAt(e,`<b>${esc(name(s))}</b><br>${esc(says(s))}`)});
@@ -128,7 +162,7 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
     pts.sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
     const seq=S.slice().sort((a,b)=>{const g=ORD.indexOf(grp(a.s[0]))-ORD.indexOf(grp(b.s[0]));return g||(grp(a.s[0])==="PDA"?a.s[1]-b.s[1]:b.s[1]-a.s[1])});
     const maj=Math.floor(D.total/2)+1;
-    el.innerHTML=`<svg viewBox="0 0 720 372" role="img" aria-label="${esc(ORD.map(k=>nm(k)+" "+S.filter(s=>grp(s.s[0])===k).length).join(", "))}">${seq.map((s,i)=>`<circle cx="${pts[i][1].toFixed(1)}" cy="${pts[i][2].toFixed(1)}" r="7.4" data-n="${s.n}" style="fill:${tint(col(s.s[0]),call(s.s[1]))};cursor:pointer"/>`).join("")}<text x="360" y="312" text-anchor="middle" style="font:800 44px Poppins,sans-serif;fill:var(--ink)">${maj}</text><text x="360" y="340" text-anchor="middle" style="font:600 18px Mukta,sans-serif;fill:var(--mute)">${L("बहुमत के लिए","for a majority")}</text></svg>`;
+    el.innerHTML=`<svg viewBox="0 0 720 372" role="img" aria-label="${esc(ORD.map(k=>nm(k)+" "+S.filter(s=>grp(s.s[0])===k).length).join(", "))}">${seq.map((s,i)=>`<circle cx="${pts[i][1].toFixed(1)}" cy="${pts[i][2].toFixed(1)}" r="7.4" data-n="${s.n}" style="--i:${(i/n).toFixed(3)};fill:${tint(col(s.s[0]),call(s.s[1]))};cursor:pointer"/>`).join("")}<text x="360" y="312" text-anchor="middle" style="font:800 44px Poppins,sans-serif;fill:var(--ink)">${maj}</text><text x="360" y="340" text-anchor="middle" style="font:600 18px Mukta,sans-serif;fill:var(--mute)">${L("बहुमत के लिए","for a majority")}</text></svg>`;
   }
   const hm=$("#hemi");
   if(hm){hm.addEventListener("pointermove",e=>{const c=e.target.closest("circle");if(!c){tip.hidden=true;return}const s=by[c.dataset.n];tipAt(e,`<b>${esc(name(s))}</b><br>${esc(nm(s.s[0]))} +${s.s[1].toFixed(1)}`)});hm.addEventListener("pointerleave",()=>{tip.hidden=true});hm.addEventListener("click",e=>{const c=e.target.closest("circle");if(c)location.href=base+by[c.dataset.n].u})}
@@ -146,7 +180,7 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
     let f="";KS.forEach(a=>KS.forEach(b=>{const v=m[a+">"+b];if(!v) return;const h=v*u,y1=ol[a],y2=or[b];ol[a]+=h;or[b]+=h;f+=`<path d="M112 ${y1}C280 ${y1} 280 ${y2} 448 ${y2}V${y2+h}C280 ${y2+h} 280 ${y1+h} 112 ${y1+h}Z" fill="${c3(a)}" opacity="${a===b?.28:.7}"><title>${n3(a)} → ${n3(b)}: ${v}</title></path>`}));
     const node=(x,y,t,anchor,tx)=>KS.map(k=>`<rect x="${x}" y="${y[k]}" width="12" height="${Math.max(2,t[k]*u)}" rx="3" fill="${c3(k)}"/><text x="${tx}" y="${y[k]+Math.max(8,t[k]*u/2)+5}" text-anchor="${anchor}">${n3(k)} ${t[k]}</text>`).join("");
     const lost=(a,b)=>m[a+">"+b]||0;
-    $("#flow").innerHTML=`<h2>${L("2022 के बाद कौन-सी सीटें पलटीं","Seats that have moved since 2022")}</h2><svg viewBox="0 0 ${W} ${H+30}" role="img">${f}${node(100,yl,tl,"end",92)}${node(448,yr,tr,"start",468)}</svg>
+    $("#flow").innerHTML=`<h2>${L("2022 के बाद कौन-सी सीटें पलटीं","Seats that have moved since 2022")}</h2><svg viewBox="0 0 ${W} ${H+30}" role="img"><g class="flows">${f}</g>${node(100,yl,tl,"end",92)}${node(448,yr,tr,"start",468)}</svg>
     <p>${L(`NDA की जीती <b>${lost("NDA","PDA")}</b> सीटों पर अब PDA आगे है। PDA की <b>${lost("PDA","NDA")}</b> सीटों पर NDA आगे है।`,`PDA now leads in <b>${lost("NDA","PDA")}</b> seats that NDA won. NDA leads in <b>${lost("PDA","NDA")}</b> that PDA won.`)}</p>`;
     $("#regions").innerHTML=`<h2>${L("किस इलाक़े में कौन आगे","Who leads in each region")}</h2>`+Object.entries(D.regions).map(([k,v])=>{const l=S.filter(s=>s.r===k),q=l.reduce((a,s)=>a+s.q,0),sh=i=>(l.reduce((a,s)=>a+s.s[i]*s.q,0)/q).toFixed(0);return `<div class="rowbar"><b>${esc(L(v[1],v[0]))}</b>${stack(count(s=>grp(s.s[0]),l),ORD,l.length)}<small>${l.length} ${L("सीटें","seats")} · ${L("वोट","votes")}: NDA ${sh(3)}%, PDA ${sh(4)}%</small></div>`}).join("")+legend(ORD);
     const cs=k=>[0,1,2,3].map(i=>S.filter(s=>s.s[0]===k&&call(s.s[1])===i).length);
@@ -185,7 +219,7 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   }
   if(api) fetch(api+"/state?state="+B.state).then(r=>r.ok?r.json():0).then(j=>{if(j){RD=j.seats;readers()}}).catch(()=>{});
 
-  const all=()=>{find.placeholder=L("सीट का नाम लिखें","Type a seat's name");find.setAttribute("aria-label",find.placeholder);$("#seatlist").innerHTML=S.map(s=>`<option value="${esc(L(s.h+", "+D.districts[s.d],s.e+", "+s.d))}">`).join("");paint();info(sel);hemi();charts();table();readers()};
+  const all=()=>{find.placeholder=L("सीट का नाम लिखें","Type a seat's name");find.setAttribute("aria-label",find.placeholder);$("#seatlist").innerHTML=S.map(s=>`<option value="${esc(L(s.h+", "+D.districts[s.d],s.e+", "+s.d))}">`).join("");paint();info(sel);hemi();charts();table();readers();watch()};
   redraw.push(all);lang(en()?"en":"hi");
 }).catch(e=>{console.error(e);$("#bigmap").textContent=L("नक़्शा नहीं खुला। पेज फिर से खोलें।","The map did not load. Please reload the page.")});
 lang(en()?"en":"hi");
