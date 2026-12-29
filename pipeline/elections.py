@@ -463,11 +463,13 @@ def state_share(D):
 def METHOD(f, hi_day, tot, own=True):
     day = dt.date.fromisoformat(f["date"])
     if not own:
+        k = max(f["expect"], key=f["expect"].get)
+        avg = (f"बड़े अंक बताते हैं कि आज कौन कितनी सीटों पर आगे है। कम अंतर वाली सीटें पलट भी सकती हैं: 40,000 चुनावों में {side_name(k)[0]} ने औसतन {f['expect'][k]} सीटें जीतीं।", f"The big numbers count the seats where each side is ahead today. Close seats can flip: across the 40,000 elections {side_name(k)[1]} won {f['expect'][k]} on average.")
         pts = [(f"यह Newswalas का अपना अनुमान है, तारीख़ {hi_day}। पंजाब में हमने अभी कोई सर्वे नहीं किया है।", f"This is Newswalas's own estimate, dated {day.day} {day:%B %Y}. We have not run a survey in Punjab yet."),
                ("पूरे राज्य का रुख़ दूसरी एजेंसियों के प्रकाशित सर्वे के औसत से आता है। सितंबर 2026 के बाद हर एजेंसी का सबसे नया सर्वे लिया गया। किसी पार्टी के लिए कराए गए सर्वे और दूसरे सर्वे के औसत छोड़ दिए गए।", "The statewide mood is the average of published polls by other agencies: the latest from each since September 2026. Polls run for a party and averages of other polls are left out."),
                ("फिर हर सीट पर देखा कि 2022 विधानसभा और 2024 लोकसभा में वहां का वोट राज्य के औसत से कितना अलग था। इस फ़र्क़ का एक हिस्सा ही आगे जोड़ा गया, क्योंकि पंजाब की सीटें बहुत बदलती हैं: 2017 और 2019 के नतीजे 2022 के बारे में कम ही बता पाते थे।", "Then we look at how far each seat's vote stood from the state average in the 2022 assembly and 2024 Lok Sabha elections. Only part of that gap is carried forward, because Punjab's seats change a lot: the 2017 and 2019 results said little about 2022."),
                ("यही एक नियम सभी 117 सीटों पर चलता है। किसी सीट का आंकड़ा हाथ से नहीं बदला गया।", "The same rule runs for all 117 seats. No seat was adjusted by hand."),
-               ("संभावनाएं 40,000 बार चुनाव का हिसाब चलाकर निकाली गई हैं। हमने माना है कि राज्य में किसी पक्ष का वोट लगभग 5 अंक ऊपर-नीचे हो सकता है। बड़े अंक वाली सीटें इन्हीं 40,000 चुनावों का औसत हैं।", "Chances come from running the election 40,000 times. We assume a side's statewide vote can be off by about 5 points. The big seat numbers are the average of those 40,000 elections."),
+               ("संभावनाएं 40,000 बार चुनाव का हिसाब चलाकर निकाली गई हैं। हमने माना है कि राज्य में किसी पक्ष का वोट लगभग 5 अंक ऊपर-नीचे हो सकता है। " + avg[0], "Chances come from running the election 40,000 times. We assume a side's statewide vote can be off by about 5 points. " + avg[1]),
                ("उम्मीदवार, दल बदलने वाले विधायक, उपचुनाव, जाति के आंकड़े और अकाली-भाजपा का सीट बंटवारा इसमें शामिल नहीं हैं। यह ग़लत भी हो सकता है।", "Candidates, legislators who changed parties, by-elections, caste figures and the SAD-BJP seat split are not part of it. It can be wrong.")]
         return "".join(f'<li class="svy">{bi(h, e)}</li>' for h, e in pts)
     pts = [(f"Newswalas का अनुमान हमारा अपना हिसाब है, तारीख़ {hi_day}। यह सर्वे से अलग है और सर्वे के आंकड़ों को बदलता नहीं।", f"The Newswalas forecast is our own calculation, dated {day.day} {day:%B %Y}. It is separate from the survey and does not change the survey's figures."),
@@ -490,8 +492,6 @@ def dashboard(state, D, date, stories):
             t, sh, rg, ch = forecast_tally(D), forecast_share(D), own["range"], own["chance"]
         else:
             t, sh, rg, ch = tally(D), state_share(D), sv.get("range") or {}, sv.get("chance") or {}
-        led = t
-        t = (own or {}).get("expect") or t      # average seats won in the simulated elections, where the forecast gives them
         order = sorted(t, key=lambda k: -t[k])
         a, b = order[0], order[1]
         big = "".join(f'<div class="side" style="--p:{side_col(k)}">{side_sym(k, "lg")}<div><b>{t.get(k, 0)}</b><span>{bi(*side_name(k))}</span></div></div>' for k in main)
@@ -503,7 +503,7 @@ def dashboard(state, D, date, stories):
                 lo, hi_ = rg[k]
                 rb += f'<li><span>{bi(*side_name(k))}</span><span class="rng"><i style="left:{lo / tot * 100:.1f}%;width:{(hi_ - lo) / tot * 100:.1f}%;--p:{side_col(k)}"></i><u style="left:{t[k] / tot * 100:.1f}%"></u><s style="left:{maj / tot * 100:.1f}%"></s></span><b>{lo}–{hi_}</b></li>'
         if rb:
-            rb = f'<h3>{bi("सीटें कितनी ऊपर-नीचे हो सकती हैं", "How far the seats could move")}</h3><ul class="ranges">{rb}</ul><p class="fine">{bi(f"खड़ी रेखा बहुमत ({maj}) है और बिंदु आज का अनुमान।" + (" तीन में से दो बार नतीजा इसी दायरे में रहने की उम्मीद है।" if own else ""), f"The line is the majority mark ({maj}); the dot is today{chr(8217)}s estimate." + (" We expect the result to fall inside the band two times out of three." if own else ""))}</p>'
+            rb = f'<h3>{bi("सीटें कितनी ऊपर-नीचे हो सकती हैं", "How far the seats could move")}</h3><ul class="ranges">{rb}</ul><p class="fine">{bi(f"खड़ी रेखा बहुमत ({maj}) है और बिंदु वे सीटें हैं जहां पार्टी आज आगे है।" + (" तीन में से दो बार नतीजा इसी दायरे में रहने की उम्मीद है।" if own else ""), f"The line is the majority mark ({maj}); the dot is the number of seats where the side is ahead today." + (" We expect the result to fall inside the band two times out of three." if own else ""))}</p>'
         cb = ""
         if ch:
             cb = (f'<h3>{bi("बहुमत की संभावना", "Chance of a majority")}</h3><div class="stack tall">' + "".join(
@@ -514,15 +514,17 @@ def dashboard(state, D, date, stories):
         dots, about = "", ""
         if own and own.get("expect"):
             hi, en = side_name(a)
-            lead_line = bi(f"{hi} आगे, पर बहुमत पक्का नहीं", f"{en} ahead, but a majority is not certain") if t[a] < maj else bi(f"{hi} आगे", f"{en} ahead")
-            dots = f'<p class="fine">{bi(f"हर बिंदु एक सीट है और उसका रंग बताता है कि वहां कौन आगे है। {hi} {led.get(a, 0)} सीटों पर आगे है, पर कई जगह फ़र्क़ बहुत कम है। इसलिए उसकी जीत क़रीब {t[a]} सीटों पर दिखती है।", f"Each dot is a seat, coloured by who is ahead there. {en} leads in {led.get(a, 0)} seats, but many of those leads are thin, so we expect it to win about {t[a]}.")}</p>'
+            lead_line = bi(f"{hi} आगे, पर बहुमत पक्का नहीं", f"{en} ahead, but a majority is not certain") if ch.get(a, 0) < 67 else bi(f"{hi} आगे", f"{en} ahead")
+            thin = sum(x["lead"] == a and x["call"] == "tossup" for x in map(forecast_reading, own["seats"].values()))
+            lo, up = rg[a]
+            dots = f'<p class="fine">{bi(f"हर बिंदु एक सीट है और उसका रंग बताता है कि वहां आज कौन आगे है। {hi} {t[a]} सीटों पर आगे है, पर इनमें से {thin} पर बढ़त 3 अंक या उससे कम है। इसलिए नतीजे में उसकी सीटें {lo} से {up} के बीच कहीं भी रह सकती हैं।", f"Each dot is a seat, coloured by who is ahead there today. {en} leads in {t[a]} seats, but in {thin} of them by 3 points or less, so its final count could be anywhere from {lo} to {up}.")}</p>'
             cb = cb.replace("</div><p", f'</div>{"".join(f"<p class=fine>{x}</p>" for x in [" · ".join(bi(f"{side_name(k)[0]} {ch.get(k, 0)}%", f"{side_name(k)[1]} {ch.get(k, 0)}%") for k in main)])}<p', 1)
         if sv:
             n = sum(x["n"] for x in sv["seats"].values())
             about = (bi("यह हमारा अपना अनुमान है, जो सर्वे और पुराने नतीजों से बना है। यह सर्वे या नतीजा नहीं है। ", "This is our own estimate, built from the survey and past results. It is not a survey or a result. ") if own else "") + bi(f"सर्वे की तारीख़ {date[0]}। {num(n)} लोगों से बातचीत, सभी {tot} सीटों पर।", f"Survey dated {date[1]}: {num(n)} interviews across all {tot} seats.")
         else:
             about = bi("यह हमारा अपना अनुमान है, सर्वे या नतीजा नहीं। यहां हमने अभी सर्वे नहीं किया है। यह पुराने नतीजों और दूसरी एजेंसियों के सर्वे के औसत से बना है, इसलिए इसमें ग़लती की गुंजाइश ज़्यादा है।", "This is our own estimate, not a survey or a result. We have not run a survey here yet. It is built from past results and an average of polls by other agencies, so it could be well off.")
-        top = f"""<div class="svy"><section class="card hero"><div class="arc">{f'<p class="kick">{bi("Newswalas का अनुमान", "Newswalas forecast")}</p>' if own else ""}<h2>{lead_line}</h2><div id="hemi"></div><div class="score">{big}</div><p class="oth">{bi("बाक़ी", "Rest")} {rest}: {others}</p>{dots}</div>
+        top = f"""<div class="svy"><section class="card hero"><div class="arc">{f'<p class="kick">{bi("Newswalas का अनुमान: कितनी सीटों पर आगे", "Newswalas forecast: seats ahead")}</p>' if own else ""}<h2>{lead_line}</h2><div id="hemi"></div><div class="score">{big}</div>{f'<p class="oth">{bi("बाक़ी", "Rest")} {rest}: {others}</p>' if rest else ""}{dots}</div>
 <div><h3>{bi("वोट प्रतिशत", "Vote share")}</h3>{sb}{cb}{rb}</div></section>
 <p class="fine">{about} <a href="#method">{bi("तरीक़ा पढ़ें", "How we did it")}</a></p>{beside(D, date, tot) if own and sv else polls_table(D) if own else ""}</div>{QUIET()}"""
     how = METHOD(own, sitegen.hi_date(own["date"]), tot, bool(sv)) if own else ""
@@ -575,10 +577,10 @@ def hub(conf, ready):
         D = ready.get(k)
         if D and (D["survey"] or D["forecast"]):
             lineup(k)
-            t = (D["forecast"].get("expect") or forecast_tally(D)) if D["forecast"] else tally(D)
+            t = forecast_tally(D) if D["forecast"] else tally(D)
             tot, main = c["total"], LINE["main"]
             rest = tot - sum(t.get(x, 0) for x in main)
-            body = (f'<div class="svy"><p class="kick">{bi("Newswalas का अनुमान", "Newswalas forecast") if D["forecast"] else bi("सर्वे", "Survey")}</p><div class="score">' + "".join(f'<div class="side" style="--p:{side_col(x)}">{side_sym(x, "lg")}<div><b>{t.get(x, 0)}</b><span>{bi(*side_name(x))}</span></div></div>' for x in main)
+            body = (f'<div class="svy"><p class="kick">{bi("Newswalas का अनुमान: कितनी सीटों पर आगे", "Newswalas forecast: seats ahead") if D["forecast"] else bi("सर्वे", "Survey")}</p><div class="score">' + "".join(f'<div class="side" style="--p:{side_col(x)}">{side_sym(x, "lg")}<div><b>{t.get(x, 0)}</b><span>{bi(*side_name(x))}</span></div></div>' for x in main)
                     + f'</div><div class="stack">' + "".join(f'<i style="flex:{x};--p:{y}"></i>' for x, y in [(t.get(z, 0), side_col(z)) for z in main[:-1]] + [(rest, "#8a8398"), (t.get(main[-1], 0), side_col(main[-1]))]) + '</div></div>'
                     f'<p class="go">{bi(f"सभी {tot} सीटें देखें", f"See all {tot} seats")} →</p>')
         else:

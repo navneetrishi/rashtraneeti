@@ -14,7 +14,8 @@ added. When a survey of our own arrives, import it (elections_import.py) and use
 3. Chances come from DRAWS simulated elections. All seats can miss together (STATE points on each side's share), each region
    together (REGION) and each seat alone (LOCAL, the scatter left by the fit in step 2). STATE and REGION are our assumptions.
    'expect' is the average number of seats in those elections. It differs from a count of leads: a side that is just ahead in
-   many close seats will lose some of them."""
+   many close seats will lose some of them. The pages show the count of leads, with 'range' and 'chance' beside it, and give
+   'expect' in the method section."""
 import json
 import os
 import sys
