@@ -33,7 +33,8 @@ PARTIES = {
     "PLC": ("Punjab Lok Congress", "पंजाब लोक कांग्रेस", "#c98a2b", "NDA"), "SADS": ("SAD (Sanyukt)", "अकाली दल (संयुक्त)", "#c98a2b", "NDA"),
     "SADA": ("SAD (Amritsar)", "अकाली दल (अमृतसर)", "#8a7f6a", "OTH"), "LIP": ("Lok Insaaf Party", "लोक इंसाफ़ पार्टी", "#8a7f8f", "OTH"),
     "PAN": ("Waris Punjab De", "वारिस पंजाब दे", "#7a2f6b", "PAN"), "INDP": ("Independent", "निर्दलीय", "#7a2f6b", "PAN")}
-DRAWN = ("BJP", "SP", "BSP", "INC", "RLD", "AD(S)", "SBSP", "NISHAD", "JDL", "ASP", "AIMIM", "AAP", "SAD")
+DRAWN = ("BJP", "SP", "BSP", "INC", "RLD", "AD(S)", "SBSP", "NISHAD", "JDL", "ASP", "AIMIM", "AAP", "SAD", "PAN")
+PICTURES = ("BJP", "INC", "AAP", "SAD", "PAN")   # drawn in full colour in symbols.svg; the others are white on the party's colour
 # The line-up of each state. sides: key: (English, Hindi, who is in it in English and Hindi, party whose symbol and colour it wears). main: the sides that can
 # win the state. order: left to right in the charts. of, col: where a party's side or colour differs from PARTIES. vote: the readers' choices, the same as in
 # poll-worker/src/index.js. note: shown under the maps of past results.
@@ -79,7 +80,7 @@ def sym(party, cls=""):
     key = "".join(c for c in party if c.isalpha())
     if party not in DRAWN:
         return f'<i class="sym {cls}" style="--p:{col}" aria-hidden="true">{esc(hi[0])}</i>'
-    return f'<i class="sym {cls}" style="--p:{col}" aria-hidden="true"><svg><use href="/elections/symbols.svg#{key}"/></svg></i>'
+    return f'<i class="sym{" pic" * (party in PICTURES)} {cls}" style="--p:{col}" aria-hidden="true"><svg><use href="/elections/symbols.svg#{key}"/></svg></i>'
 
 
 def num(n):
@@ -606,7 +607,7 @@ def client_data(D):
             row["c"] = c[:LINE.get("castes", 12)]
         rows.append(row)
     N = D["seats"]["names"]
-    return {"parties": {k: [v[0], v[1], colour(k), side_of(k), int(k in DRAWN)] for k, v in PARTIES.items()},
+    return {"parties": {k: [v[0], v[1], colour(k), side_of(k), (k in DRAWN) + (k in PICTURES)] for k, v in PARTIES.items()},
             "sides": [[k, v[0], v[1], side_col(k), v[4]] for k, v in SIDES.items()], "main": LINE["main"], "order": LINE["order"], "note": LINE["note"], "caste": LINE["caste"], "cap": LINE.get("cap", ""), "regions": N["regions"], "districts": N["districts"], "castes": N["castes"], "total": D["cfg"]["total"], "seats": rows}
 
 
