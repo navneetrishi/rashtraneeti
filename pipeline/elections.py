@@ -22,7 +22,7 @@ PARTIES = {
     "BJP": ("BJP", "भाजपा", "#ee7d11", "NDA"), "AD(S)": ("Apna Dal (S)", "अपना दल (एस)", "#c98a2b", "NDA"),
     "RLD": ("RLD", "रालोद", "#a8872c", "NDA"), "SBSP": ("SBSP", "सुभासपा", "#d1a500", "NDA"),
     "NISHAD": ("NISHAD Party", "निषाद पार्टी", "#b5651d", "NDA"),
-    "SP": ("Samajwadi Party", "समाजवादी पार्टी", "#0e7a52", "PDA"), "INC": ("Congress", "कांग्रेस", "#2b8fc4", "PDA"),
+    "SP": ("Samajwadi Party", "समाजवादी पार्टी", "#a80f1e", "PDA"), "INC": ("Congress", "कांग्रेस", "#2b8fc4", "PDA"),
     "BSP": ("BSP", "बसपा", "#3b62d6", "BSP"), "ASP": ("ASP (Kanshi Ram)", "आसपा (कांशीराम)", "#5b7fb0", "OTH"),
     "AIMIM": ("AIMIM", "एआईएमआईएम", "#3f8f83", "OTH"), "JDL": ("Jansatta Dal (L)", "जनसत्ता दल (एल)", "#b03a8c", "OTH"),
     "AD(K)": ("Apna Dal (K)", "अपना दल (के)", "#8a7f6a", "OTH"), "IND": ("Independent", "निर्दलीय", "#8a7f8f", "OTH"),

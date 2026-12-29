@@ -18,7 +18,7 @@ $$("[data-copy]").forEach(b=>b.addEventListener("click",()=>{const o=b.innerHTML
 /* ---- the readers' vote (poll-worker/) */
 const api=silent?"":(B.api||"").replace(/\/$/,"");
 const device=()=>{let d=store.get("nw-poll-id");if(!d){d=(crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join(""));store.set("nw-poll-id",d)}return d};
-const CH={NDA:["NDA","NDA","#ee7d11"],PDA:["PDA","PDA","#0e7a52"],BSP:["बसपा","BSP","#3b62d6"],OTH:["कोई और","Someone else","#8a8398"]};
+const CH={NDA:["NDA","NDA","#ee7d11"],PDA:["PDA","PDA","#a80f1e"],BSP:["बसपा","BSP","#3b62d6"],OTH:["कोई और","Someone else","#8a8398"]};
 const vote=$("#vote");
 if(vote&&api){
   const seat=vote.dataset.seat, res=$(".res",vote); let counts=null, err=false;
