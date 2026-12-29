@@ -5,186 +5,6 @@
  "seen": {},
  "runs": [
   {
-   "at": "2026-12-19T18:32:19+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T18:36:06+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T20:12:21+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-19T23:49:58+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T00:31:59+00:00",
-   "mode": "manual",
-   "written": [
-    "bjp-national-executive-adopts-10-point-resolution-on-the",
-    "akhilesh-and-azam-khan-show-plates-they-say-were-made-from",
-    "bihar-youth-congress-mails-rs-101-money-orders-to-tejashwi",
-    "fir-against-nagaur-mp-hanuman-beniwal-for-allegedly-abusing",
-    "mann-says-monthly-aid-for-punjab-s-women-will-go-up-to-rs-2",
-    "tirunelveli-gangrape-four-arrested-as-udhayanidhi-and",
-    "delhi-cabinet-approves-a-dedicated-123-officer-gst-cadre-and",
-    "pet-scan-now-installed-at-igmc-shimla-linac-to-follow-sukhu",
-    "bhopal-s-international-forest-fair-draws-herb-collectors-and",
-    "patna-metro-s-underground-stretch-tunnel-boring-machine-to",
-    "india-women-crush-south-africa-by-130-runs-at-newlands-to",
-    "avengers-doomsday-collects-about-rs-79-crore-on-saturday",
-    "ships-in-hormuz-are-being-hit-by-iranian-drones-and-missiles",
-    "blume-ventures-closes-its-fifth-fund-at-rs-2-400-crore-with",
-    "upsc-engineering-services-final-result-469-recommended",
-    "bullock-cart-races-thunder-back-at-kila-raipur-s-rural"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T00:33:19+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T00:46:35+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T00:53:35+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T04:45:27+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:32:20+00:00",
-   "mode": "manual",
-   "written": [
-    "service-to-the-poor-must-define-the-bjp-alongside",
-    "rahul-gandhi-in-mapusa-accuses-goa-bjp-of-selling-land-and",
-    "sukhu-sarkar-guarantee-chor-sisodia-leads-aap-protest-in",
-    "free-land-grabbed-by-strongmen-and-reopen-blocked-roads-yogi",
-    "talk-of-a-chhattisgarh-cabinet-reshuffle-grows-as-vishnu-deo",
-    "upsc-rejects-madhya-pradesh-s-revised-panel-for-new-dgp",
-    "free-roadways-bus-rides-to-haridwar-kumbh-2027-for",
-    "patna-road-rage-man-stabbed-to-death-after-his-bike-brushed",
-    "delhi-s-private-universities-bill-25-seats-for-delhi",
-    "dense-fog-and-cold-days-to-grip-north-india-till-december-25",
-    "no-progress-towards-ending-the-iran-war-says-rubio-as-tehran",
-    "foreign-investors-keep-buying-indian-shares-in-december-but",
-    "gill-s-unbeaten-172-and-kohli-s-hundred-sink-sri-lanka-by",
-    "india-s-under-19-women-take-on-sri-lanka-in-asia-cup-final",
-    "king-trailer-lights-up-the-burj-khalifa-as-shah-rukh-khan"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:33:16+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:37:57+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:47:01+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:48:43+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:51:28+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T10:44:04+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T12:32:50+00:00",
-   "mode": "manual",
-   "written": [
-    "opposition-lists-over-50-issues-at-all-party-meet-as-a-seven",
-    "sanjay-jha-s-call-to-review-bihar-s-liquor-ban-sparks-a-row",
-    "maulana-shahabuddin-razvi-calls-azam-khan-the-biggest-hurdle",
-    "sukhu-versus-the-high-court-bus-recall-order-over-sujanpur",
-    "minister-deepak-birua-cremated-with-state-honours-in-his",
-    "india-and-pakistan-summon-each-other-s-diplomats-over-a",
-    "ukraine-hits-crimea-s-kerch-bridge-for-the-second-time-in",
-    "sebi-board-meets-on-tuesday-relief-for-foreign-investors",
-    "surat-born-ai-app-builder-rocket-to-shut-down-on-december-31",
-    "india-retain-the-under-19-women-s-t20-asia-cup-thrashing-sri",
-    "king-s-advance-bookings-cross-rs-15-crore-four-days-before",
-    "delhi-cabinet-sets-up-a-delhi-tourism-board-under-rekha",
-    "chhattisgarh-holds-its-postponed-teacher-recruitment-exam",
-    "asansol-mine-blast-toll-reaches-50-with-eight-still-missing",
-    "father-and-son-shot-dead-by-relatives-in-morena-over-a-feud",
-    "three-young-women-from-one-family-killed-as-their-suv-rams-a",
-    "jharkhand-issued-12-52-lakh-traffic-e-challans-this-year-but"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T12:34:07+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
    "at": "2026-12-20T12:38:57+00:00",
    "headlines": 260,
    "written": [],
@@ -2396,6 +2216,256 @@
   },
   {
    "at": "2026-12-28T11:36:21+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T14:37:50+00:00",
+   "mode": "manual",
+   "written": [
+    "it-was-our-mistake-we-didn-t-open-it-akhilesh-answers",
+    "nobody-better-than-yogi-rajbhar-says-he-is-100-sure-who-nda",
+    "12-year-old-boy-killed-sister-critical-knife-attack-in",
+    "old-electricity-bill-pending-in-up-pay-in-january-and-the-2",
+    "55-000-tablets-and-1-501-scooters-on-new-year-s-eve-yogi",
+    "fire-on-the-second-floor-of-a-noida-garment-factory-under",
+    "one-week-left-for-1-668-sub-inspector-posts-in-up-police-the",
+    "adivasi-means-owner-vanvasi-means-forest-dweller-rahul",
+    "brother-21-and-sister-17-found-under-the-snow-in-gurez-six",
+    "shah-brings-two-chief-ministers-to-one-table-over-the",
+    "rs-1-34-lakh-crore-spent-rs-89-000-crore-to-go-in-three",
+    "a-drone-over-the-chief-minister-s-helicopter-21-police",
+    "india-s-factories-hit-the-brakes-in-november-growth-falls-to",
+    "a-small-rocket-with-a-big-job-isro-starts-2027-by-testing",
+    "six-people-hurt-in-shooting-at-a-gurdwara-in-california-one",
+    "iran-says-it-brought-down-a-us-drone-near-hormuz-trump-warns",
+    "dense-fog-in-delhi-right-up-to-new-year-s-eve-and-no-pass",
+    "shah-rukh-first-daughter-suhana-second-the-king-family-rules",
+    "kohli-and-rohit-at-eden-gardens-on-sunday-could-this-be"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T14:38:17+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T16:20:01+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T21:39:39+00:00",
+   "mode": "manual",
+   "written": [
+    "3-069-scooters-50-000-tablets-and-100-buses-from-amethi",
+    "up-comes-first-in-the-country-for-managing-water-ghaziabad",
+    "new-year-gift-for-99-ias-officers-in-up-promotion-order-is",
+    "driver-saw-a-big-stone-on-the-track-and-pulled-the-emergency",
+    "the-school-that-comes-to-your-lane-four-buses-with-tvs-and",
+    "look-up-at-the-next-rally-in-kanpur-30-policewomen-are",
+    "stop-the-vip-cars-too-varanasi-traders-say-the-no-vehicle",
+    "seeded-45th-he-finished-ahead-of-carlsen-chennai-s-pranav",
+    "us-bombs-havana-port-cuba-throws-out-american-diplomats-what",
+    "deeply-concerning-but-no-condemnation-india-picks-its-words",
+    "past-midnight-and-still-arguing-tribal-minister-oram-hits",
+    "sinister-drama-says-dhaka-after-hasina-s-border-trip",
+    "from-rs-38-crore-on-sunday-to-under-rs-15-crore-on-monday",
+    "your-phone-and-scooter-battery-need-metals-india-mostly-buys",
+    "dehradun-gets-a-132-acre-park-from-the-president-today",
+    "patwari-suspended-on-the-spot-constable-sent-to-police-lines",
+    "four-young-lives-lost-in-a-bhopal-suv-crash-cm-mohan-yadav",
+    "100-days-and-no-reply-shivakumar-wants-modi-s-time-and-rs-22"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T21:40:04+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-28T21:47:50+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T00:59:02+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T02:38:31+00:00",
+   "mode": "manual",
+   "written": [
+    "travelling-through-kanpur-after-new-year-check-the-train",
+    "tests-that-cost-up-to-rs-15-000-are-now-free-in-lucknow-who",
+    "job-in-bangkok-then-trapped-in-myanmar-police-close-in-on",
+    "fire-put-out-waste-left-behind-acid-soaked-garbage-burns",
+    "a-parked-car-a-policeman-s-collar-and-a-tug-at-a-rifle-62",
+    "from-ayodhya-to-azamgarh-in-one-afternoon-yogi-takes-the",
+    "five-days-without-tap-water-in-this-cold-three-pipelines",
+    "she-lost-to-an-empty-chair-voters-in-rewa-s-gudh-remove",
+    "is-your-name-on-it-jharkhand-s-final-voter-list-is-out-today",
+    "sugarcane-price-msp-and-loans-on-one-table-bhagwant-mann",
+    "raut-says-he-meant-the-men-who-betrayed-sambhaji-maharaj-bjp",
+    "they-were-guarding-the-border-when-the-snow-came-down-army",
+    "no-night-stay-above-munsiyari-200-tourists-leave-as-five",
+    "cuba-cuts-ties-with-america-and-the-un-sits-down-today-will",
+    "market-opens-in-a-careful-mood-today-wall-street-slipped-oil",
+    "blundell-gone-for-112-new-zealand-all-out-for-374-now-head",
+    "a-second-screen-on-the-back-of-your-phone-xiaomi-18-pro",
+    "he-wrote-awara-hoon-and-now-his-son-needs-help-with-hospital",
+    "jee-main-city-slip-is-due-tomorrow-check-your-exam-city-the"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T02:38:59+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T05:34:50+00:00",
+   "mode": "manual",
+   "written": [
+    "eleven-injuries-on-the-head-rs-4-lakh-in-dispute-police-say",
+    "six-months-on-the-run-after-15-people-died-owner-of-lucknow",
+    "they-left-home-at-night-to-settle-a-payment-and-were-found",
+    "red-alert-for-fog-in-23-up-districts-and-a-colder-new-year",
+    "they-loaded-hospital-waste-on-a-cart-and-took-it-to-the",
+    "stuck-at-tigri-every-evening-a-loop-to-the-delhi-meerut",
+    "attack-on-a-publisher-abroad-worry-in-bareilly-350-400",
+    "railways-doping-and-tobacco-three-bills-in-lok-sabha-today",
+    "bullet-hit-the-asi-s-vest-delhi-police-catch-jahangirpuri",
+    "no-new-garbage-mountains-cleaner-air-and-a-surprise-for-the",
+    "patna-junction-s-new-subway-gets-acharya-kishore-kunal-s",
+    "281-roads-shut-and-1-192-transformers-down-chamba-takes-the",
+    "51-observers-for-70-seats-congress-sends-its-people-to",
+    "three-held-for-meghalaya-mine-blast-but-who-owned-the-mine",
+    "emmanuel-should-focus-on-the-french-revolution-trump-hits",
+    "green-gone-right-after-tea-smith-still-there-australia-inch",
+    "win-tonight-and-the-series-is-ours-mandhana-s-india-face",
+    "down-31-points-then-up-178-sensex-can-t-make-up-its-mind",
+    "janhvi-in-chacha-anil-kapoor-s-film-reports-say-harsh",
+    "3-267-kg-of-heroin-seized-62-338-arrested-says-punjab-s-dgp"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T05:35:16+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T08:08:59+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T08:38:39+00:00",
+   "mode": "manual",
+   "written": [
+    "take-our-keys-kanpur-transporters-march-to-the-rto-as-up-s",
+    "brother-and-sister-both-dead-in-bareilly-village-police-say",
+    "he-once-had-a-rs-5-lakh-police-reward-on-his-head-now-he-is",
+    "12-seats-12-candidates-up-legislative-council-may-fill-up",
+    "fighting-with-your-landlord-you-can-still-get-a-power",
+    "three-more-hospitals-for-greater-noida-land-given-rs-100",
+    "25-children-from-kashi-leave-for-gujarat-on-january-1-they",
+    "where-is-sonia-gandhi-then-tej-pratap-defends-father-lalu",
+    "75-hours-of-snow-17-dead-500-people-brought-out-of-sonamarg",
+    "farewell-cancelled-again-haryana-s-top-officer-anurag",
+    "delhi-s-air-drops-from-333-to-about-170-in-a-day-was-it-the",
+    "retired-but-not-off-the-hook-bhajan-lal-cuts-the-pensions-of",
+    "banarasi-saree-darjeeling-tea-your-city-s-sweet-new-bill",
+    "india-has-never-rented-this-much-office-space-84-million-sq",
+    "a-small-tamil-love-story-is-selling-more-tickets-than-shah",
+    "41-degrees-154-balls-still-not-out-smith-drags-australia-87",
+    "poori-aloo-and-halwa-from-the-coach-s-own-hand-gambhir-feeds",
+    "the-bombing-of-havana-reaches-the-un-tonight-security",
+    "one-test-for-iit-medical-and-law-after-class-12-what-nta-has"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T08:39:00+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T11:37:14+00:00",
+   "mode": "manual",
+   "written": [
+    "not-curfew-but-connectivity-yogi-hands-out-scooters-in",
+    "those-who-keep-talking-don-t-want-an-alliance-akhilesh-says",
+    "a-remark-between-class-10-girls-and-two-days-later-a-school",
+    "cars-are-leaving-the-old-dehradun-road-meerut-s-siwaya-toll",
+    "last-wanted-man-in-kanpur-parking-murder-caught-after",
+    "kashi-s-new-cricket-stadium-may-open-on-january-16-with-pm",
+    "bucket-mug-and-a-bath-on-the-roof-of-a-moving-car-rs-5-100",
+    "samrat-choudhary-goes-to-the-golden-temple-with-an",
+    "jharkhand-s-new-voter-list-has-34-lakh-fewer-names-2-30",
+    "truck-in-maharashtra-fit-certificate-from-madhya-pradesh-16",
+    "soros-is-congress-s-source-vs-you-insult-adivasis-nadda-and",
+    "sensex-ends-337-points-down-banks-and-costly-oil-spoil-the",
+    "bhavika-ahire-to-lead-india-s-under-19-girls-against-south",
+    "golmaal-on-january-8-ranbir-alia-vicky-on-the-21st-which",
+    "a-truce-is-due-on-wednesday-night-but-kyiv-is-told-to-brace",
+    "your-other-ai-helper-has-gone-from-whatsapp-why-only-meta-s",
+    "chennai-to-madurai-in-six-hours-on-new-year-s-eve-two"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T11:37:43+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T11:41:46+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T11:44:22+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
