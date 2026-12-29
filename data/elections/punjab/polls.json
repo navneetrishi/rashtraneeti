@@ -1,5 +1,5 @@
 {"_help": "Published opinion polls by other agencies, used by pipeline/elections_forecast_polls.py for the statewide mood only. The latest poll of each agency since September 2026; polls run for a party and averages of other polls are left out. NDA is SAD and BJP added together where the poll listed them apart. PAN is Waris Punjab De; null where the poll gave only 'others'. Figures as listed in the English Wikipedia table for the 2027 Punjab election on 29 December 2026.",
-"judgement": {"by": "Newswalas editor", "date": "2026-12-30", "v": {"INC": 19.5, "NDA": 28.5, "PAN": 10.5}, "note": "Statewide shares set by editorial judgement in place of the poll average. AAP stays at the poll average and the rest goes to others. Shown to readers as our judgement, beside the poll average."},
+"judgement": {"by": "Newswalas editor", "date": "2026-12-30", "v": {"INC": 19.5, "NDA": 28.5, "PAN": 10.5, "OTH": 3.9}, "rest": "AAP", "note": "Statewide shares set by editorial judgement in place of the poll average. Others stay at the poll average and AAP takes what is left of 100. Shown to readers as our judgement, beside the poll average."},
 "since": "2026-09-01",
 "polls": [
 {"agency": "Shining India", "date": "2026-12-27", "v": {"AAP": 32.5, "INC": 27.3, "NDA": 24.3, "PAN": 8.6, "OTH": 7.3}},
