@@ -1,0 +1,9 @@
+name = "newswalas-poll"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "newswalas-poll"
+database_id = "set-after-creating-the-database"
+# Also needed: the secret SALT (any long random text), set with: wrangler secret put SALT

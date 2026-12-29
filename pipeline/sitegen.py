@@ -300,9 +300,6 @@ def build(stories, photos, now, arc_photos=None, arc_stories=()):
     cfg = settings()
     base = cfg["base_url"]
     public = {k: cfg[k] for k in ("base_url", "publisher_name", "contact_email", "grievance_officer", "postal_address", "adsense", "direct_ads")}
-    open(os.path.join(SITE, "config.js"), "w", encoding="utf-8").write(
-        "/* Generated from site.json by pipeline/sitegen.py. Edit site.json, not this file. */\n"
-        f"window.SITE={json.dumps(public, ensure_ascii=False)};\n")
 
     lines = ["# Authorised digital sellers for Newswalas (IAB ads.txt). Generated from site.json."]
     if cfg["adsense"]["client"]:
@@ -329,10 +326,19 @@ def build(stories, photos, now, arc_photos=None, arc_stories=()):
     except Exception as e:
         print(f"::warning::horoscope pages not updated: {type(e).__name__}: {e}")
     try:
+        import elections
+        urls += elections.build(cfg, every)
+        public["elections"] = elections.teaser()
+    except Exception as e:
+        print(f"::warning::elections pages not updated: {type(e).__name__}: {e}")
+    try:
         import today
         today.build(cfg)
     except Exception as e:
         print(f"::warning::weather and panchang not updated: {type(e).__name__}: {e}")
+    open(os.path.join(SITE, "config.js"), "w", encoding="utf-8").write(
+        "/* Generated from site.json by pipeline/sitegen.py. Edit site.json, not this file. */\n"
+        f"window.SITE={json.dumps(public, ensure_ascii=False)};\n")
     for k in POLICY_PAGES:
         open(os.path.join(SITE, k + ".html"), "w", encoding="utf-8").write(
             policy_page(k, cfg, list(stories) + list(arc_stories), {**photos, **(arc_photos or {})}))
@@ -371,7 +377,7 @@ def adsense_tag(client):
 
 def apply_head_tags(cfg):
     tag = analytics_tag(cfg.get("google_analytics_id", "")) + adsense_tag(cfg["adsense"]["client"])
-    for path in glob.glob(os.path.join(SITE, "*.html")) + glob.glob(os.path.join(SITE, "*", "*.html")):
+    for path in glob.glob(os.path.join(SITE, "*.html")) + glob.glob(os.path.join(SITE, "*", "*.html")) + glob.glob(os.path.join(SITE, "elections", "*", "*.html")):
         old = open(path, encoding="utf-8").read()
         if '<meta http-equiv="refresh"' in old:  # a redirect: the visit is counted at the new address
             continue
@@ -419,7 +425,7 @@ POLICY = {
 """),
 "privacy": ("गोपनीयता नीति", "Privacy policy", """
 <p>Newswalas पढ़ने के लिए खाता बनाने की ज़रूरत नहीं है, और हम आपसे नाम{or_mail_hi} नहीं मांगते।{except_hi}</p>
-{subs_hi}
+{subs_hi}{poll_hi}
 <p><b>आपके ब्राउज़र में।</b> आपकी चुनी हुई भाषा, राज्य और शहर, और कुकी सूचना पर आपकी पसंद आपके अपने ब्राउज़र (localStorage) में रहती है। यह जानकारी हमारे पास नहीं आती।</p>
 <p><b>होस्टिंग और फ़ॉन्ट।</b> साइट GitHub Pages पर होस्ट है, जो सुरक्षा के लिए आपका आईपी पता लॉग कर सकता है। अक्षर Google Fonts से लोड होते हैं।</p>
 <p><b>विज्ञापन और कुकी।</b> हम Google AdSense समेत तीसरे पक्ष के विज्ञापन दिखा सकते हैं। Google जैसे तीसरे पक्ष के विक्रेता इस और दूसरी वेबसाइटों पर आपकी पिछली विज़िट के आधार पर विज्ञापन दिखाने के लिए कुकी का उपयोग करते हैं। Google की विज्ञापन कुकी उसे और उसके भागीदारों को आपकी विज़िट के आधार पर विज्ञापन दिखाने देती हैं। आप <a href="https://adssettings.google.com" rel="noopener">Google विज्ञापन सेटिंग</a> में वैयक्तिकृत विज्ञापन बंद कर सकते हैं, या <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a> पर दूसरे विक्रेताओं की कुकी से बाहर निकल सकते हैं। Google डेटा का उपयोग कैसे करता है, यह <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">यहां</a> पढ़ें।</p>
@@ -428,7 +434,7 @@ POLICY = {
 <p>इस नीति में बदलाव होने पर यह पेज अपडेट किया जाएगा।</p>
 """, """
 <p>You do not need an account to read Newswalas, and we do not ask for your {name_mail_en}.{except_en}</p>
-{subs_en}
+{subs_en}{poll_en}
 <p><b>In your browser.</b> The language, state and city you choose and your cookie-notice choice are kept in your own browser (localStorage). This information does not reach us.</p>
 <p><b>Hosting and fonts.</b> The site is hosted on GitHub Pages, which may log your IP address for security. Fonts load from Google Fonts.</p>
 <p><b>Advertising and cookies.</b> We may show third-party ads, including Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites. You can opt out of personalised advertising in <a href="https://adssettings.google.com" rel="noopener">Google Ads Settings</a>, or opt out of other vendors' cookies at <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data when you use partners' sites</a>.</p>
@@ -483,6 +489,11 @@ def _fill(cfg):
     mail = f'<a href="mailto:{esc(email)}">{esc(email)}</a>' if email else ""
     go_mail = (go.get("email") or email or "").strip()
     go_line = ", ".join(x for x in [esc(go.get("name", "")), f'<a href="mailto:{esc(go_mail)}">{esc(go_mail)}</a>' if go_mail else ""] if x)
+    poll = False
+    try:
+        poll = bool(json.load(open(os.path.join(ROOT, "data", "elections", "elections.json"), encoding="utf-8")).get("poll_api"))
+    except (OSError, ValueError):
+        pass
     subs = bool((cfg.get("horoscope_email") or {}).get("form_url"))
     return {
         "or_mail_hi": " या फ़ोन नंबर" if subs else ", फ़ोन नंबर या ईमेल",
@@ -492,6 +503,10 @@ def _fill(cfg):
         "subs_hi": ("<p><b>राशिफल ईमेल।</b> अगर आप रोज़ का राशिफल मांगते हैं, तो हम आपका ईमेल पता, राशि और भाषा रखते हैं, और इनका इस्तेमाल सिर्फ़ यही ईमेल भेजने के लिए करते हैं। "
                     "यह जानकारी हमारी ईमेल सेवा Brevo के पास रहती है, जो यह भी गिनती है कि ईमेल खोला गया या नहीं। हम इसे किसी को बेचते नहीं हैं। "
                     "हर ईमेल के नीचे उसे बंद करने का लिंक होता है। यह सेवा 18 साल या उससे ज़्यादा उम्र के लोगों के लिए है।</p>\n") if subs else "",
+        "poll_hi": ("<p><b>चुनाव पर आपकी राय।</b> किसी सीट पर वोट देने पर हम आपकी पसंद, ब्राउज़र का बनाया एक रैंडम नंबर और IP पते का ऐसा कोड रखते हैं जिससे असली पता नहीं निकाला जा सकता और जो हर दिन बदलता है। "
+                    "इससे एक फ़ोन से एक ही वोट गिना जाता है। हम नाम या फ़ोन नंबर नहीं लेते।</p>\n") if poll else "",
+        "poll_en": ("<p><b>Reader votes on elections.</b> When you vote on a seat we store your choice, a random number made by your browser and a one-way code made from your IP address that changes every day. "
+                    "This lets us count one vote per phone. We do not take your name or number.</p>\n") if poll else "",
         "subs_en": ("<p><b>Horoscope emails.</b> If you ask for the daily horoscope, we keep your email address, sign and language, and use them only to send it. "
                     "They are held by our email service, Brevo, which also counts whether an email was opened. We do not sell them. "
                     "Every email has a link to stop. This service is for people aged 18 or over.</p>\n") if subs else "",

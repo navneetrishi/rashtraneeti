@@ -4,3 +4,6 @@ __pycache__/
 audio/
 .voice-model/
 site/audio/
+
+.wrangler/
+.dev.vars
