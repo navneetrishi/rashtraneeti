@@ -6,8 +6,8 @@ Reads votes.json (votes by side in every seat, 2017 to 2024) and polls.json (pub
 forecast.json. One rule runs for all seats: no seat and no seat total is ever set or adjusted by hand. When a survey of our own arrives, import it (elections_import.py) and use elections_forecast.py instead.
 
 1. The statewide share of each side is the plain average of the polls in polls.json. 'judgement' in that file, if there, replaces
-   the average for the sides it names with the editor's own view; the other sides keep the poll average and 'others' takes the
-   rest. The pages then say so and show the poll average beside it. Seats follow from the shares by the rule below, whatever
+   the average for the sides it names with the editor's own view; the side in 'rest' takes what is left of 100 and any other
+   side keeps the poll average. The pages then say so and show the poll average beside it. Seats follow from the shares by the rule below, whatever
    they come to: never choose shares to reach a number of seats.
 2. How far a seat stands from the state average is carried over from its last two elections, the 2022 assembly and the 2024
    Lok Sabha. How much to carry over is measured on the round before: the 2022 result fitted on 2017 and the 2019 Lok Sabha.
@@ -61,7 +61,8 @@ def main(state, date):
     poll, own = target, polls_file.get("judgement")
     if own:
         target = np.array([own["v"].get(k, x) for k, x in zip(K, poll)])
-        target[-1] = 100 - target[:-1].sum()
+        r = K.index(own["rest"])
+        target[r] += 100 - target.sum()
 
     P = target + dev(now) * keep[0] + dev(share["2024"]) * keep[1]
     for _ in range(100):
@@ -94,7 +95,7 @@ def main(state, date):
     band = lambda lo, hi: {k: [int(x) for x in np.percentile(won[:, i], [lo, hi])] for i, k in enumerate(big)}
     shares = lambda t: {k: round(float(x), 1) for k, x in zip(K, t)}
     out = {"date": date, "expect": dict(zip(big, map(int, e))), "range": band(25, 75), "wide": band(100 / 6, 500 / 6),
-           "chance": chance, "share": shares(target), **({"polls": shares(poll), "judged": [k for k in K if k in own["v"]]} if own else {})}
+           "chance": chance, "share": shares(target), **({"polls": shares(poll), "judged": [k for k in K[:-1] if k in own["v"] or k == own["rest"]]} if own else {})}
     line = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     body = {}
     for i, s in enumerate(S):
