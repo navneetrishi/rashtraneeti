@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-20T06:32:20+00:00",
-   "mode": "manual",
-   "written": [
-    "service-to-the-poor-must-define-the-bjp-alongside",
-    "rahul-gandhi-in-mapusa-accuses-goa-bjp-of-selling-land-and",
-    "sukhu-sarkar-guarantee-chor-sisodia-leads-aap-protest-in",
-    "free-land-grabbed-by-strongmen-and-reopen-blocked-roads-yogi",
-    "talk-of-a-chhattisgarh-cabinet-reshuffle-grows-as-vishnu-deo",
-    "upsc-rejects-madhya-pradesh-s-revised-panel-for-new-dgp",
-    "free-roadways-bus-rides-to-haridwar-kumbh-2027-for",
-    "patna-road-rage-man-stabbed-to-death-after-his-bike-brushed",
-    "delhi-s-private-universities-bill-25-seats-for-delhi",
-    "dense-fog-and-cold-days-to-grip-north-india-till-december-25",
-    "no-progress-towards-ending-the-iran-war-says-rubio-as-tehran",
-    "foreign-investors-keep-buying-indian-shares-in-december-but",
-    "gill-s-unbeaten-172-and-kohli-s-hundred-sink-sri-lanka-by",
-    "india-s-under-19-women-take-on-sri-lanka-in-asia-cup-final",
-    "king-trailer-lights-up-the-burj-khalifa-as-shah-rukh-khan"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:33:16+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-20T06:37:57+00:00",
    "headlines": 260,
@@ -2440,6 +2409,42 @@
   },
   {
    "at": "2026-12-29T02:38:59+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T05:34:50+00:00",
+   "mode": "manual",
+   "written": [
+    "eleven-injuries-on-the-head-rs-4-lakh-in-dispute-police-say",
+    "six-months-on-the-run-after-15-people-died-owner-of-lucknow",
+    "they-left-home-at-night-to-settle-a-payment-and-were-found",
+    "red-alert-for-fog-in-23-up-districts-and-a-colder-new-year",
+    "they-loaded-hospital-waste-on-a-cart-and-took-it-to-the",
+    "stuck-at-tigri-every-evening-a-loop-to-the-delhi-meerut",
+    "attack-on-a-publisher-abroad-worry-in-bareilly-350-400",
+    "railways-doping-and-tobacco-three-bills-in-lok-sabha-today",
+    "bullet-hit-the-asi-s-vest-delhi-police-catch-jahangirpuri",
+    "no-new-garbage-mountains-cleaner-air-and-a-surprise-for-the",
+    "patna-junction-s-new-subway-gets-acharya-kishore-kunal-s",
+    "281-roads-shut-and-1-192-transformers-down-chamba-takes-the",
+    "51-observers-for-70-seats-congress-sends-its-people-to",
+    "three-held-for-meghalaya-mine-blast-but-who-owned-the-mine",
+    "emmanuel-should-focus-on-the-french-revolution-trump-hits",
+    "green-gone-right-after-tea-smith-still-there-australia-inch",
+    "win-tonight-and-the-series-is-ours-mandhana-s-india-face",
+    "down-31-points-then-up-178-sensex-can-t-make-up-its-mind",
+    "janhvi-in-chacha-anil-kapoor-s-film-reports-say-harsh",
+    "3-267-kg-of-heroin-seized-62-338-arrested-says-punjab-s-dgp"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T05:35:16+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
