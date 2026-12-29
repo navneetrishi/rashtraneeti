@@ -1,17 +1,164 @@
-{"bank": {
-"schools": ["school children Uttar Pradesh", "Varanasi school", "Varanasi fog winter", "students India winter fog"],
-"evm": ["voters queue Uttar Pradesh election", "voter identity card India", "polling booth Uttar Pradesh"],
-"gorakhpur": ["Gorakhpur court", "Gorakhpur city", "Gorakhpur police"],
-"lucknow": ["Lucknow police station", "JCB excavator India", "Lucknow construction"],
-"ghaziabad": ["Ghaziabad hospital", "blood pressure check India", "India hospital outpatient patients"],
-"rail": ["Vande Bharat Express 2025", "Mumbai Ahmedabad high speed rail construction", "bullet train viaduct Gujarat"],
-"unsc": ["Mike Waltz Security Council", "Security Council 2026", "Havana harbour port", "Guterres Security Council 2025"],
-"punjab": ["Jagjit Singh Dallewal", "farmers protest Punjab 2024", "sugarcane trolley Punjab", "Patiala city"],
-"patna": ["Patna Bihar Police", "Patna traffic", "Sardar Patel Bhawan Patna police headquarters"],
-"himachal": ["Nadaun Himachal", "Himachal women village", "Manali town"],
-"haryana": ["Sirsa Haryana city", "Jind Haryana", "Haryana housing sector plots"],
-"upi": ["UPI QR code India payment", "HDFC Bank branch", "PhonePe Google Pay shop India"],
-"gold": ["gold jewellery shop India", "gold bangles India", "gold coins bars"],
-"srk": ["Shah Rukh Khan 2025", "Shah Rukh Khan Suhana Khan", "Shah Rukh Khan 2026"],
-"pune": ["Pune Police Commissioner office", "Pune city 2025", "Pune Police"]
-}}
+{
+ "sheets": [
+  {
+   "file": "An_Indian_holding_a_Voter_Identity_Card,_photo_taken_by_Yogabrata_Chakraborty,_on_July_9,_2023.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/An_Indian_holding_a_Voter_Identity_Card%2C_photo_taken_by_Yogabrata_Chakraborty%2C_on_July_9%2C_2023.jpg/960px-An_Indian_holding_a_Voter_Identity_Card%2C_photo_taken_by_Yogabrata_Chakraborty%2C_on_July_9%2C_2023.jpg"
+  },
+  {
+   "file": "21_07_2022_Concelho_de_Segurança_das_Nações_Unidas_(52233385967).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/21_07_2022_Concelho_de_Seguran%C3%A7a_das_Na%C3%A7%C3%B5es_Unidas_%2852233385967%29.jpg/960px-21_07_2022_Concelho_de_Seguran%C3%A7a_das_Na%C3%A7%C3%B5es_Unidas_%2852233385967%29.jpg"
+  },
+  {
+   "file": "21_07_2022_Concelho_de_Segurança_das_Nações_Unidas_(52233386602).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/21_07_2022_Concelho_de_Seguran%C3%A7a_das_Na%C3%A7%C3%B5es_Unidas_%2852233386602%29.jpg/960px-21_07_2022_Concelho_de_Seguran%C3%A7a_das_Na%C3%A7%C3%B5es_Unidas_%2852233386602%29.jpg"
+  },
+  {
+   "file": "Capitoly-Havana.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Capitoly-Havana.JPG/960px-Capitoly-Havana.JPG"
+  },
+  {
+   "file": "JCB_vehicles_in_Bangalore_(2025)_02.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/JCB_vehicles_in_Bangalore_%282025%29_02.jpg/960px-JCB_vehicles_in_Bangalore_%282025%29_02.jpg"
+  },
+  {
+   "file": "At_dusk_in_Lucknow.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/At_dusk_in_Lucknow.jpg/960px-At_dusk_in_Lucknow.jpg"
+  },
+  {
+   "file": "Local_Sweet_Shop_-_North_24_Parganas.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Local_Sweet_Shop_-_North_24_Parganas.jpg/960px-Local_Sweet_Shop_-_North_24_Parganas.jpg"
+  },
+  {
+   "file": "Heritage_resting_on_her_sholders,_the_future_in_her_hands.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Heritage_resting_on_her_sholders%2C_the_future_in_her_hands.jpg/960px-Heritage_resting_on_her_sholders%2C_the_future_in_her_hands.jpg"
+  },
+  {
+   "file": "916_Bangles.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/916_Bangles.jpg/960px-916_Bangles.jpg"
+  },
+  {
+   "file": "4_bangles.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/4_bangles.JPG/960px-4_bangles.JPG"
+  },
+  {
+   "file": "Goraghpur,_railway_station_(2108819418).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Goraghpur%2C_railway_station_%282108819418%29.jpg/960px-Goraghpur%2C_railway_station_%282108819418%29.jpg"
+  },
+  {
+   "file": "In_Gorakhpur,_8_April_2019.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/In_Gorakhpur%2C_8_April_2019.jpg/960px-In_Gorakhpur%2C_8_April_2019.jpg"
+  },
+  {
+   "file": "Gorakhpur_,_India.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Gorakhpur_%2C_India.jpg/960px-Gorakhpur_%2C_India.jpg"
+  },
+  {
+   "file": "Farming_in_Azamgarh.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Farming_in_Azamgarh.jpg/960px-Farming_in_Azamgarh.jpg"
+  },
+  {
+   "file": "Azamgarh_Railway_Station.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Azamgarh_Railway_Station.jpg/960px-Azamgarh_Railway_Station.jpg"
+  },
+  {
+   "file": "Bailey_Road,_Patna_at_night.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bailey_Road%2C_Patna_at_night.jpg/960px-Bailey_Road%2C_Patna_at_night.jpg"
+  },
+  {
+   "file": "Aerial_View_Of_Patna.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Aerial_View_Of_Patna.jpg/960px-Aerial_View_Of_Patna.jpg"
+  },
+  {
+   "file": "Shaniwar_Wada_Main_Gate_01.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Shaniwar_Wada_Main_Gate_01.jpg/960px-Shaniwar_Wada_Main_Gate_01.jpg"
+  },
+  {
+   "file": "9th_class_girls.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/9th_class_girls.JPG/960px-9th_class_girls.JPG"
+  },
+  {
+   "file": "AMU_City_School.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/AMU_City_School.jpg/960px-AMU_City_School.jpg"
+  },
+  {
+   "file": "Clock_House.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Clock_House.jpg/960px-Clock_House.jpg"
+  },
+  {
+   "file": "A_View_Of_Ghaziabad.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/A_View_Of_Ghaziabad.jpg/960px-A_View_Of_Ghaziabad.jpg"
+  },
+  {
+   "file": "Is_high-speed_rail_worth_it?_(High_Speed_Rail_Corporation_of_India)_(49171665198).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Is_high-speed_rail_worth_it%3F_%28High_Speed_Rail_Corporation_of_India%29_%2849171665198%29.jpg/960px-Is_high-speed_rail_worth_it%3F_%28High_Speed_Rail_Corporation_of_India%29_%2849171665198%29.jpg"
+  },
+  {
+   "file": "BT_0.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/BT_0.jpg/960px-BT_0.jpg"
+  },
+  {
+   "file": "Dhauladhar_range_visible_from_Hamirpur_district.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Dhauladhar_range_visible_from_Hamirpur_district.jpg/960px-Dhauladhar_range_visible_from_Hamirpur_district.jpg"
+  },
+  {
+   "file": "Sirsa_road.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sirsa_road.jpg/960px-Sirsa_road.jpg"
+  },
+  {
+   "file": "Welcome_to_Sirsa_sign_over_road.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Welcome_to_Sirsa_sign_over_road.jpg/960px-Welcome_to_Sirsa_sign_over_road.jpg"
+  },
+  {
+   "file": "King_of_Bollywood.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/King_of_Bollywood.jpg/960px-King_of_Bollywood.jpg"
+  },
+  {
+   "file": "Praggnanandhaa_in_2025.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Praggnanandhaa_in_2025.jpg/960px-Praggnanandhaa_in_2025.jpg"
+  },
+  {
+   "file": "Fort_Near_Adalat_Bazar_PATIALA.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Fort_Near_Adalat_Bazar_PATIALA.jpg/960px-Fort_Near_Adalat_Bazar_PATIALA.jpg"
+  },
+  {
+   "file": "A_big_bangle_one.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/A_big_bangle_one.JPG/960px-A_big_bangle_one.JPG"
+  },
+  {
+   "file": "A_beautiful_big_chain_with_locket.JPG",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/A_beautiful_big_chain_with_locket.JPG/960px-A_beautiful_big_chain_with_locket.JPG"
+  },
+  {
+   "file": "Goraghpur_(2108813216).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Goraghpur_%282108813216%29.jpg/960px-Goraghpur_%282108813216%29.jpg"
+  },
+  {
+   "file": "GorakhpuruniversityImage2005.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/GorakhpuruniversityImage2005.jpg/960px-GorakhpuruniversityImage2005.jpg"
+  },
+  {
+   "file": "Gorakhnath_temple,_gorakhpur.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Gorakhnath_temple%2C_gorakhpur.jpg/960px-Gorakhnath_temple%2C_gorakhpur.jpg"
+  },
+  {
+   "file": "MumbaiIndiaiPhoneCellphoneShots2011-5.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/MumbaiIndiaiPhoneCellphoneShots2011-5.jpg/960px-MumbaiIndiaiPhoneCellphoneShots2011-5.jpg"
+  },
+  {
+   "file": "Green_Park_Extension,_New_Delhi,_India_(Unsplash).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Green_Park_Extension%2C_New_Delhi%2C_India_%28Unsplash%29.jpg/960px-Green_Park_Extension%2C_New_Delhi%2C_India_%28Unsplash%29.jpg"
+  },
+  {
+   "file": "Microscopic_view_of_Rs_2000_Indian_Currency.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Microscopic_view_of_Rs_2000_Indian_Currency.jpg/960px-Microscopic_view_of_Rs_2000_Indian_Currency.jpg"
+  },
+  {
+   "file": "Duknivran_Sahib_-_Patiala.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Duknivran_Sahib_-_Patiala.jpg/960px-Duknivran_Sahib_-_Patiala.jpg"
+  },
+  {
+   "file": "Bahia_de_la_habana.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Bahia_de_la_habana.jpg/960px-Bahia_de_la_habana.jpg"
+  }
+ ]
+}
