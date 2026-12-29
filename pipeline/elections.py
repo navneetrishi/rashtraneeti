@@ -32,8 +32,13 @@ PARTIES = {
     "AAP": ("AAP", "AAP", "#1c56c4", "AAP"), "SAD": ("Akali Dal", "अकाली दल", "#e2700a", "NDA"),
     "PLC": ("Punjab Lok Congress", "पंजाब लोक कांग्रेस", "#c98a2b", "NDA"), "SADS": ("SAD (Sanyukt)", "अकाली दल (संयुक्त)", "#c98a2b", "NDA"),
     "SADA": ("SAD (Amritsar)", "अकाली दल (अमृतसर)", "#8a7f6a", "OTH"), "LIP": ("Lok Insaaf Party", "लोक इंसाफ़ पार्टी", "#8a7f8f", "OTH"),
-    "PAN": ("Waris Punjab De", "वारिस पंजाब दे", "#7a2f6b", "PAN"), "INDP": ("Independent", "निर्दलीय", "#7a2f6b", "PAN")}
-DRAWN = ("BJP", "SP", "BSP", "INC", "RLD", "AD(S)", "SBSP", "NISHAD", "JDL", "ASP", "AIMIM", "AAP", "SAD", "PAN")
+    "PAN": ("Waris Punjab De", "वारिस पंजाब दे", "#7a2f6b", "PAN"), "INDP": ("Independent", "निर्दलीय", "#7a2f6b", "PAN"),
+    "UKD": ("Uttarakhand Kranti Dal", "उत्तराखंड क्रांति दल", "#7a2f6b", "UKD"), "UJP": ("Uttarakhand Janekta Party", "उत्तराखंड जनएकता पार्टी", "#8a7f6a", "OTH"),
+    "MGP": ("MGP", "MGP", "#c98a2b", "NDA"), "GFP": ("Goa Forward Party", "गोवा फ़ॉरवर्ड पार्टी", "#4d8a57", "INC"), "RGP": ("Revolutionary Goans", "रिवॉल्यूशनरी गोअन्स", "#b0413e", "INC"),
+    "AITC": ("Trinamool Congress", "तृणमूल कांग्रेस", "#5b7fb0", "OTH"), "NCP": ("NCP", "एनसीपी", "#5b7fb0", "OTH"), "UGP": ("United Goans Party", "यूनाइटेड गोअन्स पार्टी", "#8a7f6a", "OTH"),
+    "GSM": ("Goa Suraksha Manch", "गोवा सुरक्षा मंच", "#8a7f6a", "OTH"), "NPP": ("NPP", "एनपीपी", "#7a4fb5", "NPP"), "NPF": ("Naga People's Front", "नगा पीपुल्स फ़्रंट", "#2f7d5b", "NPF"),
+    "KPA": ("Kuki People's Alliance", "कुकी पीपुल्स अलायंस", "#a8324f", "KPA"), "NEINDP": ("NEIDP", "एनईआईडीपी", "#8a7f6a", "OTH"), "LJP": ("LJP", "लोजपा", "#5b7fb0", "OTH"), "RPI(A)": ("RPI (Athawale)", "आरपीआई (आठवले)", "#5b7fb0", "OTH")}
+DRAWN = ("BJP", "SP", "BSP", "INC", "RLD", "AD(S)", "SBSP", "NISHAD", "JDL", "ASP", "AIMIM", "AAP", "SAD", "PAN", "UKD", "MGP", "GFP", "RGP", "NPP", "NPF")
 PICTURES = ("BJP", "INC", "AAP", "SAD", "PAN")   # drawn in full colour in symbols.svg; the others are white on the party's colour
 # The line-up of each state. sides: key: (English, Hindi, who is in it in English and Hindi, party whose symbol and colour it wears). main: the sides that can
 # win the state. order: left to right in the charts. of, col: where a party's side or colour differs from PARTIES. vote: the readers' choices, the same as in
@@ -52,7 +57,56 @@ LINEUPS = {
         "projected": True,   # the headline is the average of the simulated elections, not a count of leads; thin leads are given to nobody
         "caste": "Jatt Sikh", "castes": 24, "cap": "l",   # castes: how many the map keeps per seat; cap: where the map has room for the tally
         "note": {"a": ("आज के गठबंधन के हिसाब से। 2022 में अकाली दल और भाजपा अलग-अलग लड़े थे।", "Coloured by today's alliances. In 2022 the Akali Dal and BJP fought separately."),
-                 "l": ("2024 में अकाली दल और भाजपा अलग-अलग लड़े थे। वारिस पंजाब दे के रंग में वे सीटें हैं जहां अमृतपाल सिंह या सरबजीत सिंह खालसा निर्दलीय लड़कर आगे रहे।", "In 2024 the Akali Dal and BJP fought separately. The Waris Punjab De colour marks seats led by Amritpal Singh or Sarabjeet Singh Khalsa, who stood as independents.")}}}
+                 "l": ("2024 में अकाली दल और भाजपा अलग-अलग लड़े थे। वारिस पंजाब दे के रंग में वे सीटें हैं जहां अमृतपाल सिंह या सरबजीत सिंह खालसा निर्दलीय लड़कर आगे रहे।", "In 2024 the Akali Dal and BJP fought separately. The Waris Punjab De colour marks seats led by Amritpal Singh or Sarabjeet Singh Khalsa, who stood as independents.")}},
+    "uttarakhand": {
+        "sides": {"BJP": ("BJP", "भाजपा", "", "", "BJP"), "INC": ("Congress", "कांग्रेस", "", "", "INC"), "UKD": ("UKD", "यूकेडी", "Uttarakhand Kranti Dal", "उत्तराखंड क्रांति दल", "UKD")},
+        "main": ("BJP", "INC"), "order": ("BJP", "OTH", "UKD", "INC"), "of": {"BJP": "BJP", "INC": "INC", "BSP": "OTH"}, "col": {"INC": "#23a08a"},
+        "vote": (("BJP", "भाजपा", "BJP"), ("INC", "कांग्रेस", "Congress"), ("UKD", "यूकेडी <em>उत्तराखंड क्रांति दल</em>", "UKD <em>Uttarakhand Kranti Dal</em>"), ("BSP", "बसपा", "BSP"), ("OTH", "कोई और", "Someone else")),
+        "projected": True, "caste": "", "cap": "t", "note": {}},
+    "goa": {
+        "sides": {"NDA": ("BJP-MGP", "भाजपा-MGP", "BJP and MGP", "भाजपा और महाराष्ट्रवादी गोमांतक पार्टी", "BJP"), "INC": ("Congress alliance", "कांग्रेस गठबंधन", "Congress, Goa Forward and RGP", "कांग्रेस, गोवा फ़ॉरवर्ड और RGP", "INC"), "AAP": ("AAP", "AAP", "Aam Aadmi Party", "आम आदमी पार्टी", "AAP")},
+        "main": ("NDA", "INC"), "order": ("NDA", "OTH", "AAP", "INC"), "of": {"INC": "INC"}, "col": {"INC": "#23a08a"},
+        "vote": (("NDA", "भाजपा-MGP", "BJP-MGP"), ("INC", "कांग्रेस गठबंधन <em>कांग्रेस, गोवा फ़ॉरवर्ड, RGP</em>", "Congress alliance <em>Congress, Goa Forward, RGP</em>"), ("AAP", "AAP <em>आम आदमी पार्टी</em>", "AAP <em>Aam Aadmi Party</em>"), ("OTH", "कोई और", "Someone else")),
+        "projected": True, "caste": "", "cap": "t",
+        "note": {"a": ("आज के गठबंधन के हिसाब से। 2022 में MGP तृणमूल कांग्रेस के साथ थी, और RGP अलग लड़ी थी।", "Coloured by today's alliances. In 2022 the MGP was with the Trinamool Congress, and RGP fought alone."),
+                 "b": ("आज के गठबंधन के हिसाब से। 2017 में भाजपा, MGP, कांग्रेस और गोवा फ़ॉरवर्ड अलग-अलग लड़े थे।", "Coloured by today's alliances. In 2017 the BJP, MGP, Congress and Goa Forward all fought separately."),
+                 "l": ("2024 में RGP कांग्रेस से अलग लड़ी थी।", "In 2024 RGP fought separately from Congress.")}},
+    "manipur": {      # no published poll, so no forecast: every party stands for itself
+        "sides": {"BJP": ("BJP", "भाजपा", "", "", "BJP"), "INC": ("Congress", "कांग्रेस", "", "", "INC"), "NPP": ("NPP", "एनपीपी", "National People's Party", "नेशनल पीपुल्स पार्टी", "NPP"),
+                  "NPF": ("NPF", "एनपीएफ़", "Naga People's Front", "नगा पीपुल्स फ़्रंट", "NPF"), "JD(U)": ("JD(U)", "जदयू", "", "", "JD(U)"), "KPA": ("KPA", "केपीए", "Kuki People's Alliance", "कुकी पीपुल्स अलायंस", "KPA")},
+        "main": ("BJP", "INC"), "order": ("BJP", "NPP", "NPF", "JD(U)", "KPA", "OTH", "INC"), "of": {"BJP": "BJP", "INC": "INC", "JD(U)": "JD(U)"}, "col": {"JD(U)": "#a8872c"},
+        "vote": (("BJP", "भाजपा", "BJP"), ("INC", "कांग्रेस", "Congress"), ("NPP", "एनपीपी", "NPP"), ("NPF", "एनपीएफ़", "NPF"), ("KPA", "केपीए", "KPA"), ("OTH", "कोई और", "Someone else")),
+        "caste": "", "cap": "l", "note": {"l": ("2024 के लोकसभा चुनाव में भाजपा ने आउटर मणिपुर सीट पर उम्मीदवार नहीं उतारा था और एनपीएफ़ का साथ दिया था।", "In the 2024 Lok Sabha election the BJP did not field a candidate in Outer Manipur and backed the NPF.")}}}
+# What the method section says about each state whose forecast comes from published polls. Every value is (Hindi, English).
+SAY = {
+    "punjab": {
+        "since": ("सितंबर 2026", "September 2026"),
+        "polls": ("ज़्यादातर एजेंसियों ने यह नहीं बताया कि कितने लोगों से बात की, इसलिए उसका वज़न में हिसाब नहीं है। अकाली-भाजपा गठबंधन के बाद का सिर्फ़ एक सर्वे है, इसलिए गठबंधन का असर अभी साफ़ नहीं है।", "Most agencies did not say how many people they interviewed, so that plays no part. Only one poll was taken after the SAD-BJP alliance, so the effect of the alliance is not clear yet."),
+        "carry": ("इस फ़र्क़ का एक हिस्सा ही आगे जोड़ा गया, क्योंकि पंजाब की सीटें बहुत बदलती हैं: 2017 और 2019 के नतीजे 2022 के बारे में कम ही बता पाते थे।", "Only part of that gap is carried forward, because Punjab's seats change a lot: the 2017 and 2019 results said little about 2022."),
+        "left": ("उम्मीदवार, दल बदलने वाले विधायक, उपचुनाव, जाति के आंकड़े और अकाली-भाजपा का सीट बंटवारा इसमें शामिल नहीं हैं। यह ग़लत भी हो सकता है।", "Candidates, legislators who changed parties, by-elections, caste figures and the SAD-BJP seat split are not part of it. It can be wrong."),
+        "table": ("नवंबर के आख़िर में अकाली दल और भाजपा का गठबंधन हुआ; उससे पहले के सर्वे में दोनों के वोट जोड़े गए हैं।", "The Akali Dal and BJP joined hands in late November; for polls before that we added their votes together.")},
+    "uttarakhand": {
+        "since": ("जुलाई 2026", "July 2026"),
+        "polls": ("जिन सर्वे ने सिर्फ़ सीटें बताईं, वोट प्रतिशत नहीं, वे इसमें नहीं हैं; उनमें भाजपा को 22 से 47 तक सीटें दी गई थीं, यानी एजेंसियों में बहुत मतभेद है। नवंबर का News18 सर्वे (भाजपा 53.4%, कांग्रेस 36.6%) भी शामिल नहीं है, क्योंकि वह 13 में से सिर्फ़ 7 ज़िलों में हुआ था। उसे जोड़ने पर भाजपा की अनुमानित सीटें 50 हो जातीं।", "Polls that gave only seats and no vote shares are not included; the agencies' seat figures for the BJP ran from 22 to 47, so they disagree widely. News18's November survey (BJP 53.4%, Congress 36.6%) is also left out because it covered only 7 of the 13 districts. With it, the BJP's projected seats would be 50."),
+        "carry": ("इस फ़र्क़ का एक हिस्सा आगे जोड़ा गया। कितना, यह इससे तय हुआ कि 2017 और 2019 के नतीजे 2022 के बारे में कितना बता पाते थे।", "Part of that gap is carried forward. How much depends on how well the 2017 and 2019 results matched 2022."),
+        "left": ("बसपा और निर्दलीय \"अन्य\" में हैं। हर सीट पर उनमें से सिर्फ़ 2022 का सबसे मज़बूत उम्मीदवार गिना गया है। नए उम्मीदवार, दल बदलने वाले विधायक और उपचुनाव इसमें शामिल नहीं हैं। यह ग़लत भी हो सकता है।", "BSP and independents are under \"Others\". In each seat only the strongest of them in 2022 is counted as able to win. New candidates, legislators who changed parties and by-elections are not part of it. It can be wrong."),
+        "table": ("Vote Vibe के आंकड़ों में बाक़ी 16.5% में वे लोग भी हैं जिन्होंने तय नहीं किया था। यूकेडी का हिस्सा सिर्फ़ इसी सर्वे ने अलग से बताया।", "In Vote Vibe's figures the remaining 16.5% includes people who had not decided. It is the only one of these polls that gave a separate figure for UKD.")},
+    "goa": {
+        "since": ("सितंबर 2026", "September 2026"),
+        "polls": ("कांग्रेस, गोवा फ़ॉरवर्ड और RGP का गठबंधन 27 दिसंबर को घोषित हुआ और तीनों सर्वे उससे पहले के हैं। हमने तीनों पार्टियों के वोट जोड़ दिए हैं, पर ज़रूरी नहीं कि सारे वोट साथ आएं।", "The alliance of Congress, Goa Forward and RGP was announced on 27 December, and all three polls came before it. We added the three parties' votes together, but not every voter may move with the alliance."),
+        "carry": ("इस फ़र्क़ का बड़ा हिस्सा 2024 लोकसभा से लिया गया, क्योंकि गोवा में लोकसभा का वोट अगले विधानसभा चुनाव के बारे में ज़्यादा बता पाता था।", "Most of what is carried forward comes from the 2024 Lok Sabha vote, because in Goa the Lok Sabha vote said more about the next assembly election."),
+        "left": ("गोवा की सीटें छोटी हैं और उम्मीदवार बहुत मायने रखता है। 2022 में AAP ने 2 और निर्दलीयों ने 3 सीटें जीती थीं; यह हिसाब ऐसे उम्मीदवारों को कम आंक सकता है। उम्मीदवार, दल बदलने वाले विधायक और सीटों का बंटवारा इसमें शामिल नहीं हैं। यह ग़लत भी हो सकता है।", "Goa's seats are small and the candidate matters a great deal. In 2022 AAP won 2 seats and independents 3; this method may underrate such candidates. Candidates, legislators who changed parties and the seat split are not part of it. It can be wrong."),
+        "table": ("कांग्रेस गठबंधन में कांग्रेस, गोवा फ़ॉरवर्ड और RGP के वोट जोड़े गए हैं। Survey Sarva ने AAP और गोवा फ़ॉरवर्ड को साथ गिना था; हमने उन्हें Vote Vibe के अनुपात में बांटा है। Vote Vibe के आंकड़ों से तय न करने वाले हटा दिए गए हैं।", "For the Congress alliance we added Congress, Goa Forward and RGP. Survey Sarva counted AAP and Goa Forward together; we split them in the ratio Vote Vibe found. Undecided voters are taken out of Vote Vibe's figures.")}}
+# Shown in place of a forecast where there is nothing to base one on.
+NONE = {"manipur": ("मणिपुर के 2027 चुनाव पर अब तक हमें कोई प्रकाशित सर्वे नहीं मिला। 2022 के बाद राज्य में लंबी हिंसा, राष्ट्रपति शासन और विधायकों का दल बदलना देखा गया, इसलिए सिर्फ़ पुराने नतीजों से अनुमान लगाना ठीक नहीं होगा। भरोसेमंद सर्वे आने पर अनुमान यहां जोड़ा जाएगा। तब तक हर सीट के पिछले नतीजे देखें और अपनी राय दें।",
+                    "We have found no published poll for Manipur's 2027 election so far. Since 2022 the state has seen long violence, President's rule and legislators changing parties, so a forecast from past results alone would not be fair. We will add one when a trustworthy poll appears. Until then, see each seat's past results and tell us what you think.")}
+# Notes on parties and past results in the method section.
+ABOUT = {
+    "punjab": (("अकाली-भाजपा में शिरोमणि अकाली दल और भाजपा हैं, जिनका गठबंधन नवंबर 2026 में हुआ। कांग्रेस और AAP अलग-अलग लड़ रहे हैं। वारिस पंजाब दे को चुनाव आयोग से मान्यता अभी नहीं मिली है।", "SAD-BJP is the Shiromani Akali Dal and BJP, who joined hands in November 2026. Congress and AAP are fighting separately. Waris Punjab De has not been registered by the Election Commission so far."),),
+    "uttarakhand": (("भाजपा और कांग्रेस अलग-अलग मैदान में हैं। यूकेडी ने दिसंबर में सभी 70 सीटों पर उम्मीदवार घोषित किए, इसलिए उसे कांग्रेस से अलग रखा गया है।", "The BJP and Congress are the two main rivals. UKD named candidates for all 70 seats in December, so it is counted separately from Congress."),),
+    "goa": (("भाजपा और MGP सरकार में साथ हैं। कांग्रेस, गोवा फ़ॉरवर्ड और RGP का गठबंधन दिसंबर 2026 में हुआ; सीटों का बंटवारा अभी घोषित नहीं है। AAP अलग लड़ रही है। गठबंधन बदले तो यह हिसाब भी बदलेगा।", "The BJP and MGP are together in government. Congress, Goa Forward and RGP formed an alliance in December 2026; the seat split has not been announced. AAP is fighting separately. If the alliances change, this will change too."),),
+    "manipur": (("मणिपुर के लिए 2027 का कोई सीट अनुमान नहीं दिया गया है, क्योंकि 30 दिसंबर 2026 तक हमें कोई प्रकाशित सर्वे नहीं मिला। नक़्शे में हर पार्टी अपने रंग में है, गठबंधन के हिसाब से नहीं।", "There is no 2027 seat forecast for Manipur because we had found no published poll by 30 December 2026. On the map every party has its own colour, not that of an alliance."),
+                ("ज़िलों के नाम 2022 के चुनाव रिकॉर्ड के हिसाब से हैं।", "Districts are named as in the 2022 election records."))}
 SIDES, LINE = {}, {}
 
 
@@ -61,6 +115,7 @@ def lineup(state):
     global SIDES, LINE
     LINE = LINEUPS[state]
     SIDES = LINE["sides"]
+    LINE["say"] = SAY.get(state)
 
 
 CALLS = {"safe": ("Strong lead", "मज़बूत बढ़त"), "likely": ("Clear lead", "साफ़ बढ़त"), "lean": ("Slight lead", "हल्की बढ़त"), "tossup": ("Too close to call", "कांटे की टक्कर")}
@@ -116,8 +171,9 @@ def reading(entry):
 def forecast_reading(x):
     """The same for a seat in forecast.json, whose shares are already added up by side."""
     sides = {**{k: 0 for k in SIDES}, **x["v"]}
-    order = sorted(sides, key=lambda k: -sides[k])
-    m = sides[order[0]] - sides[order[1]]
+    rank = {**sides, "OTH": x["o"]} if "o" in x else sides      # others are many; "o" is the strongest of them, the one that can win
+    order = sorted(rank, key=lambda k: -rank[k])
+    m = rank[order[0]] - rank[order[1]]
     return {"sides": sides, "lead": order[0], "second": order[1], "margin": round(m, 1), "call": call(m), "chance": x["c"].get(order[0])}
 
 
@@ -234,6 +290,8 @@ def forecast_block(state, f, sv):
     if q and q["lead"] != r["lead"]:
         shi2, sen2 = side_name(q["lead"])
         out += f'<p class="note">{bi(f"सर्वे में यहां {shi2} आगे है। पुराने नतीजे और इलाक़े का रुख़ जोड़ने पर {hi} आगे निकलता है।", f"The survey has {sen2} ahead here. Adding past results and the trend in the region puts {en} in front.")}</p>'
+    if "o" in f and "OTH" in (r["lead"], r["second"]):
+        out += f'<p class="note">{bi(f"अन्य में कई उम्मीदवार हैं। तुलना उनमें सबसे मज़बूत से की गई है, जिसका अनुमानित हिस्सा {f["o"]:.1f}% है। यह 2022 के नतीजे से निकला है।", f"Others are several candidates. We compare with the strongest of them, who is put at {f['o']:.1f}%, based on the 2022 result.")}</p>'
     what = (bi("यह हमारा अपना अनुमान है, सर्वे नहीं। इसमें सर्वे, पिछले नतीजे और इलाक़े का रुख़ शामिल है।", "This is our own estimate, not a survey. It combines the survey, past results and the trend in the region.") if q else
             bi("यह हमारा अपना अनुमान है। इस सीट पर हमने सर्वे नहीं किया है। यह यहां के पिछले नतीजों और राज्य के प्रकाशित सर्वे से निकला है, इसलिए असली नतीजा काफ़ी अलग हो सकता है।", "This is our own estimate. We have not surveyed this seat. It comes from past results here and published statewide polls, so the real result could be quite different."))
     return out + (f'{side_bars(r)}<p class="fine">{what} '
@@ -377,10 +435,10 @@ def seat_page(state, s, D, date, api, prev, nxt, near):
     tags = [bi(f'सीट नंबर {s["no"]}', f'Seat {s["no"]}'), bi(f"ज़िला {dist}", f'{esc(s["d"])} district'), bi(f"लोकसभा {pc}", f'{esc(s["pc"])} Lok Sabha seat'), bi(reg[1], esc(reg[0]))] + ([res] if res else [])
     url = f"{BASE}elections/{state}/{s['slug']}"
     st_en, st_hi = BY_KEY[state][1], HI_NAME[state]
-    inner = f"""<div class="shead"><div><h1>{bi(s["hi"], esc(s["en"]))}</h1><p class="tags">{"".join(f"<span>{t}</span>" for t in tags)}</p></div>{sharebar(f'{s["hi"]}: 2027 में कौन आगे?', url)}</div>
+    inner = f"""<div class="shead"><div><h1>{bi(s["hi"], esc(s["en"]))}</h1><p class="tags">{"".join(f"<span>{t}</span>" for t in tags)}</p></div>{sharebar(f'{s["hi"]}: 2027 में कौन आगे?' if r else f'{s["hi"]} सीट: पिछले नतीजे और आपकी राय', url)}</div>
 {strip_block(s, r, bool(fc))}
 <div class="cols"><div>
-{f'<section class="card">{forecast_block(state, fc, sv)}</section>' if fc else f'<section class="card">{survey}</section>'}
+{f'<section class="card">{forecast_block(state, fc, sv)}</section>' if fc else f'<section class="card">{survey}</section>' if sv or state not in NONE else f'<section class="card svy"><p class="fine">{bi("इस सीट का अनुमान नहीं दिया गया है, क्योंकि राज्य का कोई प्रकाशित सर्वे अब तक नहीं मिला।", "There is no forecast for this seat because we have found no published poll for the state so far.")}</p></section>'}
 {vote_block(state, s, api)}
 {f'<section class="card svy">{survey}</section>' if fc and sv else ""}
 {caste_block(D["caste"].get(str(s["no"])), N["castes"]) if D["caste"] else ""}
@@ -393,7 +451,7 @@ def seat_page(state, s, D, date, api, prev, nxt, near):
 <nav class="pn"><a href="/elections/{state}/{prev["slug"]}">← {bi(prev["hi"], esc(prev["en"]))}</a><a href="/elections/{state}/">{bi("सभी सीटें", "All seats")}</a><a href="/elections/{state}/{nxt["slug"]}">{bi(nxt["hi"], esc(nxt["en"]))} →</a></nav>"""
     title = f'{s["hi"]} विधानसभा सीट 2027: कौन आगे, पिछले नतीजे' if r else f'{s["hi"]} विधानसभा सीट: पिछले नतीजे'
     desc = (f'{s["hi"]} ({s["en"]}) सीट, {dist}: 2027 का सर्वे, 2022 और 2017 के नतीजे, जातियों का अनुमान। {s["en"]} assembly seat, {st_en}: survey and past results.' if LINE is LINEUPS["uttar-pradesh"] else
-            f'{s["hi"]} ({s["en"]}) सीट, {dist}: 2027 का अनुमान, 2022, 2017 और 2024 लोकसभा के नतीजे। {s["en"]} assembly seat, {st_en}: forecast and past results.')
+            f'{s["hi"]} ({s["en"]}) सीट, {dist}: {"2027 का अनुमान, " if fc else ""}2022, 2017 और 2024 लोकसभा के नतीजे। {s["en"]} assembly seat, {st_en}: {"forecast and " if fc else ""}past results.')
     return page(title, desc, url, inner, body_attrs(state, D), [("/elections/", bi("चुनाव", "Elections")), (f"/elections/{state}/", bi(st_hi, st_en))])
 
 
@@ -454,7 +512,7 @@ def polls_table(D):
     sh = D["forecast"]["share"]
     mean = f'<tr><td><b>{bi("औसत, जो हमने लिया", "Average we used")}</b></td>' + "".join(f'<td class="r"><b>{sh[k]:.1f}%</b></td>' for k in keys) + '<td class="r opt"><b>100%</b></td></tr>'
     return (f'<section class="card svy" id="polls"><h2>{bi("दूसरी एजेंसियों के सर्वे", "Polls by other agencies")}</h2><div class="tw"><table class="cmp"><thead><tr><th></th>' + "".join(f'<th class="r">{bi(*side_name(k))}</th>' for k in keys)
-            + f'<th class="r opt">{bi("वज़न", "Weight")}</th></tr></thead><tbody>{rows}{mean}</tbody></table></div><p class="fine">{bi("नए सर्वे को ज़्यादा वज़न दिया गया है। ये सर्वे Newswalas के नहीं हैं और हमने इन्हें अलग से जांचा नहीं है। नवंबर के आख़िर में अकाली दल और भाजपा का गठबंधन हुआ; उससे पहले के सर्वे में दोनों के वोट जोड़े गए हैं।", "Newer polls count for more. These polls are not by Newswalas and we have not checked them independently. The Akali Dal and BJP joined hands in late November; for polls before that we added their votes together.")}</p></section>')
+            + f'<th class="r opt">{bi("वज़न", "Weight")}</th></tr></thead><tbody>{rows}{mean}</tbody></table></div><p class="fine">{bi("नए सर्वे को ज़्यादा वज़न दिया गया है। ये सर्वे Newswalas के नहीं हैं और हमने इन्हें अलग से जांचा नहीं है। " + LINE["say"]["table"][0], "Newer polls count for more. These polls are not by Newswalas and we have not checked them independently. " + LINE["say"]["table"][1])}</p></section>')
 
 
 def beside(D, date, tot):
@@ -481,21 +539,22 @@ def state_share(D):
     return {k: x / w for k, x in t.items()}
 
 
-def METHOD(f, hi_day, tot, own=True):
+def METHOD(f, hi_day, tot, own=True, state=""):
     day = dt.date.fromisoformat(f["date"])
     if not own:
-        k = max(f["expect"], key=f["expect"].get)
+        k, t = max(f["expect"], key=f["expect"].get), LINE["say"]
+        st_en, st_hi = BY_KEY[state][1], HI_NAME[state]
         avg = (f"बड़े अंक इन 40,000 चुनावों में मिली सीटों का औसत हैं, जिन्हें पूरे अंकों में ऐसे लिखा गया है कि जोड़ {tot} आए। नक़्शे की गिनती इनसे अलग होती है, क्योंकि हर बढ़त जीत में नहीं बदलती।", f"The big numbers are the average seats won in those 40,000 elections, rounded so they add up to {tot}. A count of the map comes out differently, because not every lead turns into a win.")
         if "wide" in f:
             lo, up = f["wide"][k]
             avg = (avg[0] + f" तीन में से दो बार {side_name(k)[0]} की सीटें {lo} से {up} के बीच रहीं।", avg[1] + f" Two times out of three {side_name(k)[1]} won between {lo} and {up}.")
-        pts = [(f"यह Newswalas का अपना अनुमान है, तारीख़ {hi_day}। पंजाब में हमने अभी कोई सर्वे नहीं किया है।", f"This is Newswalas's own estimate, dated {day.day} {day:%B %Y}. We have not run a survey in Punjab yet."),
-               ("पूरे राज्य का रुख़ दूसरी एजेंसियों के प्रकाशित सर्वे के औसत से आता है। सितंबर 2026 के बाद हर एजेंसी का सबसे नया सर्वे लिया गया। किसी पार्टी के लिए कराए गए सर्वे और दूसरे सर्वे के औसत छोड़ दिए गए।", "The statewide mood is the average of published polls by other agencies: the latest from each since September 2026. Polls run for a party and averages of other polls are left out."),
-               ("नए सर्वे को ज़्यादा वज़न मिलता है: हर 60 दिन पुराना होने पर सर्वे का वज़न आधा हो जाता है। ज़्यादातर एजेंसियों ने यह नहीं बताया कि कितने लोगों से बात की, इसलिए उसका वज़न में हिसाब नहीं है। अकाली-भाजपा गठबंधन के बाद का सिर्फ़ एक सर्वे है, इसलिए गठबंधन का असर अभी साफ़ नहीं है।", "Newer polls count for more: a poll's weight halves for every 60 days of age. Most agencies did not say how many people they interviewed, so that plays no part. Only one poll was taken after the SAD-BJP alliance, so the effect of the alliance is not clear yet."),
-               ("फिर हर सीट पर देखा कि 2022 विधानसभा और 2024 लोकसभा में वहां का वोट राज्य के औसत से कितना अलग था। इस फ़र्क़ का एक हिस्सा ही आगे जोड़ा गया, क्योंकि पंजाब की सीटें बहुत बदलती हैं: 2017 और 2019 के नतीजे 2022 के बारे में कम ही बता पाते थे।", "Then we look at how far each seat's vote stood from the state average in the 2022 assembly and 2024 Lok Sabha elections. Only part of that gap is carried forward, because Punjab's seats change a lot: the 2017 and 2019 results said little about 2022."),
-               ("यही एक नियम सभी 117 सीटों पर चलता है। किसी सीट का आंकड़ा हाथ से नहीं बदला गया।", "The same rule runs for all 117 seats. No seat was adjusted by hand."),
+        pts = [(f"यह Newswalas का अपना अनुमान है, तारीख़ {hi_day}। {st_hi} में हमने अभी कोई सर्वे नहीं किया है।", f"This is Newswalas's own estimate, dated {day.day} {day:%B %Y}. We have not run a survey in {st_en} yet."),
+               (f"पूरे राज्य का रुख़ दूसरी एजेंसियों के प्रकाशित सर्वे के औसत से आता है। {t['since'][0]} के बाद हर एजेंसी का सबसे नया सर्वे लिया गया। किसी पार्टी के लिए कराए गए सर्वे और दूसरे सर्वे के औसत छोड़ दिए गए।", f"The statewide mood is the average of published polls by other agencies: the latest from each since {t['since'][1]}. Polls run for a party and averages of other polls are left out."),
+               ("नए सर्वे को ज़्यादा वज़न मिलता है: हर 60 दिन पुराना होने पर सर्वे का वज़न आधा हो जाता है। " + t["polls"][0], "Newer polls count for more: a poll's weight halves for every 60 days of age. " + t["polls"][1]),
+               ("फिर हर सीट पर देखा कि 2022 विधानसभा और 2024 लोकसभा में वहां का वोट राज्य के औसत से कितना अलग था। " + t["carry"][0], "Then we look at how far each seat's vote stood from the state average in the 2022 assembly and 2024 Lok Sabha elections. " + t["carry"][1]),
+               (f"यही एक नियम सभी {tot} सीटों पर चलता है। किसी सीट का आंकड़ा हाथ से नहीं बदला गया।", f"The same rule runs for all {tot} seats. No seat was adjusted by hand."),
                ("संभावनाएं 40,000 बार चुनाव का हिसाब चलाकर निकाली गई हैं। हमने माना है कि राज्य में किसी पक्ष का वोट लगभग 5 अंक ऊपर-नीचे हो सकता है। " + avg[0], "Chances come from running the election 40,000 times. We assume a side's statewide vote can be off by about 5 points. " + avg[1]),
-               ("उम्मीदवार, दल बदलने वाले विधायक, उपचुनाव, जाति के आंकड़े और अकाली-भाजपा का सीट बंटवारा इसमें शामिल नहीं हैं। यह ग़लत भी हो सकता है।", "Candidates, legislators who changed parties, by-elections, caste figures and the SAD-BJP seat split are not part of it. It can be wrong.")]
+               t["left"]]
         return "".join(f'<li class="svy">{bi(h, e)}</li>' for h, e in pts)
     pts = [(f"Newswalas का अनुमान हमारा अपना हिसाब है, तारीख़ {hi_day}। यह सर्वे से अलग है और सर्वे के आंकड़ों को बदलता नहीं।", f"The Newswalas forecast is our own calculation, dated {day.day} {day:%B %Y}. It is separate from the survey and does not change the survey's figures."),
            ("पहले हम देखते हैं कि 2017 और 2022 के नतीजे, 2024 लोकसभा में बढ़त, इलाक़ा और गठबंधन बदलने वाले दल (रालोद, सुभासपा) हर सीट पर क्या इशारा करते हैं। राज्य का कुल रुख़ सर्वे से आता है।", "First we work out what each seat's 2017 and 2022 results, its 2024 Lok Sabha lead, its region and the parties that changed sides (RLD, SBSP) point to. The statewide mood comes from the survey."),
@@ -554,16 +613,23 @@ def dashboard(state, D, date, stories):
         top = f"""<div class="svy"><section class="card hero"><div class="arc">{f'<p class="kick">{HEADLINE()}</p>' if own else ""}<h2>{lead_line}</h2><div id="hemi"></div><div class="score">{big}</div>{f'<p class="oth">{bi("बाक़ी", "Rest")} {rest}: {others}</p>' if rest else ""}{dots}</div>
 <div><h3>{bi("वोट प्रतिशत", "Vote share")}</h3>{sb}{cb}{rb}</div></section>
 <p class="fine">{about} <a href="#method">{bi("तरीक़ा पढ़ें", "How we did it")}</a></p>{beside(D, date, tot) if own and sv else polls_table(D) if own else ""}</div>{QUIET()}"""
-    how = METHOD(own, sitegen.hi_date(own["date"]), tot, bool(sv)) if own else ""
+    if not (sv or own or in_silence(cfg["silence"])):
+        won = {}
+        for x in D["seats"]["seats"]:
+            p = x["r22"]["top"][0][1]
+            won[p] = won.get(p, 0) + 1
+        won = sorted(won.items(), key=lambda x: -x[1])
+        top = f"""<section class="card hero"><div><h2>{bi("अभी सीटों का अनुमान नहीं", "No seat forecast yet")}</h2><p>{bi(*NONE[state])}</p></div>
+<div><h3>{bi("2022 में किसने कितनी सीटें जीतीं", "Seats won in 2022")}</h3><ul class="bars big">{"".join(f'<li>{sym(p)}<span class="nm">{party_name(p)}</span><span class="tr"><i style="width:{n / won[0][1] * 100:.1f}%;--p:{colour(p)}"></i></span><b>{n}</b></li>' for p, n in won)}</ul></div></section>"""
+    how = METHOD(own, sitegen.hi_date(own["date"]), tot, bool(sv), state) if own else ""
     if state == "uttar-pradesh":
         how += f"""<li class="svy">{bi(f"सर्वे Newswalas का है, तारीख़ {date[0]}। वोट प्रतिशत उन लोगों का है जिन्होंने अपनी पसंद बताई।" if date else "", f"The survey is by Newswalas, dated {date[1]}. Shares are among people who named a choice." if date else "")}</li>
 <li class="svy">{bi("नतीजों को महिला-पुरुष, जाति और 2022 व 2024 के नतीजों के हिसाब से संतुलित किया गया है। राज्य का वोट प्रतिशत हर सीट पर 2022 में पड़े वोटों के हिसाब से जोड़ा गया है।", "Answers are weighted on gender, caste and the 2022 and 2024 results. The state share weights each seat by the votes polled there in 2022.")}</li>
 <li class="svy">{bi("हर सीट पर क़रीब 1,000 लोगों से बात हुई, इसलिए एक सीट के आंकड़े में लगभग 3 अंक ऊपर-नीचे की गुंजाइश है।", "About 1,000 people were interviewed per seat, so a share in a single seat can be off by roughly 3 points either way.")}</li>
 <li>{bi("NDA में भाजपा, अपना दल (एस), रालोद, सुभासपा और निषाद पार्टी हैं। PDA में सपा और कांग्रेस। पुराने नतीजे भी आज के गठबंधन के हिसाब से रंगे हैं; 2022 में रालोद और सुभासपा सपा के साथ लड़े थे।", "NDA is BJP, Apna Dal (S), RLD, SBSP and NISHAD Party. PDA is SP and Congress. Past results are coloured by today's alliances too; in 2022 RLD and SBSP fought alongside SP.")}</li>
 """
-    if state == "punjab":
-        how += f"""<li>{bi("अकाली-भाजपा में शिरोमणि अकाली दल और भाजपा हैं, जिनका गठबंधन नवंबर 2026 में हुआ। कांग्रेस और AAP अलग-अलग लड़ रहे हैं। वारिस पंजाब दे को चुनाव आयोग से मान्यता अभी नहीं मिली है।", "SAD-BJP is the Shiromani Akali Dal and BJP, who joined hands in November 2026. Congress and AAP are fighting separately. Waris Punjab De has not been registered by the Election Commission so far.")}</li>
-<li>{bi("2024 के आंकड़े लोकसभा चुनाव में हर विधानसभा क्षेत्र के वोट हैं।", "The 2024 figures are the Lok Sabha votes cast in each assembly segment.")}</li>
+    if state in ABOUT:
+        how += "".join(f"<li>{bi(h, e)}</li>\n" for h, e in ABOUT[state]) + f"""<li>{bi("2024 के आंकड़े लोकसभा चुनाव में हर विधानसभा क्षेत्र के वोट हैं।", "The 2024 figures are the Lok Sabha votes cast in each assembly segment.")}</li>
 """
     how += f"""<li>{bi("पिछले नतीजे चुनाव आयोग के घोषित नतीजों पर आधारित हैं। वोट प्रतिशत हमने कुल पड़े वोटों से निकाला है।", "Past results are based on results declared by the Election Commission. We worked out vote shares from total votes polled.")}</li>
 """
@@ -576,16 +642,22 @@ def dashboard(state, D, date, stories):
 {top}
 <section class="card" id="map"><div class="mh"><h2>{bi("सीट दर सीट नक़्शा", "Seat by seat map")}</h2><div class="find"><input id="find" type="search" list="seatlist" autocomplete="off"><datalist id="seatlist"></datalist></div></div>
 <div class="tabs" id="layers" role="group"></div><div class="mapw"><div id="bigmap"></div><aside id="info" aria-live="polite"></aside></div><div id="legend"></div></section>
-<div class="cols even"><section class="card" id="swing"></section><section class="card svy" id="flow"></section></div>
-<div class="cols even svy"><section class="card" id="regions"></section><section class="card" id="strength"></section></div>
+{BOTH if sv or own else '<section class="card" id="swing"></section>'}
 <section class="card readers svy" id="readers" hidden></section>
 <section class="card" id="table"></section>
 {f'<section class="card"><h2>{bi("चुनाव की ख़बरें", "Election news")}</h2><ul class="news">{news}</ul></section>' if news else ""}
 <section class="card"><details><summary>{bi("ज़िले के हिसाब से सभी सीटें", "All seats by district")}</summary><div class="idx">{index}</div></details></section>
 <section class="card" id="method"><h2>{bi("ये आंकड़े कहां से आए", "Where these numbers come from")}</h2>
 <ul class="plain">{how}</ul></section>"""
+    if not (sv or own) and state in NONE:
+        return page(f"{st_hi} चुनाव {cfg['year']}: सीट दर सीट नक़्शा और पिछले नतीजे", f"{st_hi} की सभी {tot} सीटों के 2022, 2017 और 2024 लोकसभा के नतीजे और पाठकों की राय। {st_en} election {cfg['year']}: map and past results for every seat.",
+                    url, inner, body_attrs(state, D), [("/elections/", bi("चुनाव", "Elections"))])
     return page(f"{st_hi} चुनाव {cfg['year']}: कौन आगे, सीट दर सीट नक़्शा", f"{st_hi} की सभी {tot} सीटों का {'सर्वे' if sv or not own else 'अनुमान'}, नक़्शा और पिछले नतीजे। {st_en} election {cfg['year']}: {'survey' if sv or not own else 'forecast'}, map and past results for every seat.",
                 url, inner, body_attrs(state, D), [("/elections/", bi("चुनाव", "Elections"))])
+
+
+BOTH = """<div class="cols even"><section class="card" id="swing"></section><section class="card svy" id="flow"></section></div>
+<div class="cols even svy"><section class="card" id="regions"></section><section class="card" id="strength"></section></div>"""
 
 
 def soon_page(state, cfg):
@@ -611,7 +683,7 @@ def hub(conf, ready):
                     + f'</div><div class="stack">' + "".join(f'<i style="flex:{x};--p:{y}"></i>' for x, y in [(t.get(z, 0), side_col(z)) for z in main[:-1]] + [(rest, "#8a8398"), (t.get(main[-1], 0), side_col(main[-1]))]) + '</div></div>'
                     f'<p class="go">{bi(f"सभी {tot} सीटें देखें", f"See all {tot} seats")} →</p>')
         else:
-            body = f'<p class="go">{bi("जल्द", "Coming soon")}</p>' if not D else f'<p class="go">{bi("देखें", "Open")} →</p>'
+            body = f'<p class="go">{bi("जल्द", "Coming soon")}</p>' if not D else f'<p class="svy">{bi("अनुमान नहीं: अब तक कोई सर्वे प्रकाशित नहीं", "No forecast: no poll published so far")}</p><p class="go">{bi(f"सभी {c["total"]} सीटें देखें", f"See all {c["total"]} seats")} →</p>'
         cards += f'<a class="card st{" live" if D else ""}" href="/elections/{k}/"><h2>{bi(hi, en)}</h2><p>{bi(f"{c["total"]} सीटें", f"{c["total"]} seats")}</p>{body}</a>'
     return page("चुनाव 2027: पांच राज्यों में कौन आगे", "उत्तर प्रदेश, पंजाब, उत्तराखंड, मणिपुर और गोवा के विधानसभा चुनाव: सर्वे, नक़्शे और हर सीट का हाल। Assembly elections 2027 in five states.",
                 f"{BASE}elections/", f'<div class="shead"><h1>{bi("चुनाव 2027", "Elections 2027")}</h1></div><div class="hub">{cards}</div>',

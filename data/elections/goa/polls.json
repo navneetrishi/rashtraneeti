@@ -1,0 +1,7 @@
+{"_help": "Published opinion polls by other agencies, used by pipeline/elections_forecast_polls.py for the statewide mood only. The latest poll of each agency since September 2026 that gave vote shares. NDA is BJP and MGP. INC is Congress, Goa Forward and RGP added together, the alliance announced on 27 December 2026; every poll was taken before that. As found on 30 December 2026 in the English Wikipedia table and the billionballots.com list. Lok Poll: shares for NDA, INDIA and AAP as printed; it is not clear where it counted Goa Forward and RGP. Survey Sarva printed AAP and Goa Forward together (8.5%); they are split here in the ratio Vote Vibe found (6.3 to 4.5) and Goa Forward is added to INC. Vote Vibe printed BJP 35.1, MGP 7.4, Congress 30.0, RGP 5.0, Goa Forward 4.5, AAP 6.3, others 4.1 and 7.6 undecided; the undecided are taken out. Left out: Prudent Media and The Goan (21 November: BJP and MGP 38%, Congress side 29%), because we could not find the rest of its shares.",
+"since": "2026-09-01",
+"polls": [
+{"agency": "Lok Poll", "date": "2026-12-14", "v": {"NDA": 38.6, "INC": 39.2, "AAP": 5.4, "OTH": 16.8}},
+{"agency": "Survey Sarva", "date": "2026-11-18", "v": {"NDA": 47.6, "INC": 39.4, "AAP": 5.0, "OTH": 8.0}},
+{"agency": "Vote Vibe", "date": "2026-09-08", "v": {"NDA": 46.0, "INC": 42.7, "AAP": 6.8, "OTH": 4.5}}
+]}
