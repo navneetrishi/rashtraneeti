@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 12,
+ "state_cursor": 18,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-20T06:47:01+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T06:48:43+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-20T06:51:28+00:00",
    "headlines": 260,
@@ -2445,6 +2431,41 @@
   },
   {
    "at": "2026-12-29T08:08:59+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T08:38:39+00:00",
+   "mode": "manual",
+   "written": [
+    "take-our-keys-kanpur-transporters-march-to-the-rto-as-up-s",
+    "brother-and-sister-both-dead-in-bareilly-village-police-say",
+    "he-once-had-a-rs-5-lakh-police-reward-on-his-head-now-he-is",
+    "12-seats-12-candidates-up-legislative-council-may-fill-up",
+    "fighting-with-your-landlord-you-can-still-get-a-power",
+    "three-more-hospitals-for-greater-noida-land-given-rs-100",
+    "25-children-from-kashi-leave-for-gujarat-on-january-1-they",
+    "where-is-sonia-gandhi-then-tej-pratap-defends-father-lalu",
+    "75-hours-of-snow-17-dead-500-people-brought-out-of-sonamarg",
+    "farewell-cancelled-again-haryana-s-top-officer-anurag",
+    "delhi-s-air-drops-from-333-to-about-170-in-a-day-was-it-the",
+    "retired-but-not-off-the-hook-bhajan-lal-cuts-the-pensions-of",
+    "banarasi-saree-darjeeling-tea-your-city-s-sweet-new-bill",
+    "india-has-never-rented-this-much-office-space-84-million-sq",
+    "a-small-tamil-love-story-is-selling-more-tickets-than-shah",
+    "41-degrees-154-balls-still-not-out-smith-drags-australia-87",
+    "poori-aloo-and-halwa-from-the-coach-s-own-hand-gambhir-feeds",
+    "the-bombing-of-havana-reaches-the-un-tonight-security",
+    "one-test-for-iit-medical-and-law-after-class-12-what-nta-has"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T08:39:00+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
