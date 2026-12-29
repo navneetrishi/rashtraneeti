@@ -1,0 +1,338 @@
+[
+ {
+  "photo": {
+   "file": "Bombay_Stock_Exchange_2.jpg",
+   "queries": [
+    {
+     "q": "Bombay Stock Exchange",
+     "caption": "The Bombay Stock Exchange in Mumbai. File photo."
+    }
+   ],
+   "caption": "The Bombay Stock Exchange in Mumbai. File photo.",
+   "crop": ""
+  },
+  "sources": [
+   {
+    "name": "Free Press Journal: 22 stocks face 15% additional margin",
+    "url": "https://www.freepressjournal.in/business/bse-raises-the-bar-for-fo-traders-22-stocks-face-15-additional-margin-from-january-1"
+   },
+   {
+    "name": "The Tribune: BSE to levy 15% additional margin",
+    "url": "https://www.tribuneindia.com/news/bse-clearing-limited/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1"
+   },
+   {
+    "name": "Business Upturn: Vodafone Idea, LIC, SAIL on the list",
+    "url": "https://businessupturn.com/finance/stock-market/bse-clearing-imposes-15-extra-margin-on-22-stocks-including-vodafone-idea-lic-sail-and-canara-bank-from-1-january-2027/"
+   }
+  ],
+  "region": "national",
+  "section": "business",
+  "category": "Markets",
+  "importance": 3,
+  "illustration": {
+   "kind": "chart",
+   "hue": 0
+  },
+  "headline": "Trade futures in Vodafone Idea, LIC or SAIL? From January 1 BSE wants 15% more money up front on 22 stocks",
+  "dek": "These are stocks where the ten biggest clients hold too large a share of the bets. If you only buy and hold shares, nothing changes for you",
+  "body": [
+   "If you trade futures and options on the BSE, open your list of positions before the New Year party begins. From January 1, 2027, you will need more money in your account to hold some of them.",
+   "BSE's clearing company said on Tuesday that it will take an extra 15 per cent exposure margin on 22 stocks in the derivatives segment. The names include Vodafone Idea, LIC, SAIL, Canara Bank, Bandhan Bank, Biocon, Ambuja Cements, Adani Energy Solutions and APL Apollo Tubes. The full list is in the circular on the exchange's website.",
+   "Margin is the deposit you keep with your broker to be allowed to trade. In simple terms, on a position worth Rs 5 lakh, an extra 15 per cent means about Rs 75,000 more to be kept aside. The money is not a fee, and you get it back when you close the trade, but until then it is stuck.",
+   "Why these 22? The exchange looks at how much of the total permitted bets in a stock is held by the ten biggest clients. If it is more than 20 per cent, the stock goes on the list. The worry is simple. When a few big players hold most of the bets and one of them gets into trouble, prices can swing wildly, and small traders are hurt first.",
+   "The rule starts right after the December contracts end and stays until the January 2027 contracts expire. The list is made from three months of data and will be checked every month, so stocks can come in and go out.",
+   "Some of these stocks may already have another surveillance margin on them. In that case you will not pay both. The higher one will apply.",
+   "What should you do now? Check with your broker how much extra is needed on your open positions, because brokers can close a trade if the margin falls short. If you don't want to bring in more money, cut the size of the trade yourself, calmly, before someone else does it for you.",
+   "And if you hold these shares in your demat account for the long term, relax. This rule is for derivatives, not for delivery. It also does not mean that something is wrong with the company. This is information, not investment advice."
+  ],
+  "hindi": {
+   "headline": "वोडाफ़ोन आइडिया, LIC, SAIL में फ़्यूचर करते हैं? 1 जनवरी से 15% ज़्यादा पैसा लगेगा",
+   "dek": "BSE ने 22 शेयरों पर अतिरिक्त मार्जिन लगाया. सिर्फ़ शेयर ख़रीदकर रखते हैं, तो आप पर कोई असर नहीं",
+   "body": [
+    "BSE पर फ़्यूचर-ऑप्शन करते हैं, तो नए साल के जश्न से पहले अपने सौदे देख लीजिए. 1 जनवरी 2027 से कुछ सौदे रखने के लिए खाते में ज़्यादा पैसा चाहिए होगा.",
+    "BSE की क्लियरिंग कंपनी ने मंगलवार को बताया कि 22 शेयरों के डेरिवेटिव सौदों पर 15 फ़ीसदी अतिरिक्त एक्सपोज़र मार्जिन लगेगा. इनमें वोडाफ़ोन आइडिया, LIC, SAIL, केनरा बैंक, बंधन बैंक, बायोकॉन, अंबुजा सीमेंट, अडानी एनर्जी सॉल्यूशंस और APL अपोलो ट्यूब्स शामिल हैं. पूरी लिस्ट एक्सचेंज की वेबसाइट पर सर्कुलर में है.",
+    "मार्जिन वह पैसा है जो सौदा करने के लिए ब्रोकर के पास जमा रखना पड़ता है. मोटे तौर पर समझिए: 5 लाख रुपये का सौदा है, तो 15 फ़ीसदी के हिसाब से क़रीब 75,000 रुपये और रखने होंगे. यह फ़ीस नहीं है. सौदा बंद होने पर पैसा वापस मिल जाता है, लेकिन तब तक फंसा रहता है.",
+    "यही 22 शेयर क्यों? एक्सचेंज देखता है कि किसी शेयर में जितने सौदों की इजाज़त है, उसका कितना हिस्सा दस सबसे बड़े ग्राहकों के पास है. यह 20 फ़ीसदी से ज़्यादा हुआ, तो शेयर लिस्ट में आ जाता है. डर यह है कि कुछ बड़े खिलाड़ियों के पास ज़्यादा सौदे हों और उनमें से एक फंस जाए, तो भाव तेज़ी से ऊपर-नीचे होंगे. सबसे पहले चोट छोटे ट्रेडर को लगेगी.",
+    "नियम दिसंबर के सौदे ख़त्म होते ही शुरू होगा और जनवरी 2027 की एक्सपायरी तक चलेगा. लिस्ट तीन महीने के आंकड़ों से बनती है और हर महीने देखी जाएगी. यानी शेयर इसमें आते-जाते रहेंगे.",
+    "कुछ शेयरों पर पहले से निगरानी वाला मार्जिन लगा हो सकता है. तब दोनों नहीं देने होंगे. जो ज़्यादा है, वही लगेगा.",
+    "अभी क्या करें? ब्रोकर से पूछिए कि आपके खुले सौदों पर कितना और पैसा चाहिए. मार्जिन कम पड़ा, तो ब्रोकर सौदा काट सकता है. और पैसा नहीं लगाना, तो ख़ुद आराम से सौदा छोटा कर लीजिए.",
+    "ये शेयर आपके डीमैट खाते में लंबे समय के लिए पड़े हैं, तो बेफ़िक्र रहिए. नियम डेरिवेटिव के लिए है, डिलीवरी के लिए नहीं. इसका मतलब यह भी नहीं कि कंपनी में कोई गड़बड़ है. यह जानकारी है, निवेश की सलाह नहीं."
+   ]
+  }
+ },
+ {
+  "photo": {
+   "file": "D_gate_Entrance_of_the_Supreme_Court,_New_Delhi.jpg",
+   "queries": [
+    {
+     "q": "Supreme Court of India building",
+     "caption": "The Supreme Court in New Delhi. File photo."
+    }
+   ],
+   "caption": "An entrance of the Supreme Court in New Delhi. File photo.",
+   "crop": ""
+  },
+  "sources": [
+   {
+    "name": "Deccan Herald: Supreme Court rejects six-year-old cheque-bounce complaint",
+    "url": "https://www.deccanherald.com/india/supreme-court-rejects-six-year-old-cheque-bounce-complaint-says-pursuing-futile-cases-cannot-extend-limitation-4271056"
+   },
+   {
+    "name": "LiveLaw: Premature complaint won't save limitation",
+    "url": "https://www.livelaw.in/top-stories/s138-ni-act-prosecution-of-premature-complaint-wont-save-limitation-for-fresh-complaint-supreme-court-562863"
+   },
+   {
+    "name": "LawChakra: Limitation runs from premature complaint dismissal",
+    "url": "https://lawchakra.in/supreme-court/cheque-bounce-limitation/"
+   }
+  ],
+  "region": "national",
+  "section": "india",
+  "category": "Courts",
+  "importance": 3,
+  "illustration": {
+   "kind": "dome",
+   "hue": 200
+  },
+  "headline": "Case filed a few days too early, cheque-bounce fight lost six years later: what the Supreme Court's order means for you",
+  "dek": "The complaint was filed before the 15-day wait was over. The complainant kept fighting that instead of filing again, and the clock kept running",
+  "body": [
+   "Someone gives you a cheque, the bank returns it, and you are angry. You want to go to court the next day. Don't. A Supreme Court order now being widely discussed shows how costly a few days' hurry can be.",
+   "In this case the complainant filed a cheque-bounce case in November 2019, within nine days of the notice. The law says you must give the other side 15 days to pay after they get your notice. Only when those days are over can you file. So the complaint was premature, and in October 2021 the magistrate's court threw it out for that reason.",
+   "At that point the answer was a fresh complaint, with a request to excuse the delay. That was not done. The dismissal itself was challenged instead, and that went on for years. A fresh complaint came only in September 2025. The magistrate rejected it in March 2026, saying the delay was not explained. The High Court then let the case go ahead.",
+   "The Supreme Court has now reversed that. Justices J.B. Pardiwala and K. Vinod Chandran said the clock for a fresh complaint started on the day the first one was dismissed in 2021. Fighting a case that had no future does not stop the clock.",
+   "So the cheque case is over, without any court ever deciding whether the money was owed.",
+   "How do you keep yourself safe? Remember four dates. Send a written notice within 30 days of learning from the bank that the cheque has bounced. Give 15 days from the day the other person receives it. If the money does not come, file the complaint within one month after that. And keep the bank memo, the postal receipt and the delivery proof together in one file.",
+   "What if you have already filed too early? Speak to a lawyer at once about filing again, with a proper reason for the delay. Courts can excuse a delay if you explain it, but they want to see that you acted quickly once you knew.",
+   "The order was passed on December 11. Lawyers point out that it deals with complaints filed too early, so it may not fit every kind of delay. But the lesson is for everyone: in a cheque case, the calendar matters as much as the cheque."
+  ],
+  "hindi": {
+   "headline": "कुछ दिन की जल्दबाज़ी, छह साल बाद हारा चेक बाउंस केस: सुप्रीम कोर्ट के आदेश से सीखिए",
+   "dek": "15 दिन का इंतज़ार पूरा होने से पहले ही केस कर दिया था. दोबारा केस करने के बजाय उसी को लड़ते रहे और समय निकल गया",
+   "body": [
+    "किसी ने आपको चेक दिया और बैंक ने लौटा दिया. ग़ुस्सा आना तय है. मन करता है कि अगले ही दिन कोर्ट पहुंच जाएं. ऐसा मत कीजिए. सुप्रीम कोर्ट के एक आदेश की इन दिनों काफ़ी चर्चा है. उससे पता चलता है कि कुछ दिन की जल्दबाज़ी कितनी भारी पड़ सकती है.",
+    "इस मामले में शिकायत करने वाले ने नवंबर 2019 में, नोटिस के नौ दिन के अंदर ही, चेक बाउंस का केस कर दिया. क़ानून कहता है कि नोटिस मिलने के बाद सामने वाले को पैसा देने के लिए 15 दिन देने होंगे. उसके बाद ही केस हो सकता है. इसलिए अक्टूबर 2021 में मजिस्ट्रेट कोर्ट ने केस ख़ारिज कर दिया, क्योंकि वह समय से पहले किया गया था.",
+    "तब वह नया केस कर सकते थे और कोर्ट से देरी माफ़ करने को कह सकते थे. उन्होंने ऐसा नहीं किया. वह ख़ारिज होने के आदेश को ही सालों तक चुनौती देते रहे. नया केस सितंबर 2025 में किया. मार्च 2026 में मजिस्ट्रेट ने उसे भी लौटा दिया, क्योंकि देरी की वजह नहीं बताई गई थी. फिर हाईकोर्ट ने उन्हें आगे बढ़ने दिया.",
+    "अब सुप्रीम कोर्ट ने वह फ़ैसला पलट दिया है. जस्टिस जेबी पारदीवाला और जस्टिस के विनोद चंद्रन ने कहा कि नए केस की घड़ी 2021 में ही चल पड़ी थी, जिस दिन पहला केस ख़ारिज हुआ. जिस लड़ाई का कोई मतलब नहीं था, उसे लड़ते रहने से घड़ी नहीं रुकती.",
+    "यानी चेक का केस ख़त्म. पैसा बनता था या नहीं, यह किसी कोर्ट ने तय ही नहीं किया.",
+    "आप कैसे बचें? चार बातें याद रखिए. बैंक से चेक बाउंस की जानकारी मिलने के 30 दिन के अंदर लिखित नोटिस भेजिए. सामने वाले को नोटिस मिलने के दिन से 15 दिन दीजिए. पैसा न आए, तो उसके बाद एक महीने के अंदर केस कीजिए. बैंक की पर्ची, डाक की रसीद और डिलीवरी का सबूत एक ही फ़ाइल में रखिए.",
+    "और अगर आप जल्दी में केस कर चुके हैं? तो तुरंत वकील से मिलकर नया केस करने की बात कीजिए और देरी की सही वजह लिखिए. कोर्ट देरी माफ़ कर सकता है, लेकिन वह देखता है कि पता चलने के बाद आपने फुर्ती दिखाई या नहीं.",
+    "यह आदेश 11 दिसंबर का है. वकीलों का कहना है कि यह समय से पहले किए गए केस के बारे में है, इसलिए हर तरह की देरी पर लागू नहीं होगा. पर सबक़ सबके लिए है: चेक के केस में कैलेंडर भी उतना ही ज़रूरी है जितना चेक."
+   ]
+  }
+ },
+ {
+  "photo": {
+   "file": "Dehradun-Uttarakhand.jpg",
+   "queries": [
+    {
+     "q": "Dehradun garden",
+     "caption": "Dehradun, Uttarakhand. File photo."
+    },
+    {
+     "q": "Droupadi Murmu Dehradun",
+     "caption": "President Droupadi Murmu in Dehradun. File photo."
+    },
+    {
+     "q": "Dehradun valley",
+     "caption": "Dehradun, Uttarakhand. File photo."
+    }
+   ],
+   "caption": "A view of a garden path in Dehradun, not the new park. File photo.",
+   "crop": ""
+  },
+  "sources": [
+   {
+    "name": "ThePrint: President Murmu inaugurates Rashtrapati Udyan",
+    "url": "https://theprint.in/india/president-murmu-inaugurates-rashtrapati-udyan-in-dehradun/3139460/"
+   },
+   {
+    "name": "ThePrint Hindi: Opens to public from January 1, ticket Rs 20",
+    "url": "https://hindi.theprint.in/report/presidential-garden-in-dehradun-to-open-to-the-public-from-january-1-tickets-priced-at-%E2%82%B920/1112060/"
+   },
+   {
+    "name": "ETV Bharat: Key attractions of Rashtrapati Udyan",
+    "url": "https://www.etvbharat.com/en/state/president-droupadi-murmu-inaugurates-132-acre-rashtrapati-udyan-in-dehradun-know-its-key-attractions-enn26122902635"
+   }
+  ],
+  "region": "uttarakhand",
+  "section": "india",
+  "category": "Travel",
+  "importance": 3,
+  "illustration": {
+   "kind": "dome",
+   "hue": 110
+  },
+  "headline": "Dehradun's new 132-acre park is yours from New Year's Day: Rs 20 ticket, gates open at 6 am, and online booking has begun",
+  "dek": "President Murmu opened Rashtrapati Udyan on Tuesday. It has nine gardens, a 2.7-km track, a waterfall and an open-air theatre",
+  "body": [
+   "Want to start 2027 with a walk among trees? President Droupadi Murmu inaugurated Rashtrapati Udyan on Dehradun's Rajpur Road on Tuesday, and from January 1 anyone can go in. All you need is a ticket of Rs 20.",
+   "The park is spread over 132 acres inside Rashtrapati Niketan, the President's retreat in the city. The foundation stone was laid in June 2025, so it has come up in about a year and a half.",
+   "In winter the gates will be open from 6 am to 8 pm. In summer it will be 5 am to 9 pm. You can book online at visit.rashtrapatibhavan.gov.in, where booking opened on Tuesday. If you don't like doing things online, there are ticket counters at the park as well.",
+   "What is there to see? The heart of the park is a set of nine small gardens based on the journey of life. There is a 2,700-metre track for walking, jogging and cycling, and an 840-metre boardwalk. Children will head for the butterfly dome and the waterfall. There is a yoga pavilion too, and viewing decks for those who want a good photo.",
+   "An open-air theatre can seat 700 to 800 people, depending on which figure you go by. One corner displays quotes from India's Presidents. When you get tired, there are two cafes, Mitti Cafe and Saras Shakti Cafe, which the President also opened on Tuesday.",
+   "She was received by Governor Dhal Singh Bisen and Chief Minister Pushkar Singh Dhami. During the visit she also met children at the national institute for people with visual disabilities, which is close by on the same road.",
+   "A few tips if you are planning to go on the first. January 1 is a holiday mood day and Mussoorie traffic uses Rajpur Road, so expect jams. Go early in the morning, when it is quiet and the air is clean. Book online to skip the queue. Wear warm clothes, because Dehradun mornings are cold now. And leave the plastic at home.",
+   "For the people of the city this is more than a tourist spot. Dehradun has been losing its green patches to buildings for years. A big public park, open morning and evening for Rs 20, is a good way to begin the year."
+  ],
+  "hindi": {
+   "headline": "देहरादून का 132 एकड़ का पार्क नए साल से आपके लिए: टिकट 20 रुपये, ऑनलाइन बुकिंग शुरू",
+   "dek": "राष्ट्रपति मुर्मू ने मंगलवार को राष्ट्रपति उद्यान का उद्घाटन किया. नौ बगीचे, 2.7 किमी का ट्रैक, झरना और ओपन थिएटर भी",
+   "body": [
+    "2027 की शुरुआत पेड़ों के बीच सैर से करनी है? राष्ट्रपति द्रौपदी मुर्मू ने मंगलवार को देहरादून के राजपुर रोड पर राष्ट्रपति उद्यान का उद्घाटन कर दिया. 1 जनवरी से यहां कोई भी जा सकता है. बस 20 रुपये का टिकट लेना होगा.",
+    "यह पार्क 132 एकड़ में है और राष्ट्रपति निकेतन के अंदर बना है. इसकी नींव जून 2025 में रखी गई थी. यानी क़रीब डेढ़ साल में यह तैयार हो गया.",
+    "सर्दियों में पार्क सुबह 6 से रात 8 बजे तक खुलेगा. गर्मियों में सुबह 5 से रात 9 बजे तक. टिकट visit.rashtrapatibhavan.gov.in पर बुक कर सकते हैं. बुकिंग मंगलवार से शुरू हो गई है. ऑनलाइन नहीं करना, तो पार्क में टिकट काउंटर भी हैं.",
+    "देखने को क्या है? पार्क के बीच में नौ छोटे बगीचे हैं, जो जीवन के सफ़र की थीम पर बने हैं. टहलने, दौड़ने और साइकिल चलाने के लिए 2,700 मीटर का ट्रैक है. 840 मीटर का लकड़ी जैसा रास्ता यानी बोर्डवॉक भी है. बच्चों को तितलियों वाला डोम और झरना पसंद आएगा. योग के लिए अलग जगह है. फ़ोटो खींचने वालों के लिए व्यूइंग डेक हैं.",
+    "खुले आसमान के नीचे एक थिएटर है. इसमें 700 से 800 लोग बैठ सकते हैं, आंकड़ा दोनों तरह का बताया गया है. एक कोने में देश के राष्ट्रपतियों की कही बातें लिखी हैं. थक जाएं, तो मिट्टी कैफ़े और सरस शक्ति कैफ़े हैं. राष्ट्रपति ने मंगलवार को इनका भी उद्घाटन किया.",
+    "राष्ट्रपति का स्वागत राज्यपाल धाल सिंह बिसेन और मुख्यमंत्री पुष्कर सिंह धामी ने किया. वह दृष्टिबाधित लोगों के राष्ट्रीय संस्थान के बच्चों से भी मिलीं.",
+    "पहली तारीख़ को जाने का मन है, तो कुछ बातें ध्यान रखें. उस दिन भीड़ होगी और मसूरी की गाड़ियां भी राजपुर रोड से जाती हैं, इसलिए जाम मिल सकता है. सुबह जल्दी जाइए. लाइन से बचना है, तो ऑनलाइन बुक कर लीजिए. गर्म कपड़े पहनिए, देहरादून की सुबह अभी ठंडी है. और प्लास्टिक घर पर छोड़ दीजिए.",
+    "शहर के लोगों के लिए यह सिर्फ़ घूमने की जगह नहीं है. देहरादून में सालों से हरियाली की जगह मकान बनते जा रहे हैं. ऐसे में 20 रुपये में सुबह-शाम खुला इतना बड़ा पार्क, साल की अच्छी शुरुआत है."
+   ]
+  }
+ },
+ {
+  "photo": {
+   "file": "Mumbai_03-2016_41_Bombay_High_Court.jpg",
+   "queries": [
+    {
+     "q": "Bombay High Court",
+     "caption": "The Bombay High Court in Mumbai. File photo."
+    }
+   ],
+   "caption": "The Bombay High Court building seen across the Oval Maidan in Mumbai. File photo.",
+   "crop": ""
+  },
+  "sources": [
+   {
+    "name": "UNI: Maharashtra cabinet clears 3,313 posts for Bombay High Court",
+    "url": "https://www.uniindia.com/west-india/maha-cabinet-clears-key-proposals/292999"
+   },
+   {
+    "name": "National Herald: Bike-taxi aggregators get another year",
+    "url": "https://www.nationalheraldindia.com/national/maharashtra-gives-bike-taxi-aggregators-another-year-to-switch-to-electric-vehicles"
+   },
+   {
+    "name": "Prahaar: Six big cabinet decisions",
+    "url": "https://www.prahaar.in/2026/12/29/maharashtra-cabinet-6-major-decisions-2026/"
+   },
+   {
+    "name": "Dainik Prabhat: Six decisions of the cabinet",
+    "url": "https://www.dainikprabhat.com/maharashtra-cabinet-six-major-decisions-december-29-2026"
+   }
+  ],
+  "region": "maharashtra",
+  "section": "politics",
+  "category": "Governance",
+  "importance": 3,
+  "illustration": {
+   "kind": "dome",
+   "hue": 25
+  },
+  "headline": "Your petrol bike taxi in Mumbai gets one more year, and the Bombay High Court gets 3,313 new posts: Fadnavis cabinet's last list of 2026",
+  "dek": "Solar panels will also go up on 3,291 government buildings. Companies were to move bike taxis to electric, but said they were not ready",
+  "body": [
+   "If you use a bike taxi to beat Mumbai's traffic, your ride is safe for now. The Maharashtra cabinet, led by Chief Minister Devendra Fadnavis, decided on Tuesday to give companies one more year to move their bike taxis to electric vehicles.",
+   "The state's rules want app-based bike taxis to run on electric two-wheelers. The companies said they were finding it hard to switch in time. The State Transport Authority had backed an extension at its meeting on December 14, and the cabinet has now agreed. In October the government had spoken of July 2027 as the date for going fully electric. How the extra year fits with that date should be clear when the amended rules come out.",
+   "The bigger number of the day is 3,313. That is how many new posts the cabinet has approved for the Bombay High Court: 306 in Group A, 420 in Group B, 1,542 in Group C and 1,045 in Group D. If you are looking for a government job, keep an eye on the High Court's website. The posts have only been approved so far, and applications will start after an advertisement.",
+   "More staff also means something for people with cases. Files, orders and certified copies move through these desks, and empty chairs are one reason they move slowly.",
+   "The cabinet also cleared about Rs 409.65 crore for solar power on 3,291 government buildings. Similar projects will come up on 910 semi-government buildings. The idea is that offices should make their own electricity and cut their bills.",
+   "There were other decisions too. The state will set up an authority to handle the money companies spend on social work, known as CSR funds. A plot in the industrial area at Talawade in Pune will be used for education. And a committee named after RSS founder Dr K.B. Hedgewar's birth centenary will get land free of cost, a decision that may draw questions from the opposition.",
+   "This was described as the cabinet's last meeting of the year. Six main decisions were listed. For most people in the state, the two that matter are the simplest: the bike taxi will still come when you call it, and a few thousand young people have a new set of jobs to prepare for."
+  ],
+  "hindi": {
+   "headline": "मुंबई की पेट्रोल बाइक टैक्सी को एक साल और, बॉम्बे हाईकोर्ट में 3,313 नए पद",
+   "dek": "फडणवीस कैबिनेट का फ़ैसला. 3,291 सरकारी इमारतों पर सोलर भी लगेगा",
+   "body": [
+    "मुंबई के जाम से बचने के लिए बाइक टैक्सी लेते हैं? तो अभी फ़िक्र मत कीजिए. मुख्यमंत्री देवेंद्र फडणवीस की कैबिनेट ने मंगलवार को कंपनियों को एक साल और दे दिया है. इस दौरान उन्हें अपनी बाइक टैक्सी इलेक्ट्रिक करनी होंगी.",
+    "राज्य का नियम है कि ऐप वाली बाइक टैक्सी इलेक्ट्रिक हों. कंपनियों ने कहा कि इतनी जल्दी बदलना मुश्किल है. राज्य परिवहन प्राधिकरण ने 14 दिसंबर की बैठक में समय बढ़ाने की सिफ़ारिश की थी. अब कैबिनेट ने हां कह दी. अक्टूबर में सरकार ने पूरी तरह इलेक्ट्रिक होने के लिए जुलाई 2027 की बात कही थी. नया एक साल उससे कैसे जुड़ेगा, यह नियम छपने पर साफ़ होगा.",
+    "दिन का सबसे बड़ा आंकड़ा 3,313 है. बॉम्बे हाईकोर्ट के लिए इतने नए पद मंज़ूर हुए हैं. ग्रुप A में 306, ग्रुप B में 420, ग्रुप C में 1,542 और ग्रुप D में 1,045 पद हैं. सरकारी नौकरी की तैयारी कर रहे हैं, तो हाईकोर्ट की वेबसाइट देखते रहिए. अभी सिर्फ़ पद मंज़ूर हुए हैं. आवेदन विज्ञापन आने के बाद शुरू होंगे.",
+    "जिनके केस चल रहे हैं, उनके लिए भी यह अच्छी ख़बर है. फ़ाइल, आदेश और उनकी कॉपी इन्हीं कर्मचारियों के हाथ से निकलती है. कुर्सी ख़ाली हो, तो काम धीमा होता है.",
+    "कैबिनेट ने 3,291 सरकारी इमारतों पर सोलर लगाने के लिए क़रीब 409.65 करोड़ रुपये भी मंज़ूर किए. 910 अर्ध-सरकारी इमारतों पर भी ऐसे ही प्रोजेक्ट लगेंगे. सोच यह है कि दफ़्तर अपनी बिजली ख़ुद बनाएं और बिल घटे.",
+    "कुछ और फ़ैसले भी हुए. कंपनियां समाज के काम पर जो पैसा ख़र्च करती हैं, यानी CSR फंड, उसके लिए एक प्राधिकरण बनेगा. पुणे के तलवड़े में औद्योगिक इलाक़े का एक प्लॉट पढ़ाई के काम आएगा. RSS के संस्थापक डॉ. हेडगेवार की जन्म शताब्दी के नाम पर बनी सेवा समिति को मुफ़्त ज़मीन मिलेगी. इस पर विपक्ष सवाल उठा सकता है.",
+    "इसे साल की आख़िरी कैबिनेट बैठक बताया गया है. आम लोगों के लिए दो बातें सबसे अहम हैं. बुलाने पर बाइक टैक्सी अब भी आएगी, और हज़ारों युवाओं के पास तैयारी के लिए नई नौकरियां हैं."
+   ]
+  },
+  "translation": {
+   "headline": "पेट्रोल बाईक टॅक्सीला आणखी एक वर्ष, मुंबई उच्च न्यायालयात ३,३१३ नवी पदे",
+   "dek": "फडणवीस मंत्रिमंडळाचा निर्णय. ३,२९१ सरकारी इमारतींवर सौर पॅनेलही बसणार",
+   "body": [
+    "मुंबईच्या वाहतूक कोंडीतून सुटका म्हणून तुम्ही बाईक टॅक्सी वापरता? मग सध्या काळजी नको. मुख्यमंत्री देवेंद्र फडणवीस यांच्या मंत्रिमंडळाने मंगळवारी कंपन्यांना आणखी एक वर्ष दिले आहे. या काळात त्यांना बाईक टॅक्सी इलेक्ट्रिक कराव्या लागतील.",
+    "ॲपवरच्या बाईक टॅक्सी इलेक्ट्रिक असाव्यात, असा राज्याचा नियम आहे. इतक्या लवकर बदल करणे अवघड असल्याचे कंपन्यांनी सांगितले. राज्य परिवहन प्राधिकरणाने १४ डिसेंबरच्या बैठकीत मुदत वाढवण्याची शिफारस केली होती. आता मंत्रिमंडळाने ती मान्य केली. ऑक्टोबरमध्ये सरकारने पूर्णपणे इलेक्ट्रिक होण्यासाठी जुलै २०२७ची तारीख सांगितली होती. नवे वर्ष त्यात कसे बसते, हे सुधारित नियम आल्यावर कळेल.",
+    "दिवसातला सर्वात मोठा आकडा ३,३१३ आहे. मुंबई उच्च न्यायालयासाठी एवढी नवी पदे मंजूर झाली. गट अ मध्ये ३०६, गट ब मध्ये ४२०, गट क मध्ये १,५४२ आणि गट ड मध्ये १,०४५ पदे आहेत. सरकारी नोकरीची तयारी करत असाल, तर न्यायालयाच्या संकेतस्थळावर लक्ष ठेवा. सध्या फक्त पदे मंजूर झाली आहेत. अर्ज जाहिरात आल्यानंतर सुरू होतील.",
+    "ज्यांचे खटले सुरू आहेत, त्यांच्यासाठीही ही चांगली बातमी आहे. फाईल, आदेश आणि त्यांच्या प्रती याच कर्मचाऱ्यांच्या हातून जातात. खुर्ची रिकामी असेल तर काम मंदावते.",
+    "३,२९१ सरकारी इमारतींवर सौर ऊर्जा प्रकल्पांसाठी सुमारे ४०९.६५ कोटी रुपयेही मंजूर झाले. ९१० निमसरकारी इमारतींवरही असे प्रकल्प होतील. कार्यालयांनी आपली वीज स्वतः तयार करावी आणि बिल कमी व्हावे, हा हेतू आहे.",
+    "आणखी काही निर्णय झाले. कंपन्या समाजकार्यावर खर्च करतात त्या CSR निधीसाठी एक प्राधिकरण स्थापन होईल. पुण्यातील तळवडे येथील एमआयडीसीचा भूखंड शिक्षणासाठी वापरला जाईल. डॉ. हेडगेवार जन्मशताब्दी सेवा समितीला मोफत जमीन मिळणार आहे. यावर विरोधक प्रश्न विचारू शकतात.",
+    "ही वर्षातली शेवटची मंत्रिमंडळ बैठक असल्याचे सांगितले गेले. सामान्य माणसासाठी दोन गोष्टी महत्त्वाच्या आहेत. बोलावल्यावर बाईक टॅक्सी अजूनही येईल, आणि हजारो तरुणांसमोर तयारीसाठी नव्या नोकऱ्या आहेत."
+   ]
+  }
+ },
+ {
+  "photo": {
+   "file": "",
+   "queries": [
+    {
+     "q": "smartphone payment India",
+     "caption": "A mobile phone payment in India. File photo."
+    },
+    {
+     "q": "QR code payment India shop",
+     "caption": "A QR code for payments at a shop in India. File photo."
+    }
+   ],
+   "caption": "",
+   "crop": ""
+  },
+  "sources": [
+   {
+    "name": "Inc42: MeitY proposes rules for AI agents making payments",
+    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+   },
+   {
+    "name": "Elets eGov: Consultation open till January 31",
+    "url": "https://egov.eletsonline.com/2026/12/meity-ai-framework-consultation-paper/"
+   },
+   {
+    "name": "ANI: Proposed AI framework sparks debate",
+    "url": "https://www.aninews.in/news/national/general-news/meity8217s-proposed-ai-framework-sparks-debate-among-legal-experts-over-accountability-innovation-and-human-oversight20261229172858/"
+   },
+   {
+    "name": "Startup Fortune: Who is liable when AI agents overstep",
+    "url": "https://startupfortune.com/india-asks-who-is-liable-when-ai-agents-make-payments-and-overstep/"
+   }
+  ],
+  "region": "national",
+  "section": "tech",
+  "category": "AI",
+  "importance": 3,
+  "illustration": {
+   "kind": "chart",
+   "hue": 260
+  },
+  "headline": "Your AI helper books the wrong ticket with your money. Who pays? The government is asking you, and you have till January 31",
+  "dek": "A draft paper on AI rules talks of a 'kill switch', a human yes before big payments and a record of every step. Experts are already arguing over it",
+  "body": [
+   "Imagine telling an AI app on your phone, \"book me a cheap train to Patna\", and it buys three tickets for the wrong date. The money has gone from your account. You did not press the button. So whose mistake is it?",
+   "The Union IT ministry has put this very question to the country. Its draft paper, \"Regulatory Framework for Artificial Intelligence in India\", came out on December 24. It runs to about 20 pages, asks 26 questions, and anyone can reply until January 31, 2027. On Tuesday, legal experts were busy debating it.",
+   "The paper gives special attention to AI agents. These are programs that don't just answer you but do things for you: pay a bill, share your details, say yes to a form. More apps are starting to offer this.",
+   "What safeguards are being thought of? The agent should have an identity that can be checked, so you know who is acting in your name. You should be able to take back the permission you gave. Every action should be recorded. For big decisions, a human should say yes first. And there should be a kill switch, a way to stop the agent at once.",
+   "One thing the paper does not settle is who will pay when an agent goes too far. Is it you, the app company, the bank, or the firm that built the AI? It asks for views instead. This is where the experts differ. Some want clear responsibility before these tools spread. Others worry that heavy rules will hurt small Indian startups the most.",
+   "Remember that nothing has become law yet. No app has to change anything tomorrow. This is a list of ideas and questions, and the final rules could look different.",
+   "If you want to be heard, send your reply on the government's MyGov website. You don't have to be an engineer. If you have lost money to a wrong auto-payment, that experience is exactly what such a paper needs.",
+   "Until there are rules, use common sense. Don't give any AI app open access to your main bank account. Keep a small amount in a separate wallet for it, set a low limit, and turn on alerts. Never share your UPI PIN or OTP with an app or a chatbot, however helpful it sounds."
+  ],
+  "hindi": {
+   "headline": "AI ने आपके पैसे से ग़लत टिकट कटा दिया, पैसा कौन देगा? सरकार ने आपसे पूछा है",
+   "dek": "AI के नियमों पर ड्राफ़्ट आया है. बड़े पेमेंट से पहले इंसान की हां और 'किल स्विच' की बात है. राय 31 जनवरी तक दे सकते हैं",
+   "body": [
+    "सोचिए, आपने फ़ोन के AI ऐप से कहा, \"पटना का सस्ता टिकट बुक कर दो\". उसने ग़लत तारीख़ के तीन टिकट कटा दिए. पैसा खाते से निकल गया, जबकि बटन आपने नहीं दबाया. अब ग़लती किसकी है?",
+    "केंद्र के IT मंत्रालय ने यही सवाल देश के सामने रखा है. AI के नियमों पर उसका ड्राफ़्ट 24 दिसंबर को आया. क़रीब 20 पन्नों में 26 सवाल पूछे गए हैं. 31 जनवरी 2027 तक कोई भी जवाब भेज सकता है. मंगलवार को क़ानून के जानकारों में इस पर बहस चलती रही.",
+    "ड्राफ़्ट में AI एजेंट पर ख़ास ध्यान है. ये ऐसे प्रोग्राम हैं जो सिर्फ़ जवाब नहीं देते, आपके लिए काम भी करते हैं. बिल भरना, आपकी जानकारी किसी को देना, किसी फ़ॉर्म पर हां कहना. अब ज़्यादा ऐप ऐसी सुविधा देने लगे हैं.",
+    "बचाव के लिए क्या सोचा गया है? एजेंट की पहचान जांची जा सके, ताकि पता हो कि आपके नाम पर कौन काम कर रहा है. आप दी हुई इजाज़त वापस ले सकें. हर काम का रिकॉर्ड रहे. बड़े फ़ैसले से पहले इंसान हां कहे. और एक \"किल स्विच\" हो, जिससे एजेंट को तुरंत रोका जा सके.",
+    "एजेंट हद पार कर दे, तो पैसा कौन भरेगा? यह ड्राफ़्ट में तय नहीं है. आप, ऐप कंपनी, बैंक या AI बनाने वाली कंपनी? मंत्रालय ने इस पर राय मांगी है. जानकार भी यहीं बंटे हुए हैं. कुछ चाहते हैं कि पहले ज़िम्मेदारी तय हो. कुछ को डर है कि सख़्त नियमों से छोटे भारतीय स्टार्टअप सबसे ज़्यादा परेशान होंगे.",
+    "याद रखिए, अभी कोई क़ानून नहीं बना है. किसी ऐप को कल से कुछ बदलना नहीं है. ये अभी सुझाव और सवाल हैं. आख़िरी नियम अलग हो सकते हैं.",
+    "अपनी बात रखनी है, तो सरकार की MyGov वेबसाइट पर जवाब भेजिए. इसके लिए इंजीनियर होना ज़रूरी नहीं. ग़लत ऑटो-पेमेंट में आपका पैसा गया है, तो आपका अनुभव ही सबसे काम का है.",
+    "जब तक नियम नहीं आते, थोड़ी समझदारी रखिए. किसी AI ऐप को अपने मुख्य बैंक खाते की खुली छूट मत दीजिए. उसके लिए अलग वॉलेट में थोड़े पैसे रखिए, लिमिट कम रखिए और अलर्ट चालू रखिए. UPI PIN या OTP किसी ऐप या चैटबॉट को कभी मत बताइए."
+   ]
+  }
+ }
+]
