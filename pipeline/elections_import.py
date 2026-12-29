@@ -5,11 +5,13 @@
 The workbook needs a sheet "AC Wise Vote Share" with one row per seat: "AC No", "Sample (n)", a column per party
 ("BJP %", "SP %", ... or "BSP", "ASP", ...) and "Undecided % (of all)". Alliance totals, leader and margin are worked out here,
 so formulas in the workbook are not trusted. Seat ranges and chances come from its "Summary" sheet when it has them.
+The Newswalas forecast (elections_forecast.py) is worked out again from the new survey.
 
 Demographic cuts (gender, age, caste, ...): add a sheet named "Cut: Gender" (any name after "Cut:") with the columns
 "AC No", "Group", "Sample (n)" and the same party columns. Every seat page then shows that cut; nothing else has to change.
 
 The workbook itself stays out of the repository, which is public."""
+import datetime as dt
 import json
 import os
 import sys
@@ -74,6 +76,8 @@ def main(state, path, date):
     with open(os.path.join(folder, "survey.json"), "w", encoding="utf-8") as f:
         f.write("{" + ",\n".join(f'"{k}":{line(v)}' for k, v in out.items() if k != "seats")
                 + ',\n"seats":{\n' + ",\n".join(f'"{k}":{line(v)}' for k, v in out["seats"].items()) + "\n}}\n")
+    import elections_forecast
+    elections_forecast.main(state, dt.date.today().isoformat())
     print(f"{len(got)} seats, {sum(s['n'] for s in out['seats'].values()):,} interviews, cuts: {', '.join(out['cuts']) or 'none'}")
 
 
