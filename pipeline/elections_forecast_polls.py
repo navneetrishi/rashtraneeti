@@ -5,35 +5,55 @@
 Reads votes.json (votes by side in every seat, 2017 to 2024) and polls.json (published polls by other agencies), writes
 forecast.json. One rule runs for all seats: no seat and no seat total is ever set or adjusted by hand. When a survey of our own arrives, import it (elections_import.py) and use elections_forecast.py instead.
 
-1. The statewide share of each side is the plain average of the polls in polls.json. 'judgement' in that file, if there, replaces
-   the average for the sides it names with the editor's own view; the side in 'rest' takes what is left of 100 and any other
-   side keeps the poll average. The pages then say so and show the poll average beside it. Seats follow from the shares by the rule below, whatever
-   they come to: never choose shares to reach a number of seats.
+1. The statewide share of each side is an average of the polls in polls.json. A newer poll counts for more: the weight halves
+   every HALF days before the date of the forecast. Sample sizes are not used, because most agencies did not publish them.
+   The shares are never set by hand or chosen to reach a number of seats.
 2. How far a seat stands from the state average is carried over from its last two elections, the 2022 assembly and the 2024
    Lok Sabha. How much to carry over is measured on the round before: the 2022 result fitted on 2017 and the 2019 Lok Sabha.
    In Punjab that is little, because seats moved a great deal, so the forecast keeps most seats fairly close together.
    BSP fought the 2022 election with SAD; its votes there are moved to the others up to what it polled alone in 2024.
 3. Chances come from DRAWS simulated elections. All seats can miss together (STATE points on each side's share), each region
    together (REGION) and each seat alone (LOCAL, the scatter left by the fit in step 2). STATE and REGION are our assumptions.
-   'expect' is the average number of seats in those elections. It differs from a count of leads: a side that is just ahead in
-   many close seats will lose some of them. The pages show the count of leads with 'range' and 'chance' beside it, and give
-   'expect' and 'wide' in the method section. 'range' holds the middle half of the simulated elections, 'wide' the middle
-   two thirds."""
+   'expect' is the average number of seats in those elections, rounded so that the sides add up to all the seats. The pages
+   show it as the projected seats. It is not a count of the seats where a side is ahead: not every lead turns into a win.
+   'regions' and 'moves' (from the winner of 2022 to 2027) are the same average split up, rounded to add up to 'expect'.
+   'range' holds the middle half of the simulated elections, 'wide' the middle two thirds, 'chance' is that of a majority."""
+import datetime as dt
+import itertools
 import json
 import os
 import sys
 
 import numpy as np
 
+import elections
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STATE, REGION, DRAWS = 5.0, 3.0, 40000
+STATE, REGION, HALF, DRAWS = 5.0, 3.0, 60, 40000
+
+
+def add_up(x, rows, cols):
+    """Round a table of averages up or down so that its rows and columns come to the given totals, staying as close as possible."""
+    low = np.floor(x + 1e-9).astype(int)
+    pick = [np.array(p) for p in itertools.product((0, 1), repeat=x.shape[1])]
+    options = [[(low[i] + p, float(((low[i] + p - x[i]) ** 2).sum())) for p in pick if (low[i] + p).sum() == rows[i]] for i in range(len(rows))]
+    best = min((c for c in itertools.product(*options) if (sum(o[0] for o in c) == cols).all()), key=lambda c: sum(o[1] for o in c))
+    return [[int(v) for v in o[0]] for o in best]
+
+
+def hundred(x, places=1):
+    """Round shares so that they still add up to 100."""
+    f = 10 ** places
+    low = np.floor(np.array(x) * f + 1e-9).astype(int)
+    for i in np.argsort(low - np.array(x) * f)[:100 * f - low.sum()]:
+        low[i] += 1
+    return [int(v) if places == 0 else int(v) / f for v in low]
 
 
 def main(state, date):
     folder = os.path.join(ROOT, "data", "elections", state)
     read = lambda f: json.load(open(os.path.join(folder, f), encoding="utf-8"))
-    S, V, polls_file = read("seats.json")["seats"], read("votes.json"), read("polls.json")
-    polls = polls_file["polls"]
+    S, V, polls = read("seats.json")["seats"], read("votes.json"), read("polls.json")["polls"]
     K = V["order"]
     three = K[:3]
     votes = {y: np.array([V["seats"][str(s["no"])][y] for s in S], float) for y in ("2017", "2019", "2022", "2024")}
@@ -53,16 +73,13 @@ def main(state, date):
     now[:, K.index("NDA")] -= move
     now[:, K.index("OTH")] += move
 
-    target = {k: np.mean([p["v"][k] for p in polls]) for k in three}
-    split = [p["v"] for p in polls if p["v"]["PAN"] is not None]
-    rest, pan = 100 - sum(target.values()), sum(v["PAN"] for v in split) / sum(v["PAN"] + v["OTH"] for v in split)
+    day = dt.date.fromisoformat
+    use = np.array([0.5 ** ((day(date) - day(p["date"])).days / HALF) for p in polls])
+    use /= use.sum()
+    target = {k: sum(w * p["v"][k] for w, p in zip(use, polls)) for k in three}
+    split = [(w, p["v"]) for w, p in zip(use, polls) if p["v"]["PAN"] is not None]
+    rest, pan = 100 - sum(target.values()), sum(w * v["PAN"] for w, v in split) / sum(w * (v["PAN"] + v["OTH"]) for w, v in split)
     target = np.array([*target.values(), rest * pan, rest * (1 - pan)])
-
-    poll, own = target, polls_file.get("judgement")
-    if own:
-        target = np.array([own["v"].get(k, x) for k, x in zip(K, poll)])
-        r = K.index(own["rest"])
-        target[r] += 100 - target.sum()
 
     P = target + dev(now) * keep[0] + dev(share["2024"]) * keep[1]
     for _ in range(100):
@@ -90,12 +107,27 @@ def main(state, date):
     e = np.floor(m).astype(int)
     for i in np.argsort(e - m)[:len(S) - e.sum()]:
         e[i] += 1
+    prob = seats[:, :-1] / DRAWS
+    elections.lineup(state)
+    main_sides = list(elections.LINE["main"])
+    was = [elections.side_of(s["r22"]["top"][0][1]) for s in S]
+    was = np.array([k if k in main_sides else "X" for k in was])
+    groups = main_sides + ["X"]
+    to = np.array([[k if k in main_sides else "X"][0] == g for k in big for g in groups]).reshape(len(big), len(groups)).astype(float)
+    table = np.array([prob[at == i].sum(0) for i in range(len(regions))])
+    by_region = add_up(table, [int((at == i).sum()) for i in range(len(regions))], e)
+    table = np.array([prob[was == g].sum(0) @ to for g in groups])
+    moves = add_up(table, [int((was == g).sum()) for g in groups], (e @ to).astype(int))
     chance = {k: pc((won[:, i] >= maj).mean()) for i, k in enumerate(big)}
     chance["none"] = 100 - sum(chance.values())
     band = lambda lo, hi: {k: [int(x) for x in np.percentile(won[:, i], [lo, hi])] for i, k in enumerate(big)}
-    shares = lambda t: {k: round(float(x), 1) for k, x in zip(K, t)}
     out = {"date": date, "expect": dict(zip(big, map(int, e))), "range": band(25, 75), "wide": band(100 / 6, 500 / 6),
-           "chance": chance, "share": shares(target), **({"polls": shares(poll), "judged": [k for k in K[:-1] if k in own["v"] or k == own["rest"]]} if own else {})}
+           "chance": chance, "share": dict(zip(K, hundred(target))), "weights": hundred(use * 100, 0)}
+    out["regions"] = {g: dict(zip(big, x)) for g, x in zip(regions, by_region)}
+    out["moves"] = {g: dict(zip(groups, x)) for g, x in zip(groups, moves)}
+    assert sum(out["expect"].values()) == len(S), "the projected seats must add up"
+    for k, (lo, hi) in out["range"].items():
+        assert lo <= out["expect"][k] <= hi, f"{k}: the projection is outside its range"
     line = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     body = {}
     for i, s in enumerate(S):
