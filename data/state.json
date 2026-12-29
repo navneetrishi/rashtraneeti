@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-20T06:51:28+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T10:44:04+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-20T12:32:50+00:00",
    "mode": "manual",
@@ -2466,6 +2452,39 @@
   },
   {
    "at": "2026-12-29T08:39:00+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T11:37:14+00:00",
+   "mode": "manual",
+   "written": [
+    "not-curfew-but-connectivity-yogi-hands-out-scooters-in",
+    "those-who-keep-talking-don-t-want-an-alliance-akhilesh-says",
+    "a-remark-between-class-10-girls-and-two-days-later-a-school",
+    "cars-are-leaving-the-old-dehradun-road-meerut-s-siwaya-toll",
+    "last-wanted-man-in-kanpur-parking-murder-caught-after",
+    "kashi-s-new-cricket-stadium-may-open-on-january-16-with-pm",
+    "bucket-mug-and-a-bath-on-the-roof-of-a-moving-car-rs-5-100",
+    "samrat-choudhary-goes-to-the-golden-temple-with-an",
+    "jharkhand-s-new-voter-list-has-34-lakh-fewer-names-2-30",
+    "truck-in-maharashtra-fit-certificate-from-madhya-pradesh-16",
+    "soros-is-congress-s-source-vs-you-insult-adivasis-nadda-and",
+    "sensex-ends-337-points-down-banks-and-costly-oil-spoil-the",
+    "bhavika-ahire-to-lead-india-s-under-19-girls-against-south",
+    "golmaal-on-january-8-ranbir-alia-vicky-on-the-21st-which",
+    "a-truce-is-due-on-wednesday-night-but-kyiv-is-told-to-brace",
+    "your-other-ai-helper-has-gone-from-whatsapp-why-only-meta-s",
+    "chennai-to-madurai-in-six-hours-on-new-year-s-eve-two"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T11:37:43+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
