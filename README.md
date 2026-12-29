@@ -79,3 +79,14 @@ Brevo's free plan sends 300 emails a day; the workflow warns when subscribers pa
 Every address carries a category: `/uttar-pradesh/` lists a state's news and `/uttar-pradesh/<story>` is one story. A story's category is its state if it has one, otherwise its section: `national` (politics and national news), `world`, `business`, `sports`, `entertainment`, `tech`, `health` or `education`. `/politics/` lists all politics stories. The rule is `category()` in `pipeline/sitegen.py` and `catOf()` in `site/index.html`; keep the two in step.
 
 The build writes `site/<category>/<story>.html` for each story and `site/<category>/index.html` as a copy of `site/index.html`, so edit `site/index.html` only. `site/news/` holds redirects from the addresses used before December 2026; the build also leaves a redirect behind when a story's state or section is corrected. To delete a story, remove it from `data/`, then delete its page in every category folder and in `site/news/`.
+
+## Elections
+
+`/elections/` lists the states going to the polls. `/elections/uttar-pradesh/` is a dashboard and `/elections/uttar-pradesh/<seat>` is one page per seat. `pipeline/elections.py` builds them on every publish from `data/elections/`; the look and the charts are in `site/elections/e.css` and `e.js`. Edit the data, never the built pages.
+
+- **New survey data**: `python pipeline/elections_import.py uttar-pradesh survey.xlsx 2026-12-15`, then commit `data/elections/uttar-pradesh/survey.json`. The workbook's layout, and how to add gender, age or other cuts, is described at the top of that file. Keep workbooks out of the repository: it is public.
+- **Another state**: add `seats.json`, `map.json`, `caste.json` (optional) and `survey.json` in `data/elections/<state>/`. Until `seats.json` exists the state shows a "coming soon" page.
+- **Caste percentages** are tentative and based on feedback. Keep that note on every page that shows them, and publish percentages only.
+- **Polling silence**: opinion polls may not be shown on electronic media in the 48 hours that end when polling closes in each phase (Section 126(1)(b), Representation of the People Act 1951). **When the Election Commission announces the schedule, add each period to `silence` in `data/elections/elections.json`.** The survey and the readers' vote then disappear by themselves in those periods. Exit polls are barred separately for the whole polling period.
+- **Readers' vote**: `poll-worker/` is a Cloudflare Worker with a D1 database. Create the database, run `schema.sql`, set the secret `SALT`, deploy, and put the worker's address in `poll_api` in `data/elections/elections.json`. While `poll_api` is empty the vote is not shown.
+- Seat outlines come from DataMeet (CC BY 2.5 IN). Past results follow the declared results; vote shares are worked out from votes polled. Party symbols are drawings from open icon sets, credited at the foot of each page.

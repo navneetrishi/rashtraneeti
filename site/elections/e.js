@@ -1,0 +1,192 @@
+/* Elections pages: language switch, polling silence, map, charts, seat table and the readers' vote. Pages come from pipeline/elections.py. */
+(()=>{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)], B=document.body.dataset, root=document.documentElement;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const en=()=>root.classList.contains("en"), L=(h,e)=>en()?e:h;
+const redraw=[];
+function lang(k){root.classList.toggle("en",k==="en");root.lang=k;$$("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===k));redraw.forEach(f=>f())}
+$$("[data-lang]").forEach(b=>b.addEventListener("click",()=>{store.set("rn-lang",b.dataset.lang);lang(b.dataset.lang)}));
+
+/* The law bars opinion polls on electronic media in the 48 hours before polling closes. Periods come from data/elections/elections.json. */
+let periods=[];try{periods=JSON.parse(B.silence||"[]")}catch(e){}
+const now=Date.now(), silent=periods.some(([a,b])=>Date.parse(a)<=now&&now<=Date.parse(b));
+document.body.classList.toggle("silent",silent);
+
+$$("[data-copy]").forEach(b=>b.addEventListener("click",()=>{const o=b.innerHTML,u=b.parentNode.dataset.u;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.textContent=L("कॉपी हो गया","Copied");setTimeout(()=>{b.innerHTML=o},1800)},()=>{prompt("",u)})}));
+
+/* ---- the readers' vote (poll-worker/) */
+const api=silent?"":(B.api||"").replace(/\/$/,"");
+const device=()=>{let d=store.get("nw-poll-id");if(!d){d=(crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join(""));store.set("nw-poll-id",d)}return d};
+const CH={NDA:["NDA","NDA","#ee7d11"],PDA:["PDA","PDA","#0e7a52"],BSP:["बसपा","BSP","#3b62d6"],OTH:["कोई और","Someone else","#8a8398"]};
+const vote=$("#vote");
+if(vote&&api){
+  const seat=vote.dataset.seat, res=$(".res",vote); let counts=null, err=false;
+  const mine=()=>store.get("nw-vote-"+seat);
+  const draw=()=>{
+    $$("[data-v]",vote).forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===mine()));
+    if(err){res.textContent=L("वोट दर्ज नहीं हुआ। थोड़ी देर बाद फिर कोशिश करें।","Your vote was not saved. Please try again in a while.");return}
+    const t=counts?Object.values(counts).reduce((a,b)=>a+b,0):0;
+    if(!t||!mine()){res.textContent=t?L(`${t} पाठक वोट दे चुके हैं। नतीजा देखने के लिए वोट दें।`,`${t} readers have voted. Vote to see the result.`):"";return}
+    const top=Object.keys(CH).reduce((a,b)=>(counts[b]||0)>(counts[a]||0)?b:a), tie=Object.keys(CH).filter(k=>counts[k]===counts[top]).length>1;
+    res.innerHTML=`<h3>${tie?L("पाठकों की राय में बराबरी","Readers are split"):L("पाठकों की राय में "+CH[top][0]+" आगे",CH[top][1]+" ahead, say readers")}</h3><ul class="bars caste">${Object.keys(CH).map(k=>{const p=(counts[k]||0)/t*100;return `<li><span class="nm">${L(CH[k][0],CH[k][1])}</span><span class="tr"><i style="width:${p}%;background:${CH[k][2]}"></i></span><b>${p.toFixed(0)}%</b></li>`}).join("")}</ul><p class="fine">${L(`कुल ${t} वोट`,`${t} votes`)}</p>`;
+  };
+  $$("[data-v]",vote).forEach(b=>b.addEventListener("click",async()=>{
+    $$("[data-v]",vote).forEach(x=>x.disabled=true);
+    try{const r=await fetch(api+"/vote",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({seat,choice:b.dataset.v,device:device()})});if(!r.ok) throw 0;
+      counts=(await r.json()).counts;err=false;store.set("nw-vote-"+seat,b.dataset.v)}catch(e){err=true}
+    $$("[data-v]",vote).forEach(x=>x.disabled=false);draw()}));
+  fetch(api+"/seat?seat="+encodeURIComponent(seat)).then(r=>r.ok?r.json():0).then(j=>{if(j){counts=j.counts;draw()}}).catch(()=>{});
+  redraw.push(draw);draw();
+}
+
+/* ---- small map on a seat page */
+const base="/elections/"+B.state+"/", get=f=>fetch(base+f+"?v="+B.v).then(r=>{if(!r.ok) throw new Error(f);return r.json()});
+const mini=$("[data-map]");
+if(mini) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
+  const no=+mini.dataset.map, me=D.seats.find(s=>s.n===no), P=D.parties, C={NDA:P.BJP[2],PDA:P.SP[2],BSP:P.BSP[2]};
+  const f=s=>{const k=s.s&&!silent?s.s[0]:P[s.a[0]][3];return `color-mix(in srgb,${C[k]||(P[k]||P.OTH)[2]} ${!s.s||silent?74:s.s[1]>10?100:s.s[1]>5?74:s.s[1]>3?50:28}%,var(--card))`};
+  const draw=()=>{
+    const near=D.seats.filter(s=>s.d===me.d&&s!==me);
+    mini.innerHTML=`<svg viewBox="0 0 ${M.w} ${M.h}" role="img" aria-label="${esc(L(me.h,me.e))}">${D.seats.filter(s=>s.d!==me.d).map(s=>`<path d="${M.p[s.n][0]}"/>`).join("")}<g>${near.map(s=>`<a href="${base+s.u}"><path class="d" style="--f:${f(s)}" d="${M.p[s.n][0]}"><title>${esc(L(s.h,s.e))}</title></path></a>`).join("")}<path class="on" style="--f:${f(me)}" d="${M.p[no][0]}"/></g></svg>`;
+    const sv=$("svg",mini), b=$("g",sv).getBBox(), w=Math.max(b.width,b.height*1.25)*1.12, h=w/1.25;
+    sv.setAttribute("viewBox",[b.x+b.width/2-w/2,b.y+b.height/2-h/2,w,h].join(" "));
+    [...near,me].forEach(s=>{const t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",M.p[s.n][1]);t.setAttribute("y",M.p[s.n][2]);t.style.fontSize=w/(s===me?24:32)+"px";t.style.strokeWidth=w/130;t.textContent=L(s.h,s.e);sv.append(t)});
+  };
+  redraw.push(draw);draw();
+}).catch(()=>{mini.remove()});
+
+/* ---- the state dashboard */
+if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
+  const S=D.seats, by={};S.forEach(s=>by[s.n]=s);
+  const P=D.parties, GREY="#8a8398", COL={NDA:P.BJP[2],PDA:P.SP[2],BSP:P.BSP[2],Others:GREY,OTH:GREY}, SYM={NDA:"BJP",PDA:"SP",BSP:"BSP"};
+  const col=k=>COL[k]||(P[k]?P[k][2]:GREY), nm=k=>k==="NDA"||k==="PDA"?k:k==="OTH"||k==="Others"?L("अन्य","Others"):L(P[k][1],P[k][0]);
+  const sideOf=p=>P[p][3];
+  const sym=(k,c="")=>{const p=SYM[k]||k, x=P[p]||P.OTH, plain=["AD(K)","IND","OTH","JD(U)","Others"].includes(p);return `<i class="sym ${c}" style="--p:${x[2]}" aria-hidden="true">${plain?esc(x[1][0]):`<svg><use href="/elections/symbols.svg#${p.replace(/[^A-Z]/gi,"")}"/></svg>`}</i>`};
+  const name=s=>L(s.h,s.e), dist=s=>L(D.districts[s.d],s.d), hasS=!silent&&!!S[0].s;
+  const call=m=>m>10?0:m>5?1:m>3?2:3, CALL=()=>[L("मज़बूत बढ़त (10 से ज़्यादा)","Strong lead (over 10)"),L("साफ़ बढ़त (5 से 10)","Clear lead (5 to 10)"),L("हल्की बढ़त (3 से 5)","Slight lead (3 to 5)"),L("कांटे की टक्कर (3 तक)","Too close (up to 3)")];
+  const TINT=[100,74,50,28], tint=(c,i)=>`color-mix(in srgb,${c} ${TINT[i]}%,var(--card))`;
+  const count=(f,l=S)=>l.reduce((a,s)=>{const k=f(s);a[k]=(a[k]||0)+1;return a},{});
+  const tip=document.createElement("div");tip.id="tip";tip.hidden=true;document.body.append(tip);
+  const tipAt=(e,h)=>{tip.innerHTML=h;tip.hidden=false;const w=tip.offsetWidth,t=tip.offsetHeight;tip.style.left=Math.min(innerWidth-w-8,e.clientX+14)+"px";tip.style.top=(e.clientY+t+24>innerHeight?e.clientY-t-12:e.clientY+16)+"px"};
+  const stack=(c,keys,total)=>`<div class="stack">${keys.filter(k=>c[k]).map(k=>`<i style="flex:${c[k]};--p:${col(k)}" title="${esc(nm(k))} ${c[k]}">${c[k]/total>.06?c[k]:""}</i>`).join("")}</div>`;
+  const legend=(keys)=>`<div class="lgd">${keys.map(k=>`<span><i style="--p:${col(k)}"></i>${esc(nm(k))}</span>`).join("")}</div>`;
+  const grp=k=>k==="NDA"||k==="PDA"||k==="BSP"?k:"OTH", ORD=["NDA","OTH","BSP","PDA"];
+
+  /* map */
+  let layer=hasS?"s":"a", caste="Muslim", sel=null;
+  const casteOf=s=>{const x=(s.c||[]).find(c=>c[0]===caste);return x?x[1]:s.c?0:null};
+  const casteList=()=>{const t={};S.forEach(s=>(s.c||[]).forEach(([c,v])=>{if(c!=="Other")t[c]=(t[c]||0)+v}));return Object.keys(t).sort((a,b)=>t[b]-t[a]).slice(0,18)};
+  const CL=casteList();
+  $("#bigmap").innerHTML=`<svg viewBox="0 0 ${M.w} ${M.h}" role="img">${S.map(s=>`<path data-n="${s.n}" d="${M.p[s.n][0]}"/>`).join("")}</svg>`;
+  const paths={};$$("#bigmap path").forEach(p=>paths[p.dataset.n]=p);
+  const fill=s=>{
+    if(layer==="s") return tint(col(s.s[0]),call(s.s[1]));
+    if(layer==="a") return col(grp(sideOf(s.a[0])));
+    if(layer==="b") return col(grp(sideOf(s.b[0])));
+    if(layer==="l") return col(s.l);
+    const v=casteOf(s), top=Math.max(...S.map(x=>casteOf(x)||0));return v===null?"var(--chip)":`color-mix(in srgb,light-dark(#1d3c8f,#9db4ff) ${Math.round(8+92*Math.min(1,v/top))}%,var(--card))`};
+  const says=s=>{
+    if(layer==="s") return `${nm(s.s[0])} ${L("आगे","ahead")}, ${s.s[1].toFixed(1)} ${L("अंक","pts")}`;
+    if(layer==="a") return `${L(P[s.a[0]][1],P[s.a[0]][0])} ${L("जीती","won")}`;
+    if(layer==="b") return `${L(P[s.b[0]][1],P[s.b[0]][0])} ${L("जीती","won")}`;
+    if(layer==="l") return `${nm(s.l)} ${L("आगे","ahead")}`;
+    const v=casteOf(s);return v===null?L("जांच चल रही है","being checked"):`${L(D.castes[caste],caste)} ${v?v.toFixed(1)+"%":L("0.1% से कम या सूची में नहीं","not listed")}`};
+  function info(s){
+    const el=$("#info"); sel=s; Object.values(paths).forEach(p=>p.classList.remove("on"));
+    if(!s){el.innerHTML=`<h3>${L("कोई सीट चुनें","Pick a seat")}</h3><p>${L("नक़्शे पर दबाएं या नाम से खोजें।","Tap the map or search by name.")}</p>`;return}
+    paths[s.n].classList.add("on");paths[s.n].parentNode.append(paths[s.n]);
+    el.innerHTML=`<h3>${esc(name(s))}</h3><p class="fine">${esc(dist(s))}</p>
+    ${hasS?`<p class="win">${sym(s.s[0])}<span>${esc(nm(s.s[0]))} ${L("आगे","ahead")} <em>${s.s[1].toFixed(1)} ${L("अंक","pts")}</em></span></p>${stack({NDA:s.s[3],PDA:s.s[4],BSP:s.s[5],OTH:Math.max(0,+(100-s.s[3]-s.s[4]-s.s[5]).toFixed(1))},["NDA","PDA","BSP","OTH"],100).replace(/>(\d+\.\d+)</g,(m,x)=>`>${Math.round(x)}%<`)}`:""}
+    <p>2022: <b>${esc(L(P[s.a[0]][1],P[s.a[0]][0]))}</b> <em>${esc(s.a[2])}</em></p><p>2017: <b>${esc(L(P[s.b[0]][1],P[s.b[0]][0]))}</b> <em>${esc(s.b[1])}</em></p>
+    <a class="btn" href="${base+s.u}">${L("पूरा हाल देखें","See full details")} →</a>`;
+  }
+  function paint(){
+    const ls=[...(hasS?[["s",L("2027 सर्वे","2027 survey")]]:[]),["l",L("2024 लोकसभा","2024 Lok Sabha")],["a","2022"],["b","2017"],["c",L("जाति","Caste")]];
+    $("#layers").innerHTML=ls.map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${k===layer}">${t}</button>`).join("")+(layer==="c"?`<select id="castes" aria-label="${L("जाति चुनें","Choose a community")}">${CL.map(c=>`<option value="${esc(c)}"${c===caste?" selected":""}>${esc(L(D.castes[c],c))}</option>`).join("")}</select>`:"");
+    S.forEach(s=>paths[s.n].style.setProperty("--f",fill(s)));
+    const lg=$("#legend");
+    if(layer==="s") lg.innerHTML=legend([...new Set(S.map(s=>s.s[0]))].sort((a,b)=>ORD.indexOf(grp(a))-ORD.indexOf(grp(b))))+`<div class="lgd">${CALL().map((t,i)=>`<span><i style="background:linear-gradient(135deg,${tint(COL.NDA,i)} 50%,${tint(COL.PDA,i)} 50%)"></i>${t}</span>`).join("")}</div>`;
+    else if(layer==="c"){const top=Math.max(...S.map(x=>casteOf(x)||0));lg.innerHTML=`<div class="lgd"><span>0%<i class="grad" style="--g0:color-mix(in srgb,light-dark(#1d3c8f,#9db4ff) 8%,var(--card));--g1:light-dark(#1d3c8f,#9db4ff)"></i>${top.toFixed(0)}%</span></div><p class="fine">${L("अस्थायी प्रतिशत, फ़ीडबैक पर आधारित। असली मतदाताओं की तस्वीर अलग हो सकती है।","Tentative percentages based on feedback. The actual electorate may differ.")}</p>`}
+    else lg.innerHTML=legend(["NDA","PDA","BSP","OTH"])+(layer==="a"?`<p class="fine">${L("आज के गठबंधन के हिसाब से। 2022 में रालोद और सुभासपा सपा के साथ थे।","Coloured by today's alliances. In 2022 RLD and SBSP were with SP.")}</p>`:"");
+  }
+  $("#layers").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(b){layer=b.dataset.k;paint()}});
+  $("#layers").addEventListener("change",e=>{if(e.target.id==="castes"){caste=e.target.value;paint();$("#castes").focus()}});
+  const bm=$("#bigmap");
+  bm.addEventListener("pointermove",e=>{const p=e.target.closest("path");if(!p||e.pointerType==="touch"){tip.hidden=true;return}const s=by[p.dataset.n];tipAt(e,`<b>${esc(name(s))}</b><br>${esc(says(s))}`)});
+  bm.addEventListener("pointerleave",()=>{tip.hidden=true});
+  bm.addEventListener("click",e=>{const p=e.target.closest("path");if(p) info(by[p.dataset.n])});
+  const find=$("#find");
+  find.addEventListener("input",()=>{const q=find.value.trim().toLowerCase();const s=S.find(s=>(s.e+", "+s.d).toLowerCase()===q||(s.h+", "+D.districts[s.d])===find.value.trim())||(q.length>2&&S.filter(s=>s.e.toLowerCase().startsWith(q)||s.h.startsWith(find.value.trim())).length===1&&S.find(s=>s.e.toLowerCase().startsWith(q)||s.h.startsWith(find.value.trim())));if(s) info(s)});
+
+  /* one dot per seat, strongest leads at the two ends */
+  function hemi(){
+    const el=$("#hemi");if(!el||!hasS) return;
+    const rows=11, r0=150, gap=19, R=[...Array(rows)].map((_,i)=>r0+i*gap), sum=R.reduce((a,b)=>a+b), n=S.length;
+    let per=R.map(r=>Math.floor(r/sum*n)), left=n-per.reduce((a,b)=>a+b);for(let i=rows-1;left>0;i=(i-1+rows)%rows,left--)per[i]++;
+    const pts=[];R.forEach((r,i)=>{for(let j=0;j<per[i];j++){const a=Math.PI*(1-j/(per[i]-1));pts.push([a,360+r*Math.cos(a),350-r*Math.sin(a)])}});
+    pts.sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
+    const seq=S.slice().sort((a,b)=>{const g=ORD.indexOf(grp(a.s[0]))-ORD.indexOf(grp(b.s[0]));return g||(grp(a.s[0])==="PDA"?a.s[1]-b.s[1]:b.s[1]-a.s[1])});
+    const maj=Math.floor(D.total/2)+1;
+    el.innerHTML=`<svg viewBox="0 0 720 372" role="img" aria-label="${esc(ORD.map(k=>nm(k)+" "+S.filter(s=>grp(s.s[0])===k).length).join(", "))}">${seq.map((s,i)=>`<circle cx="${pts[i][1].toFixed(1)}" cy="${pts[i][2].toFixed(1)}" r="7.4" data-n="${s.n}" style="fill:${tint(col(s.s[0]),call(s.s[1]))};cursor:pointer"/>`).join("")}<text x="360" y="312" text-anchor="middle" style="font:800 44px Poppins,sans-serif;fill:var(--ink)">${maj}</text><text x="360" y="340" text-anchor="middle" style="font:600 18px Mukta,sans-serif;fill:var(--mute)">${L("बहुमत के लिए","for a majority")}</text></svg>`;
+  }
+  const hm=$("#hemi");
+  if(hm){hm.addEventListener("pointermove",e=>{const c=e.target.closest("circle");if(!c){tip.hidden=true;return}const s=by[c.dataset.n];tipAt(e,`<b>${esc(name(s))}</b><br>${esc(nm(s.s[0]))} +${s.s[1].toFixed(1)}`)});hm.addEventListener("pointerleave",()=>{tip.hidden=true});hm.addEventListener("click",e=>{const c=e.target.closest("circle");if(c)location.href=base+by[c.dataset.n].u})}
+
+  function charts(){
+    const n=S.length, c17=count(s=>grp(sideOf(s.b[0]))), c22=count(s=>grp(sideOf(s.a[0]))), c24=count(s=>grp(s.l));
+    const r=(y,c)=>`<div class="rowbar"><b>${y}</b>${stack(c,ORD,n)}</div>`;
+    $("#swing").innerHTML=`<h2>${L("तीन चुनाव"+(hasS?" और आज का सर्वे":""),hasS?"Three elections and today's survey":"Three elections")}</h2>${r("2017",c17)}${r("2022",c22)}${r(L("2024 लोकसभा","2024 Lok Sabha"),c24)}${hasS?r(L("2027 सर्वे","2027 survey"),count(s=>grp(s.s[0]))):""}${legend(ORD)}<p class="fine">${L("कितनी सीटों पर कौन जीता या आगे रहा, आज के गठबंधन के हिसाब से।","Seats won or led, by today's alliances.")}</p>`;
+    if(!hasS) return;
+    /* who moves where: 2022 on the left, survey on the right */
+    const KS=["NDA","PDA","X"], g3=k=>k==="NDA"||k==="PDA"?k:"X", W=560,H=300,pad=14,u=(H-2*pad)/n, m={};
+    S.forEach(s=>{const k=g3(sideOf(s.a[0]))+">"+g3(s.s[0]);m[k]=(m[k]||0)+1});
+    const tl={},tr={};KS.forEach(a=>KS.forEach(b=>{const v=m[a+">"+b]||0;tl[a]=(tl[a]||0)+v;tr[b]=(tr[b]||0)+v}));
+    const pos=t=>{let y=0;const o={};KS.forEach(k=>{o[k]=y;y+=t[k]*u+pad});return o}, yl=pos(tl),yr=pos(tr),ol={...yl},or={...yr}, c3=k=>k==="X"?GREY:col(k), n3=k=>k==="X"?L("अन्य","Others"):k;
+    let f="";KS.forEach(a=>KS.forEach(b=>{const v=m[a+">"+b];if(!v) return;const h=v*u,y1=ol[a],y2=or[b];ol[a]+=h;or[b]+=h;f+=`<path d="M112 ${y1}C280 ${y1} 280 ${y2} 448 ${y2}V${y2+h}C280 ${y2+h} 280 ${y1+h} 112 ${y1+h}Z" fill="${c3(a)}" opacity="${a===b?.28:.7}"><title>${n3(a)} → ${n3(b)}: ${v}</title></path>`}));
+    const node=(x,y,t,anchor,tx)=>KS.map(k=>`<rect x="${x}" y="${y[k]}" width="12" height="${Math.max(2,t[k]*u)}" rx="3" fill="${c3(k)}"/><text x="${tx}" y="${y[k]+Math.max(8,t[k]*u/2)+5}" text-anchor="${anchor}">${n3(k)} ${t[k]}</text>`).join("");
+    const lost=(a,b)=>m[a+">"+b]||0;
+    $("#flow").innerHTML=`<h2>${L("2022 के बाद कौन-सी सीटें पलटीं","Seats that have moved since 2022")}</h2><svg viewBox="0 0 ${W} ${H+30}" role="img">${f}${node(100,yl,tl,"end",92)}${node(448,yr,tr,"start",468)}</svg>
+    <p>${L(`NDA की जीती <b>${lost("NDA","PDA")}</b> सीटों पर अब PDA आगे है। PDA की <b>${lost("PDA","NDA")}</b> सीटों पर NDA आगे है।`,`PDA now leads in <b>${lost("NDA","PDA")}</b> seats that NDA won. NDA leads in <b>${lost("PDA","NDA")}</b> that PDA won.`)}</p>`;
+    $("#regions").innerHTML=`<h2>${L("किस इलाक़े में कौन आगे","Who leads in each region")}</h2>`+Object.entries(D.regions).map(([k,v])=>{const l=S.filter(s=>s.r===k),q=l.reduce((a,s)=>a+s.q,0),sh=i=>(l.reduce((a,s)=>a+s.s[i]*s.q,0)/q).toFixed(0);return `<div class="rowbar"><b>${esc(L(v[1],v[0]))}</b>${stack(count(s=>grp(s.s[0]),l),ORD,l.length)}<small>${l.length} ${L("सीटें","seats")} · ${L("वोट","votes")}: NDA ${sh(3)}%, PDA ${sh(4)}%</small></div>`}).join("")+legend(ORD);
+    const cs=k=>[0,1,2,3].map(i=>S.filter(s=>s.s[0]===k&&call(s.s[1])===i).length);
+    const bar=k=>{const v=cs(k),t=v.reduce((a,b)=>a+b);return `<div class="rowbar"><b>${k} <em>${t}</em></b><div class="stack">${v.map((x,i)=>`<i style="flex:${x};--p:${tint(col(k),i)};color:${i>1||k==="NDA"?"var(--ink)":"#fff"}" title="${esc(CALL()[i])}: ${x}">${x}</i>`).join("")}</div></div>`};
+    const close=S.slice().sort((a,b)=>a.s[1]-b.s[1]).slice(0,6), li=s=>`<li>${sym(s.s[0],"sm")}<a class="nm" href="${base+s.u}">${esc(name(s))}</a><b>${s.s[1].toFixed(1)}</b></li>`;
+    $("#strength").innerHTML=`<h2>${L("बढ़त कितनी पक्की है","How firm is the lead")}</h2>${bar("NDA")}${bar("PDA")}<div class="lgd">${CALL().map((t,i)=>`<span><i style="background:linear-gradient(135deg,${tint(COL.NDA,i)} 50%,${tint(COL.PDA,i)} 50%)"></i>${t}</span>`).join("")}</div><h3>${L("सबसे कड़ी टक्कर (अंकों का फ़र्क़)","Closest seats (gap in points)")}</h3><ul class="bars">${close.map(li).join("")}</ul>`;
+  }
+
+  /* table */
+  let key=hasS?"m":"n", dir=1, show=25; const F={d:"",r:"",w:"",x:""};
+  const flip=s=>hasS&&grp(sideOf(s.a[0]))!==grp(s.s[0]);
+  function table(){
+    const l=S.filter(s=>(!F.d||s.d===F.d)&&(!F.r||s.r===F.r)&&(!F.x||s.x===F.x)&&(!F.w||(F.w==="flip"?flip(s):F.w==="close"?s.s[1]<=3:grp(s.s[0])===F.w)));
+    const val={n:s=>s.n,h:s=>name(s),d:s=>dist(s),m:s=>s.s[1],nda:s=>-s.s[3],pda:s=>-s.s[4],w:s=>s.s[0],a:s=>s.a[0]}[key];
+    l.sort((a,b)=>{const x=val(a),y=val(b);return dir*(typeof x==="string"?x.localeCompare(y,L("hi","en")):x-y)||a.n-b.n});
+    const th=(k,t,c="")=>`<th class="${c}" aria-sort="${key===k?(dir>0?"ascending":"descending"):"none"}"><button type="button" data-s="${k}">${t}${key===k?(dir>0?" ↑":" ↓"):""}</button></th>`;
+    const opt=(v,t,cur)=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(t)}</option>`;
+    $("#table").innerHTML=`<h2>${L("सभी सीटें","All seats")} <em>${l.length}</em></h2><div class="filters">
+    <select data-f="r" aria-label="${L("इलाक़ा","Region")}">${opt("",L("सभी इलाक़े","All regions"),F.r)}${Object.entries(D.regions).map(([k,v])=>opt(k,L(v[1],v[0]),F.r)).join("")}</select>
+    <select data-f="d" aria-label="${L("ज़िला","District")}">${opt("",L("सभी ज़िले","All districts"),F.d)}${[...new Set(S.filter(s=>!F.r||s.r===F.r).map(s=>s.d))].sort((a,b)=>L(D.districts[a],a).localeCompare(L(D.districts[b],b),L("hi","en"))).map(d=>opt(d,L(D.districts[d],d),F.d)).join("")}</select>
+    ${hasS?`<select data-f="w" aria-label="${L("कौन आगे","Who leads")}">${opt("",L("सब","All results"),F.w)}${opt("NDA",L("NDA आगे","NDA ahead"),F.w)}${opt("PDA",L("PDA आगे","PDA ahead"),F.w)}${opt("close",L("कांटे की टक्कर","Too close to call"),F.w)}${opt("flip",L("2022 से पलटी सीटें","Changed since 2022"),F.w)}</select>`:""}
+    <select data-f="x" aria-label="${L("आरक्षण","Reservation")}">${opt("",L("सामान्य और आरक्षित","General and reserved"),F.x)}${opt("SC",L("SC आरक्षित","SC reserved"),F.x)}${opt("ST",L("ST आरक्षित","ST reserved"),F.x)}</select></div>
+    <div class="tw"><table><thead><tr>${th("h",L("सीट","Seat"))}${th("d",L("ज़िला","District"),"opt")}${th("a","2022","opt")}${hasS?th("w",L("अब आगे","Ahead now"))+th("m",L("फ़र्क़","Gap"),"r")+th("nda","NDA %","r opt")+th("pda","PDA %","r opt"):""}</tr></thead><tbody>${l.slice(0,show).map(s=>`<tr><td><a href="${base+s.u}">${esc(name(s))}</a></td><td class="opt">${esc(dist(s))}</td><td class="opt">${sym(s.a[0],"sm")}${esc(L(P[s.a[0]][1],P[s.a[0]][0]))}</td>${hasS?`<td>${sym(s.s[0],"sm")}${esc(nm(s.s[0]))}</td><td class="r">${s.s[1].toFixed(1)}</td><td class="r opt">${s.s[3].toFixed(1)}</td><td class="r opt">${s.s[4].toFixed(1)}</td>`:""}</tr>`).join("")}</tbody></table></div>${l.length>show?`<button type="button" class="btn alt more" data-more>${L("और सीटें देखें","Show more seats")}</button>`:""}`;
+  }
+  const T=$("#table");
+  T.addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b){if(key===b.dataset.s)dir=-dir;else{key=b.dataset.s;dir=1}table();$(`[data-s="${key}"]`,T).focus();return}if(e.target.closest("[data-more]")){show+=75;table()}});
+  T.addEventListener("change",e=>{const f=e.target.dataset.f;if(!f) return;F[f]=e.target.value;if(f==="r")F.d="";show=25;table();$(`[data-f="${f}"]`,T).focus()});
+
+  /* what readers think, added up */
+  let RD=null;
+  function readers(){
+    const el=$("#readers");if(!RD) return;
+    const lead={};let votes=0;Object.values(RD).forEach(c=>{const t=Object.values(c).reduce((a,b)=>a+b,0);votes+=t;const m=Math.max(...Object.values(c)),w=Object.keys(c).filter(k=>c[k]===m);if(t&&w.length===1)lead[w[0]]=(lead[w[0]]||0)+1});
+    const tot=Object.values(lead).reduce((a,b)=>a+b,0);if(!tot) return;
+    el.hidden=false;el.innerHTML=`<h2>${L("पाठकों की राय में कौन आगे","Who readers think is ahead")}</h2>${stack(lead,ORD,tot)}${legend(ORD)}<p class="fine">${L(`${tot} सीटों पर पाठकों की राय, कुल ${votes} वोट। यह सर्वे नहीं है।`,`Readers' view in ${tot} seats, ${votes} votes in all. This is not a survey.`)}</p>`;
+  }
+  if(api) fetch(api+"/state?state="+B.state).then(r=>r.ok?r.json():0).then(j=>{if(j){RD=j.seats;readers()}}).catch(()=>{});
+
+  const all=()=>{find.placeholder=L("सीट का नाम लिखें","Type a seat's name");find.setAttribute("aria-label",find.placeholder);$("#seatlist").innerHTML=S.map(s=>`<option value="${esc(L(s.h+", "+D.districts[s.d],s.e+", "+s.d))}">`).join("");paint();info(sel);hemi();charts();table();readers()};
+  redraw.push(all);lang(en()?"en":"hi");
+}).catch(e=>{console.error(e);$("#bigmap").textContent=L("नक़्शा नहीं खुला। पेज फिर से खोलें।","The map did not load. Please reload the page.")});
+lang(en()?"en":"hi");
+})();
