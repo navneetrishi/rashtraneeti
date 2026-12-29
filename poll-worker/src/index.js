@@ -4,7 +4,8 @@
    POST /vote {seat, choice, device}  saves or changes this device's vote and returns {counts}
    Stored: seat, choice, a random id made by the browser, and a one-way hash of the IP address that changes every day. No names, no raw IPs. */
 // The choices of each state: the same as "vote" in LINEUPS, pipeline/elections.py.
-const CHOICES = { "uttar-pradesh": ["NDA", "PDA", "BSP", "OTH"], punjab: ["AAP", "INC", "NDA", "PAN", "OTH"] };
+const CHOICES = { "uttar-pradesh": ["NDA", "PDA", "BSP", "OTH"], punjab: ["AAP", "INC", "NDA", "PAN", "OTH"],
+  uttarakhand: ["BJP", "INC", "UKD", "BSP", "OTH"], goa: ["NDA", "INC", "AAP", "OTH"], manipur: ["BJP", "INC", "NPP", "NPF", "KPA", "OTH"] };
 const choices = seat => CHOICES[seat.split("/")[0]] || [];
 const SEATS = { "uttar-pradesh": 403, punjab: 117, uttarakhand: 70, manipur: 60, goa: 40 };
 const ORIGINS = ["https://www.newswalas.com", "https://newswalas.com"];

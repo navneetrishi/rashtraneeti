@@ -68,7 +68,8 @@ if(mini) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
     /* open on the whole state, then move in to this district */
     const W=Math.max(M.w,M.h*1.25)*1.04, from=[M.w/2-W/2,M.h/2-W/2.5,W,W/1.25], box=x=>sv.setAttribute("viewBox",from.map((a,i)=>i<2?a+(to[i]-a)*zoomAt(x,from[2],to[2]):a*(to[i]/a)**x).join(" "));
     if(MO&&!zoomed){zoomed=true;sv.classList.add("zoom");box(0);sv.addEventListener("seen",()=>setTimeout(()=>tween(1500,box,()=>sv.classList.remove("zoom")),350));io.observe(sv)}else box(1);
-    [...near,me].forEach(s=>{const t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",M.p[s.n][1]);t.setAttribute("y",M.p[s.n][2]);t.style.fontSize=w/(s===me?24:32)+"px";t.style.strokeWidth=w/130;t.textContent=L(s.h,s.e);sv.append(t)});
+    const put=[];   /* names that would run into one already there are left out; the list below has them */
+    [me,...near].forEach(s=>{const t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",M.p[s.n][1]);t.setAttribute("y",M.p[s.n][2]);t.style.fontSize=w/(s===me?24:32)+"px";t.style.strokeWidth=w/130;t.textContent=L(s.h,s.e);sv.append(t);const q=t.getBBox(),i=q.height*.18;if(put.some(o=>q.x<o.x+o.width&&o.x<q.x+q.width&&q.y+i<o.y+o.height-i&&o.y+i<q.y+q.height-i)) t.remove();else put.push(q)});
   };
   redraw.push(draw);draw();
 }).catch(()=>{mini.remove()});
@@ -131,7 +132,7 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   let shown={}, run=0;
   function caption(){
     const el=$("#cap"), k={f:s=>s.f[0],s:s=>s.s[0],a:s=>sideOf(s.a[0]),b:s=>sideOf(s.b[0]),l:s=>s.l}[layer];el.hidden=!k;if(!k) return;
-    const c=layer==="f"&&PJ?PJ.expect:count(k), list=[...MAIN,...ORD.filter(x=>x!=="OTH"&&!MAIN.includes(x)&&(c[x]||0)>=10)], from=shown, me=++run;shown=c;
+    const c=layer==="f"&&PJ?PJ.expect:count(k), list=[...MAIN,...ORD.filter(x=>!MAIN.includes(x)&&x!=="OTH"&&(c[x]||0)>=(S.length>100?10:1)),...(S.length<=100&&c.OTH?["OTH"]:[])], from=shown, me=++run;shown=c;
     el.innerHTML=`<b>${{f:NOWT(),s:L("2027 सर्वे","2027 survey"),a:"2022",b:"2017",l:"2024"}[layer]}</b>${list.map(x=>`<span><i style="--p:${col(x)}"></i>${esc(nm(x))} <u style="text-decoration:none">${c[x]||0}</u></span>`).join("")}`;
     if(MO&&from!==c) $$("u",el).forEach((u,i)=>{const x=list[i],a=from[x]||0,b=c[x]||0;tween(700,t=>{if(me===run)u.textContent=Math.round(a+(b-a)*t)})});
   }
@@ -163,7 +164,7 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   /* one dot per seat, strongest leads at the two ends */
   function hemi(){
     const el=$("#hemi");if(!el||!hasS) return;
-    const n=S.length, rows=n>200?11:7, r0=n>200?150:166, gap=n>200?19:29, dot=n>200?7.4:11.5, R=[...Array(rows)].map((_,i)=>r0+i*gap), sum=R.reduce((a,b)=>a+b);
+    const n=S.length, [rows,r0,gap,dot]=n>200?[11,150,19,7.4]:n>100?[7,166,29,11.5]:n>50?[5,170,40,15]:[4,180,47,18], R=[...Array(rows)].map((_,i)=>r0+i*gap), sum=R.reduce((a,b)=>a+b);
     let per=R.map(r=>Math.floor(r/sum*n)), left=n-per.reduce((a,b)=>a+b);for(let i=rows-1;left>0;i=(i-1+rows)%rows,left--)per[i]++;
     const pts=[];R.forEach((r,i)=>{for(let j=0;j<per[i];j++){const a=Math.PI*(1-j/(per[i]-1));pts.push([a,360+r*Math.cos(a),350-r*Math.sin(a)])}});
     pts.sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
@@ -178,10 +179,10 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   function charts(){
     const n=S.length, c17=count(s=>grp(sideOf(s.b[0]))), c22=count(s=>grp(sideOf(s.a[0]))), c24=count(s=>grp(s.l));
     const r=(y,c)=>`<div class="rowbar"><b>${y}</b>${stack(c,ORD,n)}</div>`;
-    $("#swing").innerHTML=`<h2>${L("तीन चुनाव"+(hasF?" और हमारा अनुमान":hasS?" और आज का सर्वे":""),hasF?"Three elections and our forecast":hasS?"Three elections and today's survey":"Three elections")}</h2>${r("2017",c17)}${r("2022",c22)}${r(L("2024 लोकसभा","2024 Lok Sabha"),c24)}${hasS?r(NOWT(),PJ?PJ.expect:count(s=>grp(s.m[0]))):""}${legend(ORD)}<p class="fine">${L("कितनी सीटों पर कौन जीता या आगे रहा, आज के गठबंधन के हिसाब से।","Seats won or led, by today's alliances.")}${PJ?" "+L("2027 में अनुमानित सीटें हैं।","For 2027, projected seats."):""}</p>`;
+    $("#swing").innerHTML=`<h2>${L("तीन चुनाव"+(hasF?" और हमारा अनुमान":hasS?" और आज का सर्वे":""),hasF?"Three elections and our forecast":hasS?"Three elections and today's survey":"Three elections")}</h2>${r("2017",c17)}${r("2022",c22)}${r(L("2024 लोकसभा","2024 Lok Sabha"),c24)}${hasS?r(NOWT(),PJ?PJ.expect:count(s=>grp(s.m[0]))):""}${legend(ORD)}<p class="fine">${hasS?L("कितनी सीटों पर कौन जीता या आगे रहा, आज के गठबंधन के हिसाब से।","Seats won or led, by today's alliances."):L("कितनी सीटों पर कौन जीता या आगे रहा।","Seats won or led.")}${PJ?" "+L("2027 में अनुमानित सीटें हैं।","For 2027, projected seats."):""}</p>`;
     if(!hasS) return;
     /* who moves where: 2022 on the left, survey on the right */
-    const KS=[...MAIN,"X"], wide=MAIN.length>2, g3=k=>MAIN.includes(k)?k:"X", W=wide?680:560,X0=wide?160:100,x1=X0+12,x2=W-x1,H=300,pad=wide?28:14,u=(H-(KS.length-1)*pad)/n, m={};
+    const KS=[...MAIN,"X"], wide=MAIN.length>2, g3=k=>MAIN.includes(k)?k:"X", W=wide?680:560,X0=wide?160:Math.max(100,...MAIN.map(k=>nm(k).length*8.6+26)),x1=X0+12,x2=W-x1,H=300,pad=wide?28:14,u=(H-(KS.length-1)*pad)/n, m={};
     if(PJ) KS.forEach(a=>KS.forEach(b=>{const v=PJ.moves[a][b];if(v)m[a+">"+b]=v}));
     else S.forEach(s=>{const k=g3(sideOf(s.a[0]))+">"+g3(s.m[0]);m[k]=(m[k]||0)+1});
     const tl={},tr={};KS.forEach(a=>KS.forEach(b=>{const v=m[a+">"+b]||0;tl[a]=(tl[a]||0)+v;tr[b]=(tr[b]||0)+v}));

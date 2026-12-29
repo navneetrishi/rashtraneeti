@@ -1,4 +1,4 @@
-"""The Newswalas forecast for a state where we have no survey of our own (Punjab, December 2026).
+"""The Newswalas forecast for a state where we have no survey of our own (Punjab, Uttarakhand and Goa, December 2026).
 
   python pipeline/elections_forecast_polls.py punjab 2026-12-29
 
@@ -11,12 +11,18 @@ forecast.json. One rule runs for all seats: no seat and no seat total is ever se
 2. How far a seat stands from the state average is carried over from its last two elections, the 2022 assembly and the 2024
    Lok Sabha. How much to carry over is measured on the round before: the 2022 result fitted on 2017 and the 2019 Lok Sabha.
    In Punjab that is little, because seats moved a great deal, so the forecast keeps most seats fairly close together.
-   BSP fought the 2022 election with SAD; its votes there are moved to the others up to what it polled alone in 2024.
+   Sides that are allies now are added together in every past election ("order" in votes.json; "own" says how many of the sides
+   every poll gives a figure for, and the rest of the vote is split as in the polls that name the smaller sides).
+   The smaller sides named in "small" in votes.json do badly in, or stay out of, Lok Sabha elections. For them only the assembly
+   elections are used, each with a measure of its own (2022 fitted on 2017).
+   In Punjab BSP fought the 2022 election with SAD; its votes there are moved to the others up to what it polled alone in 2024.
 3. Chances come from DRAWS simulated elections. All seats can miss together (STATE points on each side's share), each region
    together (REGION) and each seat alone (LOCAL, the scatter left by the fit in step 2). STATE and REGION are our assumptions.
    'expect' is the average number of seats in those elections, rounded so that the sides add up to all the seats. The pages
    show it as the projected seats. It is not a count of the seats where a side is ahead: not every lead turns into a win.
    'regions' and 'moves' (from the winner of 2022 to 2027) are the same average split up, rounded to add up to 'expect'.
+   'Others' are many small parties and independents. Where votes.json has "one" (the part of the other votes that went to the
+   strongest of them in 2022), that candidate can win the seat; without it, as in Punjab, others win nothing.
    'range' holds the middle half of the simulated elections, 'wide' the middle two thirds, 'chance' is that of a majority."""
 import datetime as dt
 import itertools
@@ -55,33 +61,44 @@ def main(state, date):
     read = lambda f: json.load(open(os.path.join(folder, f), encoding="utf-8"))
     S, V, polls = read("seats.json")["seats"], read("votes.json"), read("polls.json")["polls"]
     K = V["order"]
-    three = K[:3]
+    own = V.get("own", 3)
+    three = K[:own]
     votes = {y: np.array([V["seats"][str(s["no"])][y] for s in S], float) for y in ("2017", "2019", "2022", "2024")}
-    bsp = np.array([V["seats"][str(s["no"])]["bsp"] for s in S], float)
     weight = votes["2022"].sum(1)
     share = {y: v / v.sum(1, keepdims=True) * 100 for y, v in votes.items()}
     mean = lambda x: (x * weight[:, None]).sum(0) / weight.sum()
     dev = lambda x: x - mean(x)
 
-    old = [np.concatenate([dev(share[y])[:, i] for i in range(len(three))]) for y in ("2017", "2019", "2022")]
+    small = V.get("small", [])
+    fit = [i for i, k in enumerate(three) if k not in small]
+    old = [np.concatenate([dev(share[y])[:, i] for i in fit]) for y in ("2017", "2019", "2022")]
     keep, *_ = np.linalg.lstsq(np.c_[old[0], old[1]], old[2], rcond=None)
     left = float((old[2] - old[0] * keep[0] - old[1] * keep[1]).std())
     local = (left ** 2 - REGION ** 2) ** 0.5
 
     now = share["2022"].copy()
-    move = np.minimum(bsp[:, 0] / weight, bsp[:, 1] / votes["2024"].sum(1)) * 100
-    now[:, K.index("NDA")] -= move
-    now[:, K.index("OTH")] += move
+    if state == "punjab":
+        bsp = np.array([V["seats"][str(s["no"])]["bsp"] for s in S], float)
+        move = np.minimum(bsp[:, 0] / weight, bsp[:, 1] / votes["2024"].sum(1)) * 100
+        now[:, K.index("NDA")] -= move
+        now[:, K.index("OTH")] += move
+    one = np.array([V["seats"][str(s["no"])].get("one", 0) for s in S], float)
+    rivals = K if one.any() else K[:-1]      # who can win a seat
 
     day = dt.date.fromisoformat
     use = np.array([0.5 ** ((day(date) - day(p["date"])).days / HALF) for p in polls])
     use /= use.sum()
     target = {k: sum(w * p["v"][k] for w, p in zip(use, polls)) for k in three}
-    split = [(w, p["v"]) for w, p in zip(use, polls) if p["v"]["PAN"] is not None]
-    rest, pan = 100 - sum(target.values()), sum(w * v["PAN"] for w, v in split) / sum(w * (v["PAN"] + v["OTH"]) for w, v in split)
-    target = np.array([*target.values(), rest * pan, rest * (1 - pan)])
+    rest, minor = 100 - sum(target.values()), K[own:-1]
+    split = [(w, p["v"]) for w, p in zip(use, polls) if all(p["v"][k] is not None for k in minor)]
+    whole = sum(w * sum(v[k] for k in K[own:]) for w, v in split)
+    part = [sum(w * v[k] for w, v in split) / whole for k in minor]
+    target = np.array([*target.values(), *(rest * x for x in part), rest * (1 - sum(part))])
 
     P = target + dev(now) * keep[0] + dev(share["2024"]) * keep[1]
+    for i in (K.index(k) for k in small):
+        a, b = dev(share["2017"])[:, i], dev(now)[:, i]
+        P[:, i] = target[i] + b * (a @ b) / (a @ a)
     for _ in range(100):
         P = np.clip(P, 0.3, None)
         P = P / P.sum(1, keepdims=True) * 100
@@ -95,19 +112,19 @@ def main(state, date):
     won, seats = np.zeros((DRAWS, len(K)), int), np.zeros((len(S), len(K)))
     for a in range(0, DRAWS, 5000):
         Z = P + (rnd.normal(0, STATE, (5000, 1, len(K))) + rnd.normal(0, REGION, (5000, len(regions), len(K)))[:, at] + rnd.normal(0, local, (5000, len(S), len(K)))) * size
-        Z[..., -1] = -99                       # 'others' are many small parties and independents, not one contender
+        Z[..., -1] = Z[..., -1] * one if one.any() else -99
         w = Z.argmax(2)
         for i in range(len(K)):
             won[a:a + 5000, i] = (w == i).sum(1)
             seats[:, i] += (w == i).sum(0)
     maj = len(S) // 2 + 1
     pc = lambda x: int(round(float(x) * 100))
-    big = K[:-1]
-    m = won.mean(0)[:-1]
+    big = rivals
+    m = won.mean(0)[:len(big)]
     e = np.floor(m).astype(int)
     for i in np.argsort(e - m)[:len(S) - e.sum()]:
         e[i] += 1
-    prob = seats[:, :-1] / DRAWS
+    prob = seats[:, :len(big)] / DRAWS
     elections.lineup(state)
     main_sides = list(elections.LINE["main"])
     was = [elections.side_of(s["r22"]["top"][0][1]) for s in S]
@@ -118,7 +135,7 @@ def main(state, date):
     by_region = add_up(table, [int((at == i).sum()) for i in range(len(regions))], e)
     table = np.array([prob[was == g].sum(0) @ to for g in groups])
     moves = add_up(table, [int((was == g).sum()) for g in groups], (e @ to).astype(int))
-    chance = {k: pc((won[:, i] >= maj).mean()) for i, k in enumerate(big)}
+    chance = {k: pc((won[:, i] >= maj).mean()) for i, k in enumerate(big) if k != "OTH"}
     chance["none"] = 100 - sum(chance.values())
     band = lambda lo, hi: {k: [int(x) for x in np.percentile(won[:, i], [lo, hi])] for i, k in enumerate(big)}
     out = {"date": date, "expect": dict(zip(big, map(int, e))), "range": band(25, 75), "wide": band(100 / 6, 500 / 6),
@@ -136,10 +153,11 @@ def main(state, date):
         while max(x for j, x in enumerate(v[:-1]) if j != top) >= v[top]:      # a tie made by rounding: keep the side that is ahead in front
             v[top] = round(v[top] + 0.1, 1)
         v[-1] = round(100 - sum(v[:-1]), 1)
-        body[str(s["no"])] = {"v": dict(zip(K, v)), "c": {k: pc(seats[i, j] / DRAWS) for j, k in enumerate(big)}}
+        solo = {"o": round(float(P[i][-1] * one[i]), 1)} if one.any() else {}      # what the strongest of the others would get
+        body[str(s["no"])] = {**solo, "v": dict(zip(K, v)), "c": {k: pc(seats[i, j] / DRAWS) for j, k in enumerate(big)}}
     with open(os.path.join(folder, "forecast.json"), "w", encoding="utf-8") as f:
         f.write("{" + ",\n".join(f'"{k}":{line(v)}' for k, v in out.items()) + ',\n"seats":{\n' + ",\n".join(f'"{k}":{line(v)}' for k, v in body.items()) + "\n}}\n")
-    lead = [K[int(i)] for i in P[:, :-1].argmax(1)]
+    lead = [K[int(i)] for i in np.c_[P[:, :-1], P[:, -1] * one].argmax(1)]
     print(f"carried over: {keep.round(2)}, scatter left {left:.1f}, leads {({k: lead.count(k) for k in big})}", out)
 
 

@@ -1,0 +1,8 @@
+{"_help": "Published opinion polls by other agencies, used by pipeline/elections_forecast_polls.py for the statewide mood only. The latest poll of each agency since July 2026 that gave vote shares; polls run for a party and social-media forecasts without fieldwork are left out. UKD is null where the poll did not give it. As found on 30 December 2026 in the English Wikipedia table, news reports and the agencies' own posts. Vote Vibe's 'others' include people who had not decided. Poll Mitra gave ranges (BJP 41 to 42.5, Congress 43 to 44.5); the middle is used. Left out because it did not cover the whole state: News18 (20 November, 10,235 people in 7 of 13 districts: BJP 53.4, Congress 36.6). With it the projection would be BJP 50, Congress 19. Left out because they gave seats but no vote shares: DeKoder (22 November: Congress 46, BJP 22), Matrize (22 September: BJP 47, Congress 22), Inside Election (10 September: BJP 31, Congress 37), Tehelka Digital (27 September: BJP 29, Congress 38).",
+"since": "2026-07-01",
+"polls": [
+{"agency": "Vote Vibe", "date": "2026-11-11", "v": {"BJP": 39.2, "INC": 35.6, "UKD": 8.7, "OTH": 16.5}},
+{"agency": "Times Now Navbharat", "date": "2026-09-13", "v": {"BJP": 42.1, "INC": 33.4, "UKD": null, "OTH": 24.5}},
+{"agency": "Survey Sarva", "date": "2026-09-02", "v": {"BJP": 42.6, "INC": 39.8, "UKD": null, "OTH": 17.6}},
+{"agency": "Poll Mitra", "date": "2026-07-25", "v": {"BJP": 41.8, "INC": 43.8, "UKD": null, "OTH": 14.4}}
+]}
