@@ -3,10 +3,12 @@
   python pipeline/elections_forecast_polls.py punjab 2026-12-29
 
 Reads votes.json (votes by side in every seat, 2017 to 2024) and polls.json (published polls by other agencies), writes
-forecast.json. One rule runs for all seats: there are no hand-made changes to any seat, party or total, and none should be
-added. When a survey of our own arrives, import it (elections_import.py) and use elections_forecast.py instead.
+forecast.json. One rule runs for all seats: no seat and no seat total is ever set or adjusted by hand. When a survey of our own arrives, import it (elections_import.py) and use elections_forecast.py instead.
 
-1. The statewide share of each side is the plain average of the polls in polls.json.
+1. The statewide share of each side is the plain average of the polls in polls.json. 'judgement' in that file, if there, replaces
+   the average for the sides it names with the editor's own view; the other sides keep the poll average and 'others' takes the
+   rest. The pages then say so and show the poll average beside it. Seats follow from the shares by the rule below, whatever
+   they come to: never choose shares to reach a number of seats.
 2. How far a seat stands from the state average is carried over from its last two elections, the 2022 assembly and the 2024
    Lok Sabha. How much to carry over is measured on the round before: the 2022 result fitted on 2017 and the 2019 Lok Sabha.
    In Punjab that is little, because seats moved a great deal, so the forecast keeps most seats fairly close together.
@@ -14,8 +16,9 @@ added. When a survey of our own arrives, import it (elections_import.py) and use
 3. Chances come from DRAWS simulated elections. All seats can miss together (STATE points on each side's share), each region
    together (REGION) and each seat alone (LOCAL, the scatter left by the fit in step 2). STATE and REGION are our assumptions.
    'expect' is the average number of seats in those elections. It differs from a count of leads: a side that is just ahead in
-   many close seats will lose some of them. The pages show the count of leads, with 'range' and 'chance' beside it, and give
-   'expect' in the method section."""
+   many close seats will lose some of them. The pages show the count of leads with 'range' and 'chance' beside it, and give
+   'expect' and 'wide' in the method section. 'range' holds the middle half of the simulated elections, 'wide' the middle
+   two thirds."""
 import json
 import os
 import sys
@@ -29,7 +32,8 @@ STATE, REGION, DRAWS = 5.0, 3.0, 40000
 def main(state, date):
     folder = os.path.join(ROOT, "data", "elections", state)
     read = lambda f: json.load(open(os.path.join(folder, f), encoding="utf-8"))
-    S, V, polls = read("seats.json")["seats"], read("votes.json"), read("polls.json")["polls"]
+    S, V, polls_file = read("seats.json")["seats"], read("votes.json"), read("polls.json")
+    polls = polls_file["polls"]
     K = V["order"]
     three = K[:3]
     votes = {y: np.array([V["seats"][str(s["no"])][y] for s in S], float) for y in ("2017", "2019", "2022", "2024")}
@@ -53,6 +57,11 @@ def main(state, date):
     split = [p["v"] for p in polls if p["v"]["PAN"] is not None]
     rest, pan = 100 - sum(target.values()), sum(v["PAN"] for v in split) / sum(v["PAN"] + v["OTH"] for v in split)
     target = np.array([*target.values(), rest * pan, rest * (1 - pan)])
+
+    poll, own = target, polls_file.get("judgement")
+    if own:
+        target = np.array([own["v"].get(k, x) for k, x in zip(K, poll)])
+        target[-1] = 100 - target[:-1].sum()
 
     P = target + dev(now) * keep[0] + dev(share["2024"]) * keep[1]
     for _ in range(100):
@@ -82,12 +91,17 @@ def main(state, date):
         e[i] += 1
     chance = {k: pc((won[:, i] >= maj).mean()) for i, k in enumerate(big)}
     chance["none"] = 100 - sum(chance.values())
-    out = {"date": date, "expect": dict(zip(big, map(int, e))), "range": {k: [int(x) for x in np.percentile(won[:, i], [100 / 6, 500 / 6])] for i, k in enumerate(big)},
-           "chance": chance, "share": {k: round(float(x), 1) for k, x in zip(K, target)}}
+    band = lambda lo, hi: {k: [int(x) for x in np.percentile(won[:, i], [lo, hi])] for i, k in enumerate(big)}
+    shares = lambda t: {k: round(float(x), 1) for k, x in zip(K, t)}
+    out = {"date": date, "expect": dict(zip(big, map(int, e))), "range": band(25, 75), "wide": band(100 / 6, 500 / 6),
+           "chance": chance, "share": shares(target), **({"polls": shares(poll), "judged": [k for k in K if k in own["v"]]} if own else {})}
     line = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     body = {}
     for i, s in enumerate(S):
         v = [round(float(x), 1) for x in P[i]]
+        top = int(P[i][:-1].argmax())
+        while max(x for j, x in enumerate(v[:-1]) if j != top) >= v[top]:      # a tie made by rounding: keep the side that is ahead in front
+            v[top] = round(v[top] + 0.1, 1)
         v[-1] = round(100 - sum(v[:-1]), 1)
         body[str(s["no"])] = {"v": dict(zip(K, v)), "c": {k: pc(seats[i, j] / DRAWS) for j, k in enumerate(big)}}
     with open(os.path.join(folder, "forecast.json"), "w", encoding="utf-8") as f:
