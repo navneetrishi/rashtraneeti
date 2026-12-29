@@ -1,6 +1,6 @@
 {
   "_help": "Elections section. A state goes live when data/elections/<state>/ has seats.json and survey.json. 'silence' lists the periods when the law bars opinion polls on electronic media: the 48 hours that end when polling closes in each phase (Section 126(1)(b), RP Act 1951). Add them as [\"2027-02-08T18:00+05:30\", \"2027-02-10T18:00+05:30\"] the day the Election Commission announces the schedule. In a listed period the survey and the readers' vote disappear from every page by themselves. poll_api is the address of the vote service in poll-worker/; empty hides the vote.",
-  "poll_api": "",
+  "poll_api": "https://newswalas-poll.manushmac2.workers.dev",
   "states": {
     "uttar-pradesh": {"year": 2027, "total": 403, "silence": []},
     "punjab": {"year": 2027, "total": 117, "silence": []},
