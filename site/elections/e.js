@@ -79,8 +79,8 @@ if($("#bigmap")) Promise.all([get("map.json"),get("data.json")]).then(([M,D])=>{
   const P=D.parties, GREY="#8a8398", SD=Object.fromEntries(D.sides.map(x=>[x[0],x])), SK=Object.keys(SD), MAIN=D.main, HI2=[MAIN[0],MAIN[1]];
   const col=k=>SD[k]?SD[k][3]:P[k]&&k!=="OTH"?P[k][2]:GREY, nm=k=>SD[k]?L(SD[k][2],SD[k][1]):k==="OTH"||k==="Others"?L("अन्य","Others"):L(P[k][1],P[k][0]);
   const sideOf=p=>P[p][3];
-  const sym=(k,c="")=>{const p=SD[k]?SD[k][4]:k, x=P[p]||P.OTH, plain=!x[4];return `<i class="sym ${c}" style="--p:${x[2]}" aria-hidden="true">${plain?esc(x[1][0]):`<svg><use href="/elections/symbols.svg#${p.replace(/[^A-Z]/gi,"")}"/></svg>`}</i>`};
-  const psym=(k,c="")=>{const x=P[k]||P.OTH;return `<i class="sym ${c}" style="--p:${x[2]}" aria-hidden="true">${x[4]?`<svg><use href="/elections/symbols.svg#${k.replace(/[^A-Z]/gi,"")}"/></svg>`:esc(x[1][0])}</i>`};
+  const sym=(k,c="")=>{const p=SD[k]?SD[k][4]:k, x=P[p]||P.OTH, plain=!x[4];return `<i class="sym${x[4]>1?" pic":""} ${c}" style="--p:${x[2]}" aria-hidden="true">${plain?esc(x[1][0]):`<svg><use href="/elections/symbols.svg#${p.replace(/[^A-Z]/gi,"")}"/></svg>`}</i>`};
+  const psym=(k,c="")=>{const x=P[k]||P.OTH;return `<i class="sym${x[4]>1?" pic":""} ${c}" style="--p:${x[2]}" aria-hidden="true">${x[4]?`<svg><use href="/elections/symbols.svg#${k.replace(/[^A-Z]/gi,"")}"/></svg>`:esc(x[1][0])}</i>`};
   const name=s=>L(s.h,s.e), dist=s=>L(D.districts[s.d],s.d), hasV=!silent&&!!S[0].s, hasF=!silent&&!!S[0].f, hasS=hasV||hasF;  /* a survey, a forecast, either */
   S.forEach(s=>{s.m=hasF?s.f:s.s});  /* the main reading: our forecast, or the survey where there is none */
   const NOWT=()=>hasF?L("2027 अनुमान","2027 forecast"):L("2027 सर्वे","2027 survey");
