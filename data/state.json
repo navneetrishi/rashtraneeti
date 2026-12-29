@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-20T12:38:57+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T16:03:59+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-20T19:58:18+00:00",
    "headlines": 260,
@@ -2466,6 +2452,42 @@
   },
   {
    "at": "2026-12-29T11:44:22+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T14:39:16+00:00",
+   "mode": "manual",
+   "written": [
+    "three-districts-in-a-day-night-halt-in-kashi-yogi-asks",
+    "going-to-hazratganj-on-the-31st-no-parking-on-the-road-from",
+    "solar-panels-on-10-67-lakh-up-roofs-most-in-the-country",
+    "even-judges-had-to-go-to-court-59-civil-judges-in-up-win",
+    "his-job-was-to-keep-others-safe-on-the-road-agra-traffic",
+    "he-had-the-job-for-barely-a-week-bsp-changes-its",
+    "she-left-a-rs-35-lakh-job-to-fly-planes-trainee-pilot-diksha",
+    "parliament-clears-it-give-a-young-athlete-banned-drugs-and",
+    "give-notice-before-you-accuse-a-minister-speaker-birla-pulls",
+    "she-wants-to-go-home-on-her-own-india-answers-dhaka-on",
+    "trade-futures-in-vodafone-idea-lic-or-sail-from-january-1",
+    "case-filed-a-few-days-too-early-cheque-bounce-fight-lost-six",
+    "dehradun-s-new-132-acre-park-is-yours-from-new-year-s-day-rs",
+    "your-petrol-bike-taxi-in-mumbai-gets-one-more-year-and-the",
+    "your-ai-helper-books-the-wrong-ticket-with-your-money-who",
+    "can-your-child-get-a-dengue-vaccine-before-the-next-monsoon",
+    "the-teacher-now-speaks-the-language-of-home-202-schools-in",
+    "tejashwi-is-my-younger-brother-rival-chirag-paswan-stands-up",
+    "eight-police-stations-only-for-drug-cases-404-posts-mohan",
+    "too-cold-to-go-out-in-january-jaideep-ahlawat-taapsee-and"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T14:42:46+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
