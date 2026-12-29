@@ -810,12 +810,12 @@ function home(){
   <ul class="briefs" tabindex="0" aria-label="${esc(T("brief"))}">${BRIEFS.map(b=>{const hi=UL()==="hi"&&b[2];const s=STATES.find(x=>x[1]===b[0]);const r=UL()==="hi"?(s?HI_NAME[s[0]]:(b[0]==="National"?"देश":b[0])):b[0];return `<li><b>${esc(r)}</b><span lang="${hi?"hi":"en"}">${esc(hi?b[2]:b[1])}</span></li>`}).join("")}</ul></section>
   ${head("/archive/",T("archive"))}</div>`;
 }
-/* Seats led in the elections survey (pipeline/elections.py). Hidden in the polling silence periods set in data/elections/elections.json. */
+/* Seats led in the elections forecast (pipeline/elections.py). Hidden in the polling silence periods set in data/elections/elections.json. */
 function electionBand(){
   const E=window.SITE&&SITE.elections, now=Date.now();
   if(!E||(E.silence||[]).some(([a,b])=>Date.parse(a)<=now&&now<=Date.parse(b))) return "";
   const side=(k,n,id)=>`<span class="es"><svg aria-hidden="true"><use href="/elections/symbols.svg#${id}"/></svg><b>${n}</b> ${k}</span>`;
-  return `<a class="eband" href="/elections/${E.st}/"><strong>${esc(stName(E.st))}: ${UL()==="hi"?"सर्वे में कौन आगे?":"who is ahead in our survey?"}</strong>${side("NDA",E.nda,"BJP")}${side("PDA",E.pda,"SP")}<span class="eb" aria-hidden="true"><i style="flex:${E.nda};background:#ee7d11"></i><i style="flex:${E.total-E.nda-E.pda};background:#8a8398"></i><i style="flex:${E.pda};background:#a80f1e"></i></span><em>${UL()==="hi"?"हर सीट देखें":"See every seat"} →</em></a>`;
+  return `<a class="eband" href="/elections/${E.st}/"><strong>${esc(stName(E.st))}: ${E.own?(UL()==="hi"?"हमारे अनुमान में कौन आगे?":"who is ahead in our forecast?"):UL()==="hi"?"सर्वे में कौन आगे?":"who is ahead in our survey?"}</strong>${side("NDA",E.nda,"BJP")}${side("PDA",E.pda,"SP")}<span class="eb" aria-hidden="true"><i style="flex:${E.nda};background:#ee7d11"></i><i style="flex:${E.total-E.nda-E.pda};background:#8a8398"></i><i style="flex:${E.pda};background:#a80f1e"></i></span><em>${UL()==="hi"?"हर सीट देखें":"See every seat"} →</em></a>`;
 }
 function secPage(k){
   const list=NEWS.filter(n=>secOf(n)===k||catOf(n)===secPath(k));
