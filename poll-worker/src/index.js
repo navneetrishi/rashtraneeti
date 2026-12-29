@@ -15,7 +15,7 @@ async function hash(t) {
   return [...new Uint8Array(b)].slice(0, 16).map(x => x.toString(16).padStart(2, "0")).join("");
 }
 async function counts(db, seat) {
-  const { results } = await db.prepare("SELECT choice, COUNT(*) AS n FROM votes WHERE seat = ? GROUP BY choice").bind(seat).all();
+  const { results } = await db.prepare("SELECT choice, n FROM tally WHERE seat = ?").bind(seat).all();
   return Object.fromEntries(CHOICES.map(c => [c, (results.find(r => r.choice === c) || { n: 0 }).n]));
 }
 
@@ -34,7 +34,7 @@ export default {
     if (req.method === "GET" && url.pathname === "/state") {
       const state = url.searchParams.get("state");
       if (!Object.hasOwn(SEATS, state || "")) return say({ error: "state" }, 400);
-      const { results } = await env.DB.prepare("SELECT seat, choice, COUNT(*) AS n FROM votes WHERE seat >= ? AND seat < ? GROUP BY seat, choice").bind(state + "/", state + "0").all();
+      const { results } = await env.DB.prepare("SELECT seat, choice, n FROM tally WHERE n > 0 AND seat >= ? AND seat < ?").bind(state + "/", state + "0").all();
       const seats = {};
       for (const r of results) (seats[r.seat.split("/")[1]] ||= {})[r.choice] = r.n;
       return say({ seats }, 200, { "Cache-Control": "public, max-age=60" });
