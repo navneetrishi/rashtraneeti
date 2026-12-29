@@ -3,7 +3,9 @@
    GET  /state?state=uttar-pradesh    {seats:{"14":{NDA:3,...}}}
    POST /vote {seat, choice, device}  saves or changes this device's vote and returns {counts}
    Stored: seat, choice, a random id made by the browser, and a one-way hash of the IP address that changes every day. No names, no raw IPs. */
-const CHOICES = ["NDA", "PDA", "BSP", "OTH"];
+// The choices of each state: the same as "vote" in LINEUPS, pipeline/elections.py.
+const CHOICES = { "uttar-pradesh": ["NDA", "PDA", "BSP", "OTH"], punjab: ["AAP", "INC", "NDA", "PAN", "OTH"] };
+const choices = seat => CHOICES[seat.split("/")[0]] || [];
 const SEATS = { "uttar-pradesh": 403, punjab: 117, uttarakhand: 70, manipur: 60, goa: 40 };
 const ORIGINS = ["https://www.newswalas.com", "https://newswalas.com"];
 const PER_IP_SEAT = 20;   // new votes a day from one address in one seat; many phones share an address on mobile networks
@@ -16,7 +18,7 @@ async function hash(t) {
 }
 async function counts(db, seat) {
   const { results } = await db.prepare("SELECT choice, n FROM tally WHERE seat = ?").bind(seat).all();
-  return Object.fromEntries(CHOICES.map(c => [c, (results.find(r => r.choice === c) || { n: 0 }).n]));
+  return Object.fromEntries(choices(seat).map(c => [c, (results.find(r => r.choice === c) || { n: 0 }).n]));
 }
 
 export default {
@@ -42,7 +44,7 @@ export default {
     if (req.method === "POST" && url.pathname === "/vote") {
       if (!allowed) return say({ error: "origin" }, 403);
       let b; try { b = await req.json(); } catch { return say({ error: "json" }, 400); }
-      if (!b || !seatOk(b.seat) || !CHOICES.includes(b.choice) || typeof b.device !== "string" || !/^[0-9a-f-]{32,36}$/.test(b.device)) return say({ error: "input" }, 400);
+      if (!b || !seatOk(b.seat) || !choices(b.seat).includes(b.choice) || typeof b.device !== "string" || !/^[0-9a-f-]{32,36}$/.test(b.device)) return say({ error: "input" }, 400);
       const day = new Date().toISOString().slice(0, 10);
       const ip = await hash(`${env.SALT}|${day}|${req.headers.get("CF-Connecting-IP") || ""}`);
       const had = await env.DB.prepare("SELECT 1 FROM votes WHERE seat = ? AND device = ?").bind(b.seat, b.device).first();
