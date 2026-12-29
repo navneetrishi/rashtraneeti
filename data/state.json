@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-20T21:33:39+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T21:36:09+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-20T21:38:19+00:00",
    "headlines": 260,
@@ -2471,6 +2457,42 @@
   },
   {
    "at": "2026-12-29T17:55:46+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T21:57:26+00:00",
+   "mode": "manual",
+   "written": [
+    "not-a-country-made-gun-a-tablet-yogi-s-new-line-for-azamgarh",
+    "no-school-today-and-tomorrow-in-varanasi-and-sambhal-check",
+    "no-more-nights-on-the-hospital-floor-a-place-to-eat-and",
+    "voters-from-bihar-on-up-s-list-sp-names-76-seats-where-it",
+    "30-018-convicted-18-sentenced-to-death-in-ten-years-what",
+    "head-injuries-and-ruptured-lungs-unnao-post-mortem-deepens",
+    "four-shots-in-the-air-because-i-didn-t-pay-lucknow",
+    "fever-tight-chest-rising-bp-over-4-000-patients-in-one-day",
+    "parliament-clears-the-railways-bill-the-fast-trains-won-t-be",
+    "three-hours-of-anger-no-vote-un-meets-on-the-havana-bombing",
+    "kapp-hits-tryon-spins-india-fall-29-short-series-is-1-1-and",
+    "black-pieces-best-player-in-the-world-and-he-won",
+    "they-came-to-meet-the-chief-minister-no-one-told-them-it-was",
+    "43-police-officers-moved-in-one-night-patna-gets-a-new-ssp",
+    "rs-3-000-each-reached-222-women-in-himachal-on-tuesday-but",
+    "want-a-plot-in-jind-or-sirsa-haryana-plans-new-sectors-and-a",
+    "paid-rs-40-for-tea-on-upi-and-no-sms-came-from-january-1",
+    "gold-is-up-rs-1-200-in-a-day-a-day-after-it-fell-should-a",
+    "rs-383-crore-worldwide-but-tuesday-was-the-slowest-day-yet",
+    "a-link-on-the-pune-police-website-opened-a-betting-site-we"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-29T21:57:55+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
