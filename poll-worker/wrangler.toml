@@ -5,5 +5,5 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "newswalas-poll"
-database_id = "set-after-creating-the-database"
+database_id = "ef7528a7-6736-49e0-8305-5075c9297f0c"
 # Also needed: the secret SALT (any long random text), set with: wrangler secret put SALT
