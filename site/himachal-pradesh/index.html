@@ -815,7 +815,7 @@ function electionBand(){
   const E=window.SITE&&SITE.elections, now=Date.now();
   if(!E||(E.silence||[]).some(([a,b])=>Date.parse(a)<=now&&now<=Date.parse(b))) return "";
   const side=(k,n,id)=>`<span class="es"><svg aria-hidden="true"><use href="/elections/symbols.svg#${id}"/></svg><b>${n}</b> ${k}</span>`;
-  return `<a class="eband" href="/elections/${E.st}/"><strong>${esc(stName(E.st))}: ${UL()==="hi"?"सर्वे में कौन आगे?":"who is ahead in our survey?"}</strong>${side("NDA",E.nda,"BJP")}${side("PDA",E.pda,"SP")}<span class="eb" aria-hidden="true"><i style="flex:${E.nda};background:#ee7d11"></i><i style="flex:${E.total-E.nda-E.pda};background:#8a8398"></i><i style="flex:${E.pda};background:#0e7a52"></i></span><em>${UL()==="hi"?"हर सीट देखें":"See every seat"} →</em></a>`;
+  return `<a class="eband" href="/elections/${E.st}/"><strong>${esc(stName(E.st))}: ${UL()==="hi"?"सर्वे में कौन आगे?":"who is ahead in our survey?"}</strong>${side("NDA",E.nda,"BJP")}${side("PDA",E.pda,"SP")}<span class="eb" aria-hidden="true"><i style="flex:${E.nda};background:#ee7d11"></i><i style="flex:${E.total-E.nda-E.pda};background:#8a8398"></i><i style="flex:${E.pda};background:#a80f1e"></i></span><em>${UL()==="hi"?"हर सीट देखें":"See every seat"} →</em></a>`;
 }
 function secPage(k){
   const list=NEWS.filter(n=>secOf(n)===k||catOf(n)===secPath(k));
