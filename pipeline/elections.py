@@ -121,7 +121,8 @@ def page(title, desc, url, inner, attrs="", crumbs=()):
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="/brand/favicon-64.png"><meta name="theme-color" content="#091b44">
 <link rel="stylesheet" href="/elections/e.css?v={VER['e.css']}">
-<script>try{{if(localStorage.getItem("rn-lang")==="en")document.documentElement.className="en"}}catch(e){{}}</script>
+<script>try{{if(localStorage.getItem("rn-lang")==="en")document.documentElement.className="en"}}catch(e){{}}
+if("IntersectionObserver"in window&&matchMedia("(prefers-reduced-motion:no-preference)").matches){{document.documentElement.classList.add("mo");setTimeout(function(){{if(!window.nwMove)document.documentElement.classList.remove("mo")}},4000)}}</script>
 </head>
 <body {attrs}>
 <header class="top"><div class="w"><a class="logo" href="/"><img class="lm" src="/brand/logo-mark.png" alt="" width="62" height="38"><img class="lw" src="/brand/logo-word-dark.png" alt="Newswalas" width="197" height="21"></a>
