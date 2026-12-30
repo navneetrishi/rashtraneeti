@@ -23,7 +23,11 @@ forecast.json. One rule runs for all seats: no seat and no seat total is ever se
    'regions' and 'moves' (from the winner of 2022 to 2027) are the same average split up, rounded to add up to 'expect'.
    'Others' are many small parties and independents. Where votes.json has "one" (the part of the other votes that went to the
    strongest of them in 2022), that candidate can win the seat; without it, as in Punjab, others win nothing.
-   'range' holds the middle half of the simulated elections, 'wide' the middle two thirds, 'chance' is that of a majority."""
+   'range' holds the middle half of the simulated elections, 'wide' the middle two thirds, 'chance' is that of a majority.
+
+scenario.json, where a state has one, is a "what if": "move" is an assumed change in points to the statewide shares, chosen by the
+editor and not found by any poll. The same rule is run again on the shifted shares and the result is written into that file. It
+never touches forecast.json, and the page shows it apart from the forecast and calls it a scenario."""
 import datetime as dt
 import itertools
 import json
@@ -56,7 +60,7 @@ def hundred(x, places=1):
     return [int(v) if places == 0 else int(v) / f for v in low]
 
 
-def main(state, date):
+def main(state, date, shift=None):
     folder = os.path.join(ROOT, "data", "elections", state)
     read = lambda f: json.load(open(os.path.join(folder, f), encoding="utf-8"))
     S, V, polls = read("seats.json")["seats"], read("votes.json"), read("polls.json")["polls"]
@@ -95,6 +99,9 @@ def main(state, date):
     part = [sum(w * v[k] for w, v in split) / whole for k in minor]
     target = np.array([*target.values(), *(rest * x for x in part), rest * (1 - sum(part))])
 
+    if shift:
+        assert abs(sum(shift.values())) < 1e-9, "a scenario only moves votes between sides"
+        target = target + np.array([shift.get(k, 0) for k in K])
     P = target + dev(now) * keep[0] + dev(share["2024"]) * keep[1]
     for i in (K.index(k) for k in small):
         a, b = dev(share["2017"])[:, i], dev(now)[:, i]
@@ -145,6 +152,12 @@ def main(state, date):
     assert sum(out["expect"].values()) == len(S), "the projected seats must add up"
     for k, (lo, hi) in out["range"].items():
         assert lo <= out["expect"][k] <= hi, f"{k}: the projection is outside its range"
+    if shift:
+        was = read("forecast.json")["share"]
+        out = {"move": shift, "date": date, "share": {k: round(was[k] + shift.get(k, 0), 1) for k in K}, **{k: out[k] for k in ("expect", "range", "chance")}}
+        with open(os.path.join(folder, "scenario.json"), "w", encoding="utf-8") as f:
+            f.write("{" + ",\n".join(f'"{k}":{json.dumps(v)}' for k, v in out.items()) + "}\n")
+        return print("scenario", out)
     line = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     body = {}
     for i, s in enumerate(S):
@@ -165,3 +178,6 @@ if __name__ == "__main__":
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
     main(*sys.argv[1:])
+    what_if = os.path.join(ROOT, "data", "elections", sys.argv[1], "scenario.json")
+    if os.path.exists(what_if):
+        main(*sys.argv[1:], json.load(open(what_if, encoding="utf-8"))["move"])

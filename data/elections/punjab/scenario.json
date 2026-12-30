@@ -1,0 +1,6 @@
+{"move":{"AAP": 2.5, "INC": -6, "NDA": 1.5, "PAN": 2},
+"date":"2026-12-30",
+"share":{"AAP": 35.3, "INC": 21.2, "NDA": 28.5, "PAN": 10.5, "OTH": 4.5},
+"expect":{"AAP": 70, "INC": 12, "NDA": 34, "PAN": 1},
+"range":{"AAP": [55, 87], "INC": [4, 17], "NDA": [18, 46], "PAN": [0, 2]},
+"chance":{"AAP": 70, "INC": 0, "NDA": 12, "PAN": 0, "none": 18}}
