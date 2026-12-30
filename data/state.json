@@ -1,41 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T02:33:26+00:00",
-   "mode": "manual",
-   "written": [
-    "yogi-to-hand-appointment-letters-to-2-911-recruits-in",
-    "new-sanatan-shakti-morcha-says-it-will-fight-all-403-up",
-    "amit-shah-in-ayodhya-on-wednesday-to-unveil-memorial-to-1990",
-    "farmer-rest-houses-in-up-s-sugar-mills-to-be-named-after",
-    "up-police-win-the-all-india-police-t20-title-beating-hosts",
-    "fake-cement-unit-busted-in-gonda-1-030-bags-packed-under",
-    "magh-mela-2027-prayagraj-races-to-finish-nine-pontoon",
-    "winter-session-opens-today-sitharaman-to-move-three-gst",
-    "india-s-under-19-women-refuse-to-take-the-asia-cup-trophy",
-    "two-indian-sailors-safe-after-drone-hits-tanker-oris-sofi-in",
-    "netanyahu-urges-supporters-to-keep-protesting-until-eisenkot",
-    "telangana-nipah-outbreak-who-confirms-seven-cases-and-five",
-    "mann-transfers-rs-160-crore-to-31-292-families-under",
-    "cold-wave-shuts-schools-up-to-class-8-in-patna-and-darbhanga",
-    "saini-to-open-a-tesla-supercharger-on-the-delhi-chandigarh",
-    "jharkhand-assembly-debates-delimitation-tomorrow-jmm-says"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T02:34:33+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T02:38:50+00:00",
    "headlines": 260,
@@ -2514,6 +2482,40 @@
   },
   {
    "at": "2026-12-30T02:37:29+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T05:38:07+00:00",
+   "mode": "manual",
+   "written": [
+    "two-kilos-of-milk-please-bareilly-dairy-owner-guddu-yadav",
+    "last-day-of-parliament-and-all-of-modi-s-ministers-called-to",
+    "new-zealand-need-201-in-melbourne-for-a-first-series-win-in",
+    "49-holidays-ten-years-ago-26-now-up-primary-schools-get",
+    "rrb-ntpc-undergraduate-exam-starts-january-2-first-admit",
+    "fewer-than-six-in-the-family-don-t-rush-for-the-ayushman",
+    "seven-killed-in-police-firing-since-may-plea-in-supreme",
+    "those-who-try-to-end-reservation-will-be-finished-congress",
+    "from-captain-s-armband-to-police-remand-mashrafe-mortaza-and",
+    "you-sat-the-teacher-exam-last-week-but-the-result-can-t-come",
+    "going-to-shimla-or-manali-for-a-white-new-year-snow-is",
+    "they-joined-in-2009-and-never-really-came-kanpur-s-ursula",
+    "foreign-investors-put-in-rs-4-731-crore-in-a-day-and-the",
+    "only-about-10-hits-from-over-105-hindi-films-in-2026",
+    "guard-stops-a-fight-ends-up-being-chased-himself-kgmu",
+    "going-past-the-police-commissioner-s-office-in-indore-today",
+    "were-you-on-delhi-metro-s-blue-line-on-that-october-evening",
+    "three-bears-come-to-a-temple-at-night-in-chhattisgarh-one"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T05:38:40+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
