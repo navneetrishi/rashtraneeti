@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T02:42:14+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T05:18:05+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T05:33:55+00:00",
    "mode": "manual",
@@ -2517,6 +2503,39 @@
   {
    "at": "2026-12-30T06:00:23+00:00",
    "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T08:35:59+00:00",
+   "mode": "manual",
+   "written": [
+    "parliament-packs-up-after-seven-days-52-hours-of-work-a-12",
+    "no-six-member-rule-no-four-member-rule-yogi-says-all-25",
+    "will-women-have-to-return-the-rs-20-000-up-says-no-another",
+    "a-university-a-five-star-resort-and-2-050-acres-for",
+    "174-runs-38-overs-and-then-the-rain-new-zealand-denied-in",
+    "the-trucks-are-moving-again-but-for-how-long-up-transporters",
+    "111-transfers-in-17-minutes-jio-payments-bank-admits-a-cyber",
+    "they-would-have-eaten-up-the-blanket-money-too-yogi-hands",
+    "live-in-raj-nagar-extension-or-vrindavan-garden-your-police",
+    "he-wanted-his-newborn-taken-to-one-hospital-the-driver",
+    "a-wall-3-4-km-long-and-the-last-250-metres-are-stuck-why-the",
+    "guterres-walks-out-of-the-un-tomorrow-and-his-chair-goes-to",
+    "two-children-a-brick-wall-and-a-stage-why-a-school-play-in",
+    "fake-notes-on-a-woman-officer-s-table-slogans-in-her-room",
+    "school-picnic-is-back-for-the-little-ones-too-delhi",
+    "he-stood-behind-the-stumps-for-cricket-s-greatest-comeback",
+    "golmaal-on-the-biggest-screen-in-town-imax-talk-grows-nine"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T08:38:54+00:00",
+   "headlines": 0,
    "written": [],
    "errors": [],
    "cost": 0.0
