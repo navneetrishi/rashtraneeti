@@ -7,7 +7,7 @@ forecast.json. One rule runs for all seats: no seat and no seat total is ever se
 
 1. The statewide share of each side is an average of the polls in polls.json. A newer poll counts for more: the weight halves
    every HALF days before the date of the forecast. Sample sizes are not used, because most agencies did not publish them.
-   The shares are never set by hand or chosen to reach a number of seats.
+   Any change to that average must be written down as "adjust" (below), never made silently.
 2. How far a seat stands from the state average is carried over from its last two elections, the 2022 assembly and the 2024
    Lok Sabha. How much to carry over is measured on the round before: the 2022 result fitted on 2017 and the 2019 Lok Sabha.
    In Punjab that is little, because seats moved a great deal, so the forecast keeps most seats fairly close together.
@@ -25,9 +25,9 @@ forecast.json. One rule runs for all seats: no seat and no seat total is ever se
    strongest of them in 2022), that candidate can win the seat; without it, as in Punjab, others win nothing.
    'range' holds the middle half of the simulated elections, 'wide' the middle two thirds, 'chance' is that of a majority.
 
-scenario.json, where a state has one, is a "what if": "move" is an assumed change in points to the statewide shares, chosen by the
-editor and not found by any poll. The same rule is run again on the shifted shares and the result is written into that file. It
-never touches forecast.json, and the page shows it apart from the forecast and calls it a scenario."""
+"adjust" in polls.json, where a state has it (Punjab), is the editor's own judgement: points moved between the sides after step 1.
+No poll found it. forecast.json then also keeps, under "polls", what the same rule gives on the poll average alone, and the pages
+show that average, the change and its effect."""
 import datetime as dt
 import itertools
 import json
@@ -60,7 +60,7 @@ def hundred(x, places=1):
     return [int(v) if places == 0 else int(v) / f for v in low]
 
 
-def main(state, date, shift=None):
+def main(state, date, shift=None, plain=None):
     folder = os.path.join(ROOT, "data", "elections", state)
     read = lambda f: json.load(open(os.path.join(folder, f), encoding="utf-8"))
     S, V, polls = read("seats.json")["seats"], read("votes.json"), read("polls.json")["polls"]
@@ -100,7 +100,7 @@ def main(state, date, shift=None):
     target = np.array([*target.values(), *(rest * x for x in part), rest * (1 - sum(part))])
 
     if shift:
-        assert abs(sum(shift.values())) < 1e-9, "a scenario only moves votes between sides"
+        assert abs(sum(shift.values())) < 1e-9, "an adjustment only moves votes between sides"
         target = target + np.array([shift.get(k, 0) for k in K])
     P = target + dev(now) * keep[0] + dev(share["2024"]) * keep[1]
     for i in (K.index(k) for k in small):
@@ -152,12 +152,9 @@ def main(state, date, shift=None):
     assert sum(out["expect"].values()) == len(S), "the projected seats must add up"
     for k, (lo, hi) in out["range"].items():
         assert lo <= out["expect"][k] <= hi, f"{k}: the projection is outside its range"
-    if shift:
-        was = read("forecast.json")["share"]
-        out = {"move": shift, "date": date, "share": {k: round(was[k] + shift.get(k, 0), 1) for k in K}, **{k: out[k] for k in ("expect", "range", "chance")}}
-        with open(os.path.join(folder, "scenario.json"), "w", encoding="utf-8") as f:
-            f.write("{" + ",\n".join(f'"{k}":{json.dumps(v)}' for k, v in out.items()) + "}\n")
-        return print("scenario", out)
+    if plain:
+        out["share"] = {k: round(plain["share"][k] + shift.get(k, 0), 1) for k in K}
+        out["adjust"], out["polls"] = shift, {k: plain[k] for k in ("share", "expect", "chance")}
     line = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     body = {}
     for i, s in enumerate(S):
@@ -172,12 +169,13 @@ def main(state, date, shift=None):
         f.write("{" + ",\n".join(f'"{k}":{line(v)}' for k, v in out.items()) + ',\n"seats":{\n' + ",\n".join(f'"{k}":{line(v)}' for k, v in body.items()) + "\n}}\n")
     lead = [K[int(i)] for i in np.c_[P[:, :-1], P[:, -1] * one].argmax(1)]
     print(f"carried over: {keep.round(2)}, scatter left {left:.1f}, leads {({k: lead.count(k) for k in big})}", out)
+    return out
 
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
-    main(*sys.argv[1:])
-    what_if = os.path.join(ROOT, "data", "elections", sys.argv[1], "scenario.json")
-    if os.path.exists(what_if):
-        main(*sys.argv[1:], json.load(open(what_if, encoding="utf-8"))["move"])
+    plain = main(*sys.argv[1:])
+    adjust = json.load(open(os.path.join(ROOT, "data", "elections", sys.argv[1], "polls.json"), encoding="utf-8")).get("adjust")
+    if adjust:
+        main(*sys.argv[1:], adjust, plain)
