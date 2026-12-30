@@ -1,0 +1,202 @@
+[
+ {
+  "region": "national",
+  "section": "tech",
+  "category": "AI",
+  "importance": 3,
+  "headline": "Government staff told: don't put secret files into just any AI app. Use Indian models on our own computers instead",
+  "dek": "The IT ministry's answer in the Lok Sabha names Sarvam, BharatGen and four others, but does not say which outside tools are allowed",
+  "body": [
+   "Picture a clerk in a ministry with a 40-page file and one hour to make a note on it. The easy way is to paste it into an AI app on the phone. The government has now said, in plain words, that this must not be done with sensitive papers.",
+   "\"Confidential or sensitive Government information is not to be uploaded to unapproved external platforms,\" the IT ministry told the Lok Sabha on Wednesday, the last day of the winter session. Officials who use AI are also bound by the Official Secrets Act of 1923, it said.",
+   "This is not a ban on AI in offices. In fact the ministry wants it used, only in a safer way. Departments can run AI models made under the IndiaAI Mission on the government's own secure servers. They can use them to draft letters, make summaries and translate documents.",
+   "The ministry named the makers whose models could help with official papers: Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ and Gnani AI. The models are kept on a government platform called AIKosh.",
+   "Why does it matter where the model runs? When you type something into an ordinary AI app, your words travel to the company's computers, which may be in another country. You often do not know how long they stay there. When the model runs on the government's own machine, the file does not leave the building.",
+   "One big question is still open. The ministry speaks of \"unapproved\" platforms, but the answer does not list which outside tools are approved. Without a list, an honest officer will not know where the line is. We also did not find how a breach will be caught, or what the punishment for it is.",
+   "Parliament is trying AI too. Under a project called Sansad Bhashini, it is being tested for translating and writing out the proceedings of the House.",
+   "There is a lesson here for the rest of us as well. An AI app is useful for a school essay or a travel plan. But do not feed it your Aadhaar, PAN, bank statement, medical report or an office contract. Before you paste anything, black out the names and numbers. If your office has a rule on AI, read it once. If it has none, ask before you upload a client's file. Once something is sent, you cannot call it back."
+  ],
+  "hindi": {
+   "headline": "सरकारी बाबुओं को हिदायत: गोपनीय फ़ाइल किसी भी AI ऐप में न डालें, अपने सर्वर पर देसी AI चलाएं",
+   "dek": "आईटी मंत्रालय ने लोकसभा में सर्वम और भारतजेन समेत छह नाम गिनाए, पर कौन से बाहरी टूल चलेंगे यह नहीं बताया",
+   "body": [
+    "सोचिए, किसी मंत्रालय में एक बाबू के पास 40 पन्नों की फ़ाइल है और नोट बनाने के लिए एक घंटा. आसान तरीक़ा है कि फ़ोन के किसी AI ऐप में सब डाल दो. सरकार ने अब साफ़ कह दिया है कि संवेदनशील काग़ज़ों के साथ ऐसा नहीं करना है.",
+    "आईटी मंत्रालय ने बुधवार को लोकसभा में बताया कि सरकार की गोपनीय या संवेदनशील जानकारी ऐसे बाहरी प्लेटफ़ॉर्म पर नहीं डालनी है जिन्हें मंज़ूरी नहीं मिली. शीत सत्र का यह आख़िरी दिन था. मंत्रालय ने यह भी कहा कि AI इस्तेमाल करने वाले अफ़सरों पर 1923 का सरकारी गोपनीयता क़ानून लागू रहता है.",
+    "इसका मतलब दफ़्तरों में AI पर रोक नहीं है. मंत्रालय तो चाहता है कि इसका इस्तेमाल हो, बस सुरक्षित तरीक़े से. विभाग IndiaAI मिशन में बने AI मॉडल सरकार के अपने सुरक्षित सर्वर पर चला सकते हैं. इनसे चिट्ठी का ड्राफ़्ट, फ़ाइल का सार और अनुवाद कराया जा सकता है.",
+    "मंत्रालय ने वे नाम भी गिनाए जिनके मॉडल सरकारी काग़ज़ों के काम आ सकते हैं: सॉकेट AI, सर्वम AI, भारतजेन, चैरियट, ज़ेनटेक और ज्ञानी AI. ये मॉडल AIKosh नाम के सरकारी प्लेटफ़ॉर्म पर रखे हैं.",
+    "मॉडल कहां चल रहा है, इससे फ़र्क़ क्या पड़ता है? आम AI ऐप में आप जो लिखते हैं वह कंपनी के कंप्यूटर तक जाता है, जो किसी दूसरे देश में भी हो सकता है. वहां वह कितने दिन रहेगा, अक्सर पता नहीं होता. मॉडल सरकार की अपनी मशीन पर चले तो फ़ाइल बाहर जाती ही नहीं.",
+    "एक बड़ा सवाल बाक़ी है. मंत्रालय \"बिना मंज़ूरी वाले\" प्लेटफ़ॉर्म की बात करता है, पर जवाब में यह सूची नहीं है कि कौन से बाहरी टूल मंज़ूर हैं. सूची के बिना ईमानदार अफ़सर को भी पता नहीं चलेगा कि हद कहां है. ग़लती पकड़ी कैसे जाएगी और सज़ा क्या होगी, यह भी हमें नहीं मिला.",
+    "संसद भी AI आज़मा रही है. संसद भाषिणी नाम के प्रोजेक्ट में सदन की कार्यवाही के अनुवाद और उसे लिखने का काम AI से कराकर देखा जा रहा है.",
+    "इसमें हम सबके लिए भी एक सीख है. स्कूल के निबंध या घूमने के प्लान के लिए AI ऐप अच्छा है. पर उसमें आधार, पैन, बैंक स्टेटमेंट, मेडिकल रिपोर्ट या दफ़्तर का कॉन्ट्रैक्ट न डालें. कुछ भी डालने से पहले नाम और नंबर हटा दें. दफ़्तर में AI को लेकर कोई नियम है तो एक बार पढ़ लें. नियम नहीं है तो क्लाइंट की फ़ाइल डालने से पहले पूछ लें. एक बार भेजी चीज़ वापस नहीं आती."
+   ]
+  },
+  "sources": [
+   {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity20261230150918/"
+   },
+   {
+    "name": "BW Businessworld",
+    "url": "https://www.businessworld.in/article/govt-bars-sensitive-data-on-unapproved-ai-platforms-backs-local-models-640671"
+   },
+   {
+    "name": "eGov",
+    "url": "https://egov.eletsonline.com/2026/12/indiaai-models-government-networks/"
+   }
+  ],
+  "photo": {
+   "file": "National Informatics Center, Bhubaneswar.jpg",
+   "queries": [
+    "National Informatics Centre"
+   ],
+   "caption": "An office of the National Informatics Centre, which runs government computer networks, in Bhubaneswar. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 195
+  }
+ },
+ {
+  "region": "national",
+  "section": "entertainment",
+  "category": "Box office",
+  "importance": 3,
+  "headline": "'King' crosses Rs 400 crore in a week, but the crowd is thinning: tonight and tomorrow will tell how far Shah Rukh can go",
+  "dek": "Wednesday brought about Rs 11.25 crore in India, the lowest day so far. New films arrive on January 1",
+  "body": [
+   "Seven days, and 'King' has gone past Rs 400 crore worldwide. Early figures put Shah Rukh Khan's film at about Rs 410 crore across the world by Wednesday night. In India it has earned close to Rs 210 crore after tax, crossing the Rs 200 crore line on its seventh day.",
+   "That is a lot of money. But look at the daily numbers and you see why the team will be watching tonight closely. On Tuesday the film made about Rs 13.80 crore in India. On Wednesday it made around Rs 11.25 crore. That is a fall of more than 18 per cent in a day, and the smallest daily earning yet.",
+   "Some of that is normal. Offices were open and children in many places still had school. On Wednesday morning only about nine seats in a hundred were filled. Evening shows are where the film is still doing its business.",
+   "It has another problem, though. People who have seen it do not agree on it. Some have loved the action and the star; others have been cool towards it. When word of mouth is mixed, the second week becomes the real test.",
+   "There is help on the calendar. New Year's Eve and New Year's Day are two of the best days for cinema halls, and the weekend comes right after. If the film jumps again, Rs 500 crore worldwide is within reach. If it does not, that target will take much longer.",
+   "From Friday it will also have to share screens. Rashmika Mandanna's 'Mysaa' is listed for January 1. A week later, on January 8, comes 'Golmaal 5' with Ajay Devgn, the kind of comedy that families go to together. So this is the last weekend in which 'King' has the field nearly to itself.",
+   "By the trade's count it is Shah Rukh's fourth film in a row as the lead to cross Rs 400 crore worldwide.",
+   "One word on these figures. They are early estimates by people who track ticket sales, and the producers' own numbers can be higher. The final count for Wednesday may move a little.",
+   "Thinking of going tonight? Look at more than one app, because evening prices on December 31 can be much higher than usual. A morning show on January 1 will often be cheaper and calmer. And check your way home too, since many cities have traffic curbs in place this evening."
+  ],
+  "hindi": {
+   "headline": "एक हफ़्ते में 400 करोड़ पार 'किंग', पर भीड़ घट रही है: आज और कल तय करेंगे शाहरुख़ की फ़िल्म कहां तक जाएगी",
+   "dek": "बुधवार को भारत में क़रीब 11.25 करोड़ आए, अब तक का सबसे कम. 1 जनवरी से नई फ़िल्में भी मैदान में",
+   "body": [
+    "सात दिन में 'किंग' दुनिया भर में 400 करोड़ रुपये पार कर गई. शुरुआती आंकड़ों के मुताबिक़ शाहरुख़ ख़ान की फ़िल्म बुधवार रात तक क़रीब 410 करोड़ पर पहुंच गई. भारत में टैक्स के बाद की कमाई 210 करोड़ के क़रीब है. 200 करोड़ का आंकड़ा सातवें दिन पार हुआ.",
+    "रक़म बड़ी है. पर रोज़ की कमाई देखें तो समझ आएगा कि फ़िल्म की टीम आज की रात पर नज़र क्यों रखेगी. मंगलवार को भारत में क़रीब 13.80 करोड़ आए थे. बुधवार को क़रीब 11.25 करोड़ आए. यानी एक दिन में 18 फ़ीसदी से ज़्यादा की गिरावट, और अब तक का सबसे कम दिन.",
+    "इसमें कुछ बात सामान्य है. दफ़्तर खुले थे और कई जगह बच्चों के स्कूल भी चल रहे थे. बुधवार सुबह के शो में सौ में से क़रीब नौ सीटें ही भरी थीं. फ़िल्म का असली कारोबार अब शाम के शो में हो रहा है.",
+    "एक दिक़्क़त और है. फ़िल्म देखकर निकले लोग एक राय नहीं हैं. किसी को एक्शन और शाहरुख़ ख़ूब पसंद आए, किसी को फ़िल्म ठंडी लगी. ऐसे में असली इम्तिहान दूसरे हफ़्ते में होता है.",
+    "कैलेंडर फ़िल्म के साथ है. 31 दिसंबर और 1 जनवरी सिनेमाघरों के लिए अच्छे दिन होते हैं और उसके ठीक बाद वीकेंड है. कमाई फिर उछली तो 500 करोड़ की मंज़िल दूर नहीं. नहीं उछली तो वहां पहुंचने में काफ़ी वक़्त लगेगा.",
+    "शुक्रवार से स्क्रीन भी बांटनी पड़ेगी. रश्मिका मंदाना की 'मैसा' 1 जनवरी को आनी है. एक हफ़्ते बाद 8 जनवरी को अजय देवगन की 'गोलमाल 5' आएगी, जिसे देखने पूरा परिवार साथ जाता है. यानी यह आख़िरी वीकेंड है जब 'किंग' के सामने मैदान लगभग ख़ाली है.",
+    "ट्रेड के हिसाब से यह लीड रोल में शाहरुख़ की लगातार चौथी फ़िल्म है जिसने दुनिया भर में 400 करोड़ पार किए हैं.",
+    "इन आंकड़ों पर एक बात. ये टिकट बिक्री पर नज़र रखने वालों के शुरुआती अनुमान हैं. निर्माताओं के अपने आंकड़े इससे ज़्यादा हो सकते हैं. बुधवार का पक्का आंकड़ा भी थोड़ा बदल सकता है.",
+    "आज रात देखने का मन है? एक से ज़्यादा ऐप पर दाम देख लें, क्योंकि 31 दिसंबर की शाम टिकट काफ़ी महंगे हो सकते हैं. 1 जनवरी की सुबह का शो अक्सर सस्ता और शांत रहता है. घर लौटने का रास्ता भी पहले देख लें, क्योंकि कई शहरों में आज शाम ट्रैफ़िक पर रोक है."
+   ]
+  },
+  "sources": [
+   {
+    "name": "Sacnilk",
+    "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_7"
+   },
+   {
+    "name": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/entertainment/king-box-office-collection-day-7-srk-film-passes-rs-200-cr-mark-in-india-but-weekday-numbers-fall-further-enn26123004994"
+   },
+   {
+    "name": "Filmibeat",
+    "url": "https://www.filmibeat.com/bollywood/box-office/2026/king-box-office-day-7-mrng-trend-srks-film-crosses-200cr-nett-will-it-touch-250cr-gross-in-week-542725.html"
+   }
+  ],
+  "photo": {
+   "file": "Shah Rukh Khan2023.jpg",
+   "queries": [
+    {
+     "person": "Shah Rukh Khan",
+     "caption": "Shah Rukh Khan. File photo."
+    }
+   ],
+   "caption": "Shah Rukh Khan at an event for the film 'Pathaan' in 2023. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 232
+  }
+ },
+ {
+  "region": "telangana",
+  "section": "politics",
+  "category": "Politics",
+  "importance": 4,
+  "headline": "'You want a sitting judge? I am ready': Revanth Reddy takes up KTR's demand in Telangana's egg-donation racket case",
+  "dek": "The chief minister spoke in the Assembly and asked KTR not to drag in his family. No order for a judicial inquiry has come yet",
+  "body": [
+   "A police case about women's eggs being taken and sold has turned into the biggest political fight in Telangana. On Wednesday Chief Minister Revanth Reddy told the Assembly he was ready to hand the inquiry to a sitting High Court judge.",
+   "That is exactly what his rival had asked for. BRS working president K. T. Rama Rao, known as KTR, has been demanding a sitting judge, and says the government is using the case to settle scores. Revanth Reddy told him to stop hiding behind the word vendetta, accept the inquiry and cooperate with it. He also warned KTR against targeting his family.",
+   "What is the case? Police are looking into claims that eggs, which doctors call oocytes, were illegally collected from women and traded, with Oasis Fertility Centre at the centre of the inquiry. There have been several FIRs and arrests, and some fertility centres have lost their registration.",
+   "The politics comes from who owned what. The chief minister says a member of KTR's family held shares in the company behind Oasis, and that this is why the name came up. He has also said that police, in their papers to the court, stated that KTR has no connection with the matter.",
+   "KTR denies any wrongdoing. He says the shareholding was declared in his election affidavits and income tax returns, that he had no part in running the centre, and that his family gave up all its interests in the company five years ago. He has made charges of his own. He wants the inquiry to also cover alleged money links between the Medicover hospital group and a business tied to the chief minister's relatives.",
+   "None of these charges, from either side, has been proved in a court. And an offer in the Assembly is not an order. As of early Thursday we had not seen any order naming a judge or setting the terms of an inquiry. That is the thing to watch.",
+   "Lost in the shouting are the women. Egg donation is legal in India but tightly controlled. The law on fertility treatment lets a woman donate only once in her life, she must be between 23 and 35, and the clinic and bank must be registered. No one can pressure her, and the eggs cannot be sold for profit.",
+   "If someone offers you or a person you know quick money for eggs, stop and check the clinic's registration first. If it has already happened and you feel cheated or unwell, see a government hospital and speak to the police."
+  ],
+  "hindi": {
+   "headline": "'सिटिंग जज चाहिए? मैं तैयार हूं': एग डोनेशन रैकेट पर रेवंत रेड्डी ने मानी KTR की मांग",
+   "dek": "तेलंगाना के मुख्यमंत्री ने विधानसभा में कहा- परिवार को बीच में न लाएं. न्यायिक जांच का आदेश अभी नहीं आया है",
+   "body": [
+    "महिलाओं के एग निकालकर बेचने के आरोप वाला पुलिस केस अब तेलंगाना की सबसे बड़ी सियासी लड़ाई बन गया है. बुधवार को मुख्यमंत्री रेवंत रेड्डी ने विधानसभा में कहा कि वे जांच हाईकोर्ट के मौजूदा जज को सौंपने को तैयार हैं.",
+    "उनके विरोधी की मांग भी ठीक यही थी. BRS के कार्यकारी अध्यक्ष के. टी. रामाराव यानी KTR सिटिंग जज से जांच मांग रहे हैं. उनका कहना है कि सरकार इस केस से राजनीतिक बदला ले रही है. रेवंत रेड्डी ने कहा कि KTR बदले की बात के पीछे न छिपें, जांच मानें और उसमें मदद करें. उन्होंने KTR को यह चेतावनी भी दी कि उनके परिवार को निशाना न बनाएं.",
+    "मामला है क्या? पुलिस इन आरोपों की जांच कर रही है कि महिलाओं से ग़ैरक़ानूनी तरीक़े से एग लिए गए और उनका कारोबार हुआ. जांच के केंद्र में ओएसिस फ़र्टिलिटी सेंटर है. कई FIR और गिरफ़्तारियां हो चुकी हैं और कुछ फ़र्टिलिटी सेंटरों का रजिस्ट्रेशन रद्द हुआ है.",
+    "राजनीति इस बात पर है कि हिस्सेदारी किसकी थी. मुख्यमंत्री का कहना है कि ओएसिस चलाने वाली कंपनी में KTR के परिवार की एक सदस्य के शेयर थे, इसलिए नाम आया. उन्होंने यह भी कहा कि पुलिस अदालत में दिए काग़ज़ों में बता चुकी है कि KTR का इस मामले से कोई संबंध नहीं है.",
+    "KTR किसी भी गड़बड़ी से इनकार करते हैं. उनका कहना है कि शेयर की जानकारी चुनावी हलफ़नामे और इनकम टैक्स रिटर्न में दी गई थी, सेंटर चलाने में उनका कोई हाथ नहीं था और परिवार पांच साल पहले कंपनी से पूरी तरह निकल चुका है. उन्होंने उलटे आरोप भी लगाए हैं. वे चाहते हैं कि मेडिकवर अस्पताल समूह और मुख्यमंत्री के रिश्तेदारों से जुड़े कारोबार के बीच पैसों के कथित लेनदेन की भी जांच हो.",
+    "दोनों तरफ़ के आरोपों में से कोई भी अदालत में साबित नहीं हुआ है. और विधानसभा में कही गई बात आदेश नहीं होती. गुरुवार तड़के तक जज का नाम या जांच का दायरा तय करने वाला कोई आदेश हमारे सामने नहीं आया था. अब इसी पर नज़र रहेगी.",
+    "इस शोर में महिलाओं की बात पीछे छूट गई है. भारत में एग डोनेशन क़ानूनी है, पर नियम सख़्त हैं. क़ानून के मुताबिक़ महिला की उम्र 23 से 35 साल के बीच होनी चाहिए और वह ज़िंदगी में एक ही बार एग दे सकती है. क्लिनिक और बैंक का रजिस्टर्ड होना ज़रूरी है. किसी पर दबाव नहीं डाला जा सकता और मुनाफ़े के लिए एग बेचे नहीं जा सकते.",
+    "कोई आपको या आपकी किसी जानने वाली को एग के बदले जल्दी पैसे का लालच दे तो पहले क्लिनिक का रजिस्ट्रेशन जांचें. ऐसा हो चुका है और ठगा हुआ महसूस हो रहा है या तबीयत ठीक नहीं, तो सरकारी अस्पताल में दिखाएं और पुलिस से बात करें."
+   ]
+  },
+  "sources": [
+   {
+    "name": "ANI",
+    "url": "https://www.aninews.in/news/national/general-news/cm-revanth-reddy-offers-sitting-judge-probe-into-oocyte-scandal-warns-ktr-against-targeting-family20261231020734/"
+   },
+   {
+    "name": "ANI: KTR",
+    "url": "https://www.aninews.in/news/national/general-news/ktr-demands-sitting-judge-probe-into-alleged-financial-links-accuses-revanth-government-of-political-vendetta20261231014039/"
+   },
+   {
+    "name": "The Hans India",
+    "url": "https://www.thehansindia.com/news/cities/hyderabad/ready-for-sitting-hc-judge-probe-into-oocyte-case-cm-revanth-reddy-1157696"
+   },
+   {
+    "name": "The Hawk",
+    "url": "https://www.thehawk.in/news/states-and-uts/telangana/ktr-hits-back-at-tgana-cm-revanth-reddy-alleges-links-with-oocyte-racket"
+   }
+  ],
+  "translation": {
+   "headline": "'సిట్టింగ్ జడ్జి కావాలా? నేను సిద్ధం': అండాల రాకెట్ కేసులో కేటీఆర్ డిమాండ్‌కు రేవంత్ రెడ్డి ఓకే",
+   "dek": "అసెంబ్లీలో ముఖ్యమంత్రి ప్రకటన. తన కుటుంబాన్ని లాగొద్దని కేటీఆర్‌కు హెచ్చరిక. న్యాయ విచారణకు ఇంకా ఆదేశాలు రాలేదు",
+   "body": [
+    "మహిళల నుంచి అండాలు తీసుకుని అమ్మారన్న ఆరోపణలతో మొదలైన పోలీసు కేసు ఇప్పుడు తెలంగాణలో అతిపెద్ద రాజకీయ పోరుగా మారింది. ఈ విచారణను హైకోర్టు సిట్టింగ్ జడ్జికి అప్పగించడానికి తాను సిద్ధమని ముఖ్యమంత్రి రేవంత్ రెడ్డి బుధవారం అసెంబ్లీలో చెప్పారు.",
+    "ఆయన ప్రత్యర్థి అడిగింది కూడా ఇదే. బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్ సిట్టింగ్ జడ్జితో విచారణ కోరుతున్నారు. ప్రభుత్వం ఈ కేసును రాజకీయ కక్షకు వాడుకుంటోందని ఆయన అంటున్నారు. కక్ష సాధింపు అనే మాట వెనుక దాక్కోవద్దని, విచారణకు ఒప్పుకుని సహకరించాలని రేవంత్ రెడ్డి అన్నారు. తన కుటుంబాన్ని లక్ష్యంగా చేసుకోవద్దని కూడా హెచ్చరించారు.",
+    "అసలు కేసు ఏమిటి? మహిళల నుంచి అక్రమంగా అండాలు సేకరించి వ్యాపారం చేశారన్న ఆరోపణలపై పోలీసులు దర్యాప్తు చేస్తున్నారు. ఒయాసిస్ ఫెర్టిలిటీ సెంటర్ ఈ దర్యాప్తులో కేంద్రంగా ఉంది. ఇప్పటికే పలు ఎఫ్‌ఐఆర్‌లు, అరెస్టులు జరిగాయి. కొన్ని ఫెర్టిలిటీ సెంటర్ల రిజిస్ట్రేషన్ రద్దయింది.",
+    "వాటాలు ఎవరివి అన్నదే రాజకీయ వివాదం. ఒయాసిస్‌ను నడిపే కంపెనీలో కేటీఆర్ కుటుంబ సభ్యురాలికి షేర్లు ఉండేవని, అందుకే పేరు వచ్చిందని ముఖ్యమంత్రి చెబుతున్నారు. ఈ వ్యవహారంతో కేటీఆర్‌కు సంబంధం లేదని పోలీసులే కోర్టు పత్రాల్లో చెప్పారని కూడా ఆయన అన్నారు.",
+    "కేటీఆర్ ఆరోపణలను ఖండిస్తున్నారు. షేర్ల వివరాలను ఎన్నికల అఫిడవిట్లలో, ఆదాయపు పన్ను రిటర్నుల్లో చూపించామని, సెంటర్ నిర్వహణలో తన పాత్ర లేదని చెప్పారు. ఐదేళ్ల క్రితమే తమ కుటుంబం ఆ కంపెనీ నుంచి పూర్తిగా బయటకు వచ్చిందని అన్నారు. మెడికవర్ ఆసుపత్రి గ్రూపుకు, ముఖ్యమంత్రి బంధువులకు చెందిన వ్యాపారానికి మధ్య జరిగినట్లు ఆరోపిస్తున్న డబ్బు లావాదేవీలపైనా విచారణ జరగాలని ఆయన కోరుతున్నారు.",
+    "రెండు వైపుల ఆరోపణల్లో ఏదీ ఇంకా కోర్టులో రుజువు కాలేదు. అసెంబ్లీలో చెప్పిన మాట ఆదేశం కాదు. గురువారం తెల్లవారుజాము వరకు జడ్జి పేరును గానీ, విచారణ పరిధిని గానీ ఖరారు చేసిన ఉత్తర్వు మాకు కనిపించలేదు. ఇక చూడాల్సింది అదే.",
+    "ఈ గొడవలో మహిళల మాట మరుగున పడింది. భారత్‌లో అండ దానం చట్టబద్ధమే, కానీ నిబంధనలు కఠినం. చట్టం ప్రకారం దాత వయసు 23 నుంచి 35 ఏళ్ల మధ్య ఉండాలి. జీవితంలో ఒక్కసారే దానం చేయాలి. క్లినిక్, బ్యాంక్ రిజిస్టర్ అయి ఉండాలి. ఎవరినీ ఒత్తిడి చేయకూడదు, లాభం కోసం అండాలు అమ్మకూడదు.",
+    "అండాలు ఇస్తే వెంటనే డబ్బు ఇస్తామని ఎవరైనా ఆశ చూపితే ముందుగా క్లినిక్ రిజిస్ట్రేషన్ చూసుకోండి. ఇప్పటికే మోసపోయామని అనిపించినా, ఆరోగ్యం బాగోలేకపోయినా ప్రభుత్వ ఆసుపత్రికి వెళ్లండి, పోలీసులతో మాట్లాడండి."
+   ]
+  },
+  "photo": {
+   "file": "Anumula Revanth Reddy.jpg",
+   "queries": [
+    {
+     "person": "Revanth Reddy",
+     "caption": "Revanth Reddy. File photo."
+    }
+   ],
+   "caption": "Telangana Chief Minister Revanth Reddy at an investment summit in December 2026. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "parliament",
+   "hue": 269
+  }
+ }
+]
