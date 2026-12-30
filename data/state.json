@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T05:34:54+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T05:40:45+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T05:43:46+00:00",
    "headlines": 260,
@@ -2518,6 +2504,38 @@
   },
   {
    "at": "2026-12-30T08:46:00+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T11:36:40+00:00",
+   "mode": "manual",
+   "written": [
+    "403-mlas-today-605-after-2029-yogi-gives-out-tablets-in",
+    "party-in-noida-on-the-31st-zig-zag-barriers-at-115-places",
+    "a-quarrel-over-talking-to-a-girl-and-a-16-year-old-is-dead",
+    "they-pledged-real-gold-and-got-a-shock-fake-jewellery-found",
+    "no-more-autos-stopping-at-the-crossing-in-kanpur-they-must",
+    "55-000-tablets-1-501-scooters-one-hour-yogi-is-in-agra",
+    "we-were-with-the-nda-are-and-will-be-sanjay-nishad-ends-the",
+    "up-700-points-in-the-morning-down-636-by-evening-sensex",
+    "your-doctor-s-teacher-may-work-till-75-medical-commission",
+    "flying-abroad-next-year-your-plane-may-have-to-burn-1-green",
+    "five-tests-five-wins-or-it-s-over-what-shubman-gill-s-india",
+    "there-is-no-urgency-netflix-film-on-sukesh-chandrashekhar",
+    "america-sent-a-letter-iran-said-no-trump-will-decide-on-more",
+    "every-police-station-in-indore-is-for-sale-patwari-s-charge",
+    "old-trucks-and-buses-turned-into-art-patna-s-new-bihar",
+    "first-rs-10-000-is-out-for-over-5-5-lakh-women-in"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T11:38:56+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
