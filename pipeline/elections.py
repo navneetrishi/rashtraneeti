@@ -39,7 +39,7 @@ PARTIES = {
     "GSM": ("Goa Suraksha Manch", "गोवा सुरक्षा मंच", "#8a7f6a", "OTH"), "NPP": ("NPP", "एनपीपी", "#7a4fb5", "NPP"), "NPF": ("Naga People's Front", "नगा पीपुल्स फ़्रंट", "#2f7d5b", "NPF"),
     "KPA": ("Kuki People's Alliance", "कुकी पीपुल्स अलायंस", "#a8324f", "KPA"), "NEINDP": ("NEIDP", "एनईआईडीपी", "#8a7f6a", "OTH"), "LJP": ("LJP", "लोजपा", "#5b7fb0", "OTH"), "RPI(A)": ("RPI (Athawale)", "आरपीआई (आठवले)", "#5b7fb0", "OTH")}
 DRAWN = ("BJP", "SP", "BSP", "INC", "RLD", "AD(S)", "SBSP", "NISHAD", "JDL", "ASP", "AIMIM", "AAP", "SAD", "PAN", "UKD", "MGP", "GFP", "RGP", "NPP", "NPF")
-PICTURES = ("BJP", "INC", "AAP", "SAD", "PAN")   # drawn in full colour in symbols.svg; the others are white on the party's colour
+PICTURES = ("BJP", "SP", "INC", "AAP", "SAD", "PAN")   # drawn in full colour in symbols.svg; the others are white on the party's colour
 # The line-up of each state. sides: key: (English, Hindi, who is in it in English and Hindi, party whose symbol and colour it wears). main: the sides that can
 # win the state. order: left to right in the charts. of, col: where a party's side or colour differs from PARTIES. vote: the readers' choices, the same as in
 # poll-worker/src/index.js. note: shown under the maps of past results.
