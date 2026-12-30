@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T11:34:47+00:00",
-   "mode": "manual",
-   "written": [
-    "modi-to-release-first-rs-10-000-instalment-of-cm-kamal",
-    "congress-wants-121-seats-sp-offers-26-the-gap-behind-the",
-    "chemotherapy-is-not-given-for-a-common-cold-allahabad-high",
-    "noida-airport-set-to-get-fog-landing-clearance-soon-after",
-    "dhirendra-shastri-s-hanumant-katha-in-lucknow-cut-from-five",
-    "cold-wave-pushes-up-school-hours-to-9-30-am-or-later-in",
-    "lok-sabha-washed-out-on-day-one-goyal-tells-rajya-sabha",
-    "sensex-falls-377-points-to-83-278-as-psu-bank-index-sinks-4",
-    "mohan-yadav-cabinet-clears-rs-9-500-crore-of-projects-at",
-    "two-more-ships-set-ablaze-in-the-strait-of-hormuz-us-says-it",
-    "avengers-doomsday-took-83-of-india-s-box-office-in-its-first",
-    "india-mints-13-unicorns-in-2026-up-from-eight-a-year-noida",
-    "mp-s-ranjana-yadav-breaks-khelo-india-race-walk-record-by",
-    "fog-cuts-visibility-below-10-metres-in-patna-and-bhagalpur",
-    "bjp-and-akali-dal-close-in-on-punjab-seat-deal-after-sukhbir"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T11:35:45+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T11:44:27+00:00",
    "headlines": 260,
@@ -2538,6 +2507,40 @@
   },
   {
    "at": "2026-12-30T20:43:22+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T21:43:48+00:00",
+   "mode": "manual",
+   "written": [
+    "if-you-need-me-call-me-rahul-gandhi-backs-tgt-pgt-aspirants",
+    "31-nights-in-the-cold-for-a-teacher-s-job-chandrashekhar",
+    "no-camp-no-sangam-dip-shankaracharya-avimukteshwaranand-to",
+    "six-trucks-of-rice-and-a-rs-1-5-lakh-convenience-fee-cbi",
+    "bjp-s-yatra-reaches-prayagraj-tonight-35-stops-and-roadshows",
+    "said-no-on-december-10-told-to-say-yes-by-today-high-court",
+    "he-went-to-the-district-hospital-for-blurred-eyes-a-tout",
+    "one-big-stand-and-it-was-over-south-africa-s-women-beat",
+    "modi-gives-his-ministers-new-year-homework-sell-the-women-s",
+    "your-first-job-with-a-pf-account-up-to-rs-15-000-could-come",
+    "the-last-tourist-is-out-of-sonamarg-after-five-days-but-the",
+    "selling-your-old-car-to-a-dealer-from-tomorrow-there-is-a",
+    "350-soldiers-each-way-and-then-the-guns-were-to-fall-silent",
+    "new-year-s-eve-in-connaught-place-no-cars-from-7-pm-tonight",
+    "whole-paddy-crop-ruined-chhattisgarh-farmers-will-still-get",
+    "government-staff-told-don-t-put-secret-files-into-just-any",
+    "king-crosses-rs-400-crore-in-a-week-but-the-crowd-is",
+    "you-want-a-sitting-judge-i-am-ready-revanth-reddy-takes-up"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T21:44:28+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
