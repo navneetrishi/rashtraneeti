@@ -281,7 +281,7 @@ def forecast_block(state, f, sv):
     else:
         head, sub = bi(f"{hi} आगे", f"{en} ahead"), bi(f"{chi} · {shi} से {gap} अंक ज़्यादा", f"{cen} · {gap} points over {sen}")
     even = close and LINE.get("projected")
-    out = (f'<div class="svy"><div class="verdict{" close" if close else ""}" style="--p:{"#8a8398" if even else side_col(r["lead"])}">{EVEN("xl") if even else side_sym(r["lead"], "xl")}<div><p>{bi("Newswalas का अनुमान", "Newswalas forecast")}</p>'
+    out = (f'<div class="svy"><div class="verdict{" close" if close else ""}" style="--p:{"#8a8398" if even else side_col(r["lead"])}">{EVEN("xl") if even else side_sym(r["lead"], "xl")}<div><p>{bi("Newswalas का अनुमान", "Newswalas prediction")}</p>'
            f'<h2>{head}</h2><p class="call">{sub}</p></div></div>')
     if r["chance"]:
         c = min(95, r["chance"])
@@ -489,7 +489,7 @@ def headline(f):
     return dict(f["expect"]) if LINE.get("projected") else forecast_tally({"forecast": f})
 
 
-HEADLINE = lambda: bi("Newswalas का अनुमान: कितनी सीटें", "Newswalas forecast: projected seats") if LINE.get("projected") else bi("Newswalas का अनुमान: कितनी सीटों पर आगे", "Newswalas forecast: seats ahead")
+HEADLINE = lambda: bi("Newswalas का अनुमान: कितनी सीटें", "Newswalas prediction: projected seats") if LINE.get("projected") else bi("Newswalas का अनुमान: कितनी सीटों पर आगे", "Newswalas prediction: seats ahead")
 EVEN = lambda cls="": f'<i class="sym {cls}" style="--p:#8a8398" aria-hidden="true">=</i>'      # stands for a seat that is too close to call
 
 
@@ -568,7 +568,7 @@ def METHOD(f, hi_day, tot, own=True, state=""):
                ("संभावनाएं 40,000 बार चुनाव का हिसाब चलाकर निकाली गई हैं। हमने माना है कि राज्य में किसी पक्ष का वोट लगभग 5 अंक ऊपर-नीचे हो सकता है। " + avg[0], "Chances come from running the election 40,000 times. We assume a side's statewide vote can be off by about 5 points. " + avg[1]),
                t["left"]]
         return "".join(f'<li class="svy">{bi(h, e)}</li>' for h, e in pts)
-    pts = [(f"Newswalas का अनुमान हमारा अपना हिसाब है, तारीख़ {hi_day}। यह सर्वे से अलग है और सर्वे के आंकड़ों को बदलता नहीं।", f"The Newswalas forecast is our own calculation, dated {day.day} {day:%B %Y}. It is separate from the survey and does not change the survey's figures."),
+    pts = [(f"Newswalas का अनुमान हमारा अपना हिसाब है, तारीख़ {hi_day}। यह सर्वे से अलग है और सर्वे के आंकड़ों को बदलता नहीं।", f"The Newswalas prediction is our own calculation, dated {day.day} {day:%B %Y}. It is separate from the survey and does not change the survey's figures."),
            ("पहले हम देखते हैं कि 2017 और 2022 के नतीजे, 2024 लोकसभा में बढ़त, इलाक़ा और गठबंधन बदलने वाले दल (रालोद, सुभासपा) हर सीट पर क्या इशारा करते हैं। राज्य का कुल रुख़ सर्वे से आता है।", "First we work out what each seat's 2017 and 2022 results, its 2024 Lok Sabha lead, its region and the parties that changed sides (RLD, SBSP) point to. The statewide mood comes from the survey."),
            ("फिर सीट के सर्वे को उससे मिलाते हैं। सर्वे इस रुख़ से जितना दूर है, अनुमान उतना ही रुख़ की तरफ़ खिंचता है। यही एक नियम सभी सीटों पर चलता है; किसी सीट का आंकड़ा हाथ से नहीं बदला गया।", "Then we combine that with the seat's survey. The further the survey is from the pattern, the more the forecast is pulled towards it. The same rule runs for every seat; no seat was adjusted by hand."),
            ("संभावनाएं 40,000 बार चुनाव का हिसाब चलाकर निकाली गई हैं। हमने माना है कि राज्य भर में NDA और PDA का फ़र्क़ लगभग 6 अंक और एक इलाक़े में 3 अंक और ऊपर-नीचे हो सकता है।", "Chances come from running the election 40,000 times. We assume the gap between NDA and PDA can be off by about 6 points statewide and by another 3 in a region."),
