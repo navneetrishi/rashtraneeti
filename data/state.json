@@ -1,33 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T05:33:55+00:00",
-   "mode": "manual",
-   "written": [
-    "take-your-children-to-the-fields-to-meet-farmers-yogi-urges",
-    "notification-out-for-12-up-legislative-council-seats",
-    "allahabad-high-court-orders-entire-powayan-police-station",
-    "pil-in-allahabad-high-court-seeks-to-stop-cm-kamal-scheme",
-    "yogi-hears-complaints-at-lucknow-janata-darshan-says-his",
-    "up-becomes-first-state-with-an-sop-for-survivors-of-sexual",
-    "mathura-police-shoot-and-arrest-burglary-suspect-carrying-rs",
-    "disagree-but-keep-the-dignity-of-debate-om-birla-s-call-as-a",
-    "sensex-slips-over-300-points-in-early-trade-as-nifty-drops",
-    "bank-of-maharashtra-cyber-heist-rs-92-54-crore-siphoned-from",
-    "iran-s-revolutionary-guards-say-two-violating-tankers",
-    "avengers-doomsday-needs-about-rs-14-crore-on-monday-to-pass",
-    "shreyas-iyer-s-young-india-take-on-sri-lanka-in-the-first",
-    "rrb-ntpc-graduate-level-final-result-out-region-by-region",
-    "no-new-nipah-case-in-telangana-for-another-day-all-14"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T05:34:54+00:00",
    "headlines": 260,
@@ -2536,6 +2512,13 @@
   {
    "at": "2026-12-30T08:38:54+00:00",
    "headlines": 0,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T08:46:00+00:00",
+   "headlines": 260,
    "written": [],
    "errors": [],
    "cost": 0.0
