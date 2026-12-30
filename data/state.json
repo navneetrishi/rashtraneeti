@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-20T21:41:10+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-20T23:22:40+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T02:33:26+00:00",
    "mode": "manual",
@@ -2493,6 +2479,41 @@
   },
   {
    "at": "2026-12-29T23:26:34+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T02:37:01+00:00",
+   "mode": "manual",
+   "written": [
+    "did-ai-set-the-tgt-pgt-paper-aspirants-in-prayagraj-want-the",
+    "50-000-tablets-at-one-place-today-yogi-goes-to-pindra-in",
+    "he-lost-rs-35-lakh-of-his-father-s-money-gambling-then-sold",
+    "going-to-see-the-taj-this-week-police-pick-up-19-touts-and",
+    "booked-on-the-jewar-bareilly-flight-it-is-cancelled-again",
+    "a-scooter-hit-their-car-then-they-were-the-ones-beaten-air",
+    "who-gets-the-top-posts-at-kgmu-and-were-the-rules-followed",
+    "rs-10-000-due-in-over-five-lakh-women-s-accounts-today-who",
+    "cane-at-rs-455-a-quintal-up-rs-50-uttarakhand-farmers-get",
+    "no-meeting-room-in-patna-today-bihar-s-whole-cabinet-sits-in",
+    "21-crore-visitors-in-one-year-madhya-pradesh-says-tourism",
+    "india-s-top-diplomat-changes-today-pavan-kapoor-takes-over",
+    "11-864-new-public-ev-chargers-get-rs-1-177-crore-is-your",
+    "will-your-whatsapp-stop-on-january-1-if-the-sim-is-not-in",
+    "one-lakh-fewer-government-schools-in-11-years-mp-and-up-lost",
+    "truce-is-hours-away-but-missiles-hit-kyiv-first-three-hurt-a",
+    "smith-gone-for-84-australia-177-ahead-at-lunch-can-new",
+    "no-new-year-party-for-prabhas-spirit-shoot-is-to-begin-in",
+    "i-was-not-consulted-kerala-s-congress-is-upset-with-its-own"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T02:37:29+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
