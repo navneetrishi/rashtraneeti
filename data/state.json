@@ -1,40 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T08:33:57+00:00",
-   "mode": "manual",
-   "written": [
-    "twice-the-jobs-sp-and-bsp-gave-in-seven-governments-says",
-    "first-round-of-sp-congress-seat-talks-positive-say-akhilesh",
-    "what-a-shame-akhilesh-says-a-up-minister-was-humiliated-in",
-    "two-killed-as-truck-rams-sand-laden-trailer-in-dense-fog-on",
-    "noida-police-shoot-robber-with-58-cases-in-the-leg-near-dlf",
-    "up-tgt-exam-for-about-17-735-teacher-posts-stays-on-december",
-    "both-houses-adjourned-till-2-pm-on-day-one-as-opposition",
-    "modi-calls-the-session-a-celebration-of-new-hope-and-jabs-at",
-    "hrtc-buses-stall-across-mandi-as-drivers-protest-suspension",
-    "mohan-yadav-does-a-headstand-in-jabalpur-on-world-meditation",
-    "sagar-defence-s-rs-3-409-crore-ipo-opens-tomorrow-at-rs-93",
-    "eight-killed-in-bangladesh-as-hasina-loyalists-clash-with",
-    "chilla-i-kalan-begins-with-heavy-snow-forecast-in-kashmir",
-    "late-night-fire-near-patna-s-rajendra-ghat-burns",
-    "dune-part-three-takes-about-rs-24-crore-net-in-india-in-its"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T08:34:53+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T08:37:57+00:00",
    "headlines": 260,
@@ -2536,6 +2505,39 @@
   },
   {
    "at": "2026-12-30T14:03:51+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T14:36:24+00:00",
+   "mode": "manual",
+   "written": [
+    "one-hour-lots-of-smiles-no-number-akhilesh-and-priyanka",
+    "if-i-am-a-traitor-what-was-i-in-2003-sultanpur-mp-rambhual",
+    "left-out-of-up-s-teacher-exam-high-court-tells-the",
+    "went-to-the-tehsil-and-heard-lawyers-are-on-strike-come-next",
+    "old-electricity-bill-in-up-pay-it-in-january-and-the-whole",
+    "he-went-out-to-pick-bathua-and-never-came-home-10-year-old",
+    "45-for-3-then-rinku-singh-hit-125-up-are-in-the-last-eight",
+    "delivery-riders-to-get-social-security-and-complaint-camps",
+    "i-remain-a-hindu-because-i-have-seen-what-is-wrong-kharge",
+    "a-judgment-that-gave-one-old-ruling-two-opposite-meanings",
+    "planned-to-watch-werwulf-on-new-year-s-day-the-horror-film",
+    "ppf-sukanya-or-senior-citizens-scheme-will-you-earn-more",
+    "two-seconds-on-black-ice-and-a-delhi-couple-is-gone-the",
+    "937-new-home-guards-in-uttarakhand-get-their-letters-and",
+    "your-terms-are-unacceptable-says-kabul-show-us-action-first",
+    "isro-will-begin-2027-with-its-smallest-rocket-why-the",
+    "got-a-rabies-shot-recently-one-vaccine-batch-is-suspected-to"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-30T14:36:53+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
