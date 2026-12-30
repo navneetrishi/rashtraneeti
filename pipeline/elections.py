@@ -515,6 +515,28 @@ def polls_table(D):
             + f'<th class="r opt">{bi("वज़न", "Weight")}</th></tr></thead><tbody>{rows}{mean}</tbody></table></div><p class="fine">{bi("नए सर्वे को ज़्यादा वज़न दिया गया है। ये सर्वे Newswalas के नहीं हैं और हमने इन्हें अलग से जांचा नहीं है। " + LINE["say"]["table"][0], "Newer polls count for more. These polls are not by Newswalas and we have not checked them independently. " + LINE["say"]["table"][1])}</p></section>')
 
 
+def what_if(D, tot):
+    """An assumed shift of votes (scenario.json) beside the forecast, always marked as a scenario."""
+    x, f = D["scenario"], D["forecast"]
+    if not x or not f:
+        return ""
+    keys = sorted(f["expect"], key=lambda k: -x["expect"][k])
+    gain = [k for k in sorted(x["move"], key=lambda k: -x["move"][k]) if x["move"][k] > 0]
+    lose = [k for k in x["move"] if x["move"][k] < 0]
+    n = lambda v: f"{abs(v):g}"
+    say = lambda i, of: ", ".join(of(side_name(k)[i], n(x["move"][k])) for k in gain)
+    lh, le, lv = side_name(lose[0])[0], side_name(lose[0])[1], n(x["move"][lose[0]])
+    row = lambda k: (f'<tr><td>{side_sym(k, "sm")}{bi(*side_name(k))}</td><td class="r">{f["share"][k]:.1f}% → <b>{x["share"][k]:.1f}%</b></td>'
+                     f'<td class="r">{f["expect"][k]} → <b>{x["expect"][k]}</b></td><td class="r opt">{x["range"][k][0]}–{x["range"][k][1]}</td></tr>')
+    top = keys[0]
+    th, te = side_name(top)
+    a, b = f["chance"][top], x["chance"][top]
+    return (f'<section class="card svy" id="scenario"><p class="kick">{bi("अगर ऐसा हुआ तो", "What if")}</p><h2>{bi(f"अगर {lh} के {lv} अंक वोट खिसक जाएं", f"If {le} loses {lv} points")}</h2>'
+            f'<p>{bi(f"मान लीजिए {lh} के {lv} अंक इस तरह बंटें: " + say(0, lambda s, v: f"{s} को {v}") + f"। तब {th} की अनुमानित सीटें {f["expect"][top]} से {x["expect"][top]} हो जाएंगी और उसके बहुमत की संभावना {a}% से {b}%।", f"Suppose {le} loses {lv} points and they go like this: " + say(1, lambda s, v: f"{v} to {s}") + f". {te} would then go from {f["expect"][top]} to {x["expect"][top]} projected seats, and its chance of a majority from {a}% to {b}%.")}</p>'
+            f'<div class="tw"><table class="cmp"><thead><tr><th></th><th class="r">{bi("वोट", "Votes")}</th><th class="r">{bi("सीटें", "Seats")}</th><th class="r opt">{bi("सीटों का दायरा", "Seat range")}</th></tr></thead><tbody>{"".join(map(row, keys))}</tbody></table></div>'
+            f'<p class="fine">{bi(f"यह हमारा अनुमान नहीं है: वोट का यह बंटवारा हमने माना है, किसी सर्वे में नहीं मिला। बाईं संख्या हमारा मुख्य अनुमान है, दाईं इस स्थिति की। दोनों में सीटों का जोड़ {tot} है और अन्य का वोट {x["share"]["OTH"]:.1f}% है। ऊपर का अनुमान, नक़्शा और सीटों के पन्ने इससे नहीं बदलते।", f"This is not our forecast: the shift is our assumption and was not found in any poll. The left number is our main forecast, the right one this scenario. In both, seats add up to {tot} and others have {x["share"]["OTH"]:.1f}% of the vote. The forecast above, the map and the seat pages do not change with it.")}</p></section>')
+
+
 def beside(D, date, tot):
     """Our forecast and the survey next to each other, statewide."""
     ft, st, fs, ss = forecast_tally(D), tally(D), forecast_share(D), state_share(D)
@@ -612,7 +634,7 @@ def dashboard(state, D, date, stories):
             about = bi("यह हमारा अपना अनुमान है, सर्वे या नतीजा नहीं। यहां हमने अभी सर्वे नहीं किया है। यह पुराने नतीजों और दूसरी एजेंसियों के सर्वे के औसत से बना है, इसलिए इसमें ग़लती की गुंजाइश ज़्यादा है।", "This is our own estimate, not a survey or a result. We have not run a survey here yet. It is built from past results and an average of polls by other agencies, so it could be well off.")
         top = f"""<div class="svy"><section class="card hero"><div class="arc">{f'<p class="kick">{HEADLINE()}</p>' if own else ""}<h2>{lead_line}</h2><div id="hemi"></div><div class="score">{big}</div>{f'<p class="oth">{bi("बाक़ी", "Rest")} {rest}: {others}</p>' if rest else ""}{dots}</div>
 <div><h3>{bi("वोट प्रतिशत", "Vote share")}</h3>{sb}{cb}{rb}</div></section>
-<p class="fine">{about} <a href="#method">{bi("तरीक़ा पढ़ें", "How we did it")}</a></p>{beside(D, date, tot) if own and sv else polls_table(D) if own else ""}</div>{QUIET()}"""
+<p class="fine">{about} <a href="#method">{bi("तरीक़ा पढ़ें", "How we did it")}</a></p>{beside(D, date, tot) if own and sv else what_if(D, tot) + polls_table(D) if own else ""}</div>{QUIET()}"""
     if not (sv or own or in_silence(cfg["silence"])):
         won = {}
         for x in D["seats"]["seats"]:
@@ -731,7 +753,7 @@ def build(cfg, stories=()):
         lineup(st)
         survey = load(st, "survey.json")
         quiet = in_silence(c["silence"])
-        D = ready[st] = {"cfg": c, "seats": seats, "survey": None if quiet else survey, "forecast": None if quiet else load(st, "forecast.json"), "polls": load(st, "polls.json"), "caste": load(st, "caste.json"), "api": "" if quiet else conf.get("poll_api", "")}
+        D = ready[st] = {"cfg": c, "seats": seats, "survey": None if quiet else survey, "forecast": None if quiet else load(st, "forecast.json"), "polls": load(st, "polls.json"), "scenario": load(st, "scenario.json"), "caste": load(st, "caste.json"), "api": "" if quiet else conf.get("poll_api", "")}
         day = dt.date.fromisoformat(survey["date"]) if survey and not quiet else None
         date = (sitegen.hi_date(survey["date"]), f"{day.day} {day:%B %Y}") if day else ("", "")
         data = json.dumps(client_data(D), ensure_ascii=False, separators=(",", ":"))
