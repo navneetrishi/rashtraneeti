@@ -126,7 +126,9 @@ footer h4{color:#fff;margin:0 0 10px;font-size:14px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}footer ul.two{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
 .fbase{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;border-top:1px solid #24345e;padding-top:16px;font-size:13px;color:#c7cfe0}
 .ad{margin:26px auto;text-align:center;max-width:970px}.ad .adl{display:block;font-size:11px;letter-spacing:.08em;color:var(--mute);margin-bottom:4px}
-.ad ins{min-height:100px}.ad img{max-width:100%;height:auto;border-radius:6px}.ad-article{max-width:760px}
+.ad img{max-width:100%;height:auto;border-radius:6px}.ad-article{max-width:760px}
+/* Google ad units take no space, and show no label, until Google fills them (data-ad-status is set by the AdSense script) */
+.ad-g{margin:0 auto}.ad-g .adl{display:none}.ad-g:has(ins[data-ad-status=filled]){margin:26px auto}.ad-g:has(ins[data-ad-status=filled]) .adl{display:block}ins.adsbygoogle[data-ad-status=unfilled]{display:none!important}
 #consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:640px;margin:0 auto;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:12px 16px;font-size:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.18)}
 #consent p{margin:0;flex:1 1 300px}#consent button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:8px 18px;background:var(--ink);color:var(--bg);cursor:pointer;min-height:40px}
 .arcm{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.arcm a{text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border:1px solid var(--rule);border-radius:999px}.arcm a span{color:var(--mute);font-weight:400;margin-left:4px}.arcm a.on{background:var(--ink);color:var(--bg)}.arcm a.on span{color:inherit}
@@ -535,7 +537,7 @@ function ad(pos){
     const im=`<img src="${esc(/^(https?:)?\//.test(a.img)?a.img:"/"+a.img)}" alt="${esc(a.alt||T("ad"))}" loading="lazy"${a.w?` width="${+a.w}" height="${+a.h}"`:""}>`;
     return `<aside class="ad ad-${pos}" aria-label="${esc(T("ad"))}">${lab}${a.url?`<a href="${esc(a.url)}" rel="sponsored noopener" target="_blank">${im}</a>`:im}</aside>`}
   const g=S.adsense||{}, slot=(g.slots||{})[pos];
-  if(g.client&&slot) return `<aside class="ad ad-${pos}" aria-label="${esc(T("ad"))}">${lab}<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(g.client)}" data-ad-slot="${esc(slot)}" ${pos==="article"?'data-ad-layout="in-article" data-ad-format="fluid"':'data-ad-format="auto" data-full-width-responsive="true"'}></ins></aside>`;
+  if(g.client&&slot) return `<aside class="ad ad-g ad-${pos}" aria-label="${esc(T("ad"))}">${lab}<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(g.client)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
   return "";
 }
 function fillAds(){document.querySelectorAll("ins.adsbygoogle:not([data-adsbygoogle-status])").forEach(()=>{try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}})}  // the AdSense script itself is put in <head> by pipeline/sitegen.py
