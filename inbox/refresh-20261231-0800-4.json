@@ -1,0 +1,246 @@
+[
+ {
+  "region": "national",
+  "section": "tech",
+  "category": "Mobile phones",
+  "importance": 4,
+  "headline": "The average phone in India now costs Rs 34,500. Five years ago it was Rs 14,500. Will 2027 be any kinder?",
+  "dek": "The government gave the figures in Parliament. It blames memory chips, which AI data centres are buying up",
+  "body": [
+   "Remember when a good phone cost around Rs 15,000? That was not long ago. In 2021, the average smartphone in India sold for about Rs 14,500. Between July and September this year, it was about Rs 34,500.",
+   "The numbers were given in Parliament by Jitin Prasada, minister of state for electronics and IT, in a written reply. In 2025 the average was about Rs 25,000. So most of the pain has come in the last year or so.",
+   "One thing before you panic. This is an average. It goes up when a cheap phone becomes costly, and it also goes up when more people buy expensive phones on easy instalments. You can still get a phone for much less than Rs 34,500. But the choice at the bottom is shrinking. One market study found that sales of budget phones had dropped by 45 per cent.",
+   "What pushed prices up? Memory. Every phone needs chips to store photos and run apps. The same factories also supply the giant computers that run AI, and those buyers pay more. The price of memory has gone up two to three times. The government says this is happening all over the world, not only in India.",
+   "Now to next year. The research firm Techarc found that phone prices rose 16.6 per cent between October 2025 and October 2026. It expects phones, laptops and tablets to become costlier in 2027 too, but more slowly. Another analyst sees prices settling only around the middle of the year. Some companies are keeping prices down by giving less memory, so read the box carefully. An 8 GB phone last year may be a 6 GB phone this year at the same price.",
+   "So should you buy now or wait? If your phone is working, a new battery for one or two thousand rupees may give it another year. If you must buy, last year's better model is often a smarter deal than this year's cheaper one. Check how many years of security updates it will get.",
+   "And if a shop offers a 'loose' or 'open box' phone at half the price, check its IMEI number on the government's Sanchar Saathi portal first. When phones get costly, stolen ones find buyers faster."
+  ],
+  "sources": [
+   {
+    "name": "ANI: Average smartphone price more than doubles",
+    "url": "https://www.aninews.in/news/business/average-smartphone-price-more-than-doubles-from-rs-14500-in-2021-to-rs-34500-in-q3-2026-govt20261230170711/"
+   },
+   {
+    "name": "Asianet Newsable: Smartphone prices surge",
+    "url": "https://newsable.asianetnews.com/business/average-smartphone-prices-surge-to-34500-amid-rising-tech-costs-in-india-articleshow-75h5nd2"
+   },
+   {
+    "name": "The Tribune: Memory shortage splits device market",
+    "url": "https://www.tribuneindia.com/news/business/memory-shortage-splits-device-market-phone-laptop-prices-rise-earbuds-appliances-fall-report/"
+   },
+   {
+    "name": "Gizbot: Phones, laptops may get costlier in 2027",
+    "url": "https://www.gizbot.com/gadgets/features/phones-laptops-acs-may-get-costlier-in-2027-but-some-gadgets-could-get-cheaper-130573.html"
+   }
+  ],
+  "photo": {
+   "file": "Mumbai_cellphone_store_November_2011_-48.jpg",
+   "caption": "A mobile phone shop on a Mumbai street. File photo.",
+   "queries": [
+    {
+     "q": "Mumbai cellphone store",
+     "caption": "A mobile phone shop on a Mumbai street. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "भारत में औसत फ़ोन अब 34,500 रुपये का, 2021 में था 14,500, क्या 2027 में राहत मिलेगी?",
+   "dek": "सरकार ने संसद में आंकड़े दिए, महंगाई की वजह मेमोरी चिप, जिन्हें AI के डेटा सेंटर ख़रीद रहे हैं",
+   "body": [
+    "याद है जब 15 हज़ार में अच्छा फ़ोन आ जाता था? यह ज़्यादा पुरानी बात नहीं है. 2021 में भारत में एक स्मार्टफ़ोन औसतन क़रीब 14,500 रुपये में बिकता था. इस साल जुलाई से सितंबर के बीच यह औसत क़रीब 34,500 रुपये हो गया.",
+    "ये आंकड़े इलेक्ट्रॉनिक्स और आईटी राज्य मंत्री जितिन प्रसाद ने संसद में लिखित जवाब में दिए. 2025 में औसत क़रीब 25,000 रुपये था. यानी असली मार पिछले एक साल में पड़ी है.",
+    "घबराने से पहले एक बात समझ लें. यह औसत है. सस्ता फ़ोन महंगा हो तब भी यह बढ़ता है, और लोग किस्तों पर ज़्यादा महंगे फ़ोन लें तब भी. 34,500 से काफ़ी कम में फ़ोन अब भी मिलता है. पर सस्ते फ़ोन में विकल्प घट रहे हैं. बाज़ार के एक अध्ययन में बजट फ़ोन की बिक्री 45 प्रतिशत गिरी मिली.",
+    "दाम बढ़े क्यों? मेमोरी की वजह से. फ़ोटो रखने और ऐप चलाने के लिए हर फ़ोन में मेमोरी चिप लगती है. वही कारख़ाने AI चलाने वाले बड़े-बड़े कंप्यूटरों के लिए भी चिप बनाते हैं, और वे ख़रीदार ज़्यादा पैसा देते हैं. मेमोरी के दाम दो से तीन गुना हो गए हैं. सरकार का कहना है कि ऐसा सिर्फ़ भारत में नहीं, पूरी दुनिया में हो रहा है.",
+    "अब अगले साल की बात. रिसर्च कंपनी टेकआर्क के मुताबिक़ अक्टूबर 2025 से अक्टूबर 2026 के बीच फ़ोन 16.6 प्रतिशत महंगे हुए. उसका अनुमान है कि 2027 में भी फ़ोन, लैपटॉप और टैबलेट महंगे होंगे, पर रफ़्तार कम रहेगी. एक और जानकार को साल के बीच में जाकर दाम ठहरने की उम्मीद है. कुछ कंपनियां दाम न बढ़ाकर मेमोरी घटा रही हैं, इसलिए डिब्बा ध्यान से पढ़ें. जो फ़ोन पिछले साल 8 GB का था, उसी दाम में इस साल 6 GB का हो सकता है.",
+    "तो अभी ख़रीदें या रुकें? फ़ोन ठीक चल रहा है तो हज़ार-दो हज़ार की नई बैटरी उसे एक साल और चला सकती है. लेना ही है तो इस साल के सस्ते मॉडल से पिछले साल का बेहतर मॉडल अक्सर अच्छा सौदा होता है. यह भी देखें कि सिक्योरिटी अपडेट कितने साल मिलेंगे.",
+    "और कोई दुकानदार 'खुला डिब्बा' कहकर आधे दाम में फ़ोन दे तो पहले सरकार के संचार साथी पोर्टल पर उसका IMEI नंबर जांच लें. फ़ोन महंगे होते हैं तो चोरी के फ़ोन के ख़रीदार भी जल्दी मिलते हैं."
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "business",
+  "category": "Markets",
+  "importance": 3,
+  "headline": "Last trading day of 2026: a mild start is expected after yesterday's 636-point fall, but America has bad news on loans",
+  "dek": "GIFT Nifty was up in early trade. Minutes of the US central bank's meeting show most members want higher rates in 2027",
+  "body": [
+   "The market opens at 9:15 this morning for the last time in 2026. After Wednesday's slide, investors would like to end the year with at least a small smile.",
+   "They may get one. GIFT Nifty, which trades before our market opens and gives a hint of the mood, was near 25,190 around 7 am. The Nifty had closed at 25,078.65 on Wednesday, down 0.78 per cent. The Sensex lost 635.56 points and closed at 81,546.42.",
+   "But a hint is only a hint. On Wednesday too, the morning was bright and the evening was not. The Sensex was up by about 700 points at one stage and gave it all back.",
+   "Three things will decide the day. The first comes from America. The US central bank has released the record of its last meeting. Almost all its members think interest rates will have to go up further in 2027. When American bonds pay more, and the 10-year one now gives about 5.09 per cent, big funds have less reason to keep money in countries like India.",
+   "The second is oil. It has been jumping about on news from Iran, and early quotes for Brent this morning ranged from about 85 to 87 dollars a barrel. India buys most of its oil from abroad, so costlier oil hurts the rupee, which was at about 93.57 to a dollar on Wednesday.",
+   "The third is timing. Today is also the weekly expiry day for Sensex contracts, when traders settle their bets. Prices can swing sharply in the last hour for no real reason. If you do not understand options, today is a very good day to only watch.",
+   "What if you have an SIP? Do nothing. One day, even the last day of a year, does not change a ten-year plan. What you can do is use the evening to check three things: whether your nominee is updated in every account, whether your KYC is valid, and how much of your money is in small shares, which were hit hardest on Wednesday.",
+   "This is information, not advice to buy or sell. For that, speak to a SEBI-registered adviser who knows how much you earn and how well you sleep when prices fall."
+  ],
+  "sources": [
+   {
+    "name": "DSIJ: Pre-market update",
+    "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-hawkish-fed-minutes-and-rising-crude-oil-in-focus-61294"
+   },
+   {
+    "name": "Upstox: GIFT Nifty signals positive open",
+    "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-for-final-day-of-2026-on-dec-31-amid-a-4-4-pullback-in-crude-oil-prices/article-205850/"
+   },
+   {
+    "name": "Univest: Levels for December 31",
+    "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-31-december-2026"
+   }
+  ],
+  "photo": {
+   "file": "Statue_of_Bull_in_front_of_BSE_Mumbai.jpg",
+   "caption": "The bull statue outside the Bombay Stock Exchange in Mumbai. File photo.",
+   "queries": [
+    {
+     "q": "Bombay Stock Exchange",
+     "caption": "The bull statue outside the Bombay Stock Exchange in Mumbai. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "शेयर बाज़ार में 2026 का आख़िरी दिन, कल की गिरावट के बाद हल्की बढ़त से शुरुआत के संकेत",
+   "dek": "अमेरिका के केंद्रीय बैंक में ज़्यादातर सदस्य 2027 में ब्याज और बढ़ाने के पक्ष में, तेल पर भी नज़र",
+   "body": [
+    "आज सुबह 9:15 पर 2026 में आख़िरी बार बाज़ार खुलेगा. बुधवार की गिरावट के बाद निवेशक चाहेंगे कि साल कम से कम हल्की मुस्कान के साथ ख़त्म हो.",
+    "उम्मीद है. GIFT Nifty हमारा बाज़ार खुलने से पहले चलता है और उससे मूड का अंदाज़ा मिलता है. सुबह सात बजे के आसपास यह 25,190 के क़रीब था. निफ़्टी बुधवार को 0.78 प्रतिशत गिरकर 25,078.65 पर बंद हुआ था. सेंसेक्स 635.56 अंक टूटकर 81,546.42 पर रहा.",
+    "पर संकेत सिर्फ़ संकेत है. बुधवार की सुबह भी अच्छी थी और शाम ख़राब. सेंसेक्स एक समय क़रीब 700 अंक ऊपर था और सब गंवा दिया.",
+    "दिन तीन बातों से तय होगा. पहली बात अमेरिका से आई है. वहां के केंद्रीय बैंक ने अपनी पिछली बैठक का ब्योरा जारी किया है. लगभग सभी सदस्यों को लगता है कि 2027 में ब्याज दर और बढ़ानी पड़ेगी. अमेरिका का 10 साल का बॉन्ड अब क़रीब 5.09 प्रतिशत दे रहा है. वहां ज़्यादा कमाई हो तो बड़े फ़ंड भारत जैसे देशों में पैसा क्यों रखें?",
+    "दूसरी बात तेल की है. ईरान की ख़बरों पर इसके दाम ऊपर-नीचे हो रहे हैं. आज सुबह ब्रेंट के शुरुआती भाव 85 से 87 डॉलर प्रति बैरल के बीच दिखे. भारत ज़्यादातर तेल बाहर से ख़रीदता है. तेल महंगा हो तो रुपया कमज़ोर होता है. बुधवार को एक डॉलर क़रीब 93.57 रुपये का था.",
+    "तीसरी बात दिन की है. आज सेंसेक्स के वीकली कॉन्ट्रैक्ट की एक्सपायरी है, यानी सौदे निपटाने का दिन. आख़िरी घंटे में भाव बिना किसी ठोस वजह के तेज़ी से ऊपर-नीचे हो सकते हैं. ऑप्शन की समझ नहीं है तो आज सिर्फ़ देखना ही अच्छा है.",
+    "आपकी SIP चल रही है तो क्या करें? कुछ नहीं. एक दिन से दस साल का प्लान नहीं बदलता. हां, शाम को तीन चीज़ें देख लें. हर खाते में नॉमिनी का नाम सही है या नहीं, KYC चालू है या नहीं, और आपका कितना पैसा छोटे शेयरों में है, क्योंकि बुधवार को सबसे ज़्यादा मार उन्हीं पर पड़ी.",
+    "यह जानकारी है, ख़रीदने या बेचने की सलाह नहीं. उसके लिए SEBI में रजिस्टर्ड सलाहकार से बात करें, जिसे आपकी कमाई और आपकी चिंता दोनों का अंदाज़ा हो."
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "sports",
+  "category": "Hockey",
+  "importance": 3,
+  "headline": "Hockey India League starts Sunday in Mohali: five men's teams, four women's teams, and both trophies decided by January 24",
+  "dek": "The women's final is on January 17 and the men's a week later. All matches are in one city this time",
+  "body": [
+   "Cricket will take most of the space in January. But for three weeks, some of the fastest sport in the country will be played on the turf in Mohali.",
+   "The Hockey India League begins on Sunday, January 3. Both the men's and the women's matches will be held in the Punjab city, and the last one is on January 24.",
+   "Five teams will play in the men's league: Vedanta Kalinga Lancers, APL Pipers, JSW Soorma Hockey Club, Tamil Nadu Strikers and Hyderabad Toofans. The women's league has four: Hyderabad Toofans, JSW Soorma, APL Pipers and Ranchi.",
+   "The women finish first. Their league matches run till January 15, and the top two teams go straight to the final on January 17. There is no second chance, so one bad evening can cost a place.",
+   "The men get a longer road. After the league stage come the playoffs. The first qualifier and the eliminator are on January 21. The second qualifier is on January 23. The final is on January 24, and the match for third place will be played before it. Start times listed for the final do not agree with each other, so check the official timetable before you plan your evening.",
+   "Why follow it? Because this is where a young player from a village in Odisha, Jharkhand or Punjab gets to train and play beside some of the best from abroad. For the women, it matters even more. Indian women's hockey has had a very good 2026, while the men's results were mixed. A good three weeks in Mohali can put a new name on the national coach's list.",
+   "Holding everything in one city has two sides. It saves teams from travel and tired legs. But a fan in Bhubaneswar, Rourkela or Ranchi, where people fill stadiums for hockey, will have to watch from home.",
+   "If you live near Chandigarh, take the children. A hockey match is over in about an hour and a half, there is no waiting around, and you sit close enough to hear the ball hit the board. Evenings in Mohali are very cold in January, so carry a blanket."
+  ],
+  "sources": [
+   {
+    "name": "The Bridge: Mohali to host Hockey India League",
+    "url": "https://thebridge.in/hockey/india-league-2027-mohali-to-host-58748"
+   },
+   {
+    "name": "India Sports Hub: Mohali to host men's and women's league",
+    "url": "https://www.indiasportshub.com/articles/mohali-to-host-men-s-and-women-s-hockey-india-league-2027-as-punjab-prepares-for-three-weeks-of-top-level-action"
+   },
+   {
+    "name": "India Sports Hub: Teams set for January",
+    "url": "https://www.indiasportshub.com/articles/hero-hockey-india-league-2027-returns-to-mohali-five-men-s-teams-four-women-s-sides-set-for-january-showdown"
+   }
+  ],
+  "photo": {
+   "file": "Hockey_India_league.jpg",
+   "caption": "Players during a women's hockey match. File photo.",
+   "queries": [
+    {
+     "q": "Hockey India League",
+     "caption": "Players during a women's hockey match. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "रविवार से मोहाली में हॉकी इंडिया लीग, 17 जनवरी को महिला और 24 को पुरुष फ़ाइनल",
+   "dek": "पुरुषों की पांच और महिलाओं की चार टीमें, इस बार सारे मैच एक ही शहर में होंगे",
+   "body": [
+    "जनवरी में ज़्यादा बातें क्रिकेट की होंगी. लेकिन तीन हफ़्ते तक देश का एक सबसे तेज़ खेल मोहाली के मैदान पर खेला जाएगा.",
+    "हॉकी इंडिया लीग रविवार, 3 जनवरी से शुरू हो रही है. पुरुष और महिला, दोनों के मैच पंजाब के इसी शहर में होंगे. आख़िरी मुक़ाबला 24 जनवरी को है.",
+    "पुरुषों में पांच टीमें हैं: वेदांता कलिंगा लांसर्स, एपीएल पाइपर्स, जेएसडब्ल्यू सूरमा हॉकी क्लब, तमिलनाडु स्ट्राइकर्स और हैदराबाद तूफ़ांस. महिलाओं में चार टीमें हैं: हैदराबाद तूफ़ांस, जेएसडब्ल्यू सूरमा, एपीएल पाइपर्स और रांची.",
+    "महिलाओं की लीग पहले पूरी होगी. लीग मैच 15 जनवरी तक चलेंगे और ऊपर की दो टीमें सीधे 17 जनवरी का फ़ाइनल खेलेंगी. दूसरा मौक़ा नहीं है. एक ख़राब शाम पूरी मेहनत पर भारी पड़ सकती है.",
+    "पुरुषों का रास्ता लंबा है. लीग के बाद प्लेऑफ़ होंगे. पहला क्वालिफ़ायर और एलिमिनेटर 21 जनवरी को, दूसरा क्वालिफ़ायर 23 जनवरी को. 24 जनवरी को फ़ाइनल होगा और उससे पहले तीसरे नंबर का मैच. फ़ाइनल के समय को लेकर अलग-अलग जानकारी है, इसलिए शाम का प्लान बनाने से पहले आधिकारिक टाइमटेबल देख लें.",
+    "इसे देखें क्यों? क्योंकि यहीं ओडिशा, झारखंड या पंजाब के किसी गांव का लड़का या लड़की दुनिया के अच्छे खिलाड़ियों के साथ खेलता है. महिलाओं के लिए यह और भी अहम है. भारतीय महिला हॉकी के लिए 2026 बहुत अच्छा रहा, जबकि पुरुषों के नतीजे मिले-जुले रहे. मोहाली के तीन अच्छे हफ़्ते किसी नए नाम को राष्ट्रीय कोच की लिस्ट में ला सकते हैं.",
+    "सब कुछ एक शहर में रखने के दो पहलू हैं. टीमों का सफ़र और थकान बचेगी. पर भुवनेश्वर, राउरकेला या रांची का वह दर्शक, जो हॉकी के लिए स्टेडियम भर देता है, इस बार घर से देखेगा.",
+    "चंडीगढ़ के आसपास रहते हैं तो बच्चों को ले जाइए. हॉकी का मैच क़रीब डेढ़ घंटे में निपट जाता है और आप इतने पास बैठते हैं कि गेंद के बोर्ड से टकराने की आवाज़ सुनाई देती है. जनवरी की शाम में मोहाली बहुत ठंडा रहता है, कंबल साथ रखें."
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "education",
+  "category": "Exams",
+  "importance": 3,
+  "headline": "Waiting for the CUET 2027 form? It is not out yet. Some say January, some say February, so do these five things first",
+  "dek": "The testing agency has not announced a date. Many websites are showing guesses as if they were final",
+  "body": [
+   "If your child is in Class 12, someone in the family has probably asked this week: has the CUET form come? The answer, as of Wednesday, is no.",
+   "CUET UG is the exam for admission to undergraduate courses in Delhi University, BHU, Allahabad University and many others. The National Testing Agency, or NTA, conducts it. It has not opened registration for 2027 and has not given a date in a public notice that we could find.",
+   "What you will find online is a lot of guessing. One education site expects the form in the first week of January. Others point to February, with the window staying open till March. For the exam, May is the common guess, because that is when it was held before. None of this is final. If a website shows you a 'last date' today, it is working from earlier years.",
+   "There is confusion about the web address too. Older notices were on cuet.nta.nic.in. Newer pages point to nta.gov.in. Open both, and look for a notice with a date and number on it. Do not pay any fee through a link that comes on WhatsApp.",
+   "So what can you do now? First, check that the student's name, father's name, mother's name and date of birth are the same on the Class 10 marksheet and on Aadhaar. A single wrong letter causes the most trouble later. If it needs fixing, start today. Second, get a recent passport photo and a clean scan of the signature. Third, if you need a category or income certificate, apply now, because the tehsil will be crowded once the form opens.",
+   "Fourth, make a list of courses and universities, and see which subjects each one asks for. Many students pick the wrong paper and find out only at the time of admission. Fifth, use one email and one phone number that will stay with you till July.",
+   "As for studies, nothing changes. The Class 12 books are still the base of the exam, and the board exams come first. A student who is ready for the boards has already done a good part of the work for CUET."
+  ],
+  "sources": [
+   {
+    "name": "Careers360: CUET 2027 registration live",
+    "url": "https://news.careers360.com/cuet-registration-2027-live-nta-cuet-ug-application-form-link-last-date-nta-gov-in-syllabus-documents-latest-updates"
+   },
+   {
+    "name": "Shiksha: CUET UG 2027 registration",
+    "url": "https://www.shiksha.com/news/science-cuet-ug-2027-registration-live-updates-blogId-250358"
+   },
+   {
+    "name": "Collegedunia: CUET application process",
+    "url": "https://collegedunia.com/exams/cuet/application-process"
+   }
+  ],
+  "photo": {
+   "file": "BHU_Main_Gate,_Banaras_Hindu_University.jpg",
+   "caption": "The main gate of Banaras Hindu University in Varanasi. File photo.",
+   "queries": [
+    {
+     "q": "Banaras Hindu University gate",
+     "caption": "The main gate of Banaras Hindu University in Varanasi. File photo."
+    }
+   ],
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "dome",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "CUET 2027 का फ़ॉर्म अभी नहीं आया, कोई जनवरी बता रहा कोई फ़रवरी, तब तक ये पांच काम कर लें",
+   "dek": "NTA ने तारीख़ का एलान नहीं किया है, कई वेबसाइट अंदाज़े को पक्की तारीख़ की तरह दिखा रही हैं",
+   "body": [
+    "घर में कोई बच्चा 12वीं में है तो इस हफ़्ते किसी न किसी ने पूछा होगा: CUET का फ़ॉर्म आ गया क्या? बुधवार तक का जवाब है, नहीं.",
+    "दिल्ली यूनिवर्सिटी, BHU, इलाहाबाद यूनिवर्सिटी और कई दूसरी यूनिवर्सिटी में ग्रेजुएशन में दाख़िले के लिए CUET UG देना होता है. इसे नेशनल टेस्टिंग एजेंसी यानी NTA कराती है. उसने 2027 का रजिस्ट्रेशन शुरू नहीं किया है. तारीख़ वाला कोई सरकारी नोटिस भी हमें नहीं मिला.",
+    "इंटरनेट पर जो मिलेगा, वह ज़्यादातर अंदाज़ा है. पढ़ाई से जुड़ी एक वेबसाइट को जनवरी के पहले हफ़्ते में फ़ॉर्म की उम्मीद है. कुछ और फ़रवरी बता रही हैं, जिसमें मार्च तक फ़ॉर्म भरे जाएंगे. परीक्षा के लिए मई का अंदाज़ा है, क्योंकि पहले भी यह उन्हीं दिनों हुई थी. इनमें से कुछ भी पक्का नहीं है. कोई वेबसाइट आज 'आख़िरी तारीख़' दिखाए तो समझिए कि पुराने साल देखकर लिखी है.",
+    "वेबसाइट के पते को लेकर भी उलझन है. पुराने नोटिस cuet.nta.nic.in पर आते थे. नए पन्ने nta.gov.in की तरफ़ ले जाते हैं. दोनों देखें और ऐसा नोटिस खोजें जिस पर तारीख़ और नंबर हो. WhatsApp पर आए किसी लिंक से फ़ीस न भरें.",
+    "तब तक क्या करें? पहला, 10वीं की मार्कशीट और आधार में बच्चे का नाम, माता-पिता का नाम और जन्मतिथि एक जैसी है या नहीं, देख लें. बाद में सबसे ज़्यादा परेशानी एक ग़लत अक्षर से होती है. ठीक कराना हो तो आज ही शुरू करें. दूसरा, नई पासपोर्ट फ़ोटो और दस्तख़त का साफ़ स्कैन तैयार रखें. तीसरा, जाति या आय प्रमाणपत्र चाहिए तो अभी अर्ज़ी दें, फ़ॉर्म आते ही तहसील में भीड़ लग जाएगी.",
+    "चौथा, कोर्स और यूनिवर्सिटी की लिस्ट बनाएं और देखें कि कौन सा कोर्स किस विषय का पेपर मांगता है. कई बच्चे ग़लत पेपर चुन लेते हैं और दाख़िले के वक़्त पता चलता है. पांचवां, वही ईमेल और फ़ोन नंबर दें जो जुलाई तक आपके पास रहे.",
+    "पढ़ाई में कुछ नहीं बदलता. परीक्षा की बुनियाद 12वीं की किताबें ही हैं और बोर्ड के पेपर पहले आएंगे. जो बोर्ड के लिए तैयार है, उसने CUET का भी काफ़ी काम कर लिया है."
+   ]
+  }
+ }
+]
