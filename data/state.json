@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 18,
+ "state_cursor": 24,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T14:33:06+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T14:36:15+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T14:55:38+00:00",
    "headlines": 260,
@@ -2524,6 +2510,41 @@
   },
   {
    "at": "2026-12-31T01:38:35+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T02:44:16+00:00",
+   "mode": "manual",
+   "written": [
+    "kgmu-fight-it-was-not-only-the-interns-nine-people-now-face",
+    "chest-pain-at-2-am-lucknow-s-civil-hospital-can-now-test",
+    "rs-800-crore-seized-106-jailed-for-life-2-098-lost-phones",
+    "four-pink-autos-on-kashi-s-roads-today-150-planned-in-a-year",
+    "banke-bihari-on-new-year-s-day-your-car-won-t-get-into",
+    "eighth-change-in-a-year-bsp-hands-gorakhpur-back-to-the-man",
+    "accused-of-taking-money-to-pass-home-guard-recruits-two",
+    "himcare-ends-tonight-in-himachal-from-january-1-a-new-card",
+    "shots-outside-a-chandigarh-club-hours-before-prem-dhillon-s",
+    "nainital-tonight-if-your-hotel-has-no-parking-your-car-stops",
+    "tripura-staff-get-3-more-da-from-tomorrow-but-they-are-still",
+    "patna-you-will-be-stopped-tonight-119-checkposts-breath",
+    "jerusalem-ramallah-and-amman-in-one-trip-jaishankar-is",
+    "modi-came-dmk-came-congress-didn-t-the-speaker-s-cup-of-tea",
+    "trump-calls-taiwan-part-of-china-over-computer-chips-taipei",
+    "the-average-phone-in-india-now-costs-rs-34-500-five-years",
+    "last-trading-day-of-2026-a-mild-start-is-expected-after",
+    "hockey-india-league-starts-sunday-in-mohali-five-men-s-teams",
+    "waiting-for-the-cuet-2027-form-it-is-not-out-yet-some-say"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T02:44:37+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
