@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-22T08:31:27+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-22T11:22:33+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-22T11:33:44+00:00",
    "mode": "manual",
@@ -2551,6 +2537,41 @@
   },
   {
    "at": "2026-12-31T17:49:30+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T21:37:47+00:00",
+   "mode": "manual",
+   "written": [
+    "prayagraj-s-new-six-lane-ganga-bridge-is-to-open-this",
+    "64-ips-officers-in-up-get-a-new-year-promotion-two-new-adgs",
+    "648-people-died-on-lucknow-s-roads-in-2026-six-times-the",
+    "going-to-see-ram-lalla-today-five-lakh-people-are-expected",
+    "police-let-them-go-the-court-can-still-call-them-high-court",
+    "a-fight-over-five-feet-of-land-high-court-stops-the",
+    "rs-612-crore-to-stop-rivers-from-eating-villages-111-works",
+    "no-more-nights-on-the-hospital-floor-bhu-gets-rooms-for",
+    "ppf-still-7-1-sukanya-and-senior-citizens-scheme-8-2-no",
+    "one-law-for-marriage-divorce-and-inheritance-january-1-is",
+    "assam-congress-picks-17-people-to-watch-every-line-on-the",
+    "we-will-bring-them-home-sukhu-calls-kargil-as-himachal-s",
+    "no-word-on-peace-no-word-on-the-truce-putin-promises-victory",
+    "a-new-year-gift-for-modi-from-dhaka-tarique-rahman-writes-to",
+    "1-200-tribal-athletes-one-stadium-few-resources-can-t-stop",
+    "csir-net-answer-key-is-out-you-have-till-11-50-pm-on-sunday",
+    "four-launches-last-year-14-planned-this-year-can-isro-do-it",
+    "golmaal-5-on-the-8th-ranbir-and-alia-s-love-war-on-the-21st",
+    "hello-2027-fireworks-over-the-gateway-a-packed-ridge-in"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T21:41:14+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
