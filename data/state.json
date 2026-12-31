@@ -1,42 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-22T02:33:46+00:00",
-   "mode": "manual",
-   "written": [
-    "allahabad-high-court-orders-rs-25-000-a-day-for-man-held",
-    "fake-gold-real-loans-canara-bank-says-25-customers-took-rs-5",
-    "robotic-surgery-set-to-begin-at-bhu-hospital-in-varanasi",
-    "gorakhpur-seeks-police-cases-against-19-census-workers-16-of",
-    "gorakhpur-book-festival-opens-tomorrow-with-over-200-stalls",
-    "high-court-asks-for-cctv-footage-in-boy-s-death-during",
-    "antim-panghal-pins-her-way-to-gold-in-varanasi-as-senior",
-    "campaign-over-17-chhattisgarh-towns-vote-tomorrow-in-first",
-    "punjab-opens-window-for-farmers-to-own-land-they-have-tilled",
-    "bill-to-shield-delhi-s-unauthorised-colonies-from-demolition",
-    "run-at-dawn-jewels-by-11-rajasthan-marks-three-years-of",
-    "bullet-trains-below-bankers-above-fadnavis-plans-global",
-    "bangladesh-gives-border-force-officers-magistrate-powers-as",
-    "sensex-nifty-may-open-higher-after-monday-s-fall-costly-oil",
-    "ask-a-question-get-the-study-behind-it-ai-tool-for-indian",
-    "what-is-one-healthy-year-worth-indians-say-rs-2-12-lakh-in",
-    "it-s-never-too-late-to-learn-seema-pahwa-says-sorry-to-women"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-22T02:33:54+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-22T03:50:16+00:00",
    "headlines": 260,
@@ -2567,6 +2534,40 @@
   },
   {
    "at": "2026-12-31T09:16:33+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T11:37:39+00:00",
+   "mode": "manual",
+   "written": [
+    "up-was-terror-now-it-is-tourism-rajnath-in-sitapur-as-rs-10",
+    "six-men-hold-an-oil-trader-and-his-wife-hostage-in-their",
+    "a-toll-booth-pulled-down-with-a-tractor-14-in-jail-akhilesh",
+    "32-000-new-constables-one-ground-in-moradabad-amit-shah-to",
+    "a-dating-app-match-then-two-cars-full-of-men-eight-held-in",
+    "varanasi-tops-up-s-health-ranking-for-the-fourth-month-in-a",
+    "their-train-has-derailed-rajbhar-mocks-akhilesh-and-congress",
+    "who-will-redraw-your-lok-sabha-seat-justice-satish-chandra",
+    "sensex-jumps-703-points-on-the-last-day-but-2026-still-ends",
+    "one-law-for-marriage-and-divorce-in-delhi-by-2027-rekha",
+    "from-not-talking-to-a-trade-deal-jaishankar-calls-2026-a",
+    "84-lakh-punjab-women-wait-for-january-s-money-mann-calls-his",
+    "easier-to-open-a-shop-or-factory-chhattisgarh-ranked-first",
+    "she-is-11-and-she-played-a-world-final-bodhana-takes-blitz",
+    "accused-conman-sukesh-wants-his-own-pushpa-two-part-film",
+    "licence-yes-airwaves-no-why-starlink-jio-and-oneweb-still",
+    "it-is-already-2027-in-kiribati-a-tiny-pacific-island-goes",
+    "neet-2027-pen-and-paper-or-computer-with-the-new-year-hours"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T11:38:03+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
