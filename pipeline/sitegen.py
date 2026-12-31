@@ -166,6 +166,21 @@ def share_js(sid, cat, st, in_app):
             "})()</script>")
 
 
+# Google ad units on story pages. Like the ad() units in site/index.html, they take no space until Google fills them.
+AD_CSS = (".ad{text-align:center;margin:0 auto}.ad .adl{display:none;font-size:11px;letter-spacing:.08em;color:var(--mute);margin-bottom:4px}"
+          ".ad:has(ins[data-ad-status=filled]){margin:26px auto}.ad:has(ins[data-ad-status=filled]) .adl{display:block}"
+          "ins.adsbygoogle[data-ad-status=unfilled]{display:none!important}")
+
+
+def ad_unit(cfg, pos):
+    client, slot = cfg["adsense"]["client"], str(cfg["adsense"]["slots"].get(pos) or "").strip()
+    if not client or not slot:
+        return ""
+    return (f'<aside class="ad" aria-label="विज्ञापन"><span class="adl">विज्ञापन</span><ins class="adsbygoogle" style="display:block" data-ad-client="{esc(client)}" '
+            f'data-ad-slot="{esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            "<script>(adsbygoogle=window.adsbygoogle||[]).push({})</script></aside>")
+
+
 def story_page(s, cfg, photo, in_app=True):
     hi = s.get("hi") or {}
     h, d, body, lang = (hi.get("h"), hi.get("d"), hi.get("b"), "hi") if hi.get("h") else (s["h"], s["d"], s["b"], "en")
@@ -193,7 +208,7 @@ def story_page(s, cfg, photo, in_app=True):
     if photo:
         lic = f', <a href="{esc(photo[3])}" rel="noopener">{esc(photo[2])}</a>' if photo[2] else ""  # none on supplied photos
         cap = f'<p class="cap">{esc(photo[0])} Photo: {esc(photo[1])}{lic}.</p>'
-    paras = "".join(f"<p>{esc(p)}</p>" for p in body)
+    paras = "".join(f"<p>{esc(p)}</p>" + (ad_unit(cfg, "article") if i == 2 and len(body) > 4 else "") for i, p in enumerate(body))
     when = dt.datetime.fromisoformat(pub).strftime("%d.%m.%Y, %H:%M IST")
     meta, arclink = f"Newswalas डेस्क · {esc(when)}", ""
     if arc:
@@ -206,11 +221,11 @@ def story_page(s, cfg, photo, in_app=True):
             + f'<meta property="og:image" content="{esc(img or base + "brand/og-default.jpg")}"><meta name="twitter:card" content="summary_large_image">'
             + f'<meta property="article:published_time" content="{esc(pub)}">'
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
-            f'<style>{SHARE_CSS}</style>{share_js(esc(s["id"]), cat, s.get("st", ""), in_app)}')
+            f'<style>{SHARE_CSS}{AD_CSS}</style>{share_js(esc(s["id"]), cat, s.get("st", ""), in_app)}')
     pic = f'<img src="../img/{esc(s["id"])}.jpg" alt="" width="1280" height="720">' if photo else ''
     more = f'<a href="./?s={esc(s["id"])}">{other} या अपनी भाषा में पढ़ें</a> ' if in_app else ""
     inner = (f'<article><p class="langs" style="margin:18px 0 0"><a href="./">{esc(cat_hi)}</a></p><h1>{esc(h)}</h1><p class="dek">{esc(d)}</p><p class="meta">{meta}</p>{HEAR}{share_bar(h, url)}{pic}{cap}{paras}{share_bar(h, url, True)}'
-             f'<p class="langs">{more}{arclink}<a href="../">सभी ख़बरें</a></p></article>')
+             f'<p class="langs">{more}{arclink}<a href="../">सभी ख़बरें</a></p></article>{ad_unit(cfg, "end")}')
     return shell(h, d, url, lang, inner, head, depth=1)
 
 
