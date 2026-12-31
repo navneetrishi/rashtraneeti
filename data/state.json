@@ -1,23 +1,9 @@
 {
  "month": "2026-12",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-21T21:32:28+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-21T21:35:02+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-21T22:30:16+00:00",
    "headlines": 260,
@@ -2546,6 +2532,41 @@
   },
   {
    "at": "2026-12-31T05:46:11+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T08:36:53+00:00",
+   "mode": "manual",
+   "written": [
+    "whoever-plays-with-your-career-will-come-to-a-bad-end-yogi",
+    "high-court-to-up-planning-to-appeal-is-no-reason-to-sit-on",
+    "112-days-away-from-dial-112-asking-for-votes-gorakhpur",
+    "you-sit-in-the-e-auto-amma-sits-beside-you-and-your-chain-is",
+    "one-signature-by-tonight-or-a-yearly-raise-is-lost-bareilly",
+    "travelling-through-kanpur-prayagraj-or-agra-from-tomorrow-46",
+    "12-seats-12-names-up-s-legislative-council-race-may-end",
+    "they-asked-for-rs-52-600-crore-they-got-rs-10-339-crore",
+    "44-projects-but-many-are-not-ours-says-adani-group-its",
+    "seven-tankers-on-fire-near-hormuz-says-iran-and-oil-jumps-4",
+    "drought-hit-women-in-two-hingoli-villages-asked-for",
+    "rs-1-000-rice-sugar-and-one-sugarcane-vijay-s-first-pongal",
+    "tired-of-only-two-big-airlines-the-government-may-ease-the",
+    "jee-main-2027-your-exam-city-is-out-your-centre-is-not-what",
+    "before-australia-comes-a-five-day-class-in-bengaluru-gambhir",
+    "a-gond-girl-loses-her-father-then-puts-on-a-police-uniform",
+    "if-no-eligible-woman-is-found-a-man-gets-the-post-bihar",
+    "a-100-metre-ring-around-every-school-uttarakhand-starts-its",
+    "two-sisters-came-with-the-guns-say-dhanbad-police-four-held"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2026-12-31T08:37:24+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
