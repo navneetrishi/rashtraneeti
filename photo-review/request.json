@@ -1,93 +1,67 @@
 {
  "bank": {
   "srk": [
-   "Shah Rukh Khan 2023",
-   "Shah Rukh Khan event 2024"
-  ],
-  "rifle": [
-   "10m air rifle women India",
-   "air rifle shooting range India"
+   "deepcat:\"Shah Rukh Khan\" event"
   ],
   "tanker": [
-   "oil tanker Strait of Hormuz",
-   "crude oil tanker Fujairah"
+   "VLCC crude oil tanker sea"
   ],
   "taxi": [
-   "Mussoorie taxi",
-   "Rishikesh jeep taxi",
-   "Uttarakhand taxi stand"
+   "Uttarakhand mountain road vehicles",
+   "Mussoorie road cars"
   ],
   "desai": [
-   "Ranjana Desai judge"
+   "Justice Ranjana Prakash Desai"
   ],
-  "pension": [
-   "elderly woman Uttar Pradesh",
-   "old man village Uttar Pradesh"
-  ],
-  "lab": [
-   "school science laboratory students India"
-  ],
-  "ayush": [
-   "Ayushman Bharat card hospital"
+  "booth": [
+   "polling booth Uttar Pradesh voters queue"
   ]
  },
- "preview": 4,
+ "preview": 6,
  "extra": [
   {
-   "file": "Indian_grandmother.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Indian_grandmother.jpg/330px-Indian_grandmother.jpg"
+   "file": "Balewadi_Athletics_Stadiums_Interior.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Balewadi_Athletics_Stadiums_Interior.jpg/330px-Balewadi_Athletics_Stadiums_Interior.jpg"
   },
   {
-   "file": "Kite_shop_in_Lucknow.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Kite_shop_in_Lucknow.jpg/330px-Kite_shop_in_Lucknow.jpg"
+   "file": "Entrance_of_Balewadi_Stadium_during_PKL_2024.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Entrance_of_Balewadi_Stadium_during_PKL_2024.jpg/330px-Entrance_of_Balewadi_Stadium_during_PKL_2024.jpg"
   },
   {
-   "file": "Lalbaradari.JPG",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lalbaradari.JPG/330px-Lalbaradari.JPG"
+   "file": "Teen_Dhara_,_Uttarakhand.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Teen_Dhara_%2C_Uttarakhand.jpg/330px-Teen_Dhara_%2C_Uttarakhand.jpg"
   },
   {
-   "file": "Kanpur_Skyscrapers.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Kanpur_Skyscrapers.jpg/330px-Kanpur_Skyscrapers.jpg"
+   "file": "Joshimath_04.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Joshimath_04.jpg/330px-Joshimath_04.jpg"
   },
   {
-   "file": "Chandighat_Bridge_and_walkway_across_the_Ganges_-_Haridwar_-_2026.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chandighat_Bridge_and_walkway_across_the_Ganges_-_Haridwar_-_2026.jpg/330px-Chandighat_Bridge_and_walkway_across_the_Ganges_-_Haridwar_-_2026.jpg"
+   "file": "Kamla_Nehru_Hospital_Allahabad.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kamla_Nehru_Hospital_Allahabad.jpg/330px-Kamla_Nehru_Hospital_Allahabad.jpg"
   },
   {
-   "file": "Howrah_Railway_Station_April2025.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Howrah_Railway_Station_April2025.jpg/330px-Howrah_Railway_Station_April2025.jpg"
+   "file": "BRD_hospital,_Gorakhpur.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/BRD_hospital%2C_Gorakhpur.jpg/330px-BRD_hospital%2C_Gorakhpur.jpg"
   },
   {
-   "file": "N._Biren_Singh.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/N._Biren_Singh.jpg/330px-N._Biren_Singh.jpg"
+   "file": "Ganga_river_in_haridwar.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Ganga_river_in_haridwar.jpg/330px-Ganga_river_in_haridwar.jpg"
   },
   {
-   "file": "Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament,_Dhaka,_2026-03-12_(cropped).jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament%2C_Dhaka%2C_2026-03-12_%28cropped%29.jpg/330px-Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament%2C_Dhaka%2C_2026-03-12_%28cropped%29.jpg"
+   "file": "Haridwar_from_Mansa_Devi_temple.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Haridwar_from_Mansa_Devi_temple.jpg/330px-Haridwar_from_Mansa_Devi_temple.jpg"
   },
   {
-   "file": "Mantralaya,_Vallabh_Bhavan,_Bhopal.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mantralaya%2C_Vallabh_Bhavan%2C_Bhopal.jpg/330px-Mantralaya%2C_Vallabh_Bhavan%2C_Bhopal.jpg"
-  },
-  {
-   "file": "Wooden_houses_in_Tulail.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Wooden_houses_in_Tulail.jpg/330px-Wooden_houses_in_Tulail.jpg"
-  },
-  {
-   "file": "A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg/330px-A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg"
-  },
-  {
-   "file": "Compound_Microscopes_in_College_Laboratory.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Compound_Microscopes_in_College_Laboratory.jpg/330px-Compound_Microscopes_in_College_Laboratory.jpg"
-  },
-  {
-   "file": "District_Hospital_Raebareli.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/District_Hospital_Raebareli.jpg/330px-District_Hospital_Raebareli.jpg"
+   "file": "Har_ki_Pauri,_Haridwar,_India.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Har_ki_Pauri%2C_Haridwar%2C_India.jpg/330px-Har_ki_Pauri%2C_Haridwar%2C_India.jpg"
   },
   {
    "file": "A-whale-tanker.jpg",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/A-whale-tanker.jpg/330px-A-whale-tanker.jpg"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/A-whale-tanker.jpg"
+  },
+  {
+   "file": "District_Hospital_Raebareli.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/District_Hospital_Raebareli.jpg"
   }
  ]
 }
