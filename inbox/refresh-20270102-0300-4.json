@@ -1,0 +1,264 @@
+[
+ {
+  "region": "national",
+  "section": "tech",
+  "category": "Telecom",
+  "importance": 4,
+  "headline": "No network for a day? Your plan should now get extra days: TRAI's new rule has started, but read the small print",
+  "dek": "Prepaid users get more validity and postpaid users a cut in the next bill. It works only if the whole district was down for over 24 hours.",
+  "body": [
+   "You recharge for 28 days, and for two of them the phone shows no signal at all. Till now that was your bad luck. From January 1, the company is supposed to give those days back.",
+   "The change comes from the Telecom Regulatory Authority of India, or TRAI. Its new service rules for mobile companies, including Jio, Airtel, Vi and BSNL, are now in force.",
+   "For a prepaid customer, the plan gets longer by the number of days the network was down. Suppose you have a 28-day plan and the service is dead for three days that count. You should get three more days. A postpaid customer will see a part of the rent taken off the next bill.",
+   "Now the small print, because this is where many will be disappointed. The rule is not for the weak signal in your bedroom or a call that drops in the lift. It is for a big failure, when service is gone across a whole district for more than 24 hours. Also, only customers registered in that district will get the benefit. If you live in Patna and your network fails on a trip to Gaya, you may not be covered.",
+   "How are days counted? If the network is down for more than 12 hours on a calendar day, that day counts as a full one.",
+   "The companies have a new duty too. Any big breakdown, which means a district without service for over four hours or more than a tenth of the cells in a telecom circle going silent, must be reported to TRAI within 24 hours. They also have to show the usual 4G and 5G speeds separately on each plan, so that customers know what they are paying for.",
+   "Will the extra days come by themselves, or will you have to ask? We could not find a clear answer on this. So keep your own record. If the signal goes, take a screenshot with the time, ask neighbours on the same network, and note when it came back.",
+   "Later, open the company's app and check your validity date. If nothing has been added, call customer care and take a complaint number. If that does not work, you can go to the company's appeal authority.",
+   "A day without a phone can mean a lost delivery, a missed class or a payment that did not go through. Two extra days will not return that. But it is a start."
+  ],
+  "sources": [
+   {
+    "name": "smartprix.com",
+    "url": "https://www.smartprix.com/bytes/trais-new-rules-from-january-1-2027-bring-extra-prepaid-validity-postpaid-bill-rebates-for-prolonged-outages-and-clearer-4g-and-5g-speed-details"
+   },
+   {
+    "name": "gadgets.beebom.com",
+    "url": "https://gadgets.beebom.com/news/trai-new-network-outage-compensation-rules"
+   },
+   {
+    "name": "gizbot.com",
+    "url": "https://www.gizbot.com/news/trai-network-outage-compensation-rules-january-2027-130311.html"
+   },
+   {
+    "name": "thedailyjagran.com",
+    "url": "https://thedailyjagran.com/technology/news/no-network-for-24-hours-airtel-jio-and-vi-users-could-get-bill-rebates-10342039"
+   }
+  ],
+  "photo": {
+   "queries": [
+    {
+     "q": "telecom tower India",
+     "caption": "A mobile tower in Todabhim, Rajasthan. File photo."
+    }
+   ],
+   "caption": "A mobile tower in Todabhim, Rajasthan. File photo.",
+   "crop": "",
+   "file": "A BSNL 4G Telecom Tower In Todabhim.jpg"
+  },
+  "illustration": {
+   "kind": "parliament",
+   "hue": 345
+  },
+  "hindi": {
+   "headline": "24 घंटे से ज़्यादा नेटवर्क ग़ायब तो बढ़ेगी वैलिडिटी: TRAI का नया नियम लागू, पर शर्त भी समझ लें",
+   "dek": "प्रीपेड वालों को ज़्यादा दिन और पोस्टपेड वालों को बिल में छूट मिलेगी। लेकिन यह तभी होगा, जब पूरे ज़िले में नेटवर्क ठप रहा हो।",
+   "body": [
+    "आपने 28 दिन का रिचार्ज कराया और उनमें से दो दिन फ़ोन में सिग्नल ही नहीं आया। अब तक इसे अपनी क़िस्मत मानना पड़ता था। 1 जनवरी से कंपनी को वे दिन लौटाने होंगे।",
+    "यह बदलाव टेलीकॉम रेगुलेटर TRAI के नए नियमों से आया है। ये नियम जियो, एयरटेल, वीआई और बीएसएनएल समेत मोबाइल कंपनियों पर लागू हो गए हैं।",
+    "प्रीपेड ग्राहक का प्लान उतने दिन बढ़ेगा, जितने दिन नेटवर्क बंद रहा। मान लीजिए आपका प्लान 28 दिन का है और सर्विस ऐसे तीन दिन ठप रही, जो गिनती में आते हैं। तो आपको तीन दिन और मिलने चाहिए। पोस्टपेड ग्राहक को अगले बिल में उतने दिन का किराया कम लगेगा।",
+    "अब शर्त समझिए, क्योंकि कई लोग यहीं मायूस होंगे। यह नियम घर के किसी कमरे में कमज़ोर सिग्नल या लिफ़्ट में कटने वाली कॉल के लिए नहीं है। यह बड़ी ख़राबी के लिए है, जब पूरे ज़िले में 24 घंटे से ज़्यादा सर्विस बंद रहे। फ़ायदा भी उन्हीं ग्राहकों को मिलेगा, जिनका नंबर उस ज़िले में दर्ज है। अगर आप पटना के हैं और गया जाने पर नेटवर्क गया, तो हो सकता है आपको कुछ न मिले।",
+    "दिन कैसे गिने जाएंगे? किसी तारीख़ को नेटवर्क 12 घंटे से ज़्यादा बंद रहा, तो वह पूरा दिन माना जाएगा।",
+    "कंपनियों की ज़िम्मेदारी भी बढ़ी है। ज़िले में चार घंटे से ज़्यादा सर्विस बंद रहे, या पूरे सर्कल के दस फ़ीसदी से ज़्यादा सेल चार घंटे से ऊपर ठप रहें, तो यह बड़ी ख़राबी है। इसकी ख़बर 24 घंटे में TRAI को देनी होगी। हर प्लान पर 4G और 5G की आम स्पीड भी अलग-अलग बतानी होगी, ताकि ग्राहक को पता रहे कि वह किस चीज़ के पैसे दे रहा है।",
+    "क्या बढ़े हुए दिन अपने आप मिलेंगे या मांगने पड़ेंगे? इसका साफ़ जवाब हमें नहीं मिला। इसलिए अपना हिसाब ख़ुद रखें। सिग्नल जाए तो समय के साथ स्क्रीनशॉट ले लें। उसी कंपनी का फ़ोन रखने वाले पड़ोसियों से पूछ लें। नेटवर्क कब लौटा, यह भी लिख लें।",
+    "बाद में कंपनी के ऐप में वैलिडिटी की तारीख़ देखें। कुछ न बढ़ा हो तो कस्टमर केयर पर शिकायत करें और शिकायत नंबर ज़रूर लें। वहां बात न बने तो कंपनी की अपील अथॉरिटी के पास जा सकते हैं।",
+    "एक दिन फ़ोन बंद रहने से किसी की डिलीवरी छूटती है, किसी की क्लास और किसी का पेमेंट। दो दिन की वैलिडिटी से वह नुक़सान पूरा नहीं होगा। लेकिन शुरुआत अच्छी है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "entertainment",
+  "category": "Box office",
+  "importance": 3,
+  "headline": "The holiday saved 'King': Shah Rukh's film jumps on New Year's Day and heads past 'Chennai Express'",
+  "dek": "Trade estimates for Friday run from about Rs 13.6 crore to Rs 16 crore. The nine-day India total is put at around Rs 229 crore to Rs 234 crore.",
+  "body": [
+   "On New Year's Eve, 'King' had its weakest day at about Rs 10 crore, and people in the trade were asking if the film had run out of breath. One holiday later, the answer is: not yet.",
+   "Shah Rukh Khan's film picked up well on Friday, January 1, its ninth day in cinemas. One trade estimate put the day at about Rs 16 crore, a jump of 51 per cent over Thursday. Another tracker counted Rs 13.63 crore till 10 at night, a rise of 32 per cent. Some early evening counts were much lower. So treat these as first estimates, since final numbers usually come a day later.",
+   "The total is clearer. In nine days 'King' has earned somewhere between Rs 229 crore and Rs 234 crore net in India. That puts it level with or ahead of 'Chennai Express', the 2013 hit, and among Shah Rukh's biggest films at home. Only 'Jawan' and 'Pathaan', both from 2023, are far ahead of it.",
+   "The signs were there in the morning. More than two lakh tickets for January 1 had been sold before the first show, worth about Rs 3.65 crore.",
+   "The holiday also brought a new rival. Rashmika Mandanna's 'Mysaa' opened the same day, but early counts for it were only around Rs 3 crore, so it did not take away much of the crowd. For single-screen cinemas in smaller towns, 'King' is still the main film on the board.",
+   "What next? Saturday and Sunday will tell us more than Friday did. A film with good word of mouth holds its collection through the weekend and falls softly on Monday. A film that lives only on holidays falls hard. Families are still on winter break in many northern states, where schools are closed because of the cold, and that should help the day shows.",
+   "There is a deadline too. 'Golmaal 5' arrives on January 8, and it will take away many screens. So 'King' has about one free week to earn what it can.",
+   "If you have not seen it yet, this may be your week. Tickets are usually cheaper from Monday to Thursday and in the morning shows, and you will not have to fight for a good seat."
+  ],
+  "sources": [
+   {
+    "name": "bollywoodhungama.com",
+    "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-estimate-day-9-shah-rukh-khan-starrer-witnesses-51-growth-on-new-years-day-set-to-collect-rs-16-crores/"
+   },
+   {
+    "name": "screenstat.in",
+    "url": "https://screenstat.in/king-box-office-day-9-top-five-srk/"
+   },
+   {
+    "name": "koimoi.com",
+    "url": "https://www.koimoi.com/box-office/king-box-office-day-9-advance-booking-prediction-srk-begins-2027-with-2-1-lakh-sold-tickets-15-houseful-shows-even-before-the-1st-show/"
+   },
+   {
+    "name": "theopenpress.in",
+    "url": "https://theopenpress.in/article/box-office-friday-mysaa-jhimma-3-irandu-vaanam"
+   }
+  ],
+  "photo": {
+   "queries": [
+    {
+     "person": "Shah Rukh Khan",
+     "caption": "Shah Rukh Khan. File photo."
+    }
+   ],
+   "caption": "Shah Rukh Khan at a film event in January 2023. File photo.",
+   "crop": "",
+   "file": "Shah Rukh Khan2023.jpg"
+  },
+  "illustration": {
+   "kind": "parliament",
+   "hue": 32
+  },
+  "hindi": {
+   "headline": "छुट्टी ने 'किंग' को संभाल लिया: नए साल पर उछली शाहरुख़ की फ़िल्म, 'चेन्नई एक्सप्रेस' से आगे निकलने की राह पर",
+   "dek": "शुक्रवार की कमाई का अनुमान 13.6 करोड़ से 16 करोड़ रुपये के बीच है। नौ दिन में भारत में कुल कमाई क़रीब 229 से 234 करोड़ रुपये बताई जा रही है।",
+   "body": [
+    "31 दिसंबर को 'किंग' ने अपना सबसे कमज़ोर दिन देखा था, क़रीब 10 करोड़ रुपये। सवाल उठने लगा था कि क्या फ़िल्म का दम निकल गया? एक छुट्टी के बाद जवाब है, अभी नहीं।",
+    "शाहरुख़ ख़ान की फ़िल्म ने शुक्रवार, 1 जनवरी को अच्छी वापसी की। यह सिनेमाघरों में इसका नौवां दिन था। एक अनुमान के मुताबिक़ इस दिन क़रीब 16 करोड़ रुपये आए, यानी गुरुवार से 51 फ़ीसदी ज़्यादा। दूसरे अनुमान में रात 10 बजे तक 13.63 करोड़ रुपये गिने गए, यानी 32 फ़ीसदी की बढ़त। शाम तक के कुछ आंकड़े इससे काफ़ी कम थे। इसलिए इन्हें शुरुआती अनुमान ही मानें। पक्के आंकड़े अक्सर एक दिन बाद आते हैं।",
+    "कुल कमाई की तस्वीर ज़्यादा साफ़ है। नौ दिन में 'किंग' भारत में 229 से 234 करोड़ रुपये के बीच नेट कमा चुकी है। यानी यह 2013 की हिट 'चेन्नई एक्सप्रेस' के बराबर या उससे आगे पहुंच गई है। देश में शाहरुख़ की सबसे बड़ी फ़िल्मों में अब इसका नाम है। 2023 की 'जवान' और 'पठान' ही इससे बहुत आगे हैं।",
+    "इशारा सुबह ही मिल गया था। पहला शो शुरू होने से पहले 1 जनवरी के दो लाख से ज़्यादा टिकट बिक चुके थे। इनकी क़ीमत क़रीब 3.65 करोड़ रुपये थी।",
+    "इसी दिन एक नई फ़िल्म भी आई। रश्मिका मंदाना की 'मैसा' रिलीज़ हुई, लेकिन शुरुआती गिनती में वह क़रीब 3 करोड़ रुपये पर ही थी। यानी उसने 'किंग' की भीड़ ज़्यादा नहीं काटी। छोटे शहरों के सिंगल स्क्रीन सिनेमाघरों में अब भी 'किंग' ही बड़ी फ़िल्म है।",
+    "आगे क्या? शुक्रवार से ज़्यादा शनिवार और रविवार बताएंगे। जिस फ़िल्म की लोग तारीफ़ करते हैं, वह वीकेंड पर टिकती है और सोमवार को हल्की गिरती है। जो सिर्फ़ छुट्टियों पर चलती है, वह धड़ाम से गिरती है। उत्तर भारत के कई राज्यों में ठंड की वजह से स्कूल बंद हैं। इससे दिन के शो को फ़ायदा मिल सकता है।",
+    "घड़ी भी चल रही है। 8 जनवरी को 'गोलमाल 5' आ रही है, जो बहुत सी स्क्रीन ले लेगी। यानी 'किंग' के पास खुलकर कमाने के लिए क़रीब एक हफ़्ता है।",
+    "अगर आपने फ़िल्म नहीं देखी है, तो यही हफ़्ता ठीक रहेगा। सोमवार से गुरुवार और सुबह के शो में टिकट आम तौर पर सस्ते होते हैं। अच्छी सीट के लिए लड़ना भी नहीं पड़ेगा।"
+   ]
+  }
+ },
+ {
+  "region": "madhya-pradesh",
+  "section": "business",
+  "category": "Industry",
+  "importance": 3,
+  "headline": "Want to open a factory in MP? 61 departments are now meant to sit behind one window in Bhopal",
+  "dek": "Mohan Yadav opened the new office on January 1 and set an export target of Rs 1 lakh crore. Small businesses will judge it by one thing: time.",
+  "body": [
+   "Ask anyone who has tried to start a small factory, and the story is the same. One file goes to the electricity office, another to the fire department, a third to the pollution board, and each asks for a paper that the other has kept.",
+   "Madhya Pradesh says it wants to end this running around. On January 1, Chief Minister Mohan Yadav opened an Ease of Doing Business Secretariat in Bhopal. It works from the office of the state's industrial development corporation in Arera Hills.",
+   "The idea is one window. The corporation already handles 15 kinds of permission by itself. To these, the new office is to add services and approvals from 61 departments. An investor should be able to apply, track the file and get the answer through one place.",
+   "The Chief Minister used the day to talk numbers. He said the state's exports have crossed Rs 70,000 crore and that the target for next year is Rs 1 lakh crore. That means growth of more than 40 per cent, which is a steep climb. He also said industry in the state is growing at nearly twice the national average. This is the government's own claim, and we have not seen separate data for it.",
+   "He announced a regional industry conclave in Guna as well. Such meetings have been held in other cities of the state to bring investors to smaller places and not only to Indore and Bhopal.",
+   "Single windows are not new in India. Many states have opened one, and the experience is mixed. Often the window takes the application, but the file still travels to the same old desks behind it. What makes the difference is a fixed time limit, and a rule that says permission is taken as given if the answer does not come in time.",
+   "So what should a small business owner look for? Ask whether the office has power to clear a file, or only to pass it on. Ask for a date in writing. And check if the whole process can be done online, because a trader in Jhabua or Rewa cannot come to Bhopal every week.",
+   "It also fits the other change of the day. From January 1, government offices in the state open at 9:30 in the morning, half an hour earlier than before. An early start helps only if the file moves."
+  ],
+  "sources": [
+   {
+    "name": "thestatesman.com",
+    "url": "https://www.thestatesman.com/india/mps-industrial-growth-rate-is-nearly-double-the-national-average-cm-1503681197.html"
+   },
+   {
+    "name": "freepressjournal.in",
+    "url": "https://www.freepressjournal.in/bhopal/mp-launches-single-window-platform-to-bring-services-of-61-departments-under-one-roof"
+   },
+   {
+    "name": "deccanchronicle.com",
+    "url": "https://www.deccanchronicle.com/nation/ease-of-doing-business-secretariat-unveiled-in-mp-2019304"
+   },
+   {
+    "name": "thehawk.in",
+    "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-cm-announces-regional-industry-conclave-in-guna"
+   }
+  ],
+  "photo": {
+   "queries": [
+    {
+     "q": "Vallabh Bhavan Bhopal",
+     "caption": "Vallabh Bhavan, the state secretariat in Bhopal. File photo."
+    }
+   ],
+   "caption": "Vallabh Bhavan, the state secretariat in Bhopal. File photo.",
+   "crop": "",
+   "file": "Mantralaya, Vallabh Bhavan, Bhopal.jpg"
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 79
+  },
+  "hindi": {
+   "headline": "मध्य प्रदेश में कारोबार के लिए अब एक खिड़की: 61 विभागों की मंज़ूरी एक जगह देने का दावा",
+   "dek": "मोहन यादव ने 1 जनवरी को भोपाल में नया दफ़्तर खोला और 1 लाख करोड़ रुपये के निर्यात का लक्ष्य रखा। असली कसौटी होगी कि काम कितनी जल्दी होता है।",
+   "body": [
+    "छोटी फ़ैक्ट्री लगाने की कोशिश कर चुके किसी भी आदमी से पूछिए, कहानी एक ही मिलेगी। एक फ़ाइल बिजली दफ़्तर जाती है, दूसरी फ़ायर विभाग, तीसरी प्रदूषण बोर्ड। और हर दफ़्तर वह काग़ज़ मांगता है, जो दूसरे ने रख लिया है।",
+    "मध्य प्रदेश सरकार कहती है कि अब यह भागदौड़ ख़त्म होगी। 1 जनवरी को मुख्यमंत्री मोहन यादव ने भोपाल में ईज़ ऑफ़ डूइंग बिज़नेस सचिवालय का उद्घाटन किया। यह अरेरा हिल्स में राज्य के औद्योगिक विकास निगम के दफ़्तर में बना है।",
+    "सोच यह है कि सब कुछ एक खिड़की से हो। निगम ख़ुद 15 तरह की मंज़ूरी देता है। अब इनके साथ 61 विभागों की सेवाएं और मंज़ूरियां भी यहीं जोड़ी जाएंगी। कारोबारी एक ही जगह अर्ज़ी दे, फ़ाइल का हाल देखे और जवाब पाए, यही वादा है।",
+    "मुख्यमंत्री ने इस मौक़े पर आंकड़े भी गिनाए। उन्होंने कहा कि राज्य का निर्यात 70,000 करोड़ रुपये पार कर चुका है और अगले साल तक 1 लाख करोड़ का लक्ष्य है। यानी 40 फ़ीसदी से ज़्यादा की बढ़त चाहिए, जो आसान नहीं है। उन्होंने यह भी कहा कि राज्य में उद्योग देश के औसत से क़रीब दोगुनी रफ़्तार से बढ़ रहे हैं। यह सरकार का अपना दावा है। इसके अलग से आंकड़े हमने नहीं देखे हैं।",
+    "उन्होंने गुना में रीजनल इंडस्ट्री कॉन्क्लेव कराने का भी एलान किया। ऐसी बैठकें राज्य के दूसरे शहरों में भी हुई हैं, ताकि निवेश सिर्फ़ इंदौर और भोपाल तक न रुके।",
+    "एक खिड़की वाली बात देश में नई नहीं है। कई राज्य इसे आज़मा चुके हैं और अनुभव मिला-जुला रहा है। अक्सर खिड़की अर्ज़ी तो ले लेती है, पर फ़ाइल पीछे उन्हीं पुरानी मेज़ों पर घूमती रहती है। फ़र्क़ तब पड़ता है, जब समय तय हो। और नियम यह हो कि वक़्त पर जवाब न आए तो मंज़ूरी मान ली जाएगी।",
+    "तो छोटा कारोबारी क्या देखे? पूछें कि यह दफ़्तर फ़ाइल पास कर सकता है या सिर्फ़ आगे भेजता है। तारीख़ लिखकर मांगें। यह भी देखें कि पूरा काम ऑनलाइन हो सकता है या नहीं, क्योंकि झाबुआ या रीवा का व्यापारी हर हफ़्ते भोपाल नहीं आ सकता।",
+    "उसी दिन एक और बदलाव लागू हुआ। 1 जनवरी से राज्य के सरकारी दफ़्तर सुबह 9:30 बजे खुल रहे हैं, यानी पहले से आधा घंटा जल्दी। लेकिन जल्दी आने का फ़ायदा तभी है, जब फ़ाइल भी आगे बढ़े।"
+   ]
+  }
+ },
+ {
+  "region": "uttarakhand",
+  "section": "india",
+  "category": "Transport",
+  "importance": 4,
+  "headline": "First the buses, now the taxis: Uttarakhand's cabs are to stop from Saturday, so think twice before leaving for the hills",
+  "dek": "Talks with the transport department failed. Drivers want the yearly road tax rise stopped and relief from new GPS rules.",
+  "body": [
+   "If you have a hotel booked in Mussoorie, Nainital or Auli this weekend, read this before you pack. From Saturday, January 2, taxi and maxi-cab drivers in Uttarakhand have called a strike with no end date.",
+   "It comes on top of another one. Staff of the state roadways stopped work on Tuesday and government buses have been off the road since then. In the hills, where there is hardly any railway, the shared jeep is what people use when the bus does not come. Now that may go too.",
+   "Drivers' groups met transport officials to find a way out, but nothing firm was decided. So the taxi and maxi federation said the strike would go ahead. Some private bus and goods transport groups have also backed the protest.",
+   "What do they want? There are seven demands. The biggest is about money: road tax on commercial vehicles goes up by 5 per cent by itself every year, and they want this stopped. They also say owners of older vehicles should not be forced to buy new GPS devices, and that fitness fees are too high. Another old complaint is that vehicles taken for election duty in the past have still not been paid for. With Assembly polls near, more vehicles will soon be needed for the same work.",
+   "The state has its own case. GPS helps find a vehicle that falls into a gorge, and fitness checks save lives on mountain roads. But drivers say one good tourist season cannot cover every new bill.",
+   "Who will suffer most? Not only tourists. Patients going to big hospitals in Dehradun, Rishikesh and Haldwani, students, and villagers with no car of their own depend on these jeeps. Transport groups in Haldwani have said that ambulances and vehicles carrying milk and cooking gas will not be stopped.",
+   "If you must travel, call the driver or hotel tonight and ask about the exact route, since the strike may be strong in one town and weak in the next. Trains to Dehradun, Haridwar, Rishikesh and Kathgodam are not part of the strike, but you may not find a cab outside the station. If you take your own car, fill the tank in the plains and leave by day, because fog and ice are also on the way.",
+   "Keep an eye on the news too. Such strikes sometimes end with one late-night meeting."
+  ],
+  "sources": [
+   {
+    "name": "etvbharat.com",
+    "url": "https://www.etvbharat.com/hi/state/taxi-maxi-operators-indefinite-strike-after-uttarakhand-roadways-uts27010106021"
+   },
+   {
+    "name": "amarujala.com",
+    "url": "https://www.amarujala.com/uttarakhand/chamoli/taxi-and-maxi-cab-strike-begins-today-vehicles-will-not-operate-karnpryag-news-c-48-1-kpg1001-128958-2027-01-01"
+   },
+   {
+    "name": "pioneeredge.in",
+    "url": "https://pioneeredge.in/taxi-maxi-mahasangh-threatens-fresh-chakka-jam-from-jan-2/"
+   },
+   {
+    "name": "haldwanilive.com",
+    "url": "https://haldwanilive.com/uttarakhand-taxi-maxi-strike-january-2-roadways-strike/"
+   }
+  ],
+  "photo": {
+   "queries": [
+    {
+     "q": "Uttarakhand mountain road",
+     "caption": "A tourist bus at Teen Dhara, a road stop in the Uttarakhand hills. File photo."
+    }
+   ],
+   "caption": "A tourist bus at Teen Dhara, a road stop in the Uttarakhand hills. File photo.",
+   "crop": "",
+   "file": "Teen Dhara , Uttarakhand.jpg"
+  },
+  "illustration": {
+   "kind": "parliament",
+   "hue": 126
+  },
+  "hindi": {
+   "headline": "पहले बसें, अब टैक्सी भी: उत्तराखंड में शनिवार से टैक्सी-मैक्सी की हड़ताल, पहाड़ जाने से पहले पता कर लें",
+   "dek": "परिवहन विभाग से बातचीत में हल नहीं निकला। ड्राइवर हर साल बढ़ने वाले रोड टैक्स और GPS के नियम से नाराज़ हैं।",
+   "body": [
+    "इस वीकेंड मसूरी, नैनीताल या औली का होटल बुक है, तो बैग पैक करने से पहले यह पढ़ लें। उत्तराखंड में टैक्सी और मैक्सी चलाने वालों ने शनिवार, 2 जनवरी से बेमियादी हड़ताल बुलाई है।",
+    "एक हड़ताल पहले से चल रही है। रोडवेज़ के कर्मचारियों ने मंगलवार को काम बंद किया था और तब से सरकारी बसें सड़क से ग़ायब हैं। पहाड़ में रेल लाइन लगभग नहीं है। बस न आए तो लोग शेयर जीप से जाते हैं। अब वह सहारा भी जा सकता है।",
+    "रास्ता निकालने के लिए ड्राइवरों के संगठन परिवहन अफ़सरों से मिले, लेकिन कोई ठोस फ़ैसला नहीं हुआ। इसके बाद टैक्सी-मैक्सी महासंघ ने कहा कि हड़ताल होकर रहेगी। कुछ निजी बस और माल ढोने वाले संगठन भी साथ आ गए हैं।",
+    "वे चाहते क्या हैं? मांगें सात हैं। सबसे बड़ी बात पैसे की है। कमर्शियल गाड़ियों का रोड टैक्स हर साल अपने आप 5 फ़ीसदी बढ़ जाता है। वे इसे रुकवाना चाहते हैं। उनका कहना है कि पुरानी गाड़ियों पर नए GPS की शर्त न थोपी जाए और फ़िटनेस की फ़ीस घटे। एक पुरानी शिकायत यह भी है कि पिछले चुनावों में ली गई गाड़ियों का पैसा अब तक नहीं मिला। विधानसभा चुनाव क़रीब हैं और इसी काम के लिए फिर गाड़ियां चाहिए होंगी।",
+    "सरकार के नियमों की भी अपनी वजह है। गाड़ी खाई में गिर जाए तो GPS से उसे ढूंढना आसान होता है। पहाड़ी रास्तों पर फ़िटनेस जांच जान बचाती है। लेकिन ड्राइवर कहते हैं कि एक अच्छे सीज़न की कमाई से हर नया ख़र्च नहीं निकलता।",
+    "सबसे ज़्यादा परेशानी किसे होगी? सिर्फ़ सैलानियों को नहीं। देहरादून, ऋषिकेश और हल्द्वानी के बड़े अस्पताल जाने वाले मरीज़, छात्र और बिना गाड़ी वाले गांव के लोग इन्हीं जीपों के भरोसे हैं। हल्द्वानी के संगठनों ने कहा है कि एंबुलेंस, दूध और रसोई गैस की गाड़ियां नहीं रोकी जाएंगी।",
+    "जाना ज़रूरी हो तो पहले ड्राइवर या होटल से अपने रास्ते के बारे में पूछ लें। हो सकता है एक शहर में हड़ताल का असर ज़्यादा हो और दूसरे में कम। देहरादून, हरिद्वार, ऋषिकेश और काठगोदाम की ट्रेनें इस हड़ताल में शामिल नहीं हैं, पर स्टेशन के बाहर टैक्सी मिलना मुश्किल हो सकता है। अपनी गाड़ी से जाएं तो मैदान में ही टंकी भरवा लें और दिन में निकलें, क्योंकि कोहरा और पाला भी रास्ते में है।",
+    "ख़बरों पर भी नज़र रखें। ऐसी हड़तालें कई बार देर रात की एक बैठक में ख़त्म हो जाती हैं।"
+   ]
+  }
+ }
+]
