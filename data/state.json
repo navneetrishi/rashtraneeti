@@ -1,42 +1,9 @@
 {
  "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 30,
+ "state_cursor": 0,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-23T00:21:39+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-23T02:33:12+00:00",
-   "mode": "manual",
-   "written": [
-    "yogi-to-hand-over-tractor-keys-on-kisan-diwas-today-1-235-up",
-    "issue-the-advertisement-teacher-aspirants-break-barricade-in",
-    "trucks-back-on-jajmau-ganga-bridge-after-101-days-long",
-    "a-heated-argument-is-not-proof-of-misconduct-high-court",
-    "got-him-drunk-then-killed-him-with-a-brick-three-friends-get",
-    "shop-theft-of-1992-verdict-in-2026-agra-man-cleared-after-34",
-    "waste-that-looks-like-leather-burns-for-days-near-school",
-    "jharkhand-assembly-says-no-to-132nd-constitution-change",
-    "where-are-the-remaining-rs-1-90-lakh-for-women-tejashwi",
-    "no-immediate-plan-to-strike-iran-says-trump-after-first",
-    "mandhana-137-shafali-131-and-four-wickets-india-women-thrash",
-    "avengers-doomsday-crosses-1-billion-dollars-but-its-india",
-    "landslide-on-the-road-himachal-staff-will-now-report-it-by",
-    "jaipur-to-get-a-gem-and-jewellery-bourse-96-of-such-exports",
-    "gold-slips-to-about-rs-1-27-lakh-for-10-grams-global-price",
-    "delhi-s-air-worst-of-the-month-at-359-little-relief-on",
-    "no-online-slot-no-darshan-sabarimala-stops-spot-booking-from"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-23T02:33:26+00:00",
    "headlines": 260,
@@ -2574,6 +2541,40 @@
   },
   {
    "at": "2027-01-01T08:40:25+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T11:37:28+00:00",
+   "mode": "manual",
+   "written": [
+    "yogi-steps-into-the-tgt-pgt-fight-professors-from-iit-iim",
+    "44-seats-not-acceptable-congress-turns-down-akhilesh-s-offer",
+    "forty-minutes-inside-muzaffarnagar-jail-sp-team-meets",
+    "prayagraj-s-new-ganga-bridge-is-open-but-only-on-one-side",
+    "there-is-gold-under-the-ground-agra-tv-mechanic-loses-rs-16",
+    "a-cricket-stadium-on-january-16-a-ropeway-from-the-station",
+    "thick-fog-from-january-3-and-rain-in-parts-of-western-up-the",
+    "gurez-toll-goes-past-40-as-more-bodies-are-found-seven",
+    "they-barely-talk-but-this-list-still-changes-hands-india",
+    "a-quiet-slightly-red-start-to-2027-sensex-slips-95-points-as",
+    "match-number-300-at-the-ground-he-loves-most-rohit-gets",
+    "rashmika-wins-praise-but-mysaa-opens-small-early-count-is-rs",
+    "robots-for-knees-and-eyes-himachal-wants-its-government",
+    "pongal-money-for-tamil-nadu-staff-vijay-clears-rs-182-26",
+    "samrat-choudhary-s-lions-tejashwi-s-wonders-bihar-s-leaders",
+    "no-crew-no-cable-three-days-in-the-arabian-sea-india-s-robot",
+    "gulmarg-s-gondola-is-shut-but-the-tourists-still-came-full",
+    "rs-100-more-every-month-rajasthan-raises-pension-for-the"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T11:39:16+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
