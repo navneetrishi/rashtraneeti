@@ -1,42 +1,9 @@
 {
  "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-23T07:57:17+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-23T08:36:30+00:00",
-   "mode": "manual",
-   "written": [
-    "shah-opens-52-foot-karsevak-memorial-in-ayodhya-honours",
-    "under-50-in-graduation-high-court-gives-91-more-up-tgt",
-    "who-let-17-illegal-colonies-come-up-in-meerut-s-uldepur-12",
-    "farmers-put-cots-on-agra-gwalior-expressway-site-no-money-no",
-    "they-rowed-families-out-of-the-lucknow-flood-now-42-boatmen",
-    "shot-dead-while-buying-niece-s-birthday-cake-in-agra-brother",
-    "people-s-savings-never-reached-the-treasury-two-ex-postal",
-    "ed-searches-homes-of-bhagwant-mann-s-in-laws-in-mohali-aap",
-    "your-votes-our-rule-won-t-work-in-up-bihar-rjd-chief-says",
-    "delhi-to-allow-private-universities-one-in-four-seats-for",
-    "lawyers-stay-away-from-courts-in-jabalpur-indore-and-gwalior",
-    "free-bus-rides-and-a-reserved-seat-for-dialysis-patients-in",
-    "others-acquitted-one-jailed-for-murder-supreme-court-frees",
-    "king-opens-tomorrow-with-rs-56-crore-in-advance-bookings-5",
-    "tell-google-what-s-for-dinner-it-fills-your-zepto-or",
-    "hillside-pushes-vehicles-into-river-in-peru-23-dead-second",
-    "six-weird-months-of-injuries-over-varun-chakravarthy-sets"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-23T08:36:52+00:00",
    "headlines": 260,
@@ -2576,6 +2543,41 @@
   },
   {
    "at": "2027-01-01T15:45:39+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T21:40:16+00:00",
+   "mode": "manual",
+   "written": [
+    "rs-1-500-a-month-instead-of-rs-1-000-1-2-crore-elderly-women",
+    "only-two-names-on-your-ration-card-you-can-still-get-free",
+    "ganga-expressway-will-now-go-all-the-way-to-haridwar-147-km",
+    "flying-a-kite-with-chinese-manjha-it-could-mean-six-months",
+    "our-strong-booths-are-being-marked-critical-akhilesh-writes",
+    "the-red-hall-where-lucknow-s-nawabs-were-crowned-is",
+    "7-000-flats-and-no-buyers-even-after-a-price-cut-kanpur-s",
+    "she-picked-up-a-rifle-only-eight-months-ago-four-kanpur",
+    "two-indian-sailors-missing-after-a-projectile-hits-an-oil",
+    "one-mobile-tower-for-the-whole-valley-and-the-snow-took-it",
+    "a-retired-supreme-court-judge-will-write-delhi-s-one-law-for",
+    "biren-singh-gets-his-first-one-on-one-with-modi-since-the",
+    "let-2027-be-the-year-we-reset-dhaka-s-pm-writes-to-modi-and",
+    "howrah-to-delhi-in-under-20-hours-without-paying-rajdhani",
+    "cbse-practicals-have-begun-and-a-wrong-mark-cannot-be",
+    "no-network-for-a-day-your-plan-should-now-get-extra-days",
+    "the-holiday-saved-king-shah-rukh-s-film-jumps-on-new-year-s",
+    "want-to-open-a-factory-in-mp-61-departments-are-now-meant-to",
+    "first-the-buses-now-the-taxis-uttarakhand-s-cabs-are-to-stop"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T21:40:40+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
