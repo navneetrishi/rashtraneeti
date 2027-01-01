@@ -1,23 +1,9 @@
 {
- "month": "2026-12",
+ "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-22T11:34:00+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-22T11:36:53+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-22T14:33:45+00:00",
    "mode": "manual",
@@ -2551,6 +2537,41 @@
   },
   {
    "at": "2026-12-31T23:27:01+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T02:37:02+00:00",
+   "mode": "manual",
+   "written": [
+    "scooters-for-1-380-girls-tablets-for-50-000-students-yogi",
+    "haryana-s-chief-minister-today-nirmala-sitharaman-tomorrow",
+    "children-up-to-class-8-stay-in-your-quilts-up-schools-are",
+    "students-pulled-up-the-slabs-one-by-one-girl-3-falls-into-an",
+    "rs-1-78-crore-taken-rs-27-lakh-paid-bareilly-s-farmers-ask",
+    "five-weeks-to-the-up-board-exams-and-the-fear-is-setting-in",
+    "gorakhpur-to-sangam-by-vande-bharat-on-the-big-magh-mela",
+    "after-a-newborn-s-death-bareilly-checks-its-ambulances-four",
+    "take-the-insurance-or-no-loan-from-today-your-bank-cannot",
+    "will-whatsapp-stop-on-your-phone-today-no-but-the-sim-rule",
+    "did-you-book-a-car-yesterday-from-today-it-costs-more-up-to",
+    "nothing-imminent-but-iran-is-misbehaving-trump-keeps",
+    "peace-by-talks-or-by-strength-zelenskyy-s-new-year-message",
+    "a-30-second-hanuman-song-in-uniform-and-a-job-on-hold-why-a",
+    "new-year-new-rank-119-rajasthan-officers-promoted-and-four",
+    "they-had-seen-mahakal-and-were-minutes-from-kubereshwar-dham",
+    "dropped-at-home-wanted-in-india-nathan-lyon-is-back-in",
+    "staying-home-in-the-cold-a-kidnapping-gone-wrong-with",
+    "taking-the-children-to-patna-zoo-today-tickets-cost-rs-150"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T02:37:27+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
