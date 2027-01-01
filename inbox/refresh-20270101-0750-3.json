@@ -1,0 +1,370 @@
+[
+ {
+  "region": "national",
+  "section": "business",
+  "category": "Cars",
+  "importance": 3,
+  "headline": "Did you book a car yesterday? From today it costs more: up to Rs 30,000 at Maruti and Hyundai, Rs 35,000 at Tata",
+  "dek": "At least 16 brands have announced a January price rise. Companies blame costlier raw material.",
+  "body": [
+   "A new year, and a new price list in the car showroom. At least 16 car brands have said they will charge more from January 2027, and for many the change begins today.",
+   "Maruti Suzuki, the country's biggest carmaker, is raising prices by up to Rs 30,000 on select models. It says it tried to cut its own costs but has to pass a part of the burden to buyers. It has not said which model will go up by how much.",
+   "Hyundai's increase is also up to Rs 30,000, and it covers its full range in India. Honda has announced up to Rs 29,000.",
+   "Tata Motors has gone a little higher, with a rise of up to Rs 35,000. It applies to petrol, diesel and electric cars, and depends on the model and variant.",
+   "Mahindra talks in percentages. Its SUVs, including electric ones, will cost up to 3.5 per cent more, with an average of 1.5 per cent. On a car of Rs 15 lakh, that average is about Rs 22,500.",
+   "Audi is raising prices by up to 2 per cent. Kia, BMW, Mercedes-Benz, Skoda and Renault are also on the list. Across brands, the rise goes up to 5 per cent.",
+   "The reason given is almost the same everywhere: raw materials and other inputs have become costlier, and only a part of that is being passed on.",
+   "It comes after a good year for sellers. India bought about 3.35 crore vehicles in 2026, counting two-wheelers and everything else.",
+   "So should you rush? Not really. If you booked before the new year, read your booking form. Many dealers charge the price on the day of billing and not the day of booking, unless they gave you a written price promise. Ask for that in writing today.",
+   "If you have not booked yet, ask for cars made in 2026 that are still in the yard. A car built in December and sold in January is the same machine, but its papers will show the older year, and it will fetch less when you sell it. That is your reason to bargain.",
+   "Look at the on-road price, not only the showroom price. Insurance, road tax and 'handling' charges can hide a bigger jump than the company's own increase. Check if the dealer's insurance is cheaper or dearer than one you find yourself. You are free to buy it elsewhere.",
+   "And do the loan sums again. A rise of Rs 30,000 over a five-year loan at around 9 per cent adds about Rs 620 to the monthly instalment. That is not small, but it is also not a reason to buy a car in a hurry."
+  ],
+  "sources": [
+   {
+    "name": "Carmakers' hikes",
+    "url": "https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626"
+   },
+   {
+    "name": "Full list",
+    "url": "https://www.cars24.com/news/auto/all-car-brands-raising-prices-from-january-2027-full-list-with-hike-details/"
+   },
+   {
+    "name": "16 brands",
+    "url": "https://newskarnataka.com/automobile/16-car-brands-announce-price-hikes-from-january-2027/31122026/"
+   }
+  ],
+  "photo": {
+   "file": "Mallika_Auto_-_Maruti_Suzuki_ARENA_&_NEXA_Authorised_Service_Center_in_Sagara,_Karnataka.jpg",
+   "queries": [
+    {
+     "q": "Maruti Suzuki showroom",
+     "caption": "A Maruti Suzuki outlet. File photo."
+    }
+   ],
+   "caption": "A Maruti Suzuki service centre in Sagara, Karnataka. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "आज से कार महंगी: मारुति-हुंडई 30 हज़ार, टाटा 35 हज़ार तक बढ़ाएगी दाम",
+   "dek": "कम से कम 16 ब्रांड जनवरी से दाम बढ़ा रहे हैं। कंपनियां कहती हैं कि कच्चा माल महंगा हो गया है।",
+   "body": [
+    "नया साल आया और कार शोरूम में नई रेट लिस्ट भी लग गई। कम से कम 16 कार ब्रांड जनवरी 2027 से दाम बढ़ाने का एलान कर चुके हैं। कई कंपनियों के नए दाम आज से ही लागू हैं।",
+    "देश की सबसे बड़ी कार कंपनी मारुति सुज़ुकी कुछ मॉडल पर 30 हज़ार रुपये तक बढ़ा रही है। कंपनी का कहना है कि उसने अपना ख़र्च घटाने की कोशिश की, पर कुछ बोझ ग्राहकों पर डालना पड़ रहा है। किस मॉडल पर कितना बढ़ेगा, यह उसने नहीं बताया।",
+    "हुंडई भी 30 हज़ार रुपये तक बढ़ा रही है और यह भारत में उसकी सभी कारों पर लागू है। होंडा ने 29 हज़ार रुपये तक का एलान किया है।",
+    "टाटा मोटर्स थोड़ा आगे है। उसकी कारें 35 हज़ार रुपये तक महंगी होंगी। इसमें पेट्रोल, डीज़ल और इलेक्ट्रिक सभी शामिल हैं। बढ़ोतरी मॉडल और वेरिएंट पर निर्भर करेगी।",
+    "महिंद्रा ने फ़ीसदी में बताया है। उसकी SUV, इलेक्ट्रिक समेत, 3.5 फ़ीसदी तक महंगी होंगी। औसत बढ़ोतरी 1.5 फ़ीसदी है। यानी 15 लाख की गाड़ी पर औसतन क़रीब 22,500 रुपये।",
+    "ऑडी 2 फ़ीसदी तक बढ़ा रही है। किआ, BMW, मर्सिडीज़-बेंज़, स्कोडा और रेनॉ भी इस लिस्ट में हैं। सब ब्रांड मिलाकर देखें तो बढ़ोतरी 5 फ़ीसदी तक जाती है।",
+    "वजह लगभग सबने एक ही बताई है। कच्चा माल और बाक़ी चीज़ें महंगी हुई हैं, और उसका सिर्फ़ एक हिस्सा ग्राहकों पर डाला जा रहा है।",
+    "गाड़ियों की बिक्री के लिए पिछला साल अच्छा रहा था। दोपहिया समेत सब मिलाकर भारत में 2026 में क़रीब 3.35 करोड़ गाड़ियां बिकीं।",
+    "तो क्या जल्दी करनी चाहिए? ऐसा नहीं है। नए साल से पहले बुकिंग की है तो अपना फ़ॉर्म पढ़िए। कई डीलर बुकिंग वाले दिन का नहीं, बिल वाले दिन का दाम लेते हैं। पुराने दाम का वादा लिखित में हो तभी बात पक्की है। आज ही लिखवा लीजिए।",
+    "अभी बुक नहीं की है तो यार्ड में खड़ी 2026 में बनी कार के बारे में पूछिए। दिसंबर में बनी और जनवरी में बिकी कार वही मशीन है, पर काग़ज़ पर साल पुराना होगा और बेचते वक़्त दाम कम मिलेगा। मोलभाव की यही वजह है।",
+    "सिर्फ़ शोरूम का नहीं, ऑन-रोड दाम देखिए। बीमा, रोड टैक्स और 'हैंडलिंग' के नाम पर कंपनी की बढ़ोतरी से ज़्यादा पैसा जुड़ सकता है। डीलर का बीमा महंगा लगे तो बाहर से लीजिए, यह आपकी मर्ज़ी है।",
+    "लोन का हिसाब भी दोबारा लगाइए। 30 हज़ार रुपये ज़्यादा पर, पांच साल और क़रीब 9 फ़ीसदी ब्याज के हिसाब से, किस्त क़रीब 620 रुपये महीना बढ़ती है। रक़म छोटी नहीं है, पर हड़बड़ी में कार ख़रीदने लायक़ वजह भी नहीं है।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "world",
+  "category": "Iran",
+  "importance": 4,
+  "headline": "'Nothing imminent, but Iran is misbehaving': Trump keeps everyone guessing as the US takes $475 million of Iran's crypto",
+  "dek": "The money is going to American soldiers and families hurt in attacks. Oil is nervous, and so are Indian markets this morning.",
+  "body": [
+   "Will the United States bomb Iran again? On the last evening of 2026, President Donald Trump gave an answer that settled nothing. 'Nothing imminent, but Iran is misbehaving,' he said. Earlier he had said that no decision had been made on new major strikes.",
+   "He has been saying for weeks that he will decide his next step in January. That month has now begun.",
+   "While the bombs wait, the money war goes on. The US military's Central Command said on New Year's Eve that it had seized nearly $475 million in digital currency linked to Iran during 2026. At the current rate, that is more than Rs 4,400 crore.",
+   "About $350 million of it was frozen by October, and $125 million more was taken in the last two months. The assets are said to be tied to Iran's central bank. Two operations, called Economic Outcast and Task Force Iron Gate, were behind it.",
+   "The US says the money is being given to more than 1,300 people: soldiers, contractors and families of those killed in attacks by Iran-backed groups in Iraq and Afghanistan between 2003 and 2019. Courts had already ruled in their favour.",
+   "Admiral Brad Cooper, who heads the command, said the seizures deny Iran resources for sponsoring terrorism and send those funds to American heroes and families. Treasury Secretary Scott Bessent was blunter. 'Dear IRGC Thieves: We're never going to stop,' he wrote, naming Iran's Revolutionary Guards.",
+   "Iran's side is not silent. Several Iranian officials have warned that if Trump restarts the war, their reply will be wider than before.",
+   "Trump has trouble at home too. He has complained that the Democrats' opposition weakens his hand in talks. Democratic lawmakers say they will bring a law to limit his power to restart large military operations after the new Congress takes its seat.",
+   "Why should this matter to a family in Kanpur or Kochi? Because of oil. Prices jumped after reports of burning tankers near the Strait of Hormuz this week, and India buys most of its crude from abroad. Costly oil slowly reaches petrol, cooking gas, bus fares and vegetables.",
+   "The stock market felt it early today. Before trading began, futures pointed to a start about 77 points lower for the Nifty, and trading is likely to be thin because most of the world's markets are on holiday.",
+   "For lakhs of Indians who work in the Gulf, the coming days are also a time to keep documents ready, stay in touch with the embassy and not trust every video that arrives on the phone."
+  ],
+  "sources": [
+   {
+    "name": "CENTCOM release",
+    "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4687921/centcom-interagency-partners-seize-475-million-in-iranian-cryptocurrency-for-te/"
+   },
+   {
+    "name": "Bessent's post",
+    "url": "https://www.tribuneindia.com/news/usa-news/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure"
+   },
+   {
+    "name": "Trump: nothing imminent",
+    "url": "https://www.israelnationalnews.com/news/440161"
+   },
+   {
+    "name": "No decision yet",
+    "url": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+   },
+   {
+    "name": "Market cues",
+    "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/"
+   }
+  ],
+  "photo": {
+   "file": "Official_portrait_of_Treasury_Secretary_Scott_Bessent.jpg",
+   "queries": [
+    {
+     "person": "Scott Bessent",
+     "caption": "US Treasury Secretary Scott Bessent. File photo."
+    }
+   ],
+   "caption": "US Treasury Secretary Scott Bessent. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "'अभी कुछ नहीं होने वाला, पर ईरान बदमाशी कर रहा है': ट्रंप ने रखा सस्पेंस",
+   "dek": "अमेरिका ने 2026 में ईरान से जुड़ी क़रीब 47.5 करोड़ डॉलर की क्रिप्टो ज़ब्त की। तेल और भारतीय बाज़ार, दोनों में बेचैनी है।",
+   "body": [
+    "क्या अमेरिका ईरान पर फिर बम गिराएगा? 2026 की आख़िरी शाम राष्ट्रपति डोनाल्ड ट्रंप ने जो कहा, उससे कुछ साफ़ नहीं हुआ। वे बोले कि अभी तुरंत कुछ नहीं होने वाला, लेकिन ईरान बदमाशी कर रहा है। इससे पहले उन्होंने कहा था कि बड़े हमलों पर कोई फ़ैसला नहीं हुआ है।",
+    "वे कई हफ़्तों से कह रहे हैं कि अगला क़दम जनवरी में तय करेंगे। जनवरी अब आ गई है।",
+    "बम भले रुके हों, पैसे की लड़ाई चल रही है। अमेरिकी सेना की सेंट्रल कमांड ने साल की आख़िरी शाम बताया कि 2026 में ईरान से जुड़ी क़रीब 47.5 करोड़ डॉलर की डिजिटल करेंसी ज़ब्त की गई। आज के रेट पर यह 4,400 करोड़ रुपये से ज़्यादा है।",
+    "इसमें क़रीब 35 करोड़ डॉलर अक्टूबर तक रोके जा चुके थे। बाक़ी 12.5 करोड़ डॉलर पिछले दो महीने में लिए गए। कहा गया है कि यह पैसा ईरान के सेंट्रल बैंक से जुड़ा था। इसके पीछे 'इकोनॉमिक आउटकास्ट' और 'टास्क फ़ोर्स आयरन गेट' नाम के दो अभियान थे।",
+    "अमेरिका के मुताबिक़ यह रक़म 1,300 से ज़्यादा लोगों को दी जा रही है। इनमें सैनिक, ठेके पर काम करने वाले और मारे गए लोगों के परिवार हैं। ये लोग 2003 से 2019 के बीच इराक़ और अफ़ग़ानिस्तान में ईरान समर्थक गुटों के हमलों के शिकार हुए थे। अदालतें पहले ही इनके हक़ में फ़ैसला दे चुकी थीं।",
+    "कमांड के प्रमुख एडमिरल ब्रैड कूपर ने कहा कि इससे ईरान के पास आतंकवाद के लिए पैसा नहीं बचेगा और वही पैसा अमेरिकी परिवारों तक जाएगा। वित्त मंत्री स्कॉट बेसेंट और सख़्त दिखे। ईरान के रिवोल्यूशनरी गार्ड्स को 'चोर' कहते हुए उन्होंने लिखा कि हम कभी नहीं रुकेंगे।",
+    "ईरान भी चुप नहीं है। उसके कई अधिकारी चेतावनी दे चुके हैं कि ट्रंप ने दोबारा जंग शुरू की तो जवाब पहले से बड़ा होगा।",
+    "ट्रंप की घर में भी मुश्किल है। उनका कहना है कि डेमोक्रेट्स के विरोध से बातचीत में उनका हाथ कमज़ोर पड़ता है। डेमोक्रेट सांसद कह रहे हैं कि नई संसद बैठते ही वे ऐसा क़ानून लाएंगे जिससे बड़ी सैन्य कार्रवाई दोबारा शुरू करने की ताक़त सीमित हो।",
+    "कानपुर या कोच्चि के परिवार को इससे क्या? जवाब है तेल। इसी हफ़्ते होर्मुज़ के पास टैंकरों में आग की ख़बर के बाद दाम उछले। भारत अपना ज़्यादातर कच्चा तेल बाहर से ख़रीदता है। महंगा तेल धीरे-धीरे पेट्रोल, रसोई गैस, बस के किराए और सब्ज़ी तक पहुंचता है।",
+    "शेयर बाज़ार पर असर सुबह ही दिखने लगा। बाज़ार खुलने से पहले के संकेत निफ़्टी के क़रीब 77 अंक नीचे खुलने के थे। दुनिया के ज़्यादातर बाज़ार आज बंद हैं, इसलिए यहां भी कारोबार हल्का रह सकता है।",
+    "खाड़ी में लाखों भारतीय काम करते हैं। उनके लिए सलाह यही है कि काग़ज़ तैयार रखें, दूतावास के संपर्क में रहें और फ़ोन पर आए हर वीडियो पर भरोसा न करें।"
+   ]
+  }
+ },
+ {
+  "region": "national",
+  "section": "world",
+  "category": "Ukraine",
+  "importance": 3,
+  "headline": "Peace by talks, or by strength: Zelenskyy's New Year message has hope for a deal, and a wish for 100 new F-16s",
+  "dek": "The truce looks mostly quiet, but each side has a long list of complaints against the other. It ends early on Saturday, Indian time.",
+  "body": [
+   "Ukraine entered its new year with a truce on paper, drones in the sky and a president telling tired people not to give up yet.",
+   "In his New Year address, Volodymyr Zelenskyy spoke of peace, either through diplomacy or through strength. He also spoke of arms. Ukraine is talking to Washington about 100 new F-16 fighter jets and expects Swedish Gripen jets in February. He did not say how many Gripens will come.",
+   "So one speech had two messages. Ukraine wants to sign, but it does not want to sign as the weaker side.",
+   "The 48-hour New Year truce, brokered by the United States, began late on Wednesday night. It is to end at 2.31 am on Saturday, Indian time. Accounts from the ground say it has appeared to hold for the most part. But both armies are counting violations. Russia's defence ministry accuses Ukraine of breaking it 420 times. Ukraine's military speaks of 3,940 violations by Russian forces, mostly with drones, and three people killed.",
+   "These numbers come from the two sides at war, and no outside body has checked them.",
+   "There was one piece of good news. The two countries exchanged 700 prisoners of war on Thursday, 350 from each side. For those families, the new year truly began.",
+   "The days before the truce were terrible. Zelenskyy said Russia had fired more than 50 missiles and about 350 drones at power, heating and water systems. Many Ukrainians welcomed 2027 in homes where the electricity comes and goes.",
+   "On the Russian side, a Kremlin aide has said a new round of talks with American help could take place as early as January. Another two-day pause is planned from January 6 to 8, for Orthodox Christmas.",
+   "Elsewhere in Europe, leaders had the war and the economy on their minds. For France's Emmanuel Macron, this was the last New Year address as president. Germany's Friedrich Merz spoke to people worried about their jobs.",
+   "India has kept its line through the war: talk, and stop the fighting. It also has its own reasons to hope for peace, from the price of oil and fertiliser to the Indians who study and work in the region.",
+   "The real test comes on Saturday morning. If the guns stay quiet after the clock runs out, the next round of talks will start on firmer ground."
+  ],
+  "sources": [
+   {
+    "name": "Leaders' messages",
+    "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages"
+   },
+   {
+    "name": "Truce accusations",
+    "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+   },
+   {
+    "name": "Truce appears to hold",
+    "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+   },
+   {
+    "name": "Zelenskyy's address",
+    "url": "https://united24media.com/life-in-ukraine/peace-through-diplomacy-or-through-strength-zelenskyys-new-years-address-25737"
+   },
+   {
+    "name": "Gripen jets",
+    "url": "https://unn.ua/en/news/ukraine-will-receive-gripen-fighter-jets-in-february-2027-zelenskyy"
+   }
+  ],
+  "photo": {
+   "file": "NYCW_2026_-_Volodymyr_Zelenskyy_05.jpg",
+   "queries": [
+    {
+     "person": "Volodymyr Zelenskyy",
+     "caption": "Ukrainian President Volodymyr Zelenskyy. File photo."
+    }
+   ],
+   "caption": "Ukrainian President Volodymyr Zelenskyy in New York in 2026. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "ज़ेलेंस्की का नए साल का भाषण: शांति की उम्मीद भी, 100 F-16 की बात भी",
+   "dek": "युद्धविराम ज़्यादातर टिका दिख रहा है, पर दोनों तरफ़ शिकायतों की लंबी लिस्ट है। भारतीय समय से यह शनिवार तड़के ख़त्म होगा।",
+   "body": [
+    "यूक्रेन में नया साल अजीब हाल में आया। काग़ज़ पर युद्धविराम है, आसमान में ड्रोन हैं और राष्ट्रपति थके हुए लोगों से कह रहे हैं कि अभी हार मत मानिए।",
+    "नए साल के भाषण में वोलोदिमिर ज़ेलेंस्की ने शांति की बात की, चाहे वह बातचीत से आए या ताक़त से। उन्होंने हथियारों की बात भी की। यूक्रेन 100 नए F-16 लड़ाकू विमानों के लिए अमेरिका से बात कर रहा है। स्वीडन के ग्रिपेन विमान फ़रवरी में मिलने की उम्मीद है। कितने मिलेंगे, यह नहीं बताया।",
+    "यानी एक भाषण में दो बातें थीं। यूक्रेन समझौता चाहता है, पर कमज़ोर बनकर नहीं।",
+    "अमेरिका की कोशिश से हुआ 48 घंटे का युद्धविराम बुधवार देर रात शुरू हुआ था। भारतीय समय से यह शनिवार तड़के 2:31 बजे ख़त्म होगा। ज़मीन से आ रही जानकारी के मुताबिक़ यह ज़्यादातर टिका हुआ लगता है। पर दोनों सेनाएं उल्लंघन गिन रही हैं। रूस का आरोप है कि यूक्रेन ने इसे 420 बार तोड़ा। यूक्रेन की सेना कहती है कि रूस ने 3,940 बार तोड़ा, ज़्यादातर ड्रोन से, और तीन लोग मारे गए।",
+    "ये आंकड़े लड़ रहे दोनों देशों के अपने हैं। किसी बाहरी संस्था ने इनकी जांच नहीं की है।",
+    "एक अच्छी ख़बर भी आई। गुरुवार को दोनों देशों ने 700 युद्धबंदियों की अदला-बदली की, दोनों तरफ़ से 350-350. उन परिवारों के लिए नया साल सच में नया रहा।",
+    "युद्धविराम से पहले के दिन बहुत भारी थे। ज़ेलेंस्की ने कहा कि रूस ने बिजली, हीटिंग और पानी के ठिकानों पर 50 से ज़्यादा मिसाइलें और क़रीब 350 ड्रोन दागे। बहुत से लोगों ने ऐसे घरों में 2027 का स्वागत किया जहां बिजली आती-जाती रहती है।",
+    "रूस की तरफ़ से एक इशारा आया है। रूसी राष्ट्रपति भवन के एक सलाहकार ने कहा है कि अमेरिका की मदद से अगली बातचीत जनवरी में ही हो सकती है। 6 से 8 जनवरी तक, ऑर्थोडॉक्स क्रिसमस पर, दो दिन का एक और विराम तय है।",
+    "यूरोप के बाक़ी नेताओं के भाषणों में भी जंग और महंगाई-रोज़गार की चिंता थी। फ़्रांस के इमैनुएल मैक्रों का राष्ट्रपति के तौर पर यह आख़िरी नए साल का भाषण था। जर्मनी के फ़्रेडरिक मैर्त्स ने नौकरी को लेकर परेशान लोगों को भरोसा देने की कोशिश की।",
+    "भारत शुरू से कहता आया है कि बातचीत हो और लड़ाई रुके। शांति में उसका अपना फ़ायदा भी है, तेल और खाद के दाम से लेकर वहां पढ़ने और काम करने वाले भारतीयों तक।",
+    "असली इम्तिहान शनिवार सुबह है। समय ख़त्म होने के बाद भी बंदूक़ें चुप रहीं, तो अगली बातचीत की नींव मज़बूत होगी।"
+   ]
+  }
+ },
+ {
+  "region": "karnataka",
+  "section": "politics",
+  "category": "Society and politics",
+  "importance": 3,
+  "headline": "A 30-second Hanuman song in uniform, and a job on hold: why a Mysuru policeman has become a fight between Congress and BJP",
+  "dek": "Police say he was suspended for skipping duty to make a video and not for the song. He says he sang after work, and wants his job back.",
+  "body": [
+   "Thirty seconds of a Hanuman song, sung by a policeman in uniform and filmed as a selfie, has turned into the first political quarrel of the year in Karnataka.",
+   "The policeman is S. Shivakumar of the City Armed Reserve in Mysuru. He had been put on security duty for the Hanuman Jayanti procession. A video of him singing a devotional song in uniform spread online, and he was suspended a few days ago.",
+   "Mysuru Police Commissioner N. Vishnuvardhana says people have the reason wrong. The action, he says, is not because of any particular song. It is because the man was singing and recording himself when he should have been doing bandobast duty. The department has also pointed to a circular of June 29, 2026, which stops police staff from posting department-related material without permission.",
+   "Shivakumar tells it differently. He says he has served for 29 years, that he worked that day even with an injured leg, and that he recorded the song only after his duty was over. He says he was suspended without a notice or memo. He is hurt, he says, but he loves his department, and he has asked the commissioner to take the order back.",
+   "The BJP has taken up his case loudly. R. Ashoka, the Leader of the Opposition, called it proof of the Congress's 'anti-Hindu mindset' and said the punishment was too much. He also pointed to other cases involving policemen in uniform. State BJP president B.Y. Vijayendra spoke of intolerance towards Hindu practices. The JD(S) and the VHP have also asked for the order to be withdrawn.",
+   "Home Minister Priyank Kharge has not stepped back. Sing bhajans and make reels if you like, he told the police, but only off duty and out of uniform.",
+   "The point of fact is a small one: was he on duty at the time or not? The department's inquiry has to answer it. Suspension is not a final punishment; it only keeps an officer away from work while the inquiry goes on.",
+   "There is also a fairness question that will not go away. A rule on uniforms works only if it is the same for a bhajan, a film song and a dance reel. If the department can show it has acted the same way each time, the political noise will fade. If it cannot, the noise will grow.",
+   "For now, no order taking him back has come out."
+  ],
+  "sources": [
+   {
+    "name": "Commissioner on suspension",
+    "url": "https://english.publictv.in/instead-of-doing-bandobast-he-was-singing-mysuru-city-police-commissioner-on-head-constables-suspension/"
+   },
+   {
+    "name": "Kharge's warning",
+    "url": "https://www.aninews.in/news/national/politics/sing-bhajans-make-reels-only-off-duty-out-of-uniform-priyank-kharge-warns-police20261231210207/"
+   },
+   {
+    "name": "Constable's side",
+    "url": "https://www.aninews.in/news/national/general-news/i-did-duty-that-day-despite-leg-injury-says-mysuru-cop-after-suspension-for-making-devotional-reel20270101061453/"
+   },
+   {
+    "name": "BJP reaction",
+    "url": "https://www.thehawk.in/news/states-and-uts/karnataka/congress-has-anti-hindu-mindset-ktaka-bjp-questions-suspension-of-mysuru-cop-for-singing-hanuman-song"
+   },
+   {
+    "name": "Political row",
+    "url": "https://www.deccanchronicle.com/southern-states/karnataka/mysuru-constables-suspension-over-singing-bhajan-sparks-political-row-2018713"
+   }
+  ],
+  "photo": {
+   "file": "Priyank_Kharge_(2026).jpg",
+   "queries": [
+    {
+     "person": "Priyank Kharge",
+     "caption": "Karnataka Home Minister Priyank Kharge. File photo."
+    }
+   ],
+   "caption": "Karnataka Home Minister Priyank Kharge in 2026. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "वर्दी में गाया हनुमान भजन, सिपाही सस्पेंड: कर्नाटक में कांग्रेस-भाजपा भिड़े",
+   "dek": "पुलिस कहती है कार्रवाई भजन पर नहीं, ड्यूटी छोड़कर वीडियो बनाने पर हुई। सिपाही का कहना है कि उसने ड्यूटी के बाद गाया था।",
+   "body": [
+    "वर्दी में एक पुलिसवाला, हनुमान जी का भजन और 30 सेकंड का सेल्फ़ी वीडियो। कर्नाटक में साल की पहली राजनीतिक लड़ाई इसी पर छिड़ी है।",
+    "ये पुलिसकर्मी मैसूरु की सिटी आर्म्ड रिज़र्व के एस. शिवकुमार हैं। हनुमान जयंती के जुलूस में उनकी सुरक्षा ड्यूटी लगी थी। वर्दी में भजन गाते हुए उनका वीडियो इंटरनेट पर फैला और कुछ दिन पहले उन्हें सस्पेंड कर दिया गया।",
+    "मैसूरु के पुलिस कमिश्नर एन. विष्णुवर्धन कहते हैं कि लोग वजह ग़लत समझ रहे हैं। उनके मुताबिक़ कार्रवाई किसी ख़ास भजन की वजह से नहीं हुई। वजह यह है कि बंदोबस्त ड्यूटी करने की जगह वे गा रहे थे और वीडियो बना रहे थे। विभाग ने 29 जून 2026 के एक आदेश का भी ज़िक्र किया है। उसके तहत पुलिसकर्मी बिना इजाज़त विभाग से जुड़ी चीज़ें पोस्ट नहीं कर सकते।",
+    "शिवकुमार की बात अलग है। वे कहते हैं कि 29 साल से नौकरी कर रहे हैं और उस दिन पैर में चोट के बाद भी ड्यूटी की। भजन उन्होंने ड्यूटी ख़त्म होने के बाद रिकॉर्ड किया। उनका कहना है कि बिना नोटिस या मेमो के सस्पेंड कर दिया गया। वे दुखी हैं, पर अपने विभाग से प्यार करते हैं। उन्होंने कमिश्नर से आदेश वापस लेने की अपील की है।",
+    "भाजपा ने उनका मामला ज़ोर से उठाया है। नेता प्रतिपक्ष आर. अशोक ने इसे कांग्रेस की 'हिंदू विरोधी सोच' बताया और कहा कि सज़ा ज़रूरत से ज़्यादा है। उन्होंने वर्दी से जुड़े कुछ और मामलों का भी हवाला दिया। भाजपा के प्रदेश अध्यक्ष बी.वाई. विजयेंद्र ने भी सरकार पर निशाना साधा। JD(S) और VHP भी आदेश वापस लेने की मांग कर रहे हैं।",
+    "गृह मंत्री प्रियांक खड़गे पीछे नहीं हटे। उन्होंने पुलिसवालों से कहा कि भजन गाइए, रील भी बनाइए, लेकिन ड्यूटी के बाद और बिना वर्दी के।",
+    "असल सवाल छोटा सा है: वीडियो बनाते वक़्त वे ड्यूटी पर थे या नहीं? इसका जवाब विभाग की जांच को देना है। सस्पेंड होना आख़िरी सज़ा नहीं है। इसका मतलब है कि जांच पूरी होने तक काम से दूर रखा गया है।",
+    "एक सवाल बराबरी का भी है। वर्दी का नियम तभी चलेगा जब वह भजन, फ़िल्मी गाने और डांस रील, सब पर एक जैसा हो। विभाग दिखा सके कि हर बार यही किया है, तो शोर थम जाएगा। नहीं दिखा सका तो और बढ़ेगा।",
+    "अभी तक उन्हें बहाल करने का कोई आदेश सामने नहीं आया है।"
+   ]
+  },
+  "translation": {
+   "headline": "ಹನುಮ ಭಜನೆ ಹಾಡಿದ ಮೈಸೂರು ಪೊಲೀಸ್ ಅಮಾನತು: 'ಡ್ಯೂಟಿಯಲ್ಲಿ ರೀಲ್ಸ್ ಬೇಡ' ಎಂದ ಪ್ರಿಯಾಂಕ್ ಖರ್ಗೆ",
+   "dek": "ಹಾಡಿದ್ದಕ್ಕಲ್ಲ, ಕರ್ತವ್ಯ ಬಿಟ್ಟು ವಿಡಿಯೋ ಮಾಡಿದ್ದಕ್ಕೆ ಕ್ರಮ ಎಂದು ಪೊಲೀಸ್ ಆಯುಕ್ತರು ಹೇಳಿದ್ದಾರೆ. ಇದು ಹಿಂದೂ ವಿರೋಧಿ ಮನಸ್ಥಿತಿ ಎಂದು ಬಿಜೆಪಿ ಆರೋಪಿಸಿದೆ.",
+   "body": [
+    "ಸಮವಸ್ತ್ರದಲ್ಲಿ ಹನುಮನ ಹಾಡು ಹಾಡಿದ 30 ಸೆಕೆಂಡಿನ ವಿಡಿಯೋ ಕರ್ನಾಟಕದಲ್ಲಿ ದೊಡ್ಡ ರಾಜಕೀಯ ಜಗಳಕ್ಕೆ ಕಾರಣವಾಗಿದೆ. ಮೈಸೂರು ನಗರ ಸಶಸ್ತ್ರ ಮೀಸಲು ಪಡೆಯ ಸಿಬ್ಬಂದಿ ಎಸ್. ಶಿವಕುಮಾರ್ ಅವರನ್ನು ಅಮಾನತು ಮಾಡಲಾಗಿದೆ.",
+    "ಹನುಮ ಜಯಂತಿ ಮೆರವಣಿಗೆಯ ಬಂದೋಬಸ್ತ್‌ಗೆ ಅವರನ್ನು ನೇಮಿಸಲಾಗಿತ್ತು. ಆ ದಿನ ಅವರು ಹಾಡುತ್ತಾ ಸೆಲ್ಫಿ ವಿಡಿಯೋ ಮಾಡಿ ಹಂಚಿಕೊಂಡಿದ್ದರು.",
+    "ಭಕ್ತಿಗೀತೆ ಹಾಡಿದ್ದಕ್ಕೆ ಈ ಕ್ರಮ ಅಲ್ಲ ಎಂದು ಪೊಲೀಸ್ ಆಯುಕ್ತ ಎನ್. ವಿಷ್ಣುವರ್ಧನ ಹೇಳಿದ್ದಾರೆ. ಬಂದೋಬಸ್ತ್ ಕೆಲಸ ಮಾಡುವ ಬದಲು ಹಾಡಿ ವಿಡಿಯೋ ಮಾಡಿದ್ದೇ ಕಾರಣ ಎಂಬುದು ಅವರ ಮಾತು. ಅನುಮತಿ ಇಲ್ಲದೆ ಇಲಾಖೆಗೆ ಸಂಬಂಧಿಸಿದ ವಿಷಯ ಹಂಚಿಕೊಳ್ಳಬಾರದು ಎಂಬ 2026ರ ಜೂನ್ 29ರ ಸುತ್ತೋಲೆಯನ್ನೂ ಇಲಾಖೆ ಉಲ್ಲೇಖಿಸಿದೆ.",
+    "ಶಿವಕುಮಾರ್ ಹೇಳುವುದೇ ಬೇರೆ. 29 ವರ್ಷ ಸೇವೆ ಮಾಡಿದ್ದೇನೆ, ಕಾಲಿಗೆ ಗಾಯವಾಗಿದ್ದರೂ ಅಂದು ಕೆಲಸ ಮಾಡಿದೆ, ಕರ್ತವ್ಯ ಮುಗಿದ ಮೇಲೆ ಹಾಡು ರೆಕಾರ್ಡ್ ಮಾಡಿದೆ ಎನ್ನುತ್ತಾರೆ ಅವರು. ನೋಟಿಸ್ ಕೊಡದೆ ಅಮಾನತು ಮಾಡಿದ್ದು ನೋವು ತಂದಿದೆ, ಆದೇಶ ವಾಪಸ್ ಪಡೆಯಬೇಕು ಎಂದು ಅವರು ಕೋರಿದ್ದಾರೆ.",
+    "ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ ಆರ್. ಅಶೋಕ್ ಇದು ಕಾಂಗ್ರೆಸ್‌ನ ಹಿಂದೂ ವಿರೋಧಿ ಮನಸ್ಥಿತಿ ಎಂದು ಆರೋಪಿಸಿದ್ದಾರೆ. ಬಿಜೆಪಿ ರಾಜ್ಯಾಧ್ಯಕ್ಷ ಬಿ.ವೈ. ವಿಜಯೇಂದ್ರ ಅವರೂ ಸರ್ಕಾರದ ಅಸಹನೆಯನ್ನು ಟೀಕಿಸಿದ್ದಾರೆ. ಜೆಡಿಎಸ್ ಮತ್ತು ವಿಎಚ್‌ಪಿ ಕೂಡ ಆದೇಶ ಹಿಂಪಡೆಯಲು ಒತ್ತಾಯಿಸಿವೆ.",
+    "ಗೃಹ ಸಚಿವ ಪ್ರಿಯಾಂಕ್ ಖರ್ಗೆ ಹಿಂದೆ ಸರಿದಿಲ್ಲ. ಭಜನೆ ಹಾಡುವುದು, ರೀಲ್ಸ್ ಮಾಡುವುದು ಇದ್ದರೆ ಕೆಲಸದ ಅವಧಿ ಮುಗಿದ ಮೇಲೆ, ಸಮವಸ್ತ್ರ ಇಲ್ಲದೆ ಮಾಡಲಿ ಎಂದು ಅವರು ಎಚ್ಚರಿಸಿದ್ದಾರೆ.",
+    "ಅಮಾನತು ಎಂದರೆ ಶಿಕ್ಷೆ ಅಲ್ಲ, ವಿಚಾರಣೆ ಮುಗಿಯುವವರೆಗಿನ ಕ್ರಮ. ವಿಡಿಯೋ ಮಾಡಿದಾಗ ಅವರು ಕರ್ತವ್ಯದಲ್ಲಿದ್ದರೇ ಇಲ್ಲವೇ ಎಂಬುದೇ ಈಗ ಮುಖ್ಯ ಪ್ರಶ್ನೆ. ಅದಕ್ಕೆ ಉತ್ತರ ಇಲಾಖೆಯ ವಿಚಾರಣೆಯಿಂದ ಸಿಗಬೇಕು."
+   ]
+  }
+ },
+ {
+  "region": "rajasthan",
+  "section": "politics",
+  "category": "Governance",
+  "importance": 2,
+  "headline": "New Year, new rank: 119 Rajasthan officers promoted, and four of them now stand at the top of the IAS ladder",
+  "dek": "The state's chief electoral officer Naveen Mahajan is one of the four. For now everyone stays in the same chair.",
+  "body": [
+   "Rajasthan's top officers woke up to a better rank on the first day of 2027. The state government has promoted 119 officers of the three all-India services, and the orders count from today, January 1.",
+   "Of them, 63 are from the IAS, 39 from the IPS and 17 from the Indian Forest Service. The personnel department issued three separate orders on Thursday. Nine of the officers are away on deputation, so they get the promotion on paper, which is called a proforma promotion.",
+   "The names that will be talked about most are four IAS officers of the 1997 batch: Hemant Kumar Gera, Naveen Mahajan, Gayatri A. Rathore and Rohit Kumar. They were principal secretaries. Now they have been raised to the level of additional chief secretary, the highest rung before the post of chief secretary itself.",
+   "Mahajan has two big jobs in hand. He is the state's chief electoral officer, which puts him in charge of voter lists and polls, and he also heads the Jaipur metro company.",
+   "Will people see new faces in their district from today? Not yet. The IPS and forest officers who got a promotion will keep working where they are until further orders. But such promotions are often followed by transfers, because an officer's rank no longer matches the old post. So the next list from Jaipur is the one to wait for.",
+   "Before the orders came, different numbers were being talked about, from a little over 110 to 122. The final figure is 119.",
+   "Every state does this at the start of the year. Promotions in these services are tied to the years an officer has completed, and January 1 is the usual date. Uttar Pradesh, too, has given new ranks to 64 IPS officers for the new year.",
+   "For an ordinary person, a file matters more than a rank. Chief Minister Bhajan Lal Sharma's government has promised complaint camps in villages this month. Officers who have just been promoted will be expected to sit there, listen, and settle old cases of land, pension and water.",
+   "The real test will be in those camps. Whether people go home with their work done, or with only a new date, will show what has changed.",
+   "If you have a complaint pending, this is a good week to get the papers ready: a copy of the old application, its number, and a phone number on which you can be reached."
+  ],
+  "sources": [
+   {
+    "name": "119 officers promoted",
+    "url": "https://www.patrika.com/jaipur-news/rajasthan-119-ias-ips-and-ifs-officers-new-year-gift-promotion-orders-effective-from-1-january-21382534"
+   },
+   {
+    "name": "Promotion orders",
+    "url": "https://www.thehawk.in/news/states-and-uts/rajasthan/rajasthan-govt-promotes-119-ias-ips-and-ifs-officers-ahead-of-new-year"
+   },
+   {
+    "name": "Four 1997-batch officers",
+    "url": "https://whispersinthecorridors.com/news/rajasthan-govt-promoted-4-ias-officers-of-1997-batch-as-additional-chief-secretaries"
+   }
+  ],
+  "photo": {
+   "file": "Bhajan_Lal_Sharma_sworn_as_CM.jpg",
+   "queries": [
+    {
+     "person": "Bhajan Lal Sharma",
+     "caption": "Rajasthan Chief Minister Bhajan Lal Sharma. File photo."
+    }
+   ],
+   "caption": "Rajasthan Chief Minister Bhajan Lal Sharma. File photo.",
+   "crop": ""
+  },
+  "illustration": {
+   "kind": "chart",
+   "hue": 210
+  },
+  "hindi": {
+   "headline": "राजस्थान: नए साल पर 119 अफ़सरों का प्रमोशन, चार IAS सबसे ऊपर की कतार में",
+   "dek": "राज्य के मुख्य निर्वाचन अधिकारी नवीन महाजन भी इन चार में हैं। फ़िलहाल सब अपनी पुरानी कुर्सी पर ही रहेंगे।",
+   "body": [
+    "राजस्थान के बड़े अफ़सरों के लिए 2027 का पहला दिन नई रैंक लेकर आया। राज्य सरकार ने तीनों बड़ी सेवाओं के 119 अफ़सरों को प्रमोशन दिया है। आदेश आज, 1 जनवरी से लागू हैं।",
+    "इनमें 63 IAS, 39 IPS और 17 वन सेवा के अफ़सर हैं। कार्मिक विभाग ने गुरुवार को तीन अलग-अलग आदेश निकाले। नौ अफ़सर अभी राज्य से बाहर डेपुटेशन पर हैं। उन्हें काग़ज़ पर प्रमोशन मिला है, जिसे प्रोफ़ॉर्मा प्रमोशन कहते हैं।",
+    "सबसे ज़्यादा चर्चा 1997 बैच के चार IAS अफ़सरों की है: हेमंत कुमार गेरा, नवीन महाजन, गायत्री ए. राठौड़ और रोहित कुमार। ये अब तक प्रमुख सचिव थे। अब इन्हें अतिरिक्त मुख्य सचिव के स्तर पर लाया गया है। मुख्य सचिव से पहले यही सबसे ऊंची सीढ़ी है।",
+    "महाजन के पास दो बड़े काम हैं। वे राज्य के मुख्य निर्वाचन अधिकारी हैं, यानी वोटर लिस्ट और चुनाव का ज़िम्मा उन्हीं का है। जयपुर मेट्रो कंपनी के मुखिया भी वही हैं।",
+    "क्या आज से ज़िलों में नए चेहरे दिखेंगे? अभी नहीं। प्रमोशन पाए IPS और वन सेवा के अफ़सर अगले आदेश तक वहीं काम करेंगे जहां हैं। पर ऐसे प्रमोशन के बाद अक्सर तबादले होते हैं, क्योंकि नई रैंक पुराने पद से मेल नहीं खाती। इसलिए अब जयपुर से आने वाली अगली लिस्ट का इंतज़ार रहेगा।",
+    "आदेश आने से पहले अलग-अलग गिनती चल रही थी। कोई 110 से कुछ ज़्यादा कह रहा था, कोई 122। आख़िरी आंकड़ा 119 है।",
+    "हर राज्य साल की शुरुआत में ऐसा करता है। इन सेवाओं में प्रमोशन नौकरी के पूरे हुए सालों से जुड़ा होता है और तारीख़ आम तौर पर 1 जनवरी होती है। यूपी ने भी नए साल पर 64 IPS अफ़सरों को नई रैंक दी है।",
+    "आम आदमी के लिए रैंक से ज़्यादा अहम उसकी फ़ाइल है। मुख्यमंत्री भजनलाल शर्मा की सरकार ने इसी महीने गांवों में शिकायत शिविर लगाने की बात कही है। उम्मीद यही रहेगी कि प्रमोशन पाए अफ़सर वहां बैठें, सुनें और ज़मीन, पेंशन और पानी के पुराने मामले निपटाएं।",
+    "सरकार की असली परीक्षा भी इन्हीं शिविरों में होगी। वहां से लोग काम करवाकर लौटे या बस नई तारीख़ लेकर, इसी से पता चलेगा कि बदला क्या।",
+    "आपकी कोई शिकायत अटकी है तो काग़ज़ इसी हफ़्ते तैयार कर लें: पुरानी अर्ज़ी की कॉपी, उसका नंबर और वह फ़ोन नंबर जिस पर आप मिल सकें।"
+   ]
+  }
+ }
+]
