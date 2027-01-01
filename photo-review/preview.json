@@ -1,170 +1,78 @@
 [
  {
-  "key": "srk",
-  "file": "Rabiat Osaeva Shah Rukh Khan.jpg",
-  "date": "2023-08-21",
-  "desc": "Meet Shah Rukh Khan",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Rabiat_Osaeva_Shah_Rukh_Khan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "used": 0
- },
- {
-  "key": "srk",
-  "file": "Shah Rukh Khan2023.jpg",
-  "date": "2023-01-25",
-  "desc": "Shah Rukh Khan at an Event for Pathaan In 2023",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Shah_Rukh_Khan2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "used": 1
- },
- {
-  "key": "srk",
-  "file": "As ISRO sends Space mission to the Moon, these people already own plots there.jpg",
-  "date": "2023-08-15",
-  "desc": "Of late, the Moon has turned out to be the most sought-after destination. First to head there was Chandrayaan-3, followed by Russia’s Luna-25 and there are four more lunar missions lined up for 2023. This interest to exp",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/As_ISRO_sends_Space_mission_to_the_Moon%2C_these_people_already_own_plots_there.jpg/1280px-As_ISRO_sends_Space_mission_to_the_Moon%2C_these_people_already_own_plots_there.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "rifle",
-  "file": "A. Chandela (INDIA) won Gold Medal, E Koshy (INDIA) won Silver Medal and Pooja Ghatkar (INDIA) won Bronze Medal, in the Women’s 10m Air Rifle event, at the 12th South Asian Games-2016, in Guwahati on February 10, 2016.jpg",
-  "date": "2016-02-10",
-  "desc": "A. Chandela (INDIA) won Gold Medal, E Koshy (INDIA) won Silver Medal and Pooja Ghatkar (INDIA) won Bronze Medal, in the Women’s 10m Air Rifle event, at the 12th South Asian Games-2016, in Guwahati on February 10, 2016.",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/A._Chandela_%28INDIA%29_won_Gold_Medal%2C_E_Koshy_%28INDIA%29_won_Silver_Medal_and_Pooja_Ghatkar_%28INDIA%29_won_Bronze_Medal%2C_in_the_Women%E2%80%99s_10m_Air_Rifle_event%2C_at_the_12th_South_Asian_Games-2016%2C_in_Guwahati_on_February_10%2C_2016.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "rifle",
-  "file": "Sgt Sagen Maddalena takes fourth in women's 10-meter Air Rifle finals (240729-A-UW671-1002).jpg",
-  "date": "2024-07-29",
-  "desc": "Sgt. Sagen Maddalena placed fourth in the Women's 10m Air Rifle Finals at the Summer Olympics in Paris. Maddalena is a Groveland, California, native and a member of the U.S. Army Marksmanship Unit.",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sgt_Sagen_Maddalena_takes_fourth_in_women%27s_10-meter_Air_Rifle_finals_%28240729-A-UW671-1002%29.jpg/1280px-Sgt_Sagen_Maddalena_takes_fourth_in_women%27s_10-meter_Air_Rifle_finals_%28240729-A-UW671-1002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "rifle",
-  "file": "Ramita Jindal (240729-A-UW671-1002) (cropped).jpg",
-  "date": "2024-07-29",
-  "desc": "Sgt. Sagen Maddalena placed fourth in the Women's 10m Air Rifle Finals at the Summer Olympics in Paris. Maddalena is a Groveland, California, native and a member of the U.S. Army Marksmanship Unit.",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ramita_Jindal_%28240729-A-UW671-1002%29_%28cropped%29.jpg/1280px-Ramita_Jindal_%28240729-A-UW671-1002%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "rifle",
-  "file": "XIX Commonwealth Games-2010 Delhi Abhinav Bindra and Gagan Narang of India won the gold medal in 10m Air Rifle Men (Pair) event, at Dr. Karni Singh Shooting Range, in New Delhi on October 05, 2010.jpg",
-  "date": "2010-10-05",
-  "desc": "XIX Commonwealth Games-2010 Delhi: Abhinav Bindra and Gagan Narang of India won the gold medal in 10m Air Rifle Men (Pair) event, at Dr. Karni Singh Shooting Range, in New Delhi on October 05, 2010.",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/XIX_Commonwealth_Games-2010_Delhi_Abhinav_Bindra_and_Gagan_Narang_of_India_won_the_gold_medal_in_10m_Air_Rifle_Men_%28Pair%29_event%2C_at_Dr._Karni_Singh_Shooting_Range%2C_in_New_Delhi_on_October_05%2C_2010.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "tanker",
-  "file": "Flickr - DVIDSHUB - USS Porter damaged in collision with oil tanker (Image 2 of 3).jpg",
-  "date": "2012-08-11",
-  "desc": "Guided-missile destroyer USS Porter (DDG 78) was damaged in a collision with the Japanese owned bulk oil tanker M/V Otowasan in the Strait of Hormuz, Aug., 12. No personnel on either vessel were reported injured. Porter ",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flickr_-_DVIDSHUB_-_USS_Porter_damaged_in_collision_with_oil_tanker_%28Image_2_of_3%29.jpg/1280px-Flickr_-_DVIDSHUB_-_USS_Porter_damaged_in_collision_with_oil_tanker_%28Image_2_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 1
- },
- {
-  "key": "tanker",
-  "file": "Flickr - DVIDSHUB - USS Porter damaged in collision with oil tanker (Image 1 of 3).jpg",
-  "date": "2012-08-11",
-  "desc": "Guided-missile destroyer USS Porter (DDG 78) was damaged in a collision with the Japanese owned bulk oil tanker M/V Otowasan in the Strait of Hormuz, Aug. 12. No personnel on either vessel were reported injured. Porter i",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flickr_-_DVIDSHUB_-_USS_Porter_damaged_in_collision_with_oil_tanker_%28Image_1_of_3%29.jpg/1280px-Flickr_-_DVIDSHUB_-_USS_Porter_damaged_in_collision_with_oil_tanker_%28Image_1_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "tanker",
-  "file": "120812-N-XO436-116 USS Porter after collision.jpg",
-  "date": "2012-08-12",
-  "desc": "ARABIAN SEA (Aug. 12, 2012) Guided-missile destroyer USS Porter (DDG 78) was damaged in a collision with the Japanese owned bulk oil tanker M/V Otowasan in the Strait of Hormuz, Aug., 12. No personnel on either vessel we",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/120812-N-XO436-116_USS_Porter_after_collision.jpg/1280px-120812-N-XO436-116_USS_Porter_after_collision.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "used": 0
- },
- {
-  "key": "tanker",
-  "file": "120812-N-XO436-093 USS Porter after collision.jpg",
-  "date": "2012-08-12",
-  "desc": "ARABIAN GULF (Aug. 12, 2012) Guided-missile destroyer USS Porter (DDG 78) was damaged in a collision with the Japanese owned bulk oil tanker M/V Otowasan in the Strait of Hormuz. No personnel on either vessel were report",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/120812-N-XO436-093_USS_Porter_after_collision.jpg/1280px-120812-N-XO436-093_USS_Porter_after_collision.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "key": "taxi",
+  "file": "Badri 08.JPG",
+  "date": "2012-09-19",
+  "desc": "Badrinath",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Badri_08.JPG/1280px-Badri_08.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "used": 0
  },
  {
   "key": "taxi",
-  "file": "Chacha Chaudhary - चाचा चौधरी - Handmade embroidered baseball cap - Special custom edition by this tailor - Banbasa Uttarakhand उत्तराखण्ड Indian comic book character.jpg",
-  "date": "2007-08-12",
-  "desc": "Chacha Chaudhary handmade baseball cap. Tailor of Banbasa, Uttarakhand चाचा चौधरी. It was a grey drizzling day as I crossed the border from Nepal back into India in August, 2007. After spending the day at Nepali checkpoi",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Chacha_Chaudhary_-_%E0%A4%9A%E0%A4%BE%E0%A4%9A%E0%A4%BE_%E0%A4%9A%E0%A5%8C%E0%A4%A7%E0%A4%B0%E0%A5%80_-_Handmade_embroidered_baseball_cap_-_Special_custom_edition_by_this_tailor_-_Banbasa_Uttarakhand_%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1_Indian_comic_book_character.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "Badri 09.JPG",
+  "date": "2012-09-19",
+  "desc": "Badrinath",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Badri_09.JPG/1280px-Badri_09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "used": 0
  },
  {
   "key": "taxi",
-  "file": "Garur Uttarakhand.jpg",
-  "date": "24 Novembe",
-  "desc": "Garur view from Taxi Stand",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Garur_Uttarakhand.jpg/1280px-Garur_Uttarakhand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "file": "Tire tracks.jpg",
+  "date": "2017-01-27",
+  "desc": "Tire tracks marked by vehicles in snow on a road. Photograph is captured near Lokhandi(village),Chakrata(town),Dehradun district in the state of Uttarakhand in India",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Tire_tracks.jpg/1280px-Tire_tracks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "used": 0
  },
  {
-  "key": "lab",
-  "file": "Prof Satish Chandra Garkoti with his students in his Plant Ecology Laboratory, School of Environmental Sciences, Jawaharlal Nehru University, New Delhi, India.jpg",
-  "date": "2023-03-26",
-  "desc": "Prof Satish Chandra Garkoti with his students in his Plant Ecology Laboratory, School of Environmental Sciences, Jawaharlal Nehru University, New Delhi, India",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Prof_Satish_Chandra_Garkoti_with_his_students_in_his_Plant_Ecology_Laboratory%2C_School_of_Environmental_Sciences%2C_Jawaharlal_Nehru_University%2C_New_Delhi%2C_India.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "key": "desai",
+  "file": "Delimitation Commission for JK in February 2021.jpg",
+  "date": "2021-02-18",
+  "desc": "The Chairperson of Delimitation Commission, Retd. Justice Ranjana Prakash Desai along with the Minister of State for Development of North Eastern Region (I/C), Prime Minister’s Office, Personnel, Public Grievances & Pens",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Delimitation_Commission_for_JK_in_February_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "used": 0
  },
  {
-  "file": "Indian_grandmother.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Indian_grandmother.jpg/330px-Indian_grandmother.jpg"
+  "file": "Balewadi_Athletics_Stadiums_Interior.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Balewadi_Athletics_Stadiums_Interior.jpg/330px-Balewadi_Athletics_Stadiums_Interior.jpg"
  },
  {
-  "file": "Kite_shop_in_Lucknow.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Kite_shop_in_Lucknow.jpg/330px-Kite_shop_in_Lucknow.jpg"
+  "file": "Entrance_of_Balewadi_Stadium_during_PKL_2024.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Entrance_of_Balewadi_Stadium_during_PKL_2024.jpg/330px-Entrance_of_Balewadi_Stadium_during_PKL_2024.jpg"
  },
  {
-  "file": "Lalbaradari.JPG",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lalbaradari.JPG/330px-Lalbaradari.JPG"
+  "file": "Teen_Dhara_,_Uttarakhand.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Teen_Dhara_%2C_Uttarakhand.jpg/330px-Teen_Dhara_%2C_Uttarakhand.jpg"
  },
  {
-  "file": "Kanpur_Skyscrapers.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Kanpur_Skyscrapers.jpg/330px-Kanpur_Skyscrapers.jpg"
+  "file": "Joshimath_04.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Joshimath_04.jpg/330px-Joshimath_04.jpg"
  },
  {
-  "file": "Chandighat_Bridge_and_walkway_across_the_Ganges_-_Haridwar_-_2026.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chandighat_Bridge_and_walkway_across_the_Ganges_-_Haridwar_-_2026.jpg/330px-Chandighat_Bridge_and_walkway_across_the_Ganges_-_Haridwar_-_2026.jpg"
+  "file": "Kamla_Nehru_Hospital_Allahabad.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kamla_Nehru_Hospital_Allahabad.jpg/330px-Kamla_Nehru_Hospital_Allahabad.jpg"
  },
  {
-  "file": "Howrah_Railway_Station_April2025.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Howrah_Railway_Station_April2025.jpg/330px-Howrah_Railway_Station_April2025.jpg"
+  "file": "BRD_hospital,_Gorakhpur.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/BRD_hospital%2C_Gorakhpur.jpg/330px-BRD_hospital%2C_Gorakhpur.jpg"
  },
  {
-  "file": "N._Biren_Singh.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/N._Biren_Singh.jpg/330px-N._Biren_Singh.jpg"
+  "file": "Ganga_river_in_haridwar.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Ganga_river_in_haridwar.jpg/330px-Ganga_river_in_haridwar.jpg"
  },
  {
-  "file": "Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament,_Dhaka,_2026-03-12_(cropped).jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament%2C_Dhaka%2C_2026-03-12_%28cropped%29.jpg/330px-Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament%2C_Dhaka%2C_2026-03-12_%28cropped%29.jpg"
+  "file": "Haridwar_from_Mansa_Devi_temple.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Haridwar_from_Mansa_Devi_temple.jpg/330px-Haridwar_from_Mansa_Devi_temple.jpg"
  },
  {
-  "file": "Mantralaya,_Vallabh_Bhavan,_Bhopal.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mantralaya%2C_Vallabh_Bhavan%2C_Bhopal.jpg/330px-Mantralaya%2C_Vallabh_Bhavan%2C_Bhopal.jpg"
- },
- {
-  "file": "Wooden_houses_in_Tulail.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Wooden_houses_in_Tulail.jpg/330px-Wooden_houses_in_Tulail.jpg"
- },
- {
-  "file": "A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg/330px-A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg"
- },
- {
-  "file": "Compound_Microscopes_in_College_Laboratory.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Compound_Microscopes_in_College_Laboratory.jpg/330px-Compound_Microscopes_in_College_Laboratory.jpg"
- },
- {
-  "file": "District_Hospital_Raebareli.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/District_Hospital_Raebareli.jpg/330px-District_Hospital_Raebareli.jpg"
+  "file": "Har_ki_Pauri,_Haridwar,_India.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Har_ki_Pauri%2C_Haridwar%2C_India.jpg/330px-Har_ki_Pauri%2C_Haridwar%2C_India.jpg"
  },
  {
   "file": "A-whale-tanker.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/A-whale-tanker.jpg/330px-A-whale-tanker.jpg"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/A-whale-tanker.jpg"
+ },
+ {
+  "file": "District_Hospital_Raebareli.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/District_Hospital_Raebareli.jpg"
  }
 ]
