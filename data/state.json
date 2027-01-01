@@ -1,44 +1,9 @@
 {
  "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-23T05:37:01+00:00",
-   "mode": "manual",
-   "written": [
-    "modi-in-hapur-today-charan-singh-statue-at-noon-then-farmers",
-    "up-tgt-exam-begins-8-91-lakh-candidates-540-centres-charbagh",
-    "tanker-had-broken-down-in-the-fast-lane-three-perfume-trader",
-    "prayagraj-tubewell-killing-four-held-after-burned-pwd-worker",
-    "16-hours-to-reach-katra-or-ujjain-bareilly-mp-asks-rajya",
-    "six-sailors-from-up-stuck-in-yemen-after-missile-hits-their",
-    "a-special-day-for-me-shah-heads-to-ayodhya-for-karsevak",
-    "chhattisgarh-votes-in-17-towns-6-80-lakh-voters-400-wards",
-    "chandigarh-picks-its-new-civic-house-today-long-queues-and",
-    "no-more-hooters-for-bihar-s-ministers-samrat-choudhary",
-    "ashoka-era-caves-of-bihar-move-a-step-closer-to-world",
-    "sprinklers-were-dry-though-fire-certificate-ran-till-2028",
-    "sensex-slips-again-in-early-trade-nifty-near-25-400-rupee-at",
-    "phones-are-now-india-s-biggest-export-item-electronics",
-    "oxytocin-injection-and-a-paracetamol-batch-among-53-samples",
-    "kerala-shuts-the-door-on-new-three-star-bars-and-liquor",
-    "seven-killed-in-ukraine-hours-before-christmas-truce",
-    "ahan-shetty-to-lead-1920-cold-winter-as-vikram-bhatt-and",
-    "win-in-cuttack-tomorrow-and-the-series-is-india-s-sri-lanka"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-23T05:37:15+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-23T05:40:04+00:00",
    "headlines": 260,
@@ -2575,6 +2540,42 @@
   },
   {
    "at": "2027-01-01T11:43:33+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T14:37:59+00:00",
+   "mode": "manual",
+   "written": [
+    "rs-40-000-for-women-free-cancer-care-akhilesh-opens-2027",
+    "bjp-has-made-a-hole-in-his-boat-akhilesh-mocks-sanjay-nishad",
+    "they-joined-hands-to-beat-bjp-now-they-will-fight-each-other",
+    "old-electricity-bill-in-up-pay-in-january-and-the-whole-late",
+    "ten-to-twelve-monkeys-closed-in-on-her-and-she-jumped-off",
+    "280-lost-phones-come-home-on-new-year-s-day-in-aligarh-how",
+    "one-button-over-900-works-varanasi-starts-the-year-with-rs",
+    "meerut-gets-its-first-state-para-athletics-meet-up-to-200",
+    "the-chair-of-the-accused-will-be-empty-trial-of-hafiz-saeed",
+    "a-second-village-was-under-the-snow-too-13-bodies-found-in",
+    "seat-talks-at-home-rahul-gandhi-abroad-bjp-asks-three",
+    "the-chief-minister-walked-to-nitish-kumar-s-house-and",
+    "79-years-on-kharsawan-still-does-not-know-all-its-dead",
+    "delhi-s-air-in-2026-was-the-cleanest-since-2018-covid-year",
+    "a-doctor-in-the-hospital-day-and-night-prices-on-the-wall",
+    "from-the-president-s-own-town-to-lord-jagannath-s-a-daily",
+    "the-bullet-had-its-best-month-ever-the-tractor-did-not-what",
+    "kohli-is-in-kolkata-66-runs-away-from-sachin-s-eden-gardens",
+    "blood-on-the-shirt-a-ring-in-his-hand-jr-ntr-s-dragon-shows",
+    "truce-with-5-726-violations-six-civilians-dead-in-ukraine"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-01T14:38:28+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
