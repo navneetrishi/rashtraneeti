@@ -1,44 +1,9 @@
 {
  "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 6,
+ "state_cursor": 12,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-23T13:15:02+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-23T14:36:34+00:00",
-   "mode": "manual",
-   "written": [
-    "is-a-farmer-worth-25-paise-yogi-goes-after-akhilesh-in-hapur",
-    "cm-kamal-sign-ups-cross-3-09-crore-in-up-past-the-3-crore",
-    "going-to-magh-mela-up-roadways-to-run-1-800-buses-daily-3",
-    "aman-sehrawat-pins-his-way-to-61kg-gold-in-varanasi-vicky",
-    "together-for-15-days-apart-for-over-a-year-high-court-in",
-    "masked-students-with-sticks-at-kashi-vidyapith-groups-clash",
-    "suv-with-bjp-flag-rams-auto-at-varanasi-crossing-two-women",
-    "parliament-clears-bill-to-protect-delhi-s-unauthorised",
-    "why-don-t-rjd-leaders-say-it-s-over-bihar-congress-chief",
-    "narmada-water-reaches-vindhya-nabin-and-mohan-yadav-open",
-    "tamil-nadu-declares-24-of-38-districts-drought-hit-vijay",
-    "manali-gets-a-bypass-before-new-year-rush-1-8-km-road-opens",
-    "chandigarh-votes-like-never-before-turnout-crosses-72-in",
-    "shreyas-iyer-to-lead-india-against-zimbabwe-rohit-and-kohli",
-    "insurer-acko-files-for-an-ipo-of-up-to-rs-3-000-crore-amazon",
-    "government-opens-its-own-app-store-over-2-180-official-apps",
-    "scarred-bloodied-and-fearless-in-love-ahaan-panday-s",
-    "over-69-000-hospital-admissions-of-children-with-cancer",
-    "ukraine-s-christmas-truce-begins-tonight-after-a-barrage"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-23T14:37:26+00:00",
    "headlines": 260,
@@ -2598,6 +2563,40 @@
   },
   {
    "at": "2027-01-02T07:01:27+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-02T08:33:24+00:00",
+   "mode": "manual",
+   "written": [
+    "seven-years-and-eight-months-later-one-stage-again-yogi-s",
+    "from-23-for-2-to-327-rinku-singh-and-sameer-rizvi-give-up-a",
+    "one-left-bjp-for-the-cycle-another-left-sp-for-owaisi-in",
+    "he-said-the-body-in-the-suitcase-was-his-wife-then-police",
+    "bags-packed-for-medina-but-the-computer-at-lucknow-airport",
+    "red-marks-on-five-feet-of-his-house-and-no-one-came-to",
+    "your-neighbour-got-rs-10-000-and-you-did-not-what-pending",
+    "for-the-common-man-you-are-the-government-modi-gives-job",
+    "is-india-s-data-safe-in-the-us-trade-deal-rahul-lists-five",
+    "36-monuments-of-india-in-one-dwarka-park-amit-shah-opens",
+    "four-chief-justices-in-one-year-and-the-first-woman-among",
+    "2-800-acres-then-1-700-then-a-farmhouse-mann-asks-rivals-to",
+    "rs-10-000-of-vegetables-a-rs-20-000-air-ticket-samrat",
+    "buses-taxis-trucks-even-autos-almost-everything-on-wheels",
+    "iran-tells-tankers-not-to-load-in-the-gulf-will-oil-cross",
+    "jee-main-begins-january-20-your-city-slip-is-out-the-admit",
+    "zimbabwe-have-waited-nearly-25-years-for-this-tour-raza-s",
+    "shah-rukh-s-king-finds-its-real-crowd-abroad-rs-463-crore"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-02T08:41:56+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
