@@ -1,0 +1,490 @@
+[
+ {
+  "id": "no-more-nights-on-the-hospital-floor-bhu-gets-rooms-for",
+  "cat": "Hospitals",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "No more nights on the hospital floor? BHU gets rooms for patients' families, and Nadda promises the same at every AIIMS",
+  "d": "Heeraba Bhavan at the trauma centre starts with 63 beds and a kitchen for 1,500 meals a day. A 1,000-bed rest house is to come next.",
+  "b": [
+   "Anyone who has taken a relative to a big government hospital knows the second struggle. The patient gets a bed. The family sleeps in the corridor.",
+   "At Banaras Hindu University in Varanasi, that has started to change. Union Health Minister JP Nadda has opened Heeraba Bhavan at the trauma centre of the Institute of Medical Sciences. It is a place for patients' relatives to stay and eat.",
+   "The building has a ground floor and four more floors, with 24 rooms. It can take 63 people now, and the number can go up to 126. The dining hall seats 200 at a time, and the kitchen can make about 1,500 meals a day. Stay and food will be free or at a low price. The place is to be run without profit.",
+   "The project cost about Rs 57 crore and was built with corporate social responsibility money, with support from the Sevadan Foundation.",
+   "Two more announcements came at the same event on December 30. Nadda laid the foundation stone of a 1,000-bed rest house at the BHU hospital. He also said that similar places to stay and eat will be built at all the AIIMS and at other institutes of national importance. He did not give a date for this, so families going to other hospitals should not expect it soon.",
+   "Chief Minister Yogi Adityanath and Governor Anandiben Patel were also present.",
+   "The need is easy to see. The BHU hospital is where people come from all over eastern UP, and also from Bihar, Jharkhand and Madhya Pradesh. Many stay for weeks. A cheap hotel room for that long can cost more than the treatment. In January, a night in the open can make the healthy fall sick.",
+   "Still, 63 beds will fill up fast in a hospital of this size. Until the larger rest house is ready, most families will need other options.",
+   "If you are going to BHU with a patient, ask at the trauma centre's help desk about a room, the charges and the papers needed. Keep the patient's admission slip and your own identity card with you. If there is no room, ask about the city's night shelters. Varanasi has arranged them at 28 places this winter."
+  ],
+  "s": [
+   {
+    "n": "Medical Dialogues: Heeraba Bhavan",
+    "u": "https://medicaldialogues.in/news/health/hospital-diagnostics/health-minister-jp-nadda-inaugurates-heeraba-bhavan-at-bhu-trauma-centre-186348"
+   },
+   {
+    "n": "Organiser: rooms and meals, 1000-bed rest house",
+    "u": "https://organiser.org/2026/12/31/435588/health/heeraba-bhavan-opens-at-bhu-new-rooms-and-meals-for-patients-relatives-1000-bed-rest-house-foundation-laid-in-kashi/"
+   },
+   {
+    "n": "Dainik Jagran English: AIIMS attendants",
+    "u": "https://english.dainikjagranmpcg.com/national/patient-attendant-facilities-to-be-set-up-across-all-aiims/article-55617"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "अस्पताल के फ़र्श पर रात नहीं: BHU में तीमारदारों के लिए कमरे, हर AIIMS में बनाने का वादा",
+   "d": "हीराबा भवन में अभी 63 लोग रुक सकेंगे और रोज़ 1,500 लोगों का खाना बनेगा। आगे 1,000 बेड का विश्राम गृह बनेगा।",
+   "b": [
+    "जो भी अपने मरीज़ को लेकर बड़े सरकारी अस्पताल गया है, वह दूसरी लड़ाई भी जानता है। मरीज़ को बेड मिल जाता है, घरवाले गलियारे में सोते हैं।",
+    "वाराणसी के BHU में यह बदलना शुरू हुआ है। केंद्रीय स्वास्थ्य मंत्री जेपी नड्डा ने वहां के ट्रॉमा सेंटर में हीराबा भवन खोला है। यहां मरीज़ों के घरवाले रुक सकेंगे और खाना खा सकेंगे।",
+    "इमारत में ग्राउंड फ़्लोर के ऊपर चार मंज़िलें हैं और 24 कमरे हैं। अभी 63 लोग रुक सकते हैं, आगे यह गिनती 126 तक जा सकती है। डाइनिंग हॉल में एक साथ 200 लोग बैठ सकते हैं। किचन में रोज़ क़रीब 1,500 लोगों का खाना बन सकता है। रुकना और खाना मुफ़्त या कम दाम पर होगा। भवन बिना मुनाफ़े के चलाया जाएगा।",
+    "इस पर क़रीब 57 करोड़ रुपये लगे हैं। पैसा कंपनियों के CSR फ़ंड से आया और सेवादान फ़ाउंडेशन ने मदद की।",
+    "30 दिसंबर के इसी कार्यक्रम में दो और बातें हुईं। नड्डा ने BHU अस्पताल में 1,000 बेड के विश्राम गृह की नींव रखी। उन्होंने यह भी कहा कि सभी AIIMS और राष्ट्रीय महत्व के संस्थानों में ऐसी सुविधा बनेगी। इसकी कोई तारीख़ नहीं बताई गई। इसलिए दूसरे अस्पताल जाने वाले अभी इसकी उम्मीद न रखें।",
+    "मुख्यमंत्री योगी आदित्यनाथ और राज्यपाल आनंदीबेन पटेल भी मौजूद थे।",
+    "ज़रूरत साफ़ दिखती है। BHU में पूर्वी यूपी के साथ बिहार, झारखंड और मध्य प्रदेश से भी मरीज़ आते हैं। कई परिवार हफ़्तों रुकते हैं। इतने दिन होटल का ख़र्च इलाज से भी भारी पड़ सकता है। जनवरी की ठंड में खुले में रात बिताने से अच्छा-भला आदमी भी बीमार हो जाए।",
+    "फिर भी इतने बड़े अस्पताल में 63 जगहें जल्दी भर जाएंगी। बड़ा विश्राम गृह बनने तक ज़्यादातर लोगों को दूसरा इंतज़ाम देखना होगा।",
+    "मरीज़ के साथ BHU जा रहे हैं तो ट्रॉमा सेंटर की हेल्प डेस्क पर कमरे, चार्ज और काग़ज़ों के बारे में पूछें। भर्ती की पर्ची और अपना पहचान पत्र साथ रखें। जगह न मिले तो रैन बसेरे का पता करें। वाराणसी में इस सर्दी 28 जगह रैन बसेरे हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The main gate of Banaras Hindu University in Varanasi. File photo.",
+   "Kuber Patel, Rosehub",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "BHU_Main_Gate,_Banaras_Hindu_University.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "rs-612-crore-to-stop-rivers-from-eating-villages-111-works",
+  "cat": "Uttar Pradesh",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Rs 612 crore to stop rivers from eating villages: 111 works planned in 11 UP districts before the next flood",
+  "d": "Gorakhpur alone has 29 of them. A state committee has said yes, and the file is now with the Chief Minister.",
+  "b": [
+   "Every monsoon, rivers in eastern Uttar Pradesh do not only flood homes. They also cut away the bank, and with it fields and houses. The state now wants to spend Rs 612 crore to stop this before the next rains.",
+   "The plan covers 111 works in 11 districts that fall under the irrigation department's Gandak zone. The largest share is in Gorakhpur, which has 29 of them.",
+   "The standing committee of the state Flood Control Board cleared the works at its 61st meeting. Jal Shakti Minister Swatantra Dev Singh was in the chair. The file has now gone to Chief Minister Yogi Adityanath for approval. So the money has not been released yet.",
+   "In Deoria, eight projects worth about Rs 28.81 crore have been cleared by the same committee. A list for the other districts was not available at the time of writing.",
+   "What do these works look like on the ground? They are mostly anti-erosion jobs. Stones, geo-bags and spurs are placed along the bank so that the current is pushed away from a village. Embankments are raised or repaired where they have become weak.",
+   "The clock is the real problem. The rains reach this region around the middle of June. That leaves about five months to get the final approval, call tenders, choose contractors and finish the work. When jobs start late, the stones go in just as the river rises, and people say the money has flowed away with the water.",
+   "An election is also due in the state in a few weeks. Once the model code of conduct begins, new works cannot normally be started without permission. Works that are already approved and under way can go on. That gives the government a reason to sign the file quickly.",
+   "If you live near a river in one of these districts, ask your village head or the irrigation department's local office if your bank is on the list. Ask for the name of the work, the cost and the date by which it is to be finished. Villagers who keep an eye on the work from the first day have a better chance of getting it done before June."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: Rs 612 crore for 111 projects",
+    "u": "https://www.amarujala.com/gorakhpur/612-crore-to-be-spent-on-111-flood-protection-projects-across-11-districts-including-gorakhpur-2026-12-31"
+   },
+   {
+    "n": "Amar Ujala: committee approves Gandak zone projects",
+    "u": "https://www.amarujala.com/gorakhpur/committee-approves-111-projects-for-the-gandak-zone-rs-612-crore-to-be-spent-gorakhpur-news-c-7-1-gkp1057-1565775-2026-12-31"
+   },
+   {
+    "n": "Amar Ujala: Deoria projects",
+    "u": "https://www.amarujala.com/uttar-pradesh/deoria/rs-2881-crore-to-be-spent-on-flood-protection-eight-projects-approved-deoria-news-c-208-1-deo1049-200361-2026-12-31"
+   }
+  ],
+  "hi": {
+   "h": "नदी गांव न निगले, इसलिए 612 करोड़ का प्लान: 11 ज़िलों में होंगे 111 काम",
+   "d": "अकेले गोरखपुर में 29 काम हैं। कमेटी ने हां कह दी है, फ़ाइल अब मुख्यमंत्री के पास है।",
+   "b": [
+    "पूर्वी यूपी में हर बरसात में नदियां सिर्फ़ घरों में पानी नहीं भरतीं। वे किनारा भी काटती हैं, और साथ में खेत और मकान बह जाते हैं। इसे रोकने के लिए सरकार अगली बारिश से पहले 612 करोड़ रुपये ख़र्च करना चाहती है।",
+    "प्लान में 11 ज़िलों के 111 काम हैं। ये ज़िले सिंचाई विभाग के गंडक ज़ोन में आते हैं। सबसे बड़ा हिस्सा गोरखपुर का है, जहां 29 काम होने हैं।",
+    "राज्य बाढ़ नियंत्रण परिषद की स्थायी कमेटी ने अपनी 61वीं बैठक में इन्हें मंज़ूरी दी। बैठक की अध्यक्षता जल शक्ति मंत्री स्वतंत्र देव सिंह ने की। फ़ाइल अब मुख्यमंत्री योगी आदित्यनाथ के पास भेजी गई है। यानी पैसा अभी जारी नहीं हुआ है।",
+    "देवरिया में क़रीब 28.81 करोड़ रुपये के आठ कामों को इसी कमेटी से हरी झंडी मिली है। बाक़ी ज़िलों की लिस्ट ख़बर लिखे जाने तक नहीं मिल सकी थी।",
+    "ये काम होते क्या हैं? ज़्यादातर काम कटान रोकने के हैं। किनारे पर पत्थर, जियो बैग और ठोकर लगाई जाती हैं, ताकि नदी की धार गांव से दूर रहे। जहां तटबंध कमज़ोर हैं, वहां उन्हें ऊंचा या ठीक किया जाता है।",
+    "असली दिक़्क़त समय की है। इस इलाक़े में बारिश जून के बीच में पहुंचती है। यानी आख़िरी मंज़ूरी, टेंडर और काम पूरा करने के लिए क़रीब पांच महीने हैं। काम देर से शुरू हो तो पत्थर तब गिरते हैं जब नदी चढ़ रही होती है। फिर लोग कहते हैं कि पैसा पानी में बह गया।",
+    "राज्य में कुछ हफ़्तों में चुनाव भी हैं। आचार संहिता लगने के बाद नए काम आम तौर पर बिना इजाज़त शुरू नहीं होते। जो काम पहले से चल रहे हों, वे जारी रह सकते हैं। इसलिए सरकार के पास फ़ाइल पर जल्दी दस्तख़त करने की वजह है।",
+    "आप नदी के पास रहते हैं तो प्रधान या सिंचाई विभाग के दफ़्तर से पूछें कि आपका किनारा लिस्ट में है या नहीं। काम का नाम, लागत और पूरा होने की तारीख़ भी पूछें। गांव वाले पहले दिन से नज़र रखें तो काम समय पर होने की उम्मीद बढ़ती है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "High water in the Ghaghra river, with stones along the bank. File photo.",
+   "Pratap aditya",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "OVERFLOW_WATER_IN_GHAGHRA_REVER.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "a-fight-over-five-feet-of-land-high-court-stops-the",
+  "cat": "Courts",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 2,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "A fight over five feet of land: High Court stops the bulldozer at a Puwayan house till January 8",
+  "d": "The owner says it is his private land and he got no proper notice. Nobody from the municipal body turned up in court to answer.",
+  "b": [
+   "A strip of land just five feet wide has taken a family in Shahjahanpur to the High Court, and the court has asked the bulldozer to wait.",
+   "The Allahabad High Court has put an interim stay on demolishing the disputed part of a house in Puwayan. The construction is not to be pulled down till January 8, 2027. Till then things have to stay as they are. Officials cannot break the building, and neither side can build anything new there.",
+   "The order binds the state's officers, the Nagar Palika Parishad and its executive officer.",
+   "The man who went to court says that the five-foot strip is his private property and that a structure already stands on it. His lawyer, Nitin Kumar Keshrwani, relied on Section 189(1) of the UP Municipalities Act, 1916, and argued that notice has to be given before this kind of action. He also said that the government had not started any process to acquire the land.",
+   "What helped him was an empty chair. The bench noted that nobody had come on behalf of the Nagar Palika to answer the charges. In such a situation, it said, giving him protection for now was the proper thing to do.",
+   "This is not the final word. The court has not decided who owns the strip. If the municipal body comes with papers that show the land is public, the picture can change.",
+   "For people who face a similar threat, the case has a simple lesson. In 2024 the Supreme Court said that a building should not normally be pulled down without a notice and at least 15 days to reply. Its order does not protect illegal structures on a public road, footpath, railway land or river bank. So if you get a notice, answer it in writing and keep a stamped copy. Keep your sale deed, map and tax receipts together. If officials come without a notice, take photos with the date and go to a lawyer the same day.",
+   "Puwayan was in the news in December for another High Court order. The court had then told the district police chief to replace the entire staff of the local police station, because a call to 112 went without proper action for days."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: interim stay on bulldozer action",
+    "u": "https://www.amarujala.com/uttar-pradesh/shahjahanpur/high-court-puts-an-interim-stay-on-bulldozer-action-shahjahanpur-news-c-122-1-sbly1038-194029-2027-01-01"
+   },
+   {
+    "n": "ETV Bharat: status quo in Shahjahanpur",
+    "u": "https://www.etvbharat.com/hi/state/stay-on-the-demolition-of-a-disputed-building-in-shahjahanpur-ups26123106971"
+   },
+   {
+    "n": "LiveLaw: Powayan police station staff",
+    "u": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-replaces-police-station-staff-112-emergency-call-delay-563418"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "पांच फ़ीट ज़मीन का झगड़ा: पुवायां के मकान पर 8 जनवरी तक नहीं चलेगा बुलडोज़र",
+   "d": "मकान मालिक का दावा है कि ज़मीन उसकी अपनी है। कोर्ट में नगर पालिका की तरफ़ से जवाब देने कोई नहीं पहुंचा।",
+   "b": [
+    "शाहजहांपुर में सिर्फ़ पांच फ़ीट चौड़ी ज़मीन का झगड़ा हाईकोर्ट तक पहुंच गया है। कोर्ट ने फ़िलहाल बुलडोज़र को रोक दिया है।",
+    "इलाहाबाद हाईकोर्ट ने पुवायां के एक मकान के विवादित हिस्से को गिराने पर अंतरिम रोक लगाई है। 8 जनवरी 2027 तक निर्माण नहीं गिराया जाएगा। तब तक सब कुछ जैसा है वैसा ही रहेगा। अफ़सर मकान नहीं तोड़ेंगे और दोनों में से कोई पक्ष वहां नया निर्माण भी नहीं करेगा।",
+    "यह आदेश सरकार के अफ़सरों, नगर पालिका परिषद और उसके अधिशासी अधिकारी पर लागू है।",
+    "याचिका देने वाले का कहना है कि पांच फ़ीट की यह पट्टी उसकी अपनी ज़मीन है और उस पर पहले से निर्माण है। उसके वकील नितिन कुमार केशरवानी ने यूपी म्यूनिसिपैलिटीज़ एक्ट, 1916 की धारा 189(1) का हवाला दिया। दलील यह थी कि ऐसी कार्रवाई से पहले नोटिस देना ज़रूरी है। यह भी कहा कि सरकार ने ज़मीन लेने की कोई प्रक्रिया शुरू नहीं की थी।",
+    "उसके काम आई एक ख़ाली कुर्सी। बेंच ने कहा कि नगर पालिका की तरफ़ से आरोपों का जवाब देने कोई नहीं आया। ऐसे में अभी के लिए राहत देना ठीक है।",
+    "यह आख़िरी फ़ैसला नहीं है। कोर्ट ने अभी तय नहीं किया कि ज़मीन किसकी है। नगर पालिका काग़ज़ लेकर आई तो तस्वीर बदल भी सकती है।",
+    "ऐसी मुश्किल में फंसे लोगों के लिए इसमें सीख है। सुप्रीम कोर्ट 2024 में कह चुका है कि आम तौर पर बिना नोटिस और जवाब के लिए कम से कम 15 दिन दिए बिना मकान नहीं गिराया जा सकता। सड़क, फ़ुटपाथ, रेलवे की ज़मीन या नदी किनारे के अवैध निर्माण पर यह छूट नहीं है। नोटिस मिले तो लिखकर जवाब दें और मुहर लगी कॉपी रखें। रजिस्ट्री, नक़्शा और टैक्स की रसीदें एक जगह रखें।",
+    "पुवायां दिसंबर में भी चर्चा में था। तब हाईकोर्ट ने 112 की एक कॉल पर कई दिन ठीक कार्रवाई न होने पर वहां के थाने का पूरा स्टाफ़ बदलने को कहा था।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Garrah river in Shahjahanpur district. File photo.",
+   "Pranavspn",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "River_GARRAH_Shahjahanpur,_Uttar_pradesh,_India.JPG",
+   ""
+  ]
+ },
+ {
+  "id": "police-let-them-go-the-court-can-still-call-them-high-court",
+  "cat": "Courts",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Police let them go, the court can still call them: High Court refuses relief to a dead man's wife and her sister",
+  "d": "In a Kanpur murder case, the Allahabad High Court says a clean chit from police does not end the matter if evidence comes up at the trial.",
+  "b": [
+   "If the police drop your name from a case, are you free for good? Not always, says the Allahabad High Court.",
+   "The court was hearing a murder case from Kanpur Nagar. The police had filed a charge sheet against one accused and cleared two women: the wife of the man who was killed, and her sister. But when the trial began, the father of the dead man and others gave evidence. On that basis the trial court called both women to face trial.",
+   "The women went to the High Court against this order. Justice Vinay Kumar Dwivedi has now dismissed their plea. The case is titled Sandhya and Another versus State of UP.",
+   "The power used here comes from Section 319 of the old Code of Criminal Procedure. It lets a judge add a person as an accused in the middle of a trial if the evidence points to them. It does not matter that the police left the person out of the charge sheet.",
+   "But the High Court also put a limit on it. Citing the Supreme Court's Hardeep Singh ruling, it said this is an extraordinary power that must be used with care. It is meant for cases where not using it would lead to serious injustice. A judge cannot call someone on mere suspicion.",
+   "The court has not said that the women are guilty. It gave no opinion on that. It only said that the trial court was entitled to call them. They will now get a full chance to defend themselves.",
+   "Why does this matter beyond one family? In many criminal cases, relatives of the victim feel that the police have protected someone. This ruling tells them that the door does not close with the charge sheet. What a witness says in court, on oath, can bring a name back. On the other side, a person who was cleared should keep all the papers of the investigation and not assume that the case is over until the trial ends.",
+   "One more point. Section 319 belongs to the old code. In cases under the new law, the Bharatiya Nagarik Suraksha Sanhita, the same power is in Section 358."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: High Court on summoning",
+    "u": "https://www.amarujala.com/uttar-pradesh/allahabad/significant-high-court-ruling-even-those-cleared-during-an-investigation-can-be-summoned-in-a-murder-case-2026-12-31"
+   },
+   {
+    "n": "Verdictum: Sandhya v State of UP",
+    "u": "https://www.verdictum.in/allahabad-high-court/sandhya-v-state-of-up-power-us-319-crpc-summon-additional-accused-1628829"
+   },
+   {
+    "n": "LawChakra: Section 319 summons",
+    "u": "https://lawchakra.in/high-court/allahabad-high-court/section-319-crpc-summons/"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "पुलिस ने छोड़ दिया, फिर भी कोर्ट बुला सकता है: हत्या केस में दो महिलाओं को राहत नहीं",
+   "d": "कानपुर के मामले में हाईकोर्ट बोला- ट्रायल में सबूत सामने आए तो पुलिस की क्लीन चिट काफ़ी नहीं।",
+   "b": [
+    "पुलिस ने किसी केस से आपका नाम हटा दिया, तो क्या मामला हमेशा के लिए ख़त्म? इलाहाबाद हाईकोर्ट का कहना है कि ऐसा ज़रूरी नहीं।",
+    "मामला कानपुर नगर की एक हत्या का है। पुलिस ने एक आरोपी के ख़िलाफ़ चार्जशीट दी थी। मारे गए व्यक्ति की पत्नी और पत्नी की बहन को छोड़ दिया गया था। लेकिन ट्रायल शुरू हुआ तो मृतक के पिता और दूसरे गवाहों के बयान हुए। इन्हीं के आधार पर ट्रायल कोर्ट ने दोनों महिलाओं को मुक़दमे का सामना करने के लिए बुला लिया।",
+    "दोनों महिलाएं इस आदेश के ख़िलाफ़ हाईकोर्ट पहुंचीं। जस्टिस विनय कुमार द्विवेदी ने उनकी याचिका ख़ारिज कर दी है। केस का नाम संध्या और अन्य बनाम उत्तर प्रदेश राज्य है।",
+    "यह ताक़त पुराने क़ानून CrPC की धारा 319 से आती है। इसके तहत जज ट्रायल के बीच में भी किसी को आरोपी बना सकता है, अगर सबूत उसकी तरफ़ इशारा करें। पुलिस ने चार्जशीट में नाम न दिया हो, तब भी।",
+    "लेकिन हाईकोर्ट ने इसकी हद भी बताई। सुप्रीम कोर्ट के हरदीप सिंह फ़ैसले का हवाला देकर कहा कि यह असाधारण ताक़त है और इसे संभलकर इस्तेमाल करना चाहिए। यह उन मामलों के लिए है जहां इसे न अपनाने से गंभीर अन्याय हो। सिर्फ़ शक के आधार पर किसी को नहीं बुलाया जा सकता।",
+    "कोर्ट ने महिलाओं को दोषी नहीं कहा है। इस पर उसने कोई राय नहीं दी। उसने बस इतना कहा कि ट्रायल कोर्ट उन्हें बुला सकता था। अब दोनों को अपना बचाव करने का पूरा मौक़ा मिलेगा।",
+    "इस फ़ैसले का असर एक परिवार से आगे भी है। कई मामलों में पीड़ित के घरवालों को लगता है कि पुलिस ने किसी को बचा लिया। उनके लिए संदेश है कि चार्जशीट के साथ रास्ता बंद नहीं होता। अदालत में दिया गया बयान नाम वापस ला सकता है। वहीं जिसे पुलिस ने छोड़ा है, वह जांच के काग़ज़ संभालकर रखे।",
+    "नए क़ानून BNSS के मामलों में यही ताक़त धारा 358 में दी गई है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The Allahabad High Court in Prayagraj. File photo.",
+   "Subhashish Panigrahi",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Allahabad-High-Court-innner-block.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "going-to-see-ram-lalla-today-five-lakh-people-are-expected",
+  "cat": "Ayodhya",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Going to see Ram Lalla today? Five lakh people are expected in Ayodhya, with seven queues and one extra hour",
+  "d": "VIP passes for January 1 are gone, so almost everyone will be in the same line. Hanumangarhi may open at 4 am if the crowd grows.",
+  "b": [
+   "Ayodhya is getting ready for one of its busiest days of the year. More than five lakh devotees are expected in the city on January 1. On a normal day, one lakh to 1.25 lakh people see Ram Lalla.",
+   "To handle the rush, the Ram temple will run seven queues in place of the usual five. The darshan time on January 1 is to be extended by one hour, and devotees will be allowed to stay inside during the Shayan Aarti, the last aarti of the night. An earlier report had said that the temple's timings would stay the same, so if you are planning a late visit, check the time at the gate or at the trust's counter.",
+   "The crowd has been growing for days. About 3.5 lakh people had darshan in three days before the New Year. All the offline VIP passes for January 1 are already booked, and online slots are full well into January. In plain words, do not travel in the hope of getting a special pass at the last minute.",
+   "There is something special to see as well. Ram Lalla will wear a gold crown and yellow clothes studded with gems on the first day of the year.",
+   "At Hanumangarhi, the doors may open at 4 am, an hour before the usual time, if the crowd becomes too large. The administration has kept extra security and traffic arrangements in place from December 31 to January 3.",
+   "A few tips can make the day easier. Start early, because the queue is usually shorter in the first hours. Wear warm clothes that you can stand in for a long time, as mornings are cold and there may be fog. Leave the big bags in your hotel. Fix a meeting point with your family in case someone gets lost, and write a phone number on a slip in the pocket of small children and old people.",
+   "If you can wait, think of going after January 3. The crowd should thin out by then, though it may rise again around the Magh Mela, when many pilgrims visit both Prayagraj and Ayodhya in one trip."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: five lakh devotees, darshan time",
+    "u": "https://www.amarujala.com/uttar-pradesh/ayodhya/around-five-lakh-devotees-expected-to-arrive-in-ayodhya-for-new-year-2027-darshan-timing-at-ram-mandir-revised-2026-12-31"
+   },
+   {
+    "n": "Amar Ujala: seven queues",
+    "u": "https://www.amarujala.com/uttar-pradesh/ayodhya/on-new-year-day-darshan-of-ram-lalla-will-take-place-in-seven-queues-ayodhya-news-c-97-1-ayo1002-166696-2026-12-31"
+   },
+   {
+    "n": "Prabhat Khabar: arrangements",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/ayodhya-new-year-2027-ram-mandir-5-lakh-devotees-darshan-arrangements-update"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "आज अयोध्या में पांच लाख लोग पहुंच सकते हैं, सात कतारों में होंगे रामलला के दर्शन",
+   "d": "एक जनवरी के VIP पास ख़त्म हैं, इसलिए लगभग सबको एक ही कतार में लगना होगा। दर्शन का समय एक घंटा बढ़ाने की तैयारी है।",
+   "b": [
+    "अयोध्या साल के सबसे भीड़ वाले दिनों में से एक के लिए तैयार है। एक जनवरी को पांच लाख से ज़्यादा श्रद्धालुओं के पहुंचने का अनुमान है। आम दिनों में एक से सवा लाख लोग रामलला के दर्शन करते हैं।",
+    "भीड़ संभालने के लिए राम मंदिर में पांच की जगह सात कतारें लगेंगी। एक जनवरी को दर्शन का समय एक घंटा बढ़ाया जाना है। रात की शयन आरती के दौरान भी श्रद्धालु मंदिर में रह सकेंगे। इससे पहले एक रिपोर्ट में कहा गया था कि समय नहीं बदलेगा। इसलिए देर से जा रहे हैं तो गेट पर या ट्रस्ट के काउंटर पर समय पूछ लें।",
+    "भीड़ कई दिनों से बढ़ रही है। नए साल से पहले तीन दिन में क़रीब साढ़े तीन लाख लोगों ने दर्शन किए। एक जनवरी के सारे ऑफ़लाइन VIP पास बुक हो चुके हैं। ऑनलाइन स्लॉट भी जनवरी में कई दिन तक भरे हैं। यानी आख़िरी वक़्त पर पास मिलने की उम्मीद में न निकलें।",
+    "आज का शृंगार भी ख़ास होगा। साल के पहले दिन रामलला सोने का मुकुट और रत्न जड़े पीले वस्त्र पहनेंगे।",
+    "हनुमानगढ़ी में भीड़ ज़्यादा हुई तो पट एक घंटा पहले, सुबह चार बजे खुल सकते हैं। प्रशासन ने 31 दिसंबर से तीन जनवरी तक सुरक्षा और ट्रैफ़िक के अलग इंतज़ाम किए हैं।",
+    "कुछ बातें आपका दिन आसान कर सकती हैं। सुबह जल्दी निकलें, शुरू के घंटों में कतार अक्सर छोटी रहती है। गर्म कपड़े पहनें, क्योंकि ठंड है और कोहरा भी हो सकता है। बड़ा बैग होटल में छोड़ दें। परिवार के साथ मिलने की एक जगह तय कर लें। बच्चों और बुज़ुर्गों की जेब में फ़ोन नंबर की पर्ची रख दें।",
+    "रुक सकते हैं तो तीन जनवरी के बाद जाने की सोचें। तब तक भीड़ घटनी चाहिए। माघ मेले के दिनों में यह फिर बढ़ सकती है, क्योंकि कई लोग प्रयागराज और अयोध्या एक साथ जाते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Inside the Shri Ram Janmabhoomi Mandir in Ayodhya. File photo.",
+   "Vice President's Secretariat",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Shri_Ram_Janmabhoomi_Mandir,_Ayodhya_25.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "648-people-died-on-lucknow-s-roads-in-2026-six-times-the",
+  "cat": "Road safety",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "648 people died on Lucknow's roads in 2026, six times the number of murder cases in the city",
+  "d": "Police counted 1,729 accidents and wrote nearly 15 lakh challans. Crime cases fell 5.4%, but the roads got more dangerous.",
+  "b": [
+   "If you live in Lucknow, the biggest danger to your life in 2026 was not a criminal. It was the road. The city police say 648 people were killed in road accidents during the year, while 105 murder cases were registered.",
+   "The figures came after a briefing by Police Commissioner Tarun Gaba and Joint Commissioner Babloo Kumar. Police counted 1,729 accidents, in which 1,420 people were hurt. That works out to almost five accidents and nearly two deaths every day. Police said the numbers are based on information received so far, so they may still change.",
+   "The direction is worrying too. A separate review for January to November shows accidents in Lucknow district up 10.4% over the same months of last year, and deaths up 7.5%. The number of injured rose by more than a quarter.",
+   "This happened even though the police were busy with fines. They issued 14,96,594 challans in 2026, which is about 4,100 a day, and seized 9,405 vehicles. Fines alone, it seems, are not making people safe.",
+   "On crime, the police have a better story to tell. They say 15,327 cases were registered in 2026 against 16,206 the year before, a fall of 5.4%. Vehicle theft fell by 13.2%. Of 33 robbery cases, police say 30 were solved. In murder cases, action was taken in 101 out of 105. As many as 82 criminals with rewards on their heads were caught, and 591 people were convicted. These are the police's own figures.",
+   "The Commissioner has said that improving traffic will be a priority in 2027.",
+   "What can you do in the meantime? The basics save the most lives. Wear a helmet with the strap tied, and make sure the person sitting behind wears one too. Use the seat belt on short trips as well. Keep your speed low in fog, because the first weeks of January are often the worst for visibility. And if you see an accident, call 112 at once. The law protects a person who helps an accident victim: police cannot force a good Samaritan to become a witness or to give their name at the hospital."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: Lucknow road accident deaths",
+    "u": "https://www.amarujala.com/lucknow/lucknow-2026-road-accident-deaths-648-crime-annual-police-report-2026-12-31"
+   },
+   {
+    "n": "Free Press Journal: 648 lives",
+    "u": "https://www.freepressjournal.in/india/lucknow-road-accidents-claim-648-lives-in-2026-over-six-times-the-number-of-murder-cases-registered-during-the-year"
+   },
+   {
+    "n": "Amar Ujala: accidents up 10.4%",
+    "u": "https://amarujala.com/lucknow/road-accidents-increased-by-104-with-a-75-rise-in-the-number-of-fatalities-lucknow-news-c-13-lko1096-2074123-2027-01-01"
+   },
+   {
+    "n": "Pardaphash: yearly figures",
+    "u": "https://hindi.pardaphash.com/105-murders-and-648-deaths-in-road-accidents-in-lucknow-police-release-full-year-data/"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "लखनऊ की सड़कों पर एक साल में 648 मौतें, हत्या के मामलों से छह गुना ज़्यादा",
+   "d": "पुलिस ने 1,729 हादसे गिने और क़रीब 15 लाख चालान काटे। अपराध 5.4% घटा, लेकिन सड़कें और ख़तरनाक हुईं।",
+   "b": [
+    "आप लखनऊ में रहते हैं तो 2026 में जान का सबसे बड़ा ख़तरा कोई अपराधी नहीं, सड़क थी। पुलिस के मुताबिक़ साल भर में सड़क हादसों में 648 लोगों की जान गई। इसी दौरान हत्या के 105 मामले दर्ज हुए।",
+    "ये आंकड़े पुलिस कमिश्नर तरुण गाबा और जॉइंट कमिश्नर बबलू कुमार की ब्रीफ़िंग के बाद सामने आए। साल भर में 1,729 हादसे हुए और 1,420 लोग घायल हुए। यानी हर दिन क़रीब पांच हादसे और लगभग दो मौतें। पुलिस ने कहा कि आंकड़े अब तक मिली जानकारी पर हैं, इसलिए बदल भी सकते हैं।",
+    "चिंता की बात यह है कि हालात बिगड़ रहे हैं। जनवरी से नवंबर तक की एक अलग समीक्षा में लखनऊ ज़िले में हादसे पिछले साल से 10.4% ज़्यादा मिले। मौतें 7.5% बढ़ीं। घायलों की गिनती एक चौथाई से भी ज़्यादा बढ़ी।",
+    "यह सब तब हुआ जब पुलिस ने जमकर चालान काटे। 2026 में 14,96,594 चालान हुए, यानी रोज़ क़रीब 4,100। साथ ही 9,405 गाड़ियां ज़ब्त हुईं। साफ़ है कि सिर्फ़ जुर्माने से सड़कें सुरक्षित नहीं हो रहीं।",
+    "अपराध पर पुलिस के पास बेहतर आंकड़े हैं। 2026 में 15,327 मामले दर्ज हुए, जबकि पिछले साल 16,206 थे। यह 5.4% की कमी है। गाड़ियों की चोरी 13.2% घटी। लूट के 33 में से 30 मामले सुलझाने का दावा है। 82 इनामी बदमाश पकड़े गए और 591 लोगों को सज़ा हुई। ये सारे आंकड़े पुलिस के अपने हैं।",
+    "कमिश्नर का कहना है कि 2027 में ट्रैफ़िक सुधारने पर ज़ोर रहेगा।",
+    "तब तक आप क्या कर सकते हैं? छोटी बातें ही सबसे ज़्यादा जान बचाती हैं। हेलमेट का फ़ीता बांधकर चलें और पीछे बैठने वाले को भी पहनाएं। छोटे सफ़र में भी सीट बेल्ट लगाएं। कोहरे में रफ़्तार कम रखें। कहीं हादसा दिखे तो तुरंत 112 पर फ़ोन करें। घायल की मदद करने वाले को क़ानून बचाता है। पुलिस उसे ज़बरदस्ती गवाह नहीं बना सकती।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Traffic in Hazratganj, Lucknow. File photo.",
+   "Mohit",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "Hazratganj_Lucknow.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "64-ips-officers-in-up-get-a-new-year-promotion-two-new-adgs",
+  "cat": "Uttar Pradesh",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "64 IPS officers in UP get a New Year promotion: two new ADGs, eight IGs and 22 DIGs before the election",
+  "d": "Aparna Kumar and Dharamveer are now ADGs. Lucknow's Joint Commissioner Babloo Kumar is among the eight new Inspectors General.",
+  "b": [
+   "The Uttar Pradesh government has given a New Year gift to 64 officers of the Indian Police Service. The orders were issued on December 31 and take effect from January 1, 2027.",
+   "Two officers of the 2002 batch, Aparna Kumar and Dharamveer, have been promoted to Additional Director General of Police. That is one step below the rank of DG.",
+   "Eight officers of the 2009 batch become Inspectors General. They are Babloo Kumar, Shivasimpi Channappa, Pawan Kumar, Ajay Kumar Sahni, Anis Ahmad Ansari, Muniraj G, Atul Sharma and Keshav Kumar Chaudhary. Babloo Kumar is the Joint Police Commissioner in Lucknow, and was at the Commissioner's side this week when the city police presented its yearly figures.",
+   "Another 22 officers have been raised to Deputy Inspector General. The remaining 32 get the selection grade, which means a higher pay level and not a new post. One report also said that the cases of four officers were kept in sealed covers. We could not confirm their names or the reasons.",
+   "What does this change for an ordinary person? Not much today. A promotion does not by itself mean a transfer. But officers who move up a rank often need a post that fits it, and so a round of fresh postings usually follows.",
+   "That is the part to watch, because Uttar Pradesh is weeks away from its Assembly election. Once the election dates are announced and the model code of conduct begins, the government cannot freely move officers who are linked to the polls. Such changes then need the Election Commission's approval. Any big reshuffle therefore has to come before that.",
+   "One small round has already taken place. Earlier this week the government moved eight IPS officers and three IAS officers, and the Magh Mela in Prayagraj got its own police chief.",
+   "The Opposition has often accused the government of placing its favourites in key districts before polls. The government says postings are routine. This list, however, is mostly about seniority: officers are considered batch by batch once they complete the required years of service."
+  ],
+  "s": [
+   {
+    "n": "Patrika: UP IPS promotion",
+    "u": "https://www.patrika.com/lucknow-news/up-police-ips-promotion-2027-64-officers-adg-ig-dig-21382447"
+   },
+   {
+    "n": "Amrit Vichar: 64 officers promoted",
+    "u": "https://www.amritvichar.com/uttar-pradesh/lucknow/p-ips-promotion-2027-64-officers-rajkumar-dg-aparna/article-603836"
+   },
+   {
+    "n": "Lalluram: 64 officers get elevation",
+    "u": "https://lalluram.com/up-ips-promotion-64-officers-get-elevation/"
+   }
+  ],
+  "hi": {
+   "h": "यूपी के 64 IPS अफ़सरों को नए साल का तोहफ़ा, दो बने ADG और आठ IG",
+   "d": "अपर्णा कुमार और धरमवीर अब ADG हैं। लखनऊ के जॉइंट कमिश्नर बबलू कुमार समेत आठ अफ़सर IG बने हैं।",
+   "b": [
+    "उत्तर प्रदेश सरकार ने 64 IPS अफ़सरों को नए साल का तोहफ़ा दिया है। प्रमोशन के आदेश 31 दिसंबर को जारी हुए और 1 जनवरी 2027 से लागू हैं।",
+    "2002 बैच के अपर्णा कुमार और धरमवीर को ADG बनाया गया है। यह DG से एक पद नीचे का ओहदा है।",
+    "2009 बैच के आठ अफ़सर IG बने हैं। इनमें बबलू कुमार, शिवासिंपी चनप्पा, पवन कुमार, अजय कुमार साहनी, अनीस अहमद अंसारी, मुनिराज जी, अतुल शर्मा और केशव कुमार चौधरी हैं। बबलू कुमार लखनऊ के जॉइंट पुलिस कमिश्नर हैं। इसी हफ़्ते जब शहर पुलिस ने साल भर के आंकड़े रखे, तब वे कमिश्नर के साथ थे।",
+    "22 अफ़सर DIG बने हैं। बाक़ी 32 को सिलेक्शन ग्रेड मिला है, यानी वेतन का स्तर बढ़ेगा, पद नहीं बदलेगा। एक रिपोर्ट में यह भी कहा गया कि चार अफ़सरों के लिफ़ाफ़े बंद रखे गए हैं। उनके नाम और वजह की पुष्टि नहीं हो सकी है।",
+    "आम आदमी के लिए इससे क्या बदलेगा? आज तो ज़्यादा कुछ नहीं। प्रमोशन का मतलब तबादला नहीं होता। लेकिन पद बढ़ने पर अफ़सर को उसके हिसाब की कुर्सी चाहिए होती है। इसलिए ऐसी लिस्ट के बाद अक्सर नई तैनातियां होती हैं।",
+    "नज़र इसी पर रहेगी, क्योंकि यूपी में विधानसभा चुनाव कुछ ही हफ़्ते दूर हैं। चुनाव की तारीख़ें आते ही आचार संहिता लग जाएगी। फिर चुनाव से जुड़े अफ़सरों को हटाने या भेजने के लिए चुनाव आयोग की मंज़ूरी चाहिए होगी। इसलिए बड़ा फेरबदल उससे पहले ही हो सकता है।",
+    "एक छोटा फेरबदल इसी हफ़्ते हो चुका है। सरकार ने आठ IPS और तीन IAS अफ़सरों के तबादले किए थे। प्रयागराज के माघ मेले को भी अपना पुलिस कप्तान मिला था।",
+    "विपक्ष चुनाव से पहले पसंद के अफ़सर बैठाने का आरोप लगाता रहा है। सरकार तैनातियों को सामान्य प्रक्रिया बताती है। वैसे यह लिस्ट ज़्यादातर वरिष्ठता की है, जिसमें बैच के हिसाब से नाम आते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Police personnel in Uttar Pradesh. File photo.",
+   "Nandan23",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "A_Traffic_controller_on_part_of_Police_Cobra_Team.JPG",
+   "50% 0%"
+  ]
+ },
+ {
+  "id": "prayagraj-s-new-six-lane-ganga-bridge-is-to-open-this",
+  "cat": "Infrastructure",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Prayagraj's new six-lane Ganga bridge is to open this morning, and there is no toll till the Magh Mela ends",
+  "d": "The Malak Harhar bridge should take pressure off the old Phaphamau bridge. At first only one side may be opened, so check before you drive.",
+  "b": [
+   "People driving between Prayagraj and Pratapgarh, Lucknow or Ayodhya may have a new way to cross the Ganga from today. The six-lane bridge from Stanley Road to Malak Harhar is to be opened to ordinary vehicles on the morning of January 1.",
+   "The project director, Varun Varshney, has said that no toll will be taken from January 1 until the Magh Mela is over. What happens after that is for the ministry to decide.",
+   "There is one thing to know before you set out. According to one account of the plan, only the side going from Prayagraj towards Pratapgarh opens in the first phase, and the other side is to be ready in February. On Thursday some tar work was still left on the cable-supported part of the bridge, and the target was to finish it by the evening.",
+   "So treat this as a planned opening and not a finished one. Earlier dates in November and December were also announced and then missed. We could not confirm before publishing that vehicles had started moving.",
+   "Why does the bridge matter so much? For years, traffic coming in from the north has squeezed on to the old Phaphamau bridge. On big bathing days and during festivals, a short crossing can turn into a long wait. The new bridge gives a second route to vehicles for Pratapgarh, Lucknow, Sultanpur, Ayodhya, Basti and Barabanki.",
+   "The timing is important too. The Magh Mela is close, and lakhs of pilgrims will come to the Sangam by road. If even one side of the new bridge works well, the city gets some breathing space on its northern entry.",
+   "The bridge has cost about Rs 1,947 crore by one official estimate.",
+   "If you are travelling today, keep three things in mind. Ask the traffic police or check the local advisory to see which side is open. Do not count on the bridge for the return journey if only one direction is running. And drive slowly, because other work on the project will continue even after vehicles are let in. The old Phaphamau route remains the fallback if the opening slips again by a few hours or days."
+  ],
+  "s": [
+   {
+    "n": "Amar Ujala: six-lane bridge to open",
+    "u": "https://www.amarujala.com/uttar-pradesh/allahabad/no-toll-until-the-magh-mela-other-work-will-continue-allahabad-news-c-3-1-ald1005-1046800-2026-12-31"
+   },
+   {
+    "n": "Prabhat Khabar: Prayagraj six-lane bridge",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/prayagraj-six-lane-bridge-over-ganga-open-to-traffic-on-new-year-day"
+   },
+   {
+    "n": "Amar Ujala: New Year's gift",
+    "u": "https://www.amarujala.com/uttar-pradesh/allahabad/new-years-gift-vehicles-to-zoom-across-the-six-lane-bridge-starting-january-1st-allahabad-news-c-3-ald1024-1042954-2026-12-25"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "प्रयागराज का नया सिक्स लेन गंगा पुल आज खुलने की तैयारी, माघ मेले तक टोल नहीं",
+   "d": "मलाक हरहर पुल से पुराने फाफामऊ पुल का बोझ घटेगा। शुरू में एक ही तरफ़ का रास्ता खुल सकता है, इसलिए निकलने से पहले पता कर लें।",
+   "b": [
+    "प्रयागराज से प्रतापगढ़, लखनऊ या अयोध्या जाने वालों को आज से गंगा पार करने का नया रास्ता मिल सकता है। स्टेनली रोड से मलाक हरहर तक बना सिक्स लेन पुल एक जनवरी की सुबह आम गाड़ियों के लिए खोला जाना है।",
+    "प्रोजेक्ट डायरेक्टर वरुण वार्ष्णेय ने बताया है कि एक जनवरी से माघ मेला ख़त्म होने तक कोई टोल नहीं लगेगा। उसके बाद टोल का फ़ैसला मंत्रालय करेगा।",
+    "निकलने से पहले एक बात जान लें। एक जानकारी के मुताबिक़ पहले चरण में सिर्फ़ प्रयागराज से प्रतापगढ़ की तरफ़ जाने वाला हिस्सा खुलेगा। दूसरी तरफ़ का हिस्सा फ़रवरी में खोलने की तैयारी है। गुरुवार को पुल के केबल वाले हिस्से पर डामर का कुछ काम बचा था, जिसे शाम तक पूरा करना था।",
+    "इसलिए इसे अभी तय कार्यक्रम ही मानें। इससे पहले नवंबर और दिसंबर की तारीख़ें भी बताई गई थीं, जो टल गईं। ख़बर लिखे जाने तक गाड़ियां चलने की पुष्टि नहीं हो सकी थी।",
+    "यह पुल इतना ज़रूरी क्यों है? उत्तर की तरफ़ से आने वाली गाड़ियां सालों से पुराने फाफामऊ पुल पर ही निर्भर हैं। स्नान और त्योहार के दिनों में छोटा सा रास्ता भी घंटों का हो जाता है। नए पुल से प्रतापगढ़, लखनऊ, सुल्तानपुर, अयोध्या, बस्ती और बाराबंकी जाने वालों को दूसरा रास्ता मिलेगा।",
+    "समय भी अहम है। माघ मेला क़रीब है और लाखों श्रद्धालु सड़क से संगम पहुंचेंगे। पुल का एक हिस्सा भी ठीक चला तो शहर को राहत मिलेगी।",
+    "एक सरकारी अनुमान के मुताबिक़ पुल पर क़रीब 1,947 करोड़ रुपये ख़र्च हुए हैं।",
+    "आज सफ़र कर रहे हैं तो तीन बातें याद रखें। ट्रैफ़िक पुलिस से पूछ लें कि कौन सी तरफ़ खुली है। अगर एक ही दिशा चालू हो तो वापसी के लिए इस पुल के भरोसे न रहें। और गाड़ी धीरे चलाएं, क्योंकि बाक़ी काम आगे भी चलता रहेगा।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "The tent city near the Sangam in Prayagraj, with a bridge behind it. File photo.",
+   "Indukhubu Singh",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Sangam_tent_city_night_view,_prayagraj.jpg",
+   ""
+  ]
+ }
+]
