@@ -1,26 +1,9 @@
 {
  "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 24,
+ "state_cursor": 30,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-23T12:39:05+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-23T13:09:26+00:00",
-   "mode": "manual",
-   "written": [
-    "just-64-paise-of-every-rs-100-in-csr-goes-to-research"
-   ],
-   "archive": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-23T13:09:58+00:00",
    "headlines": 260,
@@ -2580,6 +2563,41 @@
   },
   {
    "at": "2027-01-02T03:19:43+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-02T05:34:08+00:00",
+   "mode": "manual",
+   "written": [
+    "class-10-students-in-up-your-practicals-are-back-after-15",
+    "are-you-a-lawyer-in-up-fill-this-form-by-january-10-or-your",
+    "13-cheques-one-forged-signature-and-rs-20-37-lakh-gone",
+    "30-785-people-in-one-day-lucknow-zoo-breaks-its-crowd-record",
+    "they-bought-flats-for-a-42-acre-theme-park-today-there-is",
+    "shilpa-rao-harshdeep-kaur-and-ravi-kishan-in-one-week",
+    "195-posts-became-234-after-the-advertisement-high-court-says",
+    "second-aligarh-visit-in-four-days-yogi-comes-on-monday-with",
+    "50-50-maybe-70-30-trump-puts-odds-on-khamenei-s-death-and",
+    "family-in-israel-or-iran-save-these-numbers-now-india-tells",
+    "tell-us-what-you-want-bjp-plans-to-ask-10-lakh-people-in",
+    "rs-821-70-crore-for-haryana-s-villages-on-new-year-s-day",
+    "who-really-listened-to-mann-ki-baat-in-the-rajasthan-cm-s",
+    "ice-on-the-crops-mercury-below-zero-for-four-days-fatehpur",
+    "going-to-patna-sahib-for-prakash-parv-a-tent-city-for-20-000",
+    "buying-a-phone-wait-five-days-xiaomi-18-pro-and-iqoo-16",
+    "india-s-own-mobile-phone-brand-this-year-says-vaishnaw-he",
+    "cricket-is-not-the-only-game-this-monday-sumit-nagal-starts",
+    "gold-had-its-worst-year-since-2013-so-why-does-the-jeweller"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-02T05:36:34+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
