@@ -486,5 +486,1307 @@
    "Sangam_tent_city_night_view,_prayagraj.jpg",
    ""
   ]
+ },
+ {
+  "id": "take-the-insurance-or-no-loan-from-today-your-bank-cannot",
+  "cat": "Banking",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 4,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "'Take the insurance or no loan': from today your bank cannot say that, and it must return your money if it cheated you",
+  "d": "New RBI rules on mis-selling start on January 1. Consent has to be clear, tricks on apps are out, and a wrong sale means a full refund.",
+  "b": [
+   "You go to the bank for a loan, and the officer pushes a second form across the table: 'Sir, this insurance is compulsory.' From today, January 1, that sentence is against the rules of the Reserve Bank of India.",
+   "The RBI issued its final directions on this in June last year and gave lenders time till the new year to get ready. They deal with how banks and other lenders advertise and sell, above all products that are not their own, like insurance policies and mutual funds.",
+   "The first change is on bundling. A bank cannot make you buy a third party's product as a condition for its own loan or account.",
+   "The second is consent. You have to say yes clearly, for that product. A box already ticked on a form or hidden in an app does not count as a fair yes. Such tricks, called dark patterns, are to go.",
+   "The third is suitability. Selling a product that does not fit the customer, for example a long-lock-in policy to a retired person who needs monthly income, can be treated as mis-selling even if the person signed.",
+   "The fourth matters most to your pocket. Where mis-selling is established, the RBI says, 'the bank shall refund the entire amount paid by the customer for purchase of the financial product/service'. It must also make good the customer's loss under its own policy.",
+   "How long do you have to complain? The regulator of that product may have fixed a time. If not, you can write to the bank within 30 days of getting the signed terms and conditions. So do not throw those papers into a drawer. Read them the same evening.",
+   "Keep it simple when you are at the counter. Ask three questions: Is this your product or someone else's? Can I get the loan without it? How much will I lose if I stop paying after a year? Ask for the answers by email or message.",
+   "If you think you were cheated, give a written complaint to the branch and keep the number. If the bank does not settle it in 30 days, you can go to the RBI Ombudsman free of cost through the complaint portal, cms.rbi.org.in, or call 14448.",
+   "Rules like these work only when people use them. Bank staff have sales targets, and targets do not vanish on New Year's Day. But from now on, the customer's 'no' has the RBI standing behind it."
+  ],
+  "s": [
+   {
+    "n": "RBI tightens norms",
+    "u": "https://www.business-standard.com/industry/banking/rbi-tightens-norms-on-compulsory-bundling-of-third-party-products-126061501221_1.html"
+   },
+   {
+    "n": "Mis-selling crackdown",
+    "u": "https://www.moneylife.in/article/rbi-cracks-down-on-misselling-banks-barred-from-forced-bundling-dark-patterns-and-aggressive-sales-tactics/80785.html"
+   },
+   {
+    "n": "Second Amendment Directions",
+    "u": "https://c4scourses.in/banking-finance/rbis-responsible-business-conduct-second-amendment-directions-2026/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "लोन के साथ बीमा ज़बरदस्ती नहीं: आज से बैंकों पर RBI के नए नियम",
+   "d": "ग़लत तरीक़े से कुछ बेचा तो पूरा पैसा लौटाना होगा। ग्राहक की साफ़ हां ज़रूरी है और ऐप पर चालाकी नहीं चलेगी।",
+   "b": [
+    "आप बैंक में लोन लेने गए और अफ़सर ने दूसरा फ़ॉर्म आगे कर दिया: 'सर, यह बीमा लेना ज़रूरी है।' आज, 1 जनवरी से यह बात रिज़र्व बैंक के नियमों के ख़िलाफ़ है।",
+    "RBI ने इस पर आख़िरी नियम पिछले साल जून में जारी किए थे। तैयारी के लिए बैंकों को नए साल तक का वक़्त मिला था। ये नियम बताते हैं कि बैंक और लोन देने वाली कंपनियां अपना सामान कैसे बेचें। ख़ासकर वे चीज़ें जो उनकी अपनी नहीं हैं, जैसे बीमा पॉलिसी और म्यूचुअल फ़ंड।",
+    "पहला बदलाव: बैंक अपने लोन या खाते के लिए किसी दूसरी कंपनी की चीज़ ख़रीदने की शर्त नहीं रख सकता।",
+    "दूसरा बदलाव आपकी हां को लेकर है। हर चीज़ के लिए आपकी साफ़ मंज़ूरी चाहिए। फ़ॉर्म पर पहले से लगा टिक या ऐप में छिपाया हुआ बटन सही हां नहीं माना जाएगा। ऐसी चालाकी को 'डार्क पैटर्न' कहते हैं, और यह अब मना है।",
+    "तीसरा, चीज़ ग्राहक के काम की होनी चाहिए। मान लीजिए किसी रिटायर आदमी को हर महीने पैसा चाहिए और उसे लंबे लॉक-इन वाली पॉलिसी बेच दी गई। उसने दस्तख़त कर भी दिए हों, तब भी इसे ग़लत बिक्री माना जा सकता है।",
+    "चौथी बात सीधे आपकी जेब की है। ग़लत बिक्री साबित हुई तो बैंक को ग्राहक का पूरा पैसा लौटाना होगा। ग्राहक को जो नुक़सान हुआ, उसकी भरपाई भी बैंक को अपनी पॉलिसी के हिसाब से करनी होगी।",
+    "शिकायत कब तक कर सकते हैं? उस चीज़ के रेगुलेटर ने समय तय किया है तो वही चलेगा। नहीं तो दस्तख़त वाले काग़ज़ मिलने के 30 दिन के भीतर बैंक को लिखकर दें। इसलिए काग़ज़ दराज़ में मत डालिए, उसी शाम पढ़ लीजिए।",
+    "काउंटर पर तीन सवाल पूछिए। यह आपका है या किसी और कंपनी का? इसके बिना लोन मिलेगा? एक साल बाद पैसा देना बंद करूं तो कितना कटेगा? जवाब ईमेल या मैसेज पर मांगिए।",
+    "लगे कि ठगे गए हैं तो ब्रांच में लिखित शिकायत दें और नंबर लें। बैंक 30 दिन में मामला न सुलझाए तो RBI के ओम्बड्समैन के पास जा सकते हैं। इसका कोई पैसा नहीं लगता। शिकायत cms.rbi.org.in पर होती है और फ़ोन नंबर 14448 है।",
+    "नियम तभी काम आते हैं जब लोग उनका इस्तेमाल करें। बैंक कर्मचारियों के बिक्री के टारगेट नए साल पर ग़ायब नहीं हो गए। पर अब ग्राहक की 'ना' के पीछे RBI खड़ा है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Reserve Bank of India building in Nagpur. File photo.",
+   "Gppande",
+   "CC BY-SA 3.0",
+   "https://creativecommons.org/licenses/by-sa/3.0",
+   "Nagpur_Reserve_Bank.JPG",
+   ""
+  ]
+ },
+ {
+  "id": "after-a-newborn-s-death-bareilly-checks-its-ambulances-four",
+  "cat": "Hospitals",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "After a newborn's death, Bareilly checks its ambulances: four had no valid papers or fitness",
+  "d": "Seven more were fined. The drive goes on today. Here is how you can tell if an ambulance is safe before you put a patient in it.",
+  "b": [
+   "Two days after a newborn girl died in an ambulance dispute in Baheri, the transport department in Bareilly has gone out to check who is running ambulances in the district, and how.",
+   "In the drive, four ambulances were found running even though their registration and fitness had expired. They were seized and parked at the Fatehganj West police station. Seven others did not meet the rules and were fined. Two of these had dark glass that did not let anyone see inside. Officials say the checks will go on today, Friday.",
+   "The case that started it is hard to read. A father wanted his newborn taken to one hospital, and the driver of a private ambulance wanted to go to another. The father says he was beaten and the baby's oxygen was removed. The child died. Police have registered a case against four people, including the driver, Yogesh. These are allegations, and the investigation is going on.",
+   "The drive raises a plain question: if four vehicles without valid papers could be found in one round, how many were carrying patients last week?",
+   "Private ambulances often stand outside hospitals, and a family in panic takes the first one it sees. Nobody at that moment asks for a fitness certificate. Some drivers know this, and there have been complaints in many cities of patients being taken to a hospital that pays a commission.",
+   "So it helps to know a few things before you ever need them.",
+   "Call 108 first. The government ambulance is free, and for pregnant women and newborns there is the 102 service. If you must take a private one, fix the hospital and the fare before the patient is moved, and say both aloud in front of someone else.",
+   "Look for three things: an oxygen cylinder with a working gauge, a trained attendant beside the driver, and a number plate you can photograph. Send that photo to a relative. One person from the family should sit next to the patient, not in front.",
+   "If the driver refuses to go where the doctor has referred you, or asks for more money on the way, call 112 at once and tell them where you are.",
+   "One drive will not fix the problem. Papers need to be checked every month, not only after a death. The district will be judged by whether these four vehicles stay off the road, and by what the police find about the last journey of a child who lived for so little time."
+  ],
+  "s": [
+   {
+    "n": "Ambulance drive",
+    "u": "https://www.amarujala.com/uttar-pradesh/bareilly/drive-against-illegal-ambulances-seven-fined-four-seized-bareilly-news-c-4-bly1015-1036098-2027-01-01"
+   },
+   {
+    "n": "Newborn's death",
+    "u": "https://www.amarujala.com/uttar-pradesh/bareilly/ambulance-driver-removes-oxygen-following-altercation-with-father-newborn-baby-girl-dies-bareilly-news-c-4-bly1015-1035334-2026-12-30"
+   },
+   {
+    "n": "Baheri case",
+    "u": "https://www.amritvichar.com/uttar-pradesh/bareilly/bareilly-baheri-ambulance-driver-newborn-death-case/article-603740"
+   }
+  ],
+  "sec": "health",
+  "hi": {
+   "h": "नवजात की मौत के बाद बरेली में एंबुलेंस की जांच, चार सीज़",
+   "d": "सात और एंबुलेंस का चालान हुआ। अभियान आज भी चलेगा। मरीज़ को बिठाने से पहले एंबुलेंस में क्या देखें, यह भी जानिए।",
+   "b": [
+    "बहेड़ी में एंबुलेंस के झगड़े में एक नवजात बच्ची की मौत के दो दिन बाद बरेली का परिवहन विभाग सड़क पर उतरा है। देखा जा रहा है कि ज़िले में एंबुलेंस कौन चला रहा है और कैसे।",
+    "जांच में चार एंबुलेंस ऐसी मिलीं जिनका रजिस्ट्रेशन और फ़िटनेस ख़त्म हो चुके थे, फिर भी वे चल रही थीं। इन्हें सीज़ करके फतेहगंज पश्चिमी थाने में खड़ा करा दिया गया। सात और एंबुलेंस नियमों पर खरी नहीं उतरीं, उनका चालान हुआ। इनमें दो के शीशे ऐसे थे कि अंदर कुछ दिखता ही नहीं था। अधिकारियों के मुताबिक़ अभियान आज, शुक्रवार को भी चलेगा।",
+    "जिस मामले से यह सब शुरू हुआ, वह दिल दुखाने वाला है। पिता अपनी नवजात बच्ची को एक अस्पताल ले जाना चाहते थे और प्राइवेट एंबुलेंस का ड्राइवर दूसरे में। पिता का आरोप है कि उनसे मारपीट हुई और बच्ची की ऑक्सीजन हटा दी गई। बच्ची की मौत हो गई। पुलिस ने ड्राइवर योगेश समेत चार लोगों पर केस दर्ज किया है। ये अभी आरोप हैं और जांच चल रही है।",
+    "इस अभियान से एक सीधा सवाल उठता है। एक ही बार की जांच में बिना सही काग़ज़ वाली चार गाड़ियां मिल गईं, तो पिछले हफ़्ते तक ऐसी कितनी गाड़ियां मरीज़ ढो रही थीं?",
+    "प्राइवेट एंबुलेंस अक्सर अस्पतालों के बाहर खड़ी रहती हैं। घबराया हुआ परिवार जो सामने दिखे, उसी में बैठ जाता है। उस वक़्त फ़िटनेस का काग़ज़ कौन मांगता है? कई शहरों में शिकायतें आई हैं कि मरीज़ को कमीशन देने वाले अस्पताल ले जाया गया।",
+    "इसलिए कुछ बातें पहले से जान लेना अच्छा है।",
+    "सबसे पहले 108 पर फ़ोन करें। सरकारी एंबुलेंस मुफ़्त है। गर्भवती महिलाओं और नवजात के लिए 102 सेवा है। प्राइवेट एंबुलेंस लेनी ही पड़े तो मरीज़ को बिठाने से पहले अस्पताल और किराया तय कर लें। दोनों बातें किसी और के सामने ज़ोर से बोलें।",
+    "तीन चीज़ें देखें: चालू मीटर वाला ऑक्सीजन सिलेंडर, ड्राइवर के साथ ट्रेंड अटेंडेंट और साफ़ नंबर प्लेट। नंबर प्लेट की फ़ोटो किसी रिश्तेदार को भेज दें। घर का एक आदमी मरीज़ के पास बैठे, आगे वाली सीट पर नहीं।",
+    "डॉक्टर ने जहां भेजा है, ड्राइवर वहां जाने से मना करे या रास्ते में ज़्यादा पैसे मांगे तो तुरंत 112 पर फ़ोन करें और अपनी जगह बताएं।",
+    "एक दिन के अभियान से बात नहीं बनेगी। काग़ज़ हर महीने जांचे जाने चाहिए, सिर्फ़ किसी की मौत के बाद नहीं। अब देखना है कि ये चार गाड़ियां दोबारा सड़क पर आती हैं या नहीं, और उस बच्ची के आख़िरी सफ़र के बारे में पुलिस को क्या पता चलता है।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "An ambulance in India in 2026. File photo.",
+   "Gpkp",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Ambulance_(2026)_01.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "gorakhpur-to-sangam-by-vande-bharat-on-the-big-magh-mela",
+  "cat": "Railways",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Gorakhpur to Sangam by Vande Bharat? On the big Magh Mela days it will not go up to Prayagraj Junction",
+  "d": "From January 14 to 17 the train is to stop at Phaphamau. For February 5 to 12, two different plans are being reported, so check before you book.",
+  "b": [
+   "If you plan to take the Vande Bharat from Gorakhpur for a dip at the Magh Mela, look at the date on your ticket once more. On the most crowded days the train will not run up to Prayagraj Junction.",
+   "From January 14 to 17, train number 22549 from Gorakhpur is to end its journey at Phaphamau Junction, across the Ganga from the main city. It is to reach there at 12.55 pm. The return train, 22550, is to leave from Phaphamau at 3.35 pm.",
+   "The second period is February 5 to 12, around the Mauni Amavasya and Vasant Panchami bathing days. Here the information does not match. One account says the train will again run from Phaphamau. Another, from Gorakhpur, says it will run only up to Lucknow on these days and the Prayagraj part will be cancelled. Until the railways make this clear, do not plan a February trip on the basis of a forwarded message. Check the train number on the enquiry line 139 or on the railway's running-status app.",
+   "The reason is the crowd. On bathing days lakhs of people reach Prayagraj together, and the railways want to keep the main station from choking. So several trains will use Subedarganj, Phaphamau and Naini instead of Prayagraj Junction.",
+   "Long-distance trains are affected too. North Central Railway has planned a change of route for about 18 pairs of trains, and another count puts it at more than 20 trains. Some will go through Pandit Deen Dayal Upadhyaya Junction, Mirzapur, Prayagraj Chheoki and Manikpur. Among them are the Danapur-Udhna and Patna-Ernakulam expresses, which will pass through Chheoki.",
+   "About 5,000 railway workers are to be put on duty for the mela.",
+   "What does this mean for a passenger? First, getting down at Phaphamau is not a disaster. It is on the Lucknow side of the river, and the new six-lane Ganga bridge, due to open to ordinary traffic this morning, is meant to ease this very stretch. But do keep money and time for the last part of the journey.",
+   "Second, if you have to change to another train at Prayagraj Junction, leave a gap of several hours, or choose a different connection.",
+   "Third, families with old people and small children should try to avoid the main bathing day itself. A dip a day before or after means shorter walks and a seat on the way home.",
+   "Your ticket, your coach and your fare stay the same in most cases. It is the station that changes, and that is the one thing people forget to read."
+  ],
+  "s": [
+   {
+    "n": "Terminal change",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-train-news-prayagraj-gorakhpur-vande-bharat-station-change-phaphamau-january-february-2027"
+   },
+   {
+    "n": "January 14 to 17",
+    "u": "https://www.amarujala.com/uttar-pradesh/allahabad/gorakhpur-prayagraj-vande-bharat-to-run-up-to-phaphamau-from-january-14-to-17-2026-12-31"
+   },
+   {
+    "n": "February plan",
+    "u": "https://www.amarujala.com/gorakhpur/operational-arrangements-for-the-gorakhpur-prayagraj-vande-bharat-will-change-during-the-magh-mela-gorakhpur-news-c-7-gkp1038-1566862-2027-01-01"
+   },
+   {
+    "n": "Railway plan for mela",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/magh-mela-2027-indian-railways-deploys-5000-staff-modifies-train-routes-for-mega-festival"
+   },
+   {
+    "n": "Route changes",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/magh-mela-2027-indian-railways-alters-routes-for-over-20-trains-to-prayagraj"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "माघ मेले के बड़े दिनों में प्रयागराज जंक्शन नहीं जाएगी गोरखपुर वंदे भारत",
+   "d": "14 से 17 जनवरी तक ट्रेन फाफामऊ तक ही चलेगी। 5 से 12 फ़रवरी को लेकर दो अलग जानकारियां हैं, बुकिंग से पहले पता कर लें।",
+   "b": [
+    "माघ मेले में डुबकी लगाने गोरखपुर से वंदे भारत में जाने का सोच रहे हैं? तो टिकट की तारीख़ एक बार फिर देख लीजिए। सबसे ज़्यादा भीड़ वाले दिनों में यह ट्रेन प्रयागराज जंक्शन तक नहीं जाएगी।",
+    "14 से 17 जनवरी तक गोरखपुर से आने वाली 22549 नंबर ट्रेन का आख़िरी स्टेशन फाफामऊ जंक्शन होगा। यह दोपहर 12:55 बजे वहां पहुंचेगी। वापसी की 22550 दोपहर 3:35 बजे फाफामऊ से चलेगी।",
+    "दूसरा दौर 5 से 12 फ़रवरी का है, जब मौनी अमावस्या और वसंत पंचमी के स्नान की भीड़ रहेगी। यहां जानकारी मेल नहीं खाती। एक जानकारी कहती है कि ट्रेन फिर फाफामऊ से चलेगी। गोरखपुर से आई दूसरी जानकारी के मुताबिक़ इन दिनों यह सिर्फ़ लखनऊ तक चलेगी और प्रयागराज वाला हिस्सा रद्द रहेगा। रेलवे जब तक साफ़ न करे, फ़रवरी का प्लान किसी मैसेज के भरोसे न बनाएं। 139 पर या रेलवे के ऐप में ट्रेन नंबर डालकर देख लें।",
+    "वजह भीड़ है। स्नान के दिनों में लाखों लोग एक साथ प्रयागराज पहुंचते हैं। रेलवे नहीं चाहता कि मुख्य स्टेशन जाम हो जाए। इसलिए कई ट्रेनें सूबेदारगंज, फाफामऊ और नैनी से चलेंगी।",
+    "लंबी दूरी की ट्रेनों पर भी असर है। उत्तर मध्य रेलवे ने क़रीब 18 जोड़ी ट्रेनों का रास्ता बदलने का प्लान बनाया है। एक और गिनती में यह 20 से ज़्यादा ट्रेनें हैं। कुछ ट्रेनें पंडित दीनदयाल उपाध्याय जंक्शन, मिर्ज़ापुर, प्रयागराज छिवकी और मानिकपुर होकर जाएंगी। दानापुर-उधना और पटना-एर्नाकुलम एक्सप्रेस भी छिवकी होकर चलेंगी।",
+    "मेले के लिए रेलवे के क़रीब 5,000 कर्मचारी ड्यूटी पर लगाए जाने हैं।",
+    "यात्री के लिए इसका मतलब क्या है? पहली बात, फाफामऊ उतरना कोई बड़ी मुसीबत नहीं है। यह गंगा के उस पार, लखनऊ की तरफ़ है। नया छह लेन गंगा पुल आज सुबह से आम गाड़ियों के लिए खुलना है और वह इसी रास्ते की भीड़ कम करने के लिए बना है। फिर भी आख़िरी हिस्से के लिए पैसे और वक़्त अलग रखें।",
+    "दूसरी बात, प्रयागराज जंक्शन से आगे की ट्रेन पकड़नी है तो बीच में कई घंटे का फ़ासला रखें, या कोई और ट्रेन चुनें।",
+    "तीसरी बात, घर में बुज़ुर्ग और छोटे बच्चे हैं तो मुख्य स्नान वाले दिन जाने से बचें। एक दिन पहले या बाद में जाएंगे तो पैदल कम चलना पड़ेगा और लौटने में सीट भी मिल जाएगी।",
+    "ट्रेन वही है, बस स्टेशन बदल रहा है। और यही वह चीज़ है जिसे लोग पढ़ना भूल जाते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "A platform at Prayagraj Junction. File photo.",
+   "Pinakpani",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "Prayagraj_(Allahabad)_Junction_railway_station_in_Allahabad_05.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "five-weeks-to-the-up-board-exams-and-the-fear-is-setting-in",
+  "cat": "Board exams",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Five weeks to the UP Board exams, and the fear is setting in? Two toll-free numbers are now open for you",
+  "d": "Call 1800-180-5310 or 1800-180-5312 for doubts on subjects, forms or nerves. For round-the-clock counselling, dial 14416.",
+  "b": [
+   "The UP Board's high school and intermediate exams begin on February 5. If you are a student who has started losing sleep, or a parent who can see it, there is now someone to call.",
+   "The board has opened help desks at its headquarters in Prayagraj and at its five regional offices. The toll-free numbers for the headquarters are 1800-180-5310 and 1800-180-5312.",
+   "The desks are not only for lost admit cards. Students can ask about a topic they do not understand, a mistake in their details, or how to handle exam fear and stress. The idea is that a child should not have to sit alone with a small problem until it becomes a big one.",
+   "For those who need to talk to a trained counsellor, there is a second number: 14416. This is Tele-MANAS, the government's free mental health line, and it works 24 hours a day. In one drive, 58,135 students of the UP Board and CBSE are to be offered free counselling through it.",
+   "The exams are to run from February 5 to February 24. That leaves about five weeks, and the first two weeks of January are bitterly cold in most of the state. Schools for younger children are shut, but there is no state-wide order closing Classes 9 to 12.",
+   "Teachers usually give the same advice at this stage. Do not open a new book now. Make a list of chapters, mark the ones you already know, and begin with those, so that marks you can get easily are safe. Solve one old paper a week with a clock in front of you. Write answers by hand, because the exam is about writing and not only remembering.",
+   "Parents have a part too. Comparing a child with a neighbour's child does not add a single mark. Food on time, seven hours of sleep and a phone kept in another room help much more.",
+   "Watch for signs that need more than a pep talk: a child who stops eating or talking, cries often, or says life has no meaning. Do not wait for the exams to get over. Call 14416 the same day, sit with the child, and tell a teacher or doctor.",
+   "Save the numbers now. The lines are likely to get busier as February comes closer. And be careful of anyone who calls you first and offers marks or question papers for money. The board's help desk never does that, and such calls should be reported to the police."
+  ],
+  "s": [
+   {
+    "n": "Help desk numbers",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-board-exam-2027-student-helpdesk-helpline-numbers-for-exam-related-problems"
+   },
+   {
+    "n": "Free counselling 14416",
+    "u": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-board-exam-2027-cbse-students-free-counselling-helpline-14416-exam-stress-support"
+   },
+   {
+    "n": "Toll-free helpdesk",
+    "u": "https://www.amarujala.com/gorakhpur/board-exams-toll-free-helpdesk-launched-to-alleviate-stress-and-fear-gorakhpur-news-c-7-gkp1038-1566498-2027-01-01"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "यूपी बोर्ड परीक्षा का डर? इन टोल फ़्री नंबरों पर करें बात",
+   "d": "सवाल विषय का हो, फ़ॉर्म का या घबराहट का, 1800-180-5310 और 1800-180-5312 पर फ़ोन करें। चौबीसों घंटे काउंसलिंग के लिए 14416 है।",
+   "b": [
+    "यूपी बोर्ड की हाईस्कूल और इंटर की परीक्षा 5 फ़रवरी से शुरू हो रही है। अगर आप छात्र हैं और नींद उड़ने लगी है, या माता-पिता हैं और बच्चे की बेचैनी दिख रही है, तो अब फ़ोन करने के लिए कोई है।",
+    "बोर्ड ने प्रयागराज के मुख्यालय और अपने पांच क्षेत्रीय दफ़्तरों में हेल्प डेस्क शुरू की है। मुख्यालय के टोल फ़्री नंबर हैं 1800-180-5310 और 1800-180-5312।",
+    "यहां सिर्फ़ एडमिट कार्ड की दिक़्क़त नहीं सुनी जाएगी। कोई टॉपिक समझ न आ रहा हो, फ़ॉर्म में ग़लती हो या परीक्षा का डर सता रहा हो, सब पूछ सकते हैं। मक़सद यही है कि छोटी परेशानी लेकर बच्चा अकेला न बैठा रहे।",
+    "जिन्हें किसी काउंसलर से बात करनी है, उनके लिए दूसरा नंबर है: 14416। यह सरकार की मुफ़्त टेली-मानस हेल्पलाइन है, जो चौबीसों घंटे चलती है। एक अभियान में यूपी बोर्ड और CBSE के 58,135 छात्रों को इसके ज़रिए मुफ़्त काउंसलिंग दी जानी है।",
+    "परीक्षाएं 5 से 24 फ़रवरी तक चलेंगी। यानी अब क़रीब पांच हफ़्ते बचे हैं। जनवरी के पहले दो हफ़्ते कड़ाके की ठंड वाले हैं। छोटे बच्चों के स्कूल बंद हैं, लेकिन 9वीं से 12वीं बंद करने का पूरे प्रदेश का कोई आदेश नहीं है।",
+    "इस वक़्त टीचर आम तौर पर एक ही सलाह देते हैं। अब नई किताब मत खोलिए। चैप्टर की लिस्ट बनाइए, जो आते हैं उन पर निशान लगाइए और पहले उन्हें पक्का कीजिए। हफ़्ते में एक पुराना पेपर घड़ी सामने रखकर हल कीजिए। जवाब हाथ से लिखिए, क्योंकि परीक्षा याद करने की ही नहीं, लिखने की भी है।",
+    "माता-पिता का भी काम है। पड़ोसी के बच्चे से तुलना करने से एक नंबर भी नहीं बढ़ता। वक़्त पर खाना, सात घंटे की नींद और फ़ोन दूसरे कमरे में, इससे ज़्यादा मदद मिलती है।",
+    "कुछ इशारों पर ख़ास ध्यान दें। बच्चा खाना या बात करना छोड़ दे, बार-बार रोए या कहे कि जीने का मतलब नहीं है, तो परीक्षा ख़त्म होने का इंतज़ार न करें। उसी दिन 14416 पर फ़ोन करें, बच्चे के पास बैठें और टीचर या डॉक्टर को बताएं।",
+    "नंबर अभी सेव कर लें। फ़रवरी पास आते ही लाइनें बिज़ी हो सकती हैं। और कोई ख़ुद फ़ोन करके पैसे लेकर नंबर बढ़ाने या पेपर देने की बात करे तो सावधान रहें। वह ठगी है, उसकी शिकायत पुलिस से करें।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Class 9 students at a school in Uttar Pradesh. File photo.",
+   "Puddingforall (talk) (Uploads)",
+   "CC BY 2.5",
+   "https://creativecommons.org/licenses/by/2.5",
+   "9th_class_girls.JPG",
+   ""
+  ]
+ },
+ {
+  "id": "rs-1-78-crore-taken-rs-27-lakh-paid-bareilly-s-farmers-ask",
+  "cat": "Farming",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Rs 1.78 crore taken, Rs 27 lakh paid: Bareilly's farmers ask what crop insurance is for",
+  "d": "Rain damaged the crops of about 22,000 farmers in the kharif season. Only 175 of them got a claim.",
+  "b": [
+   "When the rain came down on Bareilly's fields last kharif season, farmers who had bought crop insurance thought at least some of their money would come back. For most of them it has not.",
+   "The figures for the season tell the story. The insurance company collected Rs 1.78 crore from farmers as premium under the Prime Minister's Crop Insurance Scheme. It paid Rs 27.13 lakh as compensation. That money went to 175 farmers. About 22,000 farmers in the district are said to have had their crops affected by the rain.",
+   "Put simply, for every Rs 100 farmers paid in, about Rs 15 came back to them. And among those who got something, the average payment works out to around Rs 15,500.",
+   "A farmer from Baheri said a survey team did come and look at his loss, but he still got nothing.",
+   "The agriculture department's position is that surveys were done on the applications that came in under the scheme. Farmers found eligible in the survey report have been paid.",
+   "So where do the rest fall out? The scheme has strict steps. The farmer must report the loss quickly, the field must be surveyed, and the damage must cross a set level. Some people are not insured at all, or their insured crop is not the one that was damaged. The figures made public do not say how many of the 22,000 were insured, how many applied, or how many were turned down. Without those numbers it is not possible to say who is at fault.",
+   "The farmer's share of the premium is small: 2 per cent of the insured sum for kharif crops and 1.5 per cent for rabi. The rest is paid by governments. That is why the scheme is popular on paper. But trust is built in the bad season, not in the good one.",
+   "If you have insured your wheat or mustard this rabi, keep three things safe: the policy number, the bank debit message, and photos of the field. If hail or rain damages the crop, report it within 72 hours on the crop insurance helpline 14447, at your bank, or at the agriculture office, and keep the complaint number.",
+   "If a claim is turned down, ask for the reason in writing. Elsewhere, farmers have gone to the consumer commission with such papers and won.",
+   "Bareilly's numbers will also find a place in the election campaign, where the price of sugarcane and losses from floods are already being argued over."
+  ],
+  "s": [
+   {
+    "n": "Bareilly crop insurance",
+    "u": "https://www.amarujala.com/uttar-pradesh/bareilly/crops-of-22000-farmers-submerged-insurance-company-earned-178-crore-while-compensation-amounted-to-a-mere-27-lakh-bareilly-news-c-4-bly1015-1036009-2027-01-01"
+   },
+   {
+    "n": "Premium rates",
+    "u": "https://yojanasaral.com/pm-fasal-bima-yojana-2026-premium-claim-guide/"
+   },
+   {
+    "n": "Consumer commission case",
+    "u": "https://mediasaheb.com/the-insurance-company-withheld-the-claim-for-crop-loss-due-to-floods-the-farmer-will-receive-over-1-48-lakh-rupees/"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "बरेली: किसानों से प्रीमियम 1.78 करोड़ लिया, मुआवज़ा मिला सिर्फ़ 27 लाख",
+   "d": "ख़रीफ़ में बारिश से क़रीब 22 हज़ार किसानों की फ़सल को नुक़सान हुआ। क्लेम सिर्फ़ 175 किसानों को मिला।",
+   "b": [
+    "पिछले ख़रीफ़ सीज़न में बरेली के खेतों पर बारिश आफ़त बनकर बरसी थी। जिन किसानों ने फ़सल बीमा कराया था, उन्हें लगा कि कुछ पैसा तो लौटेगा। ज़्यादातर के हाथ कुछ नहीं आया।",
+    "सीज़न के आंकड़े पूरी कहानी बता देते हैं। प्रधानमंत्री फ़सल बीमा योजना के तहत बीमा कंपनी ने किसानों से 1.78 करोड़ रुपये प्रीमियम लिया। मुआवज़े में 27.13 लाख रुपये दिए। यह पैसा 175 किसानों को मिला। जबकि ज़िले में क़रीब 22 हज़ार किसानों की फ़सल पर बारिश का असर बताया गया है।",
+    "आसान भाषा में समझें तो किसानों ने 100 रुपये दिए और उनके पास क़रीब 15 रुपये लौटे। जिन 175 को पैसा मिला, उनका औसत भी क़रीब 15,500 रुपये बैठता है।",
+    "बहेड़ी के एक किसान का कहना है कि सर्वे तो हुआ, पर फ़ायदा कुछ नहीं मिला।",
+    "कृषि विभाग का कहना है कि योजना में जो आवेदन आए, उन पर सर्वे कराया गया। सर्वे रिपोर्ट में जो किसान पात्र निकले, उन्हें पैसा दे दिया गया है।",
+    "तो बाक़ी किसान कहां छूट गए? योजना के नियम सख़्त हैं। नुक़सान की ख़बर जल्दी देनी होती है, खेत का सर्वे होता है और नुक़सान एक तय हद से ऊपर होना चाहिए। कुछ लोगों का बीमा होता ही नहीं, या बीमा किसी और फ़सल का होता है। सामने आए आंकड़ों में यह नहीं बताया गया कि 22 हज़ार में से कितनों का बीमा था, कितनों ने आवेदन किया और कितनों का क्लेम ख़ारिज हुआ। इन आंकड़ों के बिना यह कहना मुश्किल है कि ग़लती किसकी है।",
+    "किसान के हिस्से का प्रीमियम कम होता है। ख़रीफ़ में बीमा रक़म का 2 फ़ीसदी और रबी में 1.5 फ़ीसदी। बाक़ी पैसा सरकारें देती हैं। इसलिए काग़ज़ पर योजना अच्छी लगती है। पर भरोसा ख़राब सीज़न में बनता है, अच्छे सीज़न में नहीं।",
+    "इस रबी में गेहूं या सरसों का बीमा कराया है तो तीन चीज़ें संभालकर रखें: पॉलिसी नंबर, बैंक से पैसा कटने का मैसेज और खेत की तस्वीरें। ओले या बारिश से नुक़सान हो तो 72 घंटे के भीतर हेल्पलाइन 14447 पर, बैंक में या कृषि दफ़्तर में ख़बर दें। शिकायत नंबर ज़रूर लें।",
+    "क्लेम ख़ारिज हो तो वजह लिखित में मांगें। दूसरी जगहों पर किसान ऐसे ही काग़ज़ लेकर उपभोक्ता आयोग गए हैं और जीते भी हैं।",
+    "चुनाव सामने है। गन्ने के दाम और बाढ़ के नुक़सान पर पहले से बहस चल रही है, अब बरेली के ये आंकड़े भी उसमें जुड़ सकते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Rice fields in Uttar Pradesh. File photo.",
+   "Radosław Botev",
+   "CC BY 3.0 pl",
+   "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+   "Rice_fields_Uttar_Pradesh_(1).jpg",
+   ""
+  ]
+ },
+ {
+  "id": "students-pulled-up-the-slabs-one-by-one-girl-3-falls-into-an",
+  "cat": "Civic",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Students pulled up the slabs one by one: girl, 3, falls into an open Gorakhpur drain and is found 100 metres away",
+  "d": "Little Khushi is in hospital in a serious condition. In a village on the city's edge, a man of 80 was found dead in a drain the same day.",
+  "b": [
+   "A three-year-old girl fell into an open drain in Gorakhpur on Thursday and was swept about 100 metres under the slabs before young people from a nearby library got her out. She is alive, but her condition is serious.",
+   "The girl is Shreya, called Khushi at home. She was near the Tarang bridge in Humayunpur when she fell in. One part of the drain there had no slab over it.",
+   "Her mother went to look for her near the drain and could not find her. Students reading in a library close by came running. They began lifting the slabs along the drain, one after another, following the flow of the water. About 100 metres ahead they found the child.",
+   "She was first taken to a private hospital and then to the medical college, where she has been admitted.",
+   "Her father, Vijay Kumar Yadav, says this did not have to happen. He alleges that people had told the local councillor several times about the missing slab, and nothing was done. No reply from the councillor or the municipal corporation was available by Friday morning.",
+   "On the same day, another drain took a life on the edge of the city. In Singhorwa village in the Chiluatal area, people walking by on Thursday morning saw the body of an old man in a drain. He was Rajkishore, 80, who had been missing since about three on Wednesday afternoon.",
+   "Darvesh Kumar, the police circle officer for Campierganj, said it appears at first sight that he died after falling into the drain. The family did not want a post-mortem, so the police completed the paperwork and handed the body over to them. That also means the exact cause has not been medically confirmed.",
+   "These two cases are not the first. Gorakhpur has seen deaths in open and half-built drains before, and each time the same questions have come up: who was to cover it, and who was to check?",
+   "A missing slab is a small job. It needs a few hours and very little money. The students of Humayunpur did in a few minutes, with bare hands, what the system had not done after repeated complaints, if the father's account is right.",
+   "If there is an open drain on your street, take a photo with the place and date, and send a written complaint to the municipal corporation. Until it is covered, put something bright next to it, especially now, when fog hides the ground in the morning and at night."
+  ],
+  "s": [
+   {
+    "n": "Girl falls into drain",
+    "u": "https://www.amarujala.com/gorakhpur/three-year-old-girl-falls-into-a-drain-rescued-after-being-swept-along-for-100-metres-gorakhpur-news-c-7-gkp1038-1567169-2027-01-01"
+   },
+   {
+    "n": "Man, 80, dies in drain",
+    "u": "https://www.amarujala.com/gorakhpur/80-year-old-man-dies-after-falling-into-a-drain-gorakhpur-news-c-7-gkp1062-1566423-2027-01-01"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "गोरखपुर: खुले नाले में गिरी 3 साल की बच्ची, 100 मीटर दूर मिली",
+   "d": "लाइब्रेरी में पढ़ रहे छात्रों ने एक-एक स्लैब हटाकर ख़ुशी को निकाला, हालत नाज़ुक है। उसी दिन एक गांव में 80 साल के बुज़ुर्ग का शव नाले में मिला।",
+   "b": [
+    "गोरखपुर में गुरुवार को तीन साल की बच्ची खुले नाले में गिर गई। वह स्लैब के नीचे क़रीब 100 मीटर तक बहती चली गई। पास की लाइब्रेरी में पढ़ रहे छात्रों ने उसे बाहर निकाला। बच्ची ज़िंदा है, लेकिन हालत नाज़ुक है।",
+    "बच्ची का नाम श्रेया है, घर में सब उसे ख़ुशी कहते हैं। हादसा हुमायूंपुर में तरंग पुल के नीचे हुआ। वहां नाले के एक हिस्से पर स्लैब नहीं था।",
+    "मां ने नाले के पास बच्ची को ढूंढा, पर वह नहीं मिली। तभी पास की लाइब्रेरी से छात्र दौड़कर आए। उन्होंने पानी के बहाव की तरफ़ एक के बाद एक स्लैब हटाने शुरू किए। क़रीब 100 मीटर आगे बच्ची मिल गई।",
+    "उसे पहले एक प्राइवेट अस्पताल ले जाया गया, फिर मेडिकल कॉलेज में भर्ती कराया गया।",
+    "पिता विजय कुमार यादव का कहना है कि यह हादसा टल सकता था। उनका आरोप है कि स्लैब न होने की शिकायत कई बार पार्षद से की गई, लेकिन कुछ नहीं हुआ। शुक्रवार सुबह तक पार्षद या नगर निगम का जवाब सामने नहीं आया था।",
+    "उसी दिन शहर के किनारे एक और नाले में एक जान चली गई। चिलुआताल इलाक़े के सिंहोरवा गांव में गुरुवार सुबह राहगीरों ने नाले में एक बुज़ुर्ग का शव देखा। वे 80 साल के राजकिशोर थे, जो बुधवार दोपहर क़रीब तीन बजे से लापता थे।",
+    "कैंपियरगंज के सीओ दरवेश कुमार ने कहा कि पहली नज़र में मौत नाले में गिरने से हुई लगती है। परिवार ने पोस्टमॉर्टम कराने से मना कर दिया, इसलिए पुलिस ने काग़ज़ी कार्रवाई करके शव सौंप दिया। यानी मौत की सही वजह की मेडिकल पुष्टि नहीं हुई है।",
+    "ये पहले मामले नहीं हैं। गोरखपुर में खुले और अधूरे नालों में पहले भी जानें गई हैं। हर बार वही सवाल उठता है: ढकना किसे था, और देखना किसे था?",
+    "एक स्लैब लगाना छोटा सा काम है। कुछ घंटे लगते हैं और थोड़ा सा पैसा। पिता की बात सही है, तो जो काम बार-बार शिकायत के बाद भी नहीं हुआ, उसकी क़ीमत एक बच्ची चुका रही है। और उसे बचाने के लिए छात्रों को हाथों से पत्थर हटाने पड़े।",
+    "आपकी गली में नाला खुला है तो जगह और तारीख़ के साथ फ़ोटो लें और नगर निगम को लिखित शिकायत दें। जब तक वह ढके नहीं, पास में कोई चमकीली चीज़ रख दें। इन दिनों सुबह और रात के कोहरे में ज़मीन दिखती ही नहीं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "A road in Gorakhpur in April 2019. File photo.",
+   "Alexey Komarov",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "In_Gorakhpur,_8_April_2019.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "children-up-to-class-8-stay-in-your-quilts-up-schools-are",
+  "cat": "Schools",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Children up to Class 8, stay in your quilts: UP schools are shut till January 14, whatever the board",
+  "d": "Classes are to restart on January 15. There is no new state-wide order for Classes 9 to 12, so ask your school before you leave home.",
+  "b": [
+   "If your child is in Class 8 or below in Uttar Pradesh, there is no school bag to pack for the next two weeks. All schools for Classes 1 to 8 are closed till January 14 because of the cold wave. Teaching is to start again on Friday, January 15.",
+   "The order is not only for government schools. It covers schools of the UP Board, CBSE, ICSE and other boards. So a private school cannot call small children in just because it follows a different board.",
+   "Part of this break was already on the calendar. The Basic Education Council's list for the 2026-27 session has the winter vacation from December 31 to January 14. The cold has now made it a rule for everyone up to Class 8.",
+   "What about older students? No new state-level order has been issued to close Classes 9 to 12. That means timings can differ from district to district and school to school. Board exams are close, and many schools will want to finish revision. Parents should check the school's own message before sending a child out in the fog.",
+   "The weather explains the decision. Meerut recorded about 4.6 degrees Celsius, the lowest in the state in the latest readings. The weather office expects dense fog in many parts, and in eastern districts it may last till January 4. Between January 3 and 5, fog could become very dense in several areas.",
+   "Some districts did not wait for January. In Pilibhit, children up to Class 8 were given a day off in the middle of December because of the cold. Teachers and other staff there were still told to come to work. For the present break, reports on the state order do not clearly say what teachers must do, so staff should go by the letter from their district's basic education officer.",
+   "Two weeks at home is a long time for a small child. An hour of reading and sums a day is enough to keep the habit going. Keep children away from coal braziers in closed rooms, because the smoke can kill silently, and put warm clothes on them before they step out to play.",
+   "If the cold does not ease by the middle of the month, districts can extend the holiday. Any message that arrives on the phone about new dates should be checked with the school first, as old orders from earlier winters often turn up online."
+  ],
+  "s": [
+   {
+    "n": "UP schools closed",
+    "u": "https://newstrack.com/uttar-pradesh/up-school-closed-till-january-14-cold-wave-winter-vacation-2027-659393"
+   },
+   {
+    "n": "Order for Classes 1 to 8",
+    "u": "https://newswatchindia.com/up-school-closed-till-january-14/"
+   },
+   {
+    "n": "Pilibhit December order",
+    "u": "https://www.uptak.in/neighbouring-news/other-cities/story/schools-in-pilibhit-closed-due-to-cold-wave-holiday-for-students-in-classes-1-to-8-tomorrow-3570567-2026-12-17"
+   },
+   {
+    "n": "UP weather",
+    "u": "https://www.patrika.com/lucknow-news/up-weather-update-cold-wave-dense-fog-on-new-year-2027-imd-alert-21380102"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "यूपी में 8वीं तक के स्कूल 14 जनवरी तक बंद, हर बोर्ड पर लागू",
+   "d": "पढ़ाई 15 जनवरी से शुरू होगी। 9वीं से 12वीं के लिए पूरे प्रदेश का कोई नया आदेश नहीं है, इसलिए स्कूल से पूछकर ही निकलें।",
+   "b": [
+    "अगर आपका बच्चा यूपी में आठवीं या उससे नीचे की क्लास में है, तो अगले दो हफ़्ते स्कूल बैग नहीं लगाना है। शीतलहर की वजह से पहली से आठवीं तक के सभी स्कूल 14 जनवरी तक बंद हैं। पढ़ाई शुक्रवार, 15 जनवरी से दोबारा शुरू होनी है।",
+    "यह आदेश सिर्फ़ सरकारी स्कूलों के लिए नहीं है। इसमें यूपी बोर्ड, CBSE, ICSE और बाक़ी बोर्ड के स्कूल भी आते हैं। यानी कोई प्राइवेट स्कूल यह कहकर छोटे बच्चों को नहीं बुला सकता कि हमारा बोर्ड अलग है।",
+    "इस छुट्टी का एक हिस्सा कैलेंडर में पहले से था। बेसिक शिक्षा परिषद की 2026-27 की लिस्ट में सर्दी की छुट्टी 31 दिसंबर से 14 जनवरी तक लिखी है। ठंड बढ़ी तो आठवीं तक सबके लिए यही नियम हो गया।",
+    "बड़े बच्चों का क्या? 9वीं से 12वीं तक के स्कूल बंद करने का कोई नया प्रदेश स्तर का आदेश नहीं आया है। इसलिए हर ज़िले और स्कूल का समय अलग हो सकता है। बोर्ड परीक्षा पास है और कई स्कूल रिवीज़न पूरा कराना चाहेंगे। कोहरे में बच्चे को भेजने से पहले स्कूल का मैसेज ज़रूर देख लें।",
+    "फ़ैसले की वजह मौसम है। ताज़ा आंकड़ों में मेरठ का पारा क़रीब 4.6 डिग्री तक गिरा, जो प्रदेश में सबसे कम रहा। मौसम विभाग ने कई इलाक़ों में घने कोहरे का अनुमान दिया है। पूर्वी ज़िलों में यह 4 जनवरी तक रह सकता है। 3 से 5 जनवरी के बीच कुछ जगह कोहरा और घना हो सकता है।",
+    "कुछ ज़िलों ने जनवरी का इंतज़ार भी नहीं किया था। पीलीभीत में दिसंबर के बीच में ही ठंड की वजह से आठवीं तक के बच्चों को छुट्टी दी गई थी। वहां टीचर और बाक़ी स्टाफ़ को फिर भी आना था। इस बार के आदेश में टीचरों के लिए क्या नियम है, यह अभी साफ़ नहीं है। इसलिए स्टाफ़ अपने ज़िले के बीएसए की चिट्ठी देखकर चले।",
+    "छोटे बच्चे के लिए दो हफ़्ते घर पर रहना लंबा वक़्त है। रोज़ एक घंटा पढ़ने और जोड़-घटाने से आदत बनी रहेगी। बंद कमरे में अंगीठी न जलाएं, उसका धुआं चुपचाप जान ले सकता है। बाहर खेलने भेजें तो गर्म कपड़े पहनाकर।",
+    "महीने के बीच तक ठंड कम नहीं हुई तो ज़िले छुट्टी बढ़ा सकते हैं। फ़ोन पर नई तारीख़ वाला कोई मैसेज आए तो पहले स्कूल से पूछ लें। पिछली सर्दियों के पुराने आदेश भी इंटरनेट पर घूमते रहते हैं।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "A school in Deoria, Uttar Pradesh. File photo.",
+   "Aaaenos",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Chanda-devi-intermediate-college.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "haryana-s-chief-minister-today-nirmala-sitharaman-tomorrow",
+  "cat": "Elections",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 3,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Haryana's chief minister today, Nirmala Sitharaman tomorrow: BJP brings its big names to Prayagraj's streets",
+  "d": "The Jan Ashirwad Yatra is in the city on January 1 and 2. In Kanpur too, traffic is changed from 7 am for the same campaign.",
+  "b": [
+   "The BJP is not taking a New Year holiday in Uttar Pradesh. Its Jan Ashirwad Yatra is in Prayagraj on Friday and Saturday, and the party is sending leaders from outside the state to walk with it.",
+   "Haryana Chief Minister Nayab Singh Saini is to join the yatra on Friday. His programme says he will fly in on a chartered plane and take part at Meja Road crossing. Uttar Pradesh minister Nand Gopal Gupta 'Nandi' and BJP leader Mahendra Nath Pandey are also expected.",
+   "Party leaders have described the day's route like this: into the city from Jhusi, across the new Yamuna bridge, past Mewalal Ki Bagiya and on towards Meja. So those who have to cross the Yamuna today should keep extra time in hand.",
+   "On Saturday it is the turn of Union Finance Minister Nirmala Sitharaman. She is to be the chief guest at a public meeting at Naini's Phool Mandi crossing. On Sunday, January 3, the yatra leaves for Kaushambi.",
+   "The yatra entered Prayagraj district through Handia on Thursday evening. The party has planned 35 welcome meetings, along with road shows, in this leg. This leg alone is 1,609 km long, and 535 km had been covered when the party last gave the count.",
+   "Kanpur will also feel the campaign today. Traffic police have changed routes from 7 am until the yatra there is over. Vehicles will not be allowed from the Shivkatra turn towards the old Chakeri police station. Police have given out control room and helpline numbers for people who get stuck.",
+   "Why so many faces from outside? The six yatras together are meant to cover about 9,500 km and some 350 of the state's 403 Assembly seats. A leader like Saini also helps the BJP speak to backward-class voters, whom the Samajwadi Party is trying hard to keep with its own slogan of PDA, meaning backward classes, Dalits and minorities.",
+   "The Samajwadi Party has its own answer on the ground. It has been attacking the government over jobs, farmers and policing, and keeps taking aim at the BJP's campaign.",
+   "For residents the message is more practical. Crowds for the New Year, pilgrims arriving for the coming Magh Mela and a political procession will all share the same roads today."
+  ],
+  "s": [
+   {
+    "n": "Saini in Prayagraj",
+    "u": "https://haryana.punjabkesari.in/haryana/news/cm-saini-will-participate-in-the-jan-ashirwad-yatra-in-prayagraj-tomorrow-2414636"
+   },
+   {
+    "n": "Yatra programme",
+    "u": "https://www.thehawk.in/news/states-and-uts/uttar-pradesh/bjps-jan-ashirwad-yatra-sounds-election-bugle-in-prayagraj-chief-state-spokesperson-dinesh-singh"
+   },
+   {
+    "n": "Sitharaman visit",
+    "u": "https://www.thehawk.in/news/india/union-fm-nirmala-sitharaman-to-participate-in-prayagrajs-jan-ashirwad-yatra"
+   },
+   {
+    "n": "Kanpur traffic",
+    "u": "https://www.amarujala.com/uttar-pradesh/kanpur/due-to-the-jan-ashirwad-yatra-traffic-arrangements-will-be-altered-starting-at-700-am-today-kanpur-news-c-362-1-ka11011-164255-2027-01-01"
+   }
+  ],
+  "hi": {
+   "h": "आज नायब सैनी, कल सीतारमण: प्रयागराज की सड़कों पर भाजपा के बड़े चेहरे",
+   "d": "जन आशीर्वाद यात्रा 1 और 2 जनवरी को शहर में है। कानपुर में भी सुबह 7 बजे से ट्रैफ़िक बदला रहेगा।",
+   "b": [
+    "उत्तर प्रदेश में भाजपा नए साल की छुट्टी नहीं मना रही। उसकी जन आशीर्वाद यात्रा शुक्रवार और शनिवार को प्रयागराज में है। पार्टी इसमें दूसरे राज्यों के बड़े नेताओं को भी उतार रही है।",
+    "हरियाणा के मुख्यमंत्री नायब सिंह सैनी शुक्रवार को यात्रा में शामिल होंगे। कार्यक्रम के मुताबिक़ वे चार्टर्ड विमान से आएंगे और मेजा रोड चौराहे पर यात्रा से जुड़ेंगे। यूपी के मंत्री नंद गोपाल गुप्ता 'नंदी' और भाजपा नेता महेंद्र नाथ पांडेय के भी आने की उम्मीद है।",
+    "पार्टी नेताओं ने आज का रास्ता कुछ ऐसा बताया है: झूंसी से शहर में एंट्री, फिर नया यमुना पुल, मेवालाल की बगिया और आगे मेजा की तरफ़। यानी जिन्हें आज यमुना पार करनी है, वे थोड़ा ज़्यादा वक़्त लेकर निकलें।",
+    "शनिवार को केंद्रीय वित्त मंत्री निर्मला सीतारमण की बारी है। वे नैनी के फूल मंडी चौराहे पर होने वाली जनसभा की मुख्य अतिथि होंगी। रविवार, 3 जनवरी को यात्रा कौशांबी निकल जाएगी।",
+    "यात्रा गुरुवार शाम हंडिया से प्रयागराज ज़िले में आई थी। पार्टी ने इस हिस्से में 35 स्वागत सभाएं और रोड शो रखे हैं। अकेली यही यात्रा 1,609 किलोमीटर लंबी है। पार्टी के पिछले आंकड़े तक 535 किलोमीटर पूरे हो चुके थे।",
+    "कानपुर में भी आज इस अभियान का असर दिखेगा। ट्रैफ़िक पुलिस ने सुबह 7 बजे से यात्रा ख़त्म होने तक रास्ते बदले हैं। शिवकटरा मोड़ से पुराने चकेरी थाने की तरफ़ गाड़ियां नहीं जा सकेंगी। जाम में फंसने पर मदद के लिए पुलिस ने कंट्रोल रूम और हेल्पलाइन नंबर दिए हैं।",
+    "बाहर के इतने चेहरे क्यों? छह यात्राओं को मिलाकर क़रीब 9,500 किलोमीटर और 403 में से क़रीब 350 सीटों तक पहुंचने का प्लान है। सैनी जैसे नेता के ज़रिए भाजपा पिछड़े वर्ग के वोटरों से भी बात करना चाहती है। इन्हीं वोटरों को सपा अपने PDA, यानी पिछड़े, दलित और अल्पसंख्यक वाले नारे से साथ रखने में लगी है।",
+    "ज़मीन पर सपा का अपना जवाब है। वह नौकरी, किसान और पुलिस के मुद्दों पर सरकार को घेर रही है और भाजपा की यात्राओं पर लगातार निशाना साध रही है।",
+    "शहर के लोगों के लिए बात सीधी है। नए साल की भीड़, माघ मेले के लिए आने वाले लोग और यह यात्रा, आज सब एक ही सड़कों पर होंगे।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Nayab Singh Saini takes oath as Haryana Chief Minister in Panchkula in October 2024. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Nayab_Saini_Swearing-in_October_2024.jpg",
+   "25% 50%"
+  ]
+ },
+ {
+  "id": "scooters-for-1-380-girls-tablets-for-50-000-students-yogi",
+  "cat": "Elections",
+  "t": "1 Jan, 8:07 AM",
+  "ts": "2027-01-01T08:07:02+05:30",
+  "imp": 4,
+  "art": [
+   "chart",
+   210
+  ],
+  "h": "Scooters for 1,380 girls, tablets for 50,000 students: Yogi starts the election year in Moradabad today",
+  "d": "The chief minister is also set to open or launch projects worth about Rs 3,250 crore. Two days later, Amit Shah comes to the same city.",
+  "b": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath is due in Moradabad on Friday, the first day of 2027, with a long list of gifts for a region where the Assembly election will be fought hard.",
+   "According to the programme, he will open finished projects worth about Rs 1,222 crore and lay the foundation stones for new ones worth about Rs 2,028 crore. That adds up to roughly Rs 3,250 crore. One account of the programme puts the number of projects at 72 and the value slightly higher, at Rs 3,253 crore.",
+   "The works are spread over the district's Assembly seats: Thakurdwara, Kanth, Moradabad Rural, Moradabad City, Kundarki and Bilari.",
+   "For families, the other part of the programme matters more. The keys of scooters are to be handed to 1,380 girl students. About 50,000 students and trainees from the division are to get tablets. The tablets are given under the Swami Vivekananda Youth Empowerment Scheme. Bright students from five districts, including Moradabad, are on the list.",
+   "This has been the pattern of his week. On Thursday he was in Agra, where students got tablets and scooters, and then in Atrauli in Aligarh, where he made a sharp attack on the Samajwadi Party and the Congress.",
+   "There will be demands from the crowd too. Farmers in the Kundarki area want the Moradabad-Agra highway widened, and plan to hand over a memorandum during the visit. A row at a government food office is also waiting for his attention: a state-level leader of the rice millers' association has written to him after a scuffle there, and the department has begun an inquiry.",
+   "The BJP took its Jan Ashirwad Yatra through Moradabad just before the visit, and used it to show its strength in the city. Six such yatras are moving through the state, covering about 9,500 km in all.",
+   "Moradabad stays in the news this weekend. Union Home Minister Amit Shah is to hand out appointment letters to new police constables there on Sunday, January 3.",
+   "What to watch today is simple. How many of the Rs 3,250 crore worth of works are actually finished, and how many are only a stone and a date? The opposition has been asking that question at every such event, and voters will hear both answers before they vote."
+  ],
+  "s": [
+   {
+    "n": "Moradabad projects",
+    "u": "https://www.amarujala.com/uttar-pradesh/moradabad/cm-to-gift-development-projects-moradabad-news-c-15-1-mbd1049-1069086-2027-01-01"
+   },
+   {
+    "n": "Scooters and tablets",
+    "u": "https://nishpakshdastak.com/yogi-to-provide-scooters-to-1380-female-students-and-tablets-to-50000-youths-in-moradabad/"
+   },
+   {
+    "n": "Highway demand",
+    "u": "https://www.amarujala.com/uttar-pradesh/moradabad/demand-for-widening-of-moradabad-agra-highway-memorandum-to-be-submitted-to-the-cm-bilari-news-c-307-1-smbd1005-108034-2027-01-01"
+   },
+   {
+    "n": "Yatra in Moradabad",
+    "u": "https://www.amarujala.com/uttar-pradesh/moradabad/bjp-demonstrated-its-strength-through-the-jan-ashirwad-yatra-moradabad-news-c-15-1-mbd1049-1069088-2027-01-01"
+   }
+  ],
+  "hi": {
+   "h": "1,380 छात्राओं को स्कूटी, 50 हज़ार को टैबलेट: मुरादाबाद में आज योगी",
+   "d": "मुख्यमंत्री क़रीब 3,250 करोड़ रुपये के काम भी शुरू करेंगे। दो दिन बाद इसी शहर में अमित शाह आएंगे।",
+   "b": [
+    "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ शुक्रवार को, यानी 2027 के पहले ही दिन, मुरादाबाद पहुंच रहे हैं। चुनावी साल की शुरुआत वे यहां सौगातों की लंबी लिस्ट के साथ करेंगे।",
+    "कार्यक्रम के मुताबिक़ वे क़रीब 1,222 करोड़ रुपये के पूरे हो चुके कामों का लोकार्पण करेंगे। साथ ही क़रीब 2,028 करोड़ रुपये के नए कामों की नींव रखेंगे। कुल मिलाकर यह रक़म क़रीब 3,250 करोड़ रुपये बैठती है। एक जानकारी में प्रोजेक्ट की गिनती 72 और रक़म 3,253 करोड़ रुपये बताई गई है।",
+    "ये काम ज़िले की सभी विधानसभा सीटों में हैं: ठाकुरद्वारा, कांठ, मुरादाबाद ग्रामीण, मुरादाबाद नगर, कुंदरकी और बिलारी।",
+    "घर-परिवार के लिए कार्यक्रम का दूसरा हिस्सा ज़्यादा अहम है। 1,380 छात्राओं को स्कूटी की चाबी मिलनी है। मंडल के क़रीब 50 हज़ार छात्रों और ट्रेनिंग ले रहे युवाओं को टैबलेट दिए जाने हैं। टैबलेट स्वामी विवेकानंद युवा सशक्तीकरण योजना के तहत मिलते हैं। इसमें मुरादाबाद समेत पांच ज़िलों के होनहार छात्र शामिल हैं।",
+    "इस हफ़्ते उनके कार्यक्रम ऐसे ही चल रहे हैं। गुरुवार को वे आगरा में थे, जहां छात्रों को टैबलेट और स्कूटी मिली। फिर वे अलीगढ़ के अतरौली गए और वहां सपा-कांग्रेस पर तीखा हमला बोला।",
+    "आज भीड़ की तरफ़ से मांगें भी आएंगी। कुंदरकी के किसान चाहते हैं कि मुरादाबाद-आगरा हाईवे चौड़ा हो। वे मुख्यमंत्री को ज्ञापन देने की तैयारी में हैं। एक सरकारी दफ़्तर में हुई हाथापाई का मामला भी उन तक पहुंचा है। चावल मिल मालिकों के संगठन के एक प्रदेश स्तर के नेता ने उन्हें चिट्ठी लिखी है और विभाग ने जांच शुरू कर दी है।",
+    "इस दौरे से ठीक पहले भाजपा की जन आशीर्वाद यात्रा मुरादाबाद से गुज़री और पार्टी ने शहर में अपनी ताक़त दिखाई। प्रदेश में ऐसी छह यात्राएं चल रही हैं, जो कुल क़रीब 9,500 किलोमीटर चलेंगी।",
+    "मुरादाबाद इस पूरे वीकेंड चर्चा में रहेगा। रविवार, 3 जनवरी को केंद्रीय गृह मंत्री अमित शाह यहीं नए सिपाहियों को नियुक्ति पत्र देंगे।",
+    "आज देखने वाली बात सीधी है। 3,250 करोड़ में से कितने काम सच में पूरे हो चुके हैं, और कितनों का अभी सिर्फ़ पत्थर लगेगा? विपक्ष हर ऐसे कार्यक्रम में यही सवाल पूछ रहा है। वोट डालने से पहले लोग दोनों तरफ़ की बात सुनेंगे।"
+   ]
+  },
+  "st": "uttar-pradesh",
+  "ph": [
+   "Uttar Pradesh Chief Minister Yogi Adityanath. File photo.",
+   "Prime Minister's Office",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "Yogi_Adithyanath_in_Uttar_Pradesh_2023.jpg",
+   "50% 29%"
+  ]
+ },
+ {
+  "id": "hello-2027-fireworks-over-the-gateway-a-packed-ridge-in",
+  "cat": "New Year",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Hello 2027: fireworks over the Gateway, a packed Ridge in Shimla and eight lakh tourists in Goa",
+  "d": "India stepped into the New Year with music and heavy police on the streets. Here is how the night went, and what to know today.",
+  "b": [
+   "The clock struck twelve, the sky lit up, and India is now in 2027.",
+   "In Mumbai, people had begun to gather at Marine Drive long before that, to see the last sunset of 2026. By night the crowd had spread to the Gateway of India and Juhu beach. About 18,500 police personnel were on duty in the city.",
+   "In the hills, Shimla's Ridge and Mall Road were packed with tourists dancing to live music. Goa was the biggest draw of all. One estimate put the number of tourists there at around eight lakh.",
+   "Jaipur saw a rush of Indian and foreign visitors at Hawa Mahal, Amber Fort and Nahargarh, and hotels were nearly full. In Mysuru, fireworks went up near the palace. In Bengaluru, Brigade Road was the place to be, and in Gurugram it was Sector 29.",
+   "Delhi had more than 20,000 police personnel on its streets. Vehicles were kept out of the Connaught Place area from the evening, and there were checks for drunken driving across the city.",
+   "Not everyone danced. Many people chose a quieter start, with prayers at temples, gurdwaras and churches. In Gorakhpur, for example, Christians welcomed the year with a special prayer at St John's Church.",
+   "Full details of accidents and arrests during the night were not available when this story was written. Police in most cities put out those numbers later in the day.",
+   "If you are going out today, plan for crowds. Kashi Vishwanath, the Ram temple in Ayodhya, Vrindavan and many other shrines expect far more people than usual, and Kashi Vishwanath has stopped special darshan for now. Leave early and keep some food and water with you.",
+   "It is not a bank holiday everywhere. Banks are open today in Uttar Pradesh, Delhi, Bihar, Punjab, Haryana, Rajasthan, Madhya Pradesh, Maharashtra and Gujarat. They are shut in some other states, so check with your branch. Phone banking and UPI work as usual.",
+   "The weather needs care too. Dense fog is expected in the mornings over Punjab, Haryana and western Uttar Pradesh. If you are driving back from the hills or a party town, start after the sun is up, keep low-beam lights on and do not stop on the highway.",
+   "From all of us at Newswalas, a very happy New Year."
+  ],
+  "s": [
+   {
+    "n": "ANI: India welcomes 2027",
+    "u": "https://aninews.in/news/national/general-news/india-welcomes-2027-celebrations-across-nation-as-india-celebrates-new-year16020270101000349"
+   },
+   {
+    "n": "ETV Bharat: New Year live",
+    "u": "https://www.etvbharat.com/en/bharat/live-blog--new-year-2027-live-updates-december-31-january-1-delhi-mumbai-kolkata-bengaluru-bhubaneswar-other-cities-zero-night-celebrations-enn26123102857"
+   },
+   {
+    "n": "Free Press Journal: Mumbai at Marine Drive",
+    "u": "https://www.freepressjournal.in/mumbai/in-photos-how-mumbai-prepared-to-welcome-new-year-2027-at-marine-drive-beaches"
+   },
+   {
+    "n": "Business Standard: bank holidays in January 2027",
+    "u": "https://www.business-standard.com/industry/banking/bank-holidays-in-january-2027-check-full-list-of-banks-will-remain-closed-nc-126123000774_1.html"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "नमस्ते 2027: गेटवे पर आतिशबाज़ी, शिमला का रिज खचाखच, गोवा में आठ लाख सैलानी",
+   "d": "देश ने नाच-गाने और कड़ी सुरक्षा के बीच नए साल में क़दम रखा। रात कैसी रही और आज क्या ध्यान रखें, यहां पढ़िए।",
+   "b": [
+    "रात के बारह बजते ही आसमान जगमगा उठा। भारत अब 2027 में है।",
+    "मुंबई में लोग बहुत पहले से मरीन ड्राइव पर जुटने लगे थे, ताकि 2026 का आख़िरी सूरज डूबता देख सकें। रात तक भीड़ गेटवे ऑफ़ इंडिया और जुहू बीच तक फैल गई। शहर में क़रीब 18,500 पुलिसवाले तैनात थे।",
+    "पहाड़ों में शिमला का रिज और मॉल रोड सैलानियों से भरा था। लोग लाइव म्यूज़िक पर नाचते रहे। सबसे ज़्यादा भीड़ गोवा में रही। एक अनुमान के मुताबिक़ वहां क़रीब आठ लाख सैलानी पहुंचे।",
+    "जयपुर में हवा महल, आमेर क़िले और नाहरगढ़ पर देसी-विदेशी सैलानियों की भीड़ थी और होटल लगभग भरे थे। मैसूरु में महल के पास आतिशबाज़ी हुई। बेंगलुरु में ब्रिगेड रोड और गुरुग्राम में सेक्टर 29 पर जश्न मना।",
+    "दिल्ली में 20,000 से ज़्यादा पुलिसवाले सड़कों पर थे। कनॉट प्लेस में शाम से गाड़ियों पर रोक थी। शराब पीकर गाड़ी चलाने वालों की जगह-जगह जांच हुई।",
+    "सबने नाचकर ही साल शुरू नहीं किया। कई लोग मंदिर, गुरुद्वारे और चर्च पहुंचे। गोरखपुर के सेंट जॉन चर्च में ईसाई समुदाय ने ख़ास प्रार्थना के साथ नए साल का स्वागत किया।",
+    "रात में हुए हादसों और गिरफ़्तारियों का पूरा ब्योरा ख़बर लिखे जाने तक नहीं आया था। ज़्यादातर शहरों की पुलिस ये आंकड़े दिन में बताती है।",
+    "आज बाहर जा रहे हैं तो भीड़ के लिए तैयार रहें। काशी विश्वनाथ, अयोध्या के राम मंदिर, वृंदावन और कई दूसरे मंदिरों में आम दिनों से बहुत ज़्यादा लोग आएंगे। काशी विश्वनाथ में ख़ास दर्शन अभी बंद हैं। जल्दी निकलें और साथ में पानी और खाना रखें।",
+    "आज हर जगह बैंक बंद नहीं हैं। यूपी, दिल्ली, बिहार, पंजाब, हरियाणा, राजस्थान, मध्य प्रदेश, महाराष्ट्र और गुजरात में बैंक खुले हैं। कुछ दूसरे राज्यों में छुट्टी है। UPI और फ़ोन बैंकिंग रोज़ की तरह चलेंगे।",
+    "मौसम का भी ख़याल रखें। पंजाब, हरियाणा और पश्चिमी यूपी में सुबह घने कोहरे का अनुमान है। पहाड़ या पार्टी से लौट रहे हैं तो धूप निकलने के बाद चलें और हाईवे पर गाड़ी न रोकें।",
+    "Newswalas की तरफ़ से आप सबको नया साल मुबारक।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "New Year's Eve fireworks at Anjuna Beach in Goa. File photo.",
+   "Vyacheslav Argenberg",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "Anjuna_Beach,_Goa,_India,_New_Year's_Eve,_Fireworks_in_the_sky.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "golmaal-5-on-the-8th-ranbir-and-alia-s-love-war-on-the-21st",
+  "cat": "Films",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 2,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Golmaal 5 on the 8th, Ranbir and Alia's Love & War on the 21st: your January film diary, week by week",
+  "d": "Mammootty, Chiranjeevi and Vijay Sethupathi also have releases. Dates can still move, so check before you book.",
+  "b": [
+   "January is usually the month when people save money. Film lovers may find that hard this time, because almost every week has something big.",
+   "The year opens today with Rashmika Mandanna's Mysaa. It is a Telugu film with her in the lead, and it has the first weekend of the year in front of it.",
+   "Next Friday, January 8, belongs to Rohit Shetty. Golmaal 5 brings back Ajay Devgn and the gang, and this time Akshay Kumar joins them. If you want a loud family comedy, this is the one. The same day, Mammootty's Padayaatra comes out in Malayalam.",
+   "Then comes the harvest festival week, when the southern industries bring out their biggest titles. Vidudala, with Venkatesh and Kalyan Ram, is set for January 12. Chiranjeevi's Kaaka is listed for January 13. On January 14, Tamil viewers get Pocket Novel, with Vijay Sethupathi, and George Krish is listed for the same day.",
+   "The most awaited Hindi film of the month is on January 21. Love & War, by Sanjay Leela Bhansali, has Ranbir Kapoor, Alia Bhatt and Vicky Kaushal. The story is set around the 1971 war. The trailer came out on December 10, and the film has a U/A 16+ certificate, so it is not one for small children. The date gives the film a long run into the Republic Day holiday.",
+   "A day later, on January 22, comes Shri Ram Janmabhoomi with Anupam Kher. Malayalam viewers have Operation Tral, with Jayasurya, on the same date. Janaadesh: The Broken Verdict is listed for January 29.",
+   "If you prefer the sofa, there is enough at home too. Pushpak Vimaan is listed for Netflix on January 6 and Baawri for Prime Video on January 8. Scam 2010, the next part of the popular Scam series, is listed for SonyLIV on January 15.",
+   "Two tips to save money. Morning shows from Monday to Thursday are often half the price of a weekend evening. And for a big release, wait for the first day's reactions before you book for the whole family. Release dates in this list are the ones announced so far, and producers do change them at the last minute."
+  ],
+  "s": [
+   {
+    "n": "India TV: January 2027 entertainment calendar",
+    "u": "https://www.indiatvnews.com/entertainment/news/january-2027-entertainment-calendar-love-war-golmaal-5-pushpak-vimaan-mysaa-and-more-set-to-release-2026-12-26-1062909"
+   },
+   {
+    "n": "Esquire India: what to watch on OTT",
+    "u": "https://www.esquireindia.co.in/entertainment/what-to-stream/what-to-watch-on-ott-in-january-2027-from-pushpak-viman-to-the-take"
+   },
+   {
+    "n": "The Daily Jagran: southern films in January",
+    "u": "https://www.thedailyjagran.com/entertainment/news/south-movies-releasing-in-january-2027-rashmika-mandanna-mysaa-vijay-sethupathi-inji-vellam-and-more-10341810"
+   },
+   {
+    "n": "Filmibeat: Malayalam films in January",
+    "u": "https://www.filmibeat.com/malayalam/news/2026/upcoming-malayalam-movies-in-january-2027-padayaatra-anali-harivarasanam-more-542685.html"
+   }
+  ],
+  "sec": "entertainment",
+  "hi": {
+   "h": "8 को गोलमाल 5, 21 को रणबीर-आलिया की 'लव एंड वॉर': जनवरी की फ़िल्मों की पूरी डायरी",
+   "d": "ममूटी, चिरंजीवी और विजय सेतुपति की फ़िल्में भी आ रही हैं। तारीख़ें बदल सकती हैं, इसलिए टिकट से पहले देख लें।",
+   "b": [
+    "जनवरी में लोग आम तौर पर ख़र्च कम करते हैं। फ़िल्म के शौक़ीनों के लिए इस बार यह मुश्किल है, क्योंकि लगभग हर हफ़्ते कुछ बड़ा आ रहा है।",
+    "साल की शुरुआत आज रश्मिका मंदाना की 'मायसा' से हो रही है। इस तेलुगु फ़िल्म में मुख्य भूमिका उन्हीं की है और साल का पहला वीकेंड इसके सामने है।",
+    "अगला शुक्रवार, 8 जनवरी, रोहित शेट्टी का है। 'गोलमाल 5' में अजय देवगन की टोली लौट रही है और इस बार अक्षय कुमार भी साथ हैं। परिवार के साथ हंसना है तो यही फ़िल्म है। उसी दिन मलयालम में ममूटी की 'पदयात्रा' आएगी।",
+    "फिर पोंगल और संक्रांति का हफ़्ता आएगा, जब दक्षिण की बड़ी फ़िल्में आती हैं। 'विदुदला' 12 जनवरी को है, जिसमें वेंकटेश और कल्याण राम हैं। चिरंजीवी की 'काका' 13 जनवरी को बताई गई है। 14 जनवरी को तमिल में विजय सेतुपति की 'पॉकेट नॉवेल' आएगी। 'जॉर्ज कृष' भी इसी दिन बताई गई है।",
+    "महीने की सबसे चर्चित हिंदी फ़िल्म 21 जनवरी को है। संजय लीला भंसाली की 'लव एंड वॉर' में रणबीर कपूर, आलिया भट्ट और विक्की कौशल हैं। कहानी 1971 के युद्ध के समय की है। ट्रेलर 10 दिसंबर को आया था। फ़िल्म को U/A 16+ सर्टिफ़िकेट मिला है, इसलिए यह छोटे बच्चों के लिए नहीं है। इस तारीख़ से फ़िल्म को गणतंत्र दिवस की छुट्टी का फ़ायदा भी मिलेगा।",
+    "अगले दिन, 22 जनवरी को अनुपम खेर की 'श्री राम जन्मभूमि' आएगी। मलयालम में जयसूर्या की 'ऑपरेशन त्राल' भी इसी दिन है। 'जनादेश: द ब्रोकन वर्डिक्ट' 29 जनवरी को बताई गई है।",
+    "घर बैठकर देखना है तो वहां भी काफ़ी कुछ है। 'पुष्पक विमान' 6 जनवरी को नेटफ़्लिक्स पर और 'बावरी' 8 जनवरी को प्राइम वीडियो पर बताई गई है। 'स्कैम 2010' 15 जनवरी को सोनीलिव पर आएगी।",
+    "पैसे बचाने के दो तरीक़े हैं। सोमवार से गुरुवार तक सुबह के शो अक्सर वीकेंड की शाम से काफ़ी सस्ते होते हैं। और पूरे परिवार का टिकट लेने से पहले पहले दिन की राय देख लें।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Ranbir Kapoor (left) and Alia Bhatt (right). Two separate file photos.",
+   "Bollywood Hungama (left), Bollywood Hungama (right)",
+   "CC BY 3.0",
+   "https://creativecommons.org/licenses/by/3.0",
+   "Ranbir_Kapoor_snapped_at_Kalina_airport.jpg|Alia_Bhatt_at_the_Filmfare_OTT_Awards_2025.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "four-launches-last-year-14-planned-this-year-can-isro-do-it",
+  "cat": "Space",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Four launches last year, 14 planned this year: can ISRO do it? Its chief also says nobody is selling the agency",
+  "d": "The uncrewed Gaganyaan flight is on the 2027 list. Indians will have to wait till 2028 to see their own astronauts go up from home.",
+  "b": [
+   "ISRO wants to be much busier in 2027. Its chairman, V. Narayanan, has said that the agency plans at least 14 rocket launches this year. That is a big jump: the government told Parliament that ISRO made only four in 2026.",
+   "The list has at least two navigation satellites, along with satellites for communication and for watching the Earth. The one that everyone is waiting for is the uncrewed Gaganyaan flight. It will carry Vyommitra, a robot that looks like a woman, to test the systems that will one day keep Indian astronauts alive. Narayanan said that this flight is targeted for 2027 and the one with people on board for 2028.",
+   "That is later than once hoped. In 2025, ISRO had spoken of sending a crew in the first quarter of 2027. So these dates should be read as goals and not as promises.",
+   "The Opposition has already asked questions. Congress MP Shashi Tharoor said in the Lok Sabha that only two launches took place in 2026 against 13 that were planned. Minister Jitendra Singh gave a higher number, four by ISRO and one by a private company. By either count, the year fell well short of the plan.",
+   "Narayanan also answered another worry. ISRO will not be privatised, he said. The changes in the space sector are meant to bring in more private companies to make satellites and rockets and to sell services, while ISRO does the harder research.",
+   "That shift has begun. A group of Hindustan Aeronautics and Larsen & Toubro is building PSLV rockets, and its first launch is expected in the first quarter of this year.",
+   "What do more launches mean for you? Navigation satellites support NavIC, India's own version of GPS, which needs replacements for its ageing satellites. Earth-watching satellites help with cyclone warnings, crop estimates and flood maps. Communication satellites carry TV and internet to places where cables do not reach.",
+   "The first test is close. ISRO is expected to begin the year in January with its small rocket, the SSLV. If that goes well and the bigger PSLV returns to regular flights, 14 will begin to look possible. If even one or two launches slip by the summer, last year's story could repeat itself. A launch every 26 days is what the target needs."
+  ],
+  "s": [
+   {
+    "n": "Sambad English: at least 14 launches in 2027",
+    "u": "https://sambadenglish.com/latest-news/isro-to-undertake-at-least-14-rocket-launches-in-2027-uncrewed-gaganyaan-mission-targeted-chairman-v-narayanan-12969740"
+   },
+   {
+    "n": "UNI: ISRO plans 14 launches",
+    "u": "https://www.uniindia.com/east-india/isro-human-space-flight-narayanan/295739"
+   },
+   {
+    "n": "MLQ: 14 launches after four in 2026",
+    "u": "https://mlq.ai/news/india-plans-14-isro-launches-in-2027-after-four-in-2026/"
+   }
+  ],
+  "sec": "tech",
+  "hi": {
+   "h": "पिछले साल 4 लॉन्च, इस साल 14 का टारगेट: क्या ISRO कर पाएगा? चेयरमैन बोले- निजीकरण नहीं होगा",
+   "d": "बिना इंसान वाली गगनयान उड़ान 2027 की लिस्ट में है। भारतीय अंतरिक्ष यात्रियों के लिए 2028 तक रुकना होगा।",
+   "b": [
+    "ISRO 2027 में बहुत ज़्यादा काम करना चाहता है। चेयरमैन वी नारायणन ने बताया कि इस साल कम से कम 14 रॉकेट लॉन्च करने का प्लान है। यह बड़ी छलांग है। सरकार संसद में बता चुकी है कि 2026 में ISRO ने सिर्फ़ चार लॉन्च किए।",
+    "लिस्ट में कम से कम दो नेविगेशन सैटेलाइट हैं। साथ में संचार और धरती पर नज़र रखने वाले सैटेलाइट भी हैं। सबसे ज़्यादा इंतज़ार बिना इंसान वाली गगनयान उड़ान का है। इसमें महिला जैसी दिखने वाली रोबोट व्योममित्र जाएगी। वह उन सिस्टम को परखेगी जो आगे भारतीय अंतरिक्ष यात्रियों को ज़िंदा रखेंगे। नारायणन के मुताबिक़ यह उड़ान 2027 में और इंसानों वाली उड़ान 2028 में करने का लक्ष्य है।",
+    "यह पहले की उम्मीद से देर से है। 2025 में ISRO ने 2027 की पहली तिमाही में इंसान भेजने की बात कही थी। इसलिए इन तारीख़ों को लक्ष्य मानें, वादा नहीं।",
+    "विपक्ष सवाल उठा चुका है। कांग्रेस सांसद शशि थरूर ने लोकसभा में कहा कि 2026 में 13 लॉन्च का प्लान था और हुए सिर्फ़ दो। मंत्री जितेंद्र सिंह ने गिनती ज़्यादा बताई, चार ISRO के और एक निजी कंपनी का। दोनों हिसाब से साल प्लान से बहुत पीछे रहा।",
+    "नारायणन ने एक और चिंता पर जवाब दिया। उन्होंने कहा कि ISRO का निजीकरण नहीं होगा। बदलाव इसलिए हैं कि निजी कंपनियां भी सैटेलाइट और रॉकेट बनाएं और सेवाएं दें।",
+    "यह शुरू भी हो चुका है। हिंदुस्तान एयरोनॉटिक्स और लार्सन एंड टुब्रो मिलकर PSLV रॉकेट बना रही हैं। उनका पहला लॉन्च इसी साल की पहली तिमाही में होने की उम्मीद है।",
+    "आपको इससे क्या मिलेगा? नेविगेशन सैटेलाइट से NavIC चलता है, जो भारत का अपना GPS है। उसके पुराने सैटेलाइट बदलने हैं। धरती पर नज़र रखने वाले सैटेलाइट तूफ़ान की चेतावनी, फ़सल के अनुमान और बाढ़ के नक़्शे में काम आते हैं। संचार सैटेलाइट वहां टीवी और इंटरनेट पहुंचाते हैं जहां केबल नहीं जाती।",
+    "पहली परीक्षा क़रीब है। जनवरी में छोटे रॉकेट SSLV से साल की शुरुआत होने की उम्मीद है। 14 का लक्ष्य पूरा करने के लिए औसतन हर 26 दिन में एक लॉन्च करना होगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "A GSLV rocket being rolled out at Sriharikota in December 2018. File photo.",
+   "Indian Space Research Organisation",
+   "GODL-India",
+   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+   "GSLV_F11_GSAT-7A_campaign-_Vehicle_roll_out_01.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "csir-net-answer-key-is-out-you-have-till-11-50-pm-on-sunday",
+  "cat": "Exams",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "CSIR NET answer key is out: you have till 11:50 pm on Sunday to object, and each question costs Rs 200",
+  "d": "The fee does not come back, so pay only where your proof is strong. Here is how to do it step by step.",
+  "b": [
+   "If you sat for the Joint CSIR-UGC NET in December, your New Year weekend has some homework in it. The National Testing Agency has put out the provisional answer key along with the question papers and your recorded answers.",
+   "The window to object is open now. It began on December 31 and closes at 11:50 pm on January 3, which is Sunday.",
+   "Each question that you challenge costs Rs 200. The money is not returned. So do not challenge a question just because you got it wrong. Challenge it when a textbook or a research paper clearly says something else.",
+   "Here is how to go about it. Log in on the CSIR NET website with your application number and password. Download your response sheet first and save a copy, because it may not be available later. Match it with the answer key and count your marks. Then open the challenge link, choose the question, and select the option that you think is right. Upload your proof as one PDF file. One guide puts the size limit at 500 KB, so scan only the page that matters. Pay the fee and keep the receipt.",
+   "A small warning on matching answers. The order of questions and options in your paper can be different from your friend's. Go by the question ID and option ID printed on your response sheet, not by the question number.",
+   "What happens next? Subject experts look at the objections. If they find one correct, the key is changed for everyone, including those who did not object. The result is then made from the final key, and no challenge is accepted after that.",
+   "The exam decides who gets a Junior Research Fellowship and who can apply for the post of assistant professor or for a PhD in science subjects. For many candidates one question can decide between the fellowship and nothing. That is why a well-prepared objection for Rs 200 can be worth it.",
+   "Do not wait for the last evening. The site often gets slow then, and a payment that is stuck at 11:45 pm may not be counted. Try to finish by Saturday. And stay away from messages that offer to raise your marks for money: nobody outside the agency can touch your score. If you receive one, report it on the cyber crime helpline, 1930."
+  ],
+  "s": [
+   {
+    "n": "Careers360: CSIR NET December 2026 answer key",
+    "u": "https://competition.careers360.com/articles/csir-net-december-2026-answer-key-out-download-subject-wise-pdf-response-sheet"
+   },
+   {
+    "n": "Shiksha: answer key released",
+    "u": "https://www.shiksha.com/news/sarkari-exams-csir-net-2026-december-answer-key-released-at-csirnet-nta-nic-in-download-response-sheet-pdf-raise-objections-blogId-250898"
+   },
+   {
+    "n": "iCBSE: provisional answer key",
+    "u": "https://www.icbse.com/news/nta-joint-csir-ugc-net-december-2026-provisional-answer-key-released-k96z"
+   }
+  ],
+  "sec": "education",
+  "hi": {
+   "h": "CSIR NET की आंसर-की आ गई, रविवार रात 11:50 तक जताएं आपत्ति, हर सवाल के 200 रुपये",
+   "d": "फ़ीस वापस नहीं मिलती, इसलिए वहीं पैसा लगाएं जहां सबूत पक्का हो। पूरा तरीक़ा यहां समझिए।",
+   "b": [
+    "आपने दिसंबर में जॉइंट CSIR-UGC NET दिया है तो नए साल के वीकेंड पर थोड़ा काम है। नेशनल टेस्टिंग एजेंसी (NTA) ने शुरुआती आंसर-की जारी कर दी है। साथ में सवाल और आपके दिए जवाब भी हैं।",
+    "आपत्ति दर्ज कराने का समय शुरू हो चुका है। यह 31 दिसंबर से खुला है और रविवार, 3 जनवरी की रात 11:50 बजे बंद होगा।",
+    "हर सवाल पर आपत्ति के 200 रुपये लगेंगे। यह पैसा वापस नहीं मिलता। इसलिए सिर्फ़ इस वजह से आपत्ति न करें कि आपका जवाब ग़लत निकला। तभी करें जब किताब या रिसर्च पेपर में साफ़ कुछ और लिखा हो।",
+    "तरीक़ा यह है। CSIR NET की वेबसाइट पर अपने एप्लिकेशन नंबर और पासवर्ड से लॉग-इन करें। सबसे पहले अपनी रिस्पॉन्स शीट डाउनलोड करके रख लें, बाद में शायद न मिले। उसे आंसर-की से मिलाकर नंबर गिनें। फिर चैलेंज वाला लिंक खोलें, सवाल चुनें और वह विकल्प चुनें जो आपको सही लगता है। सबूत एक ही PDF में डालें। एक गाइड के मुताबिक़ साइज़ 500 KB तक होना चाहिए, इसलिए सिर्फ़ ज़रूरी पन्ना स्कैन करें। फ़ीस भरकर रसीद संभाल लें।",
+    "मिलाते वक़्त एक बात ध्यान रखें। आपके और आपके दोस्त के पेपर में सवालों का क्रम अलग हो सकता है। इसलिए सवाल नंबर नहीं, रिस्पॉन्स शीट पर लिखी क्वेश्चन ID और ऑप्शन ID देखें।",
+    "इसके बाद क्या होगा? विषय के जानकार आपत्तियां देखेंगे। कोई सही निकली तो आंसर-की सबके लिए बदलेगी, उनके लिए भी जिन्होंने आपत्ति नहीं की। फिर फ़ाइनल आंसर-की से रिज़ल्ट बनेगा और उसके बाद कोई आपत्ति नहीं सुनी जाएगी।",
+    "इसी परीक्षा से तय होता है कि किसे जूनियर रिसर्च फ़ेलोशिप मिलेगी। साइंस के विषयों में असिस्टेंट प्रोफ़ेसर और PhD का रास्ता भी इसी से खुलता है। कई बार एक सवाल से फ़ेलोशिप मिलती या छूटती है। इसलिए पक्के सबूत वाली आपत्ति पर 200 रुपये लगाना ठीक सौदा है।",
+    "आख़िरी शाम का इंतज़ार न करें। तब साइट धीमी हो जाती है और पेमेंट अटक सकता है। शनिवार तक काम निपटा लें। पैसे लेकर नंबर बढ़ाने वाले मैसेज से दूर रहें। ऐसा मैसेज आए तो साइबर हेल्पलाइन 1930 पर बताएं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "An examination hall. File photo.",
+   "Homayoon soleimani",
+   "CC0",
+   "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "Exam_hall.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "1-200-tribal-athletes-one-stadium-few-resources-can-t-stop",
+  "cat": "Athletics",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "1,200 tribal athletes, one stadium: 'Few resources can't stop talent,' Murmu tells them in Bhubaneswar",
+  "d": "Odisha is hosting the National Tribal Sports Meet for the first time. Athletics and archery run till January 3.",
+  "b": [
+   "Many of them learnt to run on village paths and to shoot arrows with bows made at home. This week they are at Kalinga Stadium, one of the best sports venues in India.",
+   "President Droupadi Murmu opened the 25th National Tribal Sports Meet in Bhubaneswar on December 31. More than 1,200 athletes from tribal communities across the country are taking part. The events, including athletics, archery and a marathon, go on till January 3.",
+   "The President, who comes from the Santhal community of Odisha, said that limited resources cannot hold back talent. With determination, courage and confidence, she said, a person can reach great heights even with little. She asked them to play with true sporting spirit and to keep a balance between sport and good education.",
+   "Governor Braj Mohan Ram, Chief Minister Mohan Charan Majhi and Sports Minister Suryabanshi Suraj were also there.",
+   "The meet is organised by the Akhil Bharatiya Vanavasi Kalyan Ashram, an RSS-linked body that works in tribal areas. This is its silver jubilee edition, and it is the first time that Odisha is the host.",
+   "The state is a fitting place for it. Odisha has backed Indian hockey for years, and Sundargarh district alone has given the country a long line of players, among them former captain Dilip Tirkey. Several of India's best archers, such as Deepika Kumari from neighbouring Jharkhand, also came from homes with very little money.",
+   "But talent is only the first step. A young athlete from a remote village needs good food, a coach, shoes, and a hostel close to a school. Many drop out after one good show because nobody calls them back. Scouts and state academies who come to a meet like this one can change that.",
+   "If you know a young person who runs, throws or shoots well, there are doors to knock on. The Sports Authority of India takes trials for its training centres and hostels, and Khelo India events are held through the year. Ask the district sports officer for the next trial date, and keep an age certificate, school papers and any medals ready.",
+   "The President stays in Odisha till January 2. Today she is due to flag off a new train between Badampahad and Puri and open two rebuilt railway stations in her home district, Mayurbhanj."
+  ],
+  "s": [
+   {
+    "n": "Odisha Bytes: Murmu at tribal sports meet",
+    "u": "https://odishabytes.com/youth-form-cornerstone-of-progress-president-murmu-at-25th-national-tribal-sports-meet-in-bhubaneswar/"
+   },
+   {
+    "n": "Organiser: limited resources cannot hold back talent",
+    "u": "https://organiser.org/2026/12/31/435608/bharat/25th-all-india-tribal-sports-meet-limited-resources-cannot-hold-back-talent-says-president-murmu-in-bhubaneswar/"
+   },
+   {
+    "n": "Odisha Bytes: the President's five-day itinerary",
+    "u": "https://odishabytes.com/convocations-tribal-sports-new-train-president-murmus-packed-5-day-odisha-itinerary/"
+   }
+  ],
+  "sec": "sports",
+  "hi": {
+   "h": "1,200 आदिवासी खिलाड़ी एक मैदान में, मुर्मु बोलीं- कम साधन हुनर को नहीं रोक सकते",
+   "d": "ओडिशा पहली बार राष्ट्रीय जनजातीय खेलों का मेज़बान है। एथलेटिक्स और तीरंदाज़ी 3 जनवरी तक चलेगी।",
+   "b": [
+    "इनमें से कई ने गांव की पगडंडियों पर दौड़ना सीखा और घर के बने धनुष से तीर चलाना। इस हफ़्ते ये भुवनेश्वर के कलिंगा स्टेडियम में हैं, जो देश के सबसे अच्छे खेल मैदानों में गिना जाता है।",
+    "राष्ट्रपति द्रौपदी मुर्मु ने 31 दिसंबर को यहां 25वीं राष्ट्रीय जनजातीय खेल प्रतियोगिता की शुरुआत की। देश भर के आदिवासी समुदायों से 1,200 से ज़्यादा खिलाड़ी आए हैं। एथलेटिक्स, तीरंदाज़ी और मैराथन जैसे मुक़ाबले 3 जनवरी तक चलेंगे।",
+    "राष्ट्रपति ख़ुद ओडिशा के संथाल समुदाय से आती हैं। उन्होंने खिलाड़ियों से कहा कि कम साधन हुनर को नहीं रोक सकते। पक्का इरादा, हिम्मत और ख़ुद पर भरोसा हो तो कम में भी बड़ी ऊंचाई छुई जा सकती है। उन्होंने सच्ची खेल भावना से खेलने और पढ़ाई के साथ तालमेल रखने को कहा।",
+    "राज्यपाल ब्रज मोहन राम, मुख्यमंत्री मोहन चरण माझी और खेल मंत्री सूर्यवंशी सूरज भी मौजूद थे।",
+    "ये खेल अखिल भारतीय वनवासी कल्याण आश्रम कराता है, जो आदिवासी इलाक़ों में काम करने वाला RSS से जुड़ा संगठन है। यह सिल्वर जुबली आयोजन है और ओडिशा पहली बार मेज़बान है।",
+    "ओडिशा इसके लिए सही जगह भी है। राज्य सालों से भारतीय हॉकी का साथ देता रहा है। अकेले सुंदरगढ़ ज़िले ने पूर्व कप्तान दिलीप तिर्की समेत कई खिलाड़ी दिए हैं। पड़ोसी झारखंड की तीरंदाज़ दीपिका कुमारी भी बहुत कम पैसों वाले घर से निकलीं।",
+    "लेकिन हुनर पहला क़दम है। दूर के गांव के खिलाड़ी को अच्छा खाना, कोच, जूते और स्कूल के पास हॉस्टल चाहिए। कई बच्चे एक अच्छे प्रदर्शन के बाद इसलिए छूट जाते हैं कि उन्हें कोई दोबारा नहीं बुलाता।",
+    "आपके आसपास कोई बच्चा अच्छा दौड़ता या निशाना लगाता है तो रास्ते हैं। भारतीय खेल प्राधिकरण अपने सेंटर और हॉस्टल के लिए ट्रायल लेता है। खेलो इंडिया के मुक़ाबले भी होते हैं। ज़िला खेल अधिकारी से अगले ट्रायल की तारीख़ पूछें। उम्र का प्रमाण पत्र, स्कूल के काग़ज़ और मेडल तैयार रखें।",
+    "राष्ट्रपति 2 जनवरी तक ओडिशा में हैं। आज उन्हें बादामपहाड़ और पुरी के बीच नई ट्रेन को हरी झंडी दिखानी है। अपने ज़िले मयूरभंज में दो नए बने स्टेशन भी खोलने हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The athletics track at Kalinga Stadium in Bhubaneswar. File photo.",
+   "Sailesh Patnaik",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Kalinga_Stadium_AAC_05.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "a-new-year-gift-for-modi-from-dhaka-tarique-rahman-writes-to",
+  "cat": "Bangladesh",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "A New Year gift for Modi from Dhaka: Tarique Rahman writes to six neighbours in a week of bitter words over Hasina",
+  "d": "India, Pakistan, Nepal, Bhutan, Sri Lanka and the Maldives are on the list. Afghanistan is not.",
+  "b": [
+   "Days after Dhaka and Delhi exchanged sharp words over Sheikh Hasina, a gift has arrived for Prime Minister Narendra Modi from Bangladesh.",
+   "Bangladesh Prime Minister Tarique Rahman has sent New Year greetings and gifts to the heads of government of six countries in South Asia. They are India, Pakistan, Nepal, Bhutan, Sri Lanka and the Maldives. His press secretary, Saleh Shibly, gave the details.",
+   "All six belong to SAARC, the South Asian group. Afghanistan, the eighth member along with Bangladesh itself, is not on the list. No reason was given.",
+   "Bangladesh's High Commission in India called the gesture a sign of its commitment to friendship and goodwill in the region. One report, quoting diplomatic sources, said that the gift for Modi was a kurta made of Jamdani, the fine handwoven cotton that Bangladesh is famous for. We could not confirm that from an official statement. Greetings have also gone to 49 foreign envoys in Bangladesh and to the heads of 28 international organisations.",
+   "The timing makes the gift interesting. This week the former Prime Minister, Sheikh Hasina, tried to return to Bangladesh. Dhaka called her trip to the border a \"sinister drama\" and blamed India too. Delhi said that it was her own decision. Rail cargo at the border was stopped for days, and there was violence in several districts of Bangladesh.",
+   "A gift does not settle any of this. Dhaka still wants Hasina handed over, and the two sides have other old problems, such as sharing river water and the safety of minorities. But a polite gesture in a bad week tells you that neither side wants to shut the door.",
+   "There is another message in the list. Rahman has written to India and Pakistan in the same breath, as members of SAARC. The group has not held a summit since 2014, mainly because of the bad blood between Delhi and Islamabad. Bangladesh, where SAARC was born in 1985, has been keen to bring it back to life.",
+   "For ordinary people, the things to watch are more basic: whether goods trains start moving again, whether visas become easier, and whether Indian students in Bangladesh can study without fear. Those will show if the warmth goes beyond a gift box."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: New Year gifts to SAARC leaders",
+    "u": "https://www.tribuneindia.com/news/world/bangladesh-pm-tarique-rahman-sends-new-year-gifts-to-saarc-leaders-including-pm-modi"
+   },
+   {
+    "n": "The Business Standard Bangladesh: greetings to six countries",
+    "u": "https://www.tbsnews.net/bangladesh/pm-sends-new-year-greetings-gifts-leaders-6-saarc-countries-1648541"
+   },
+   {
+    "n": "DD News: gifts to SAARC leaders",
+    "u": "https://ddnews.gov.in/en/bangladesh-pm-tarique-rahman-sends-new-year-gifts-to-saarc-leaders-including-pm-modi/"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "हसीना पर तकरार के बीच ढाका से मोदी को नए साल का तोहफ़ा, छह पड़ोसियों को भेजा संदेश",
+   "d": "लिस्ट में भारत, पाकिस्तान, नेपाल, भूटान, श्रीलंका और मालदीव हैं। अफ़ग़ानिस्तान का नाम नहीं है।",
+   "b": [
+    "शेख़ हसीना को लेकर ढाका और दिल्ली में तीखी बातें हुए कुछ ही दिन बीते हैं। अब बांग्लादेश से प्रधानमंत्री नरेंद्र मोदी के लिए तोहफ़ा आया है।",
+    "बांग्लादेश के प्रधानमंत्री तारिक़ रहमान ने दक्षिण एशिया के छह देशों के सरकार प्रमुखों को नए साल की बधाई और तोहफ़े भेजे हैं। इनमें भारत, पाकिस्तान, नेपाल, भूटान, श्रीलंका और मालदीव हैं। यह जानकारी उनके प्रेस सचिव सालेह शिबली ने दी।",
+    "ये सभी देश सार्क के सदस्य हैं। सार्क का एक और सदस्य अफ़ग़ानिस्तान लिस्ट में नहीं है। इसकी वजह नहीं बताई गई।",
+    "भारत में बांग्लादेश के हाई कमीशन ने इसे दोस्ती और भाईचारे की निशानी कहा है। एक रिपोर्ट में राजनयिक सूत्रों के हवाले से कहा गया कि मोदी के लिए जामदानी का कुर्ता भेजा गया है। जामदानी हाथ से बुना बारीक सूती कपड़ा है, जिसके लिए बांग्लादेश मशहूर है। किसी सरकारी बयान से इसकी पुष्टि नहीं हो सकी। बांग्लादेश में तैनात 49 विदेशी राजदूतों और 28 अंतरराष्ट्रीय संगठनों के प्रमुखों को भी बधाई भेजी गई है।",
+    "तोहफ़े का वक़्त दिलचस्प है। इसी हफ़्ते पूर्व प्रधानमंत्री शेख़ हसीना ने बांग्लादेश लौटने की कोशिश की थी। ढाका ने सीमा तक के उनके सफ़र को साज़िश भरा ड्रामा कहा और भारत को भी दोष दिया। दिल्ली ने कहा कि यह हसीना का अपना फ़ैसला था। सीमा पर कई दिन मालगाड़ियां रुकी रहीं और बांग्लादेश के कई ज़िलों में हिंसा हुई।",
+    "एक तोहफ़े से यह सब नहीं सुलझेगा। ढाका अब भी हसीना को सौंपने की मांग करता है। नदियों के पानी और अल्पसंख्यकों की सुरक्षा जैसे पुराने मुद्दे भी हैं। फिर भी बुरे हफ़्ते में ऐसा क़दम बताता है कि कोई दरवाज़ा बंद नहीं करना चाहता।",
+    "लिस्ट में एक और इशारा है। रहमान ने भारत और पाकिस्तान दोनों को सार्क के सदस्य के तौर पर लिखा है। 2014 के बाद से सार्क का शिखर सम्मेलन नहीं हुआ, जिसकी बड़ी वजह दिल्ली और इस्लामाबाद की तनातनी है। सार्क 1985 में ढाका में ही बना था और बांग्लादेश इसे फिर चालू करना चाहता है।",
+    "आम लोगों के लिए असली कसौटी कुछ और है। मालगाड़ियां कब चलती हैं, वीज़ा आसान होता है या नहीं, और वहां पढ़ रहे भारतीय बच्चे कितने सुरक्षित हैं।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Bangladesh Prime Minister Tarique Rahman in parliament in Dhaka in March 2026. File photo.",
+   "Press Information Department",
+   "Public domain",
+   "https://commons.wikimedia.org/wiki/File:Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament%2C_Dhaka%2C_2026-03-12_%28cropped%29.jpg",
+   "Prime_Minister_Tarique_Rahman_addressing_13th_National_Parliament,_Dhaka,_2026-03-12_(cropped).jpg",
+   "50% 13%"
+  ]
+ },
+ {
+  "id": "no-word-on-peace-no-word-on-the-truce-putin-promises-victory",
+  "cat": "Russia",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "No word on peace, no word on the truce: Putin promises victory in his New Year speech while the guns are meant to be silent",
+  "d": "A 48-hour ceasefire is on till early Saturday in India. Both sides already accuse each other of breaking it.",
+  "b": [
+   "Russia and Ukraine have stopped fighting for two days, at least on paper. But if anyone hoped that Vladimir Putin would use his New Year speech to talk about peace, he did not.",
+   "In the address shown on the night of December 31, the Russian President said that his country would win. He thanked Russians for supporting the soldiers and called the troops heroes. \"Together we will prevail\" was his message for 2027.",
+   "What he left out was noticed more than what he said. Those who followed the speech pointed out that he did not use the words peace, ceasefire, talks or even Ukraine. He did not mention US President Donald Trump either, though Washington has pushed for the present truce. Only a day earlier, Trump had said he believed Putin wanted to end the war, which is now close to completing five years.",
+   "The 48-hour ceasefire began at 2:31 am Indian time on Thursday. It is to end at 2:31 am on Saturday.",
+   "It has not been clean. Moscow and Kyiv have accused each other of breaking it. The mayor of Kharkiv said that a Russian drone killed a teenager in the city on the first day. Ukraine's army chief, meanwhile, said that his forces had won back more land than at any time in the past three years.",
+   "There was one piece of good news. The two sides exchanged another 700 prisoners of war on Thursday. That takes the total for this week to 1,400 people who are going home.",
+   "Why should this matter in India? Oil is the first reason. India has been a big buyer of Russian crude since the war began, and any peace deal or new sanctions can change the price it pays. Fertiliser and sunflower oil, too, come from this region. And Indian families still worry about men who went to Russia for jobs and ended up near the front.",
+   "The coming day will show how much this truce is worth. If it holds till Saturday, the mediators can ask for a longer one. If the attacks start again at once, Putin's speech will look like the more honest guide to what lies ahead in 2027."
+  ],
+  "s": [
+   {
+    "n": "ANI: Putin says together we will prevail",
+    "u": "https://www.aninews.in/news/world/europe/putin-says-together-we-will-prevail-as-russia-welcomes-2027-amid-war-with-ukraine20270101013729"
+   },
+   {
+    "n": "Fox News: Putin's New Year's address",
+    "u": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address"
+   },
+   {
+    "n": "The New Voice of Ukraine: what Putin left out",
+    "u": "https://english.nv.ua/nation/vladimir-putin-omits-ukraine-peace-and-ceasefire-from-new-year-s-address-promises-victory-50672396.html"
+   },
+   {
+    "n": "Washington Times: ceasefire and prisoner swap",
+    "u": "https://www.washingtontimes.com/news/2026/dec/31/russia-ukraine-enter-two-day-new-years-ceasefire-swap-hundreds/"
+   }
+  ],
+  "sec": "world",
+  "hi": {
+   "h": "न शांति की बात, न युद्धविराम का नाम: नए साल पर पुतिन बोले- जीत हमारी होगी",
+   "d": "48 घंटे का युद्धविराम भारत के समय से शनिवार तड़के तक है। दोनों देश एक-दूसरे पर इसे तोड़ने का आरोप लगा रहे हैं।",
+   "b": [
+    "रूस और यूक्रेन ने काग़ज़ पर दो दिन के लिए लड़ाई रोकी है। लेकिन जिन्हें उम्मीद थी कि व्लादिमीर पुतिन नए साल के भाषण में शांति की बात करेंगे, उन्हें निराशा मिली।",
+    "31 दिसंबर की रात दिखाए गए भाषण में रूसी राष्ट्रपति ने कहा कि जीत उनके देश की होगी। उन्होंने सैनिकों का साथ देने के लिए रूसी लोगों का शुक्रिया किया और जवानों को हीरो बताया। 2027 के लिए उनका संदेश था कि हम मिलकर जीतेंगे।",
+    "उन्होंने जो नहीं कहा, उसकी चर्चा ज़्यादा है। भाषण सुनने वालों ने बताया कि इसमें शांति, युद्धविराम, बातचीत और यूक्रेन जैसे शब्द तक नहीं थे। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप का ज़िक्र भी नहीं था, जबकि यह युद्धविराम अमेरिका की कोशिश से हुआ है। एक दिन पहले ही ट्रंप ने कहा था कि उन्हें लगता है पुतिन युद्ध ख़त्म करना चाहते हैं।",
+    "48 घंटे का युद्धविराम भारतीय समय से गुरुवार तड़के 2:31 बजे शुरू हुआ। यह शनिवार तड़के 2:31 बजे ख़त्म होगा।",
+    "इस बीच भी सब शांत नहीं है। दोनों देश एक-दूसरे पर इसे तोड़ने का आरोप लगा रहे हैं। खारकीव के मेयर ने बताया कि पहले ही दिन रूसी ड्रोन से शहर में एक किशोर की जान गई। वहीं यूक्रेन के सेना प्रमुख का दावा है कि उनके सैनिकों ने पिछले तीन साल में सबसे ज़्यादा ज़मीन वापस ली है।",
+    "एक अच्छी ख़बर भी है। गुरुवार को दोनों तरफ़ से 700 और युद्धबंदी छोड़े गए। इस हफ़्ते कुल 1,400 लोग घर लौट रहे हैं।",
+    "भारत के लिए यह क्यों अहम है? पहली वजह तेल है। युद्ध शुरू होने के बाद से भारत रूस से बहुत कच्चा तेल ख़रीदता रहा है। शांति समझौता हो या नए प्रतिबंध, दोनों से दाम बदल सकता है। खाद और सूरजमुखी का तेल भी इसी इलाक़े से आता है। कई भारतीय परिवार उन लोगों के लिए भी फ़िक्रमंद हैं जो नौकरी के लिए रूस गए और मोर्चे के पास पहुंच गए।",
+    "अगला एक दिन बताएगा कि इस युद्धविराम में कितना दम है। यह शनिवार तक टिका तो लंबे युद्धविराम की बात हो सकती है। हमले तुरंत शुरू हुए तो पुतिन का भाषण ही आने वाले साल का इशारा माना जाएगा।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "Russian President Vladimir Putin on December 30, 2026. File photo.",
+   "Пресс-служба Президента Российской Федерации",
+   "CC BY 4.0",
+   "https://creativecommons.org/licenses/by/4.0",
+   "Владимир_Путин_(2026-12-30).jpg",
+   "50% 12%"
+  ]
+ },
+ {
+  "id": "we-will-bring-them-home-sukhu-calls-kargil-as-himachal-s",
+  "cat": "Weather",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "'We will bring them home': Sukhu calls Kargil as Himachal's drivers stay stuck in the snow near Drass",
+  "d": "The Chief Minister spoke to the district's top officer. How many Himachal people are stranded is still not known.",
+  "b": [
+   "While tourists were pouring into Himachal Pradesh for the New Year, some of the state's own people were waiting in the snow of Ladakh for a way out.",
+   "Chief Minister Sukhvinder Singh Sukhu has called Kargil's Deputy Commissioner, Rakesh Kumar, and asked for the safe rescue of Himachal residents stuck in Kargil and Drass. Truck drivers are among them. Sukhu said that he had been assured they would be moved to safety, and he hoped they would be home in the coming days.",
+   "The government has not said how many people from Himachal are stranded.",
+   "The trouble began with heavy snow and avalanches around Christmas on the road between Kashmir and Ladakh. The worst-hit stretch is near Minamarg and Matayen, on the Drass side of the Zojila pass. The Air Force, the Army, the National Disaster Response Force, Ladakh Police and local volunteers are all working there.",
+   "Rescue numbers differ because they were given on different days. One count said that 93 people had been taken out by air and seven had died in the Drass avalanches. Another count spoke of 195 people rescued by Air Force helicopters in Kashmir and Ladakh together. Shelters in the area were looking after 524 people at the last report. Another 43 workers at the eastern end of the Zojila tunnel were being moved to Drass by Army helicopter.",
+   "Ladakh's Chief Secretary, Ashish Kundra, has asked officers to speed up the rescue of the remaining drivers and workers.",
+   "Across Jammu and Kashmir, Ladakh and Himachal, at least 27 people had died in snow and rain incidents since Christmas Eve, according to a count on December 30.",
+   "Sukhu also used his New Year message to welcome tourists to Himachal, but with a warning. He asked them to follow the snowfall advisories and not go where the administration has said no.",
+   "If someone from your family is stuck on that road, contact your own district's control room in Himachal and give the person's name, vehicle number and last known place. That helps officers match names with the shelter lists. People in the Drass, Minamarg and Zojila area have been told not to move on their own until the road is declared safe. Walking out through an avalanche zone is more dangerous than waiting in a shelter."
+  ],
+  "s": [
+   {
+    "n": "The Tribune: Sukhu dials Kargil DC",
+    "u": "https://www.tribuneindia.com/news/himachal/cm-sukhu-dials-kargil-dc-seeks-safe-evacuation-of-hp-residents/"
+   },
+   {
+    "n": "ETV Bharat: Himachal people stranded in Kargil-Drass",
+    "u": "https://etvbharat.com/hi/state/himachal-cm-sukhu-talk-to-dc-kargil-over-truck-drivers-stranded-in-kashmir-hps26123102144"
+   },
+   {
+    "n": "The Tribune: Ladakh Chief Secretary reviews evacuation",
+    "u": "https://www.tribuneindia.com/news/j-k/ladakh-chief-secy-reviews-evacuation-of-stranded-people-in-drass"
+   },
+   {
+    "n": "DT Next: toll in Drass",
+    "u": "https://www.dtnext.in/news/national/ladakh-avalanche-three-more-bodies-recovered-from-drass-toll-reaches-7"
+   }
+  ],
+  "sec": "india",
+  "hi": {
+   "h": "द्रास की बर्फ़ में फंसे हिमाचल के ड्राइवर, सुक्खू ने कारगिल फ़ोन कर मांगी मदद",
+   "d": "मुख्यमंत्री ने कारगिल के डीसी से बात की है। हिमाचल के कितने लोग फंसे हैं, यह अभी साफ़ नहीं है।",
+   "b": [
+    "नए साल पर सैलानी हिमाचल पहुंच रहे थे, और उसी वक़्त हिमाचल के कुछ लोग लद्दाख की बर्फ़ में घर लौटने का रास्ता देख रहे थे।",
+    "मुख्यमंत्री सुखविंदर सिंह सुक्खू ने कारगिल के डिप्टी कमिश्नर राकेश कुमार को फ़ोन किया। उन्होंने कारगिल और द्रास में फंसे हिमाचल के लोगों को सुरक्षित निकालने को कहा। इनमें ट्रक ड्राइवर भी हैं। सुक्खू ने बताया कि उन्हें भरोसा दिया गया है और उम्मीद है कि लोग कुछ दिनों में घर पहुंच जाएंगे।",
+    "हिमाचल के कितने लोग फंसे हैं, सरकार ने यह नहीं बताया है।",
+    "मुश्किल क्रिसमस के आसपास शुरू हुई, जब कश्मीर और लद्दाख के बीच की सड़क पर भारी बर्फ़ गिरी और हिमस्खलन हुए। सबसे बुरा हाल ज़ोजिला दर्रे के द्रास वाले हिस्से में मिनामर्ग और मटायन के पास है। वायुसेना, सेना, NDRF, लद्दाख पुलिस और स्थानीय लोग वहां लगे हैं।",
+    "बचाए गए लोगों के आंकड़े अलग-अलग दिनों के हैं, इसलिए मेल नहीं खाते। एक गिनती में 93 लोगों को हवाई रास्ते से निकालने और द्रास में सात मौतों की बात है। दूसरी में कश्मीर और लद्दाख मिलाकर 195 लोगों को हेलीकॉप्टर से बचाने की बात है। पिछली जानकारी तक 524 लोग राहत शिविरों में थे। ज़ोजिला सुरंग के पूर्वी छोर से 43 मज़दूरों को भी सेना के हेलीकॉप्टर से द्रास लाया जा रहा था।",
+    "लद्दाख के मुख्य सचिव आशीष कुंद्रा ने बचे हुए ड्राइवरों और मज़दूरों को जल्दी निकालने को कहा है।",
+    "30 दिसंबर तक की गिनती के मुताबिक़ क्रिसमस से एक दिन पहले से जम्मू-कश्मीर, लद्दाख और हिमाचल में बर्फ़ और बारिश से कम से कम 27 लोगों की जान जा चुकी थी।",
+    "सुक्खू ने नए साल के संदेश में सैलानियों का स्वागत किया, पर चेताया भी। उन्होंने कहा कि बर्फ़बारी की चेतावनी मानें और जहां जाने से मना किया गया है, वहां न जाएं।",
+    "आपका कोई अपना उस सड़क पर फंसा है तो हिमाचल में अपने ज़िले के कंट्रोल रूम को बताएं। नाम, गाड़ी नंबर और आख़िरी बार कहां था, यह ज़रूर दें। द्रास और ज़ोजिला के इलाक़े में लोगों को अपने आप न निकलने को कहा गया है। हिमस्खलन वाले रास्ते पर चलने से शिविर में रुकना ज़्यादा सुरक्षित है।"
+   ]
+  },
+  "st": "himachal-pradesh",
+  "ph": [
+   "Kargil town under snow. File photo.",
+   "Akbesta",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Kargil_during_the_winter_season.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "assam-congress-picks-17-people-to-watch-every-line-on-the",
+  "cat": "Assam",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 3,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "Assam Congress picks 17 people to watch every line on the new seat map, and keeps two lawyers ready",
+  "d": "Bhupesh Baghel signed the order on December 31. The party fears a repeat of the 2023 exercise, which it says changed seats unfairly.",
+  "b": [
+   "The Congress in Assam does not want to be surprised by the new map of constituencies. It has set up a 17-member task force to follow the delimitation work from start to finish.",
+   "The order was issued on December 31 by Bhupesh Baghel, the party general secretary in charge of Assam, after talks with state Congress president Gaurav Gogoi.",
+   "The team has some of the party's best-known faces in the state. MP Rakibul Hussain is in it, and so are two former state presidents, Paban Singh Ghatowar and Ripun Bora. Two lawyers have been added as special invitees. Fuzail Ahmed Ayubi practises in the Supreme Court and Abdus Sabur Tapadar in the Gauhati High Court. They will look after the legal side.",
+   "The task force has been told to watch the whole exercise closely and to take legal or political action when needed.",
+   "Delimitation means drawing the borders of Lok Sabha and Assembly seats again, usually on the basis of population. A new commission, headed by Justice Satish Chandra Sharma, has just taken charge at the national level. The government says that it is needed to bring in seats reserved for women. The Congress and other Opposition parties have questioned who sits on the panel.",
+   "In Assam the subject is even more sensitive. The Election Commission redrew the state's seats in 2023. The number of seats stayed the same, but many borders changed. The Congress and other parties said that the new lines hurt certain communities and helped the BJP. The BJP said that the exercise protected the rights of the state's indigenous people. The Supreme Court refused to stop that exercise, but agreed to examine whether the legal provision behind it is valid.",
+   "Gogoi has said earlier that the new commission will only put a rubber stamp on what the BJP has already prepared. The BJP rejects this and calls delimitation a constitutional step in which everyone can take part.",
+   "For voters, the thing to watch is the draft. Before a new map becomes final, a draft is normally published and people are asked for objections. That is the time when a village or town can say that it has been put in the wrong seat. The task force's real test will be how many such objections it can collect, with maps and numbers, and not only speeches."
+  ],
+  "s": [
+   {
+    "n": "ANI: Assam Congress delimitation task force",
+    "u": "https://www.aninews.in/news/national/politics/assam-congress-sets-up-delimitation-task-force-featuring-senior-leaders-and-legal-experts20270101013615/"
+   },
+   {
+    "n": "The News Mill: 17-member task force",
+    "u": "https://thenewsmill.com/2027/01/assam-congress-forms-17-member-task-force-on-delimitation/"
+   },
+   {
+    "n": "Inshorts: Gogoi on delimitation panel",
+    "u": "https://inshorts.com/en/news/delimitation-panel-will-rubber-stamp-bjp-s-maps--gogoi-1796712354186"
+   }
+  ],
+  "hi": {
+   "h": "असम में सीटों के नए नक़्शे पर कांग्रेस की पहरेदारी, 17 लोगों की टीम और दो वकील तैयार",
+   "d": "भूपेश बघेल ने 31 दिसंबर को आदेश जारी किया। पार्टी को डर है कि 2023 जैसा बदलाव फिर न हो।",
+   "b": [
+    "असम कांग्रेस नहीं चाहती कि सीटों का नया नक़्शा उसे चौंका दे। पार्टी ने परिसीमन के काम पर शुरू से आख़िर तक नज़र रखने के लिए 17 लोगों की टास्क फ़ोर्स बनाई है।",
+    "आदेश 31 दिसंबर को पार्टी महासचिव और असम प्रभारी भूपेश बघेल ने जारी किया। इससे पहले उनकी प्रदेश अध्यक्ष गौरव गोगोई से बात हुई थी।",
+    "टीम में राज्य के कई बड़े चेहरे हैं। सांसद रकीबुल हुसैन इसमें हैं। दो पूर्व प्रदेश अध्यक्ष पबन सिंह घटोवार और रिपुन बोरा भी हैं। दो वकीलों को विशेष सदस्य के तौर पर जोड़ा गया है। फ़ुज़ैल अहमद अय्यूबी सुप्रीम कोर्ट में और अब्दुस सबूर तापादार गौहाटी हाईकोर्ट में वकालत करते हैं। क़ानूनी काम यही देखेंगे।",
+    "टास्क फ़ोर्स को पूरे काम पर नज़र रखने को कहा गया है। ज़रूरत पड़े तो वह कोर्ट भी जाएगी और सड़क पर भी उतरेगी।",
+    "परिसीमन का मतलब है लोकसभा और विधानसभा सीटों की सीमाएं फिर से तय करना, जो आम तौर पर आबादी के हिसाब से होता है। देश के स्तर पर जस्टिस सतीश चंद्र शर्मा की अगुवाई में नए आयोग ने अभी काम संभाला है। सरकार का कहना है कि महिलाओं को आरक्षण देने के लिए यह ज़रूरी है। कांग्रेस और दूसरे विपक्षी दल आयोग के सदस्यों पर सवाल उठा रहे हैं।",
+    "असम में यह मुद्दा और भी नाज़ुक है। चुनाव आयोग ने 2023 में यहां की सीटें दोबारा तय की थीं। सीटों की गिनती वही रही, पर कई सीमाएं बदल गईं। कांग्रेस का आरोप था कि इससे कुछ समुदायों को नुक़सान और भाजपा को फ़ायदा हुआ। भाजपा ने कहा था कि इससे मूल निवासियों के हक़ बचे। सुप्रीम कोर्ट ने तब काम रोकने से इनकार किया था, लेकिन क़ानून की जांच करने पर राज़ी हुआ था।",
+    "गोगोई पहले कह चुके हैं कि नया आयोग भाजपा के तैयार नक़्शे पर सिर्फ़ मुहर लगाएगा। भाजपा इसे ग़लत बताती है।",
+    "वोटर के लिए असली चीज़ ड्राफ़्ट है। नया नक़्शा पक्का होने से पहले आम तौर पर ड्राफ़्ट छपता है और लोगों से आपत्ति मांगी जाती है। गांव या शहर तभी कह सकता है कि उसे ग़लत सीट में डाला गया है।"
+   ]
+  },
+  "st": "assam",
+  "tr": {
+   "h": "অসমত সমষ্টিৰ নতুন মানচিত্ৰত চকু ৰাখিব কংগ্ৰেছে, ১৭ জনীয়া টাস্ক ফ'ৰ্চ গঠন",
+   "d": "৩১ ডিচেম্বৰত নিৰ্দেশ জাৰি কৰিলে ভূপেশ বাঘেলে। ২০২৩ চনৰ দৰে সলনি পুনৰ হোৱাৰ আশংকা দলটোৰ।",
+   "b": [
+    "সমষ্টিৰ নতুন মানচিত্ৰই যাতে আচৰিত কৰিব নোৱাৰে, তাৰ বাবে অসম কংগ্ৰেছ আগতীয়াকৈ সাজু হৈছে। পৰিসীমনৰ কামত আৰম্ভণিৰ পৰা শেষলৈ চকু ৰাখিবলৈ দলটোৱে ১৭ জনীয়া টাস্ক ফ'ৰ্চ গঠন কৰিছে।",
+    "৩১ ডিচেম্বৰত এই নিৰ্দেশ জাৰি কৰে দলৰ সাধাৰণ সম্পাদক তথা অসমৰ ভাৰপ্ৰাপ্ত নেতা ভূপেশ বাঘেলে। ইয়াৰ আগতে তেওঁ প্ৰদেশ সভাপতি গৌৰৱ গগৈৰ সৈতে আলোচনা কৰিছিল।",
+    "দলটোত ৰাজ্যৰ কেইবাজনো জ্যেষ্ঠ নেতা আছে। সাংসদ ৰকিবুল হুছেইন, প্ৰাক্তন প্ৰদেশ সভাপতি পৱন সিং ঘাটোৱাৰ আৰু ৰিপুণ বৰা ইয়াত আছে। দুগৰাকী অধিবক্তাক বিশেষ আমন্ত্ৰিত সদস্য হিচাপে লোৱা হৈছে। উচ্চতম ন্যায়ালয়ৰ ফুজাইল আহমেদ আয়ুবী আৰু গুৱাহাটী উচ্চ ন্যায়ালয়ৰ আব্দুছ ছবুৰ তাপাদাৰে আইনী দিশটো চাব।",
+    "সমগ্ৰ প্ৰক্ৰিয়াটো ওচৰৰ পৰা নিৰীক্ষণ কৰিবলৈ আৰু প্ৰয়োজন হ'লে আইনী বা ৰাজনৈতিক পদক্ষেপ ল'বলৈ টাস্ক ফ'ৰ্চক কোৱা হৈছে।",
+    "পৰিসীমন মানে হ'ল লোকসভা আৰু বিধানসভা সমষ্টিৰ সীমা নতুনকৈ নিৰ্ধাৰণ কৰা। ৰাষ্ট্ৰীয় পৰ্যায়ত ন্যায়াধীশ সতীশ চন্দ্ৰ শৰ্মাৰ নেতৃত্বত নতুন আয়োগে শেহতীয়াকৈ দায়িত্ব লৈছে। চৰকাৰে কৈছে যে মহিলাৰ বাবে আসন সংৰক্ষণৰ বাবে ই প্ৰয়োজনীয়। কংগ্ৰেছ আৰু অন্য বিৰোধী দলে আয়োগৰ সদস্যক লৈ প্ৰশ্ন তুলিছে।",
+    "অসমত এই বিষয়টো অধিক সংবেদনশীল। ২০২৩ চনত নিৰ্বাচন আয়োগে ৰাজ্যখনৰ সমষ্টিবোৰৰ সীমা সলনি কৰিছিল। আসনৰ সংখ্যা একে আছিল, কিন্তু বহু সীমা সলনি হৈছিল। কংগ্ৰেছৰ অভিযোগ আছিল যে ইয়াৰ ফলত কিছুমান সম্প্ৰদায়ৰ ক্ষতি আৰু বিজেপিৰ লাভ হৈছে। বিজেপিয়ে কৈছিল যে ই খিলঞ্জীয়াৰ অধিকাৰ সুৰক্ষিত কৰিছে। উচ্চতম ন্যায়ালয়ে সেই প্ৰক্ৰিয়া বন্ধ কৰিবলৈ অস্বীকাৰ কৰিছিল, কিন্তু আইনখনৰ বৈধতা পৰীক্ষা কৰিবলৈ সন্মত হৈছিল।",
+    "গগৈয়ে আগতে কৈছিল যে নতুন আয়োগে বিজেপিয়ে সাজু কৰা মানচিত্ৰত কেৱল মোহৰ মাৰিব। বিজেপিয়ে এই অভিযোগ নাকচ কৰিছে।",
+    "ভোটাৰৰ বাবে আটাইতকৈ গুৰুত্বপূৰ্ণ হ'ব খচৰাখন। নতুন মানচিত্ৰ চূড়ান্ত হোৱাৰ আগতে সাধাৰণতে খচৰা প্ৰকাশ কৰি ৰাইজৰ আপত্তি বিচৰা হয়। সেই সময়তে কোনো গাঁও বা চহৰে নিজৰ আপত্তি জনাব পাৰে।"
+   ]
+  },
+  "ph": [
+   "Congress general secretary Bhupesh Baghel. File photo.",
+   "Domino786",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Chief_Minister_Bhupesh_Baghel_reached_the_Mohalla_class_of_'Padhai_Tuhar_Dwar'.jpg",
+   "center 25%"
+  ]
+ },
+ {
+  "id": "one-law-for-marriage-divorce-and-inheritance-january-1-is",
+  "cat": "Madhya Pradesh",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "One law for marriage, divorce and inheritance: January 1 is the day Mohan Yadav gave for Madhya Pradesh's UCC",
+  "d": "The President has already signed the Bill. Marriages and live-in relationships will have to be registered, but the start depends on a formal notification.",
+  "b": [
+   "Today is the day the Madhya Pradesh government had promised to begin a big change in family life. Chief Minister Mohan Yadav has said that the Uniform Civil Code will apply in the state from January 1, 2027. The President, Droupadi Murmu, gave her assent to the Bill in December.",
+   "There is one catch. The law starts only when the government publishes a notification in its gazette. We could not find a public copy of it before publishing. So if you have work linked to this law, check with the district office first.",
+   "What will change once it is in force? The code sets common rules for marriage, divorce and inheritance, whatever a person's religion. A second marriage while the first one is still legal will not be allowed.",
+   "A new marriage will have to be registered within 60 days. Live-in couples will also have to register, within a month by one account. A person who is already married, or a couple whose relationship is barred by law, will not be able to register a live-in relationship. Reports on the Bill say that a married person living in such a relationship could face up to five years in jail.",
+   "The state's tribal communities have been kept out of the law. That is a large group: more than one in five people in Madhya Pradesh belong to a Scheduled Tribe.",
+   "Uttarakhand was the first state to bring such a code after Independence, and its rules came into force in January 2025. Other BJP governments have been moving the same way. In Delhi, Chief Minister Rekha Gupta said this week that she wants to bring one in 2027.",
+   "Supporters say that a single law gives women equal rights in marriage and property. Critics have two main worries. They say that the code cuts into the personal laws of minorities. They also say that forcing live-in couples to register gives the state, and sometimes angry families, too much information about private lives.",
+   "For now, do three simple things. If you are getting married this month, keep the wedding card, photos, age proof and address proof of both sides ready. Register at the local office and take a receipt. And do not pay an agent who claims to have a special form, because the official process has to be announced by the government."
+  ],
+  "s": [
+   {
+    "n": "Deccan Herald: MP UCC from January",
+    "u": "https://www.deccanherald.com/india/madhya-pradesh/mp-gets-presidents-assent-to-ucc-implementation-from-january-cm-mohan-yadav-4251942"
+   },
+   {
+    "n": "Amar Ujala: law after notification",
+    "u": "https://www.amarujala.com/madhya-pradesh/bhopal/mp-president-approves-ucc-law-to-take-effect-after-notification-polygamy-ban-live-in-registration-2026-12-11"
+   },
+   {
+    "n": "Oneindia Hindi: UCC from January 1",
+    "u": "https://hindi.oneindia.com/news/india/madhya-pradesh-ucc-from-2027-women-reservation-mppsc-plans-012-1712911.html"
+   },
+   {
+    "n": "People's Update: live-in rules",
+    "u": "https://peoplesupdate.com/mp-uniform-civil-code-president-assent-live-in-five-year-jail-215522"
+   }
+  ],
+  "hi": {
+   "h": "शादी, तलाक़ और जायदाद का एक क़ानून: MP में आज से UCC लागू करने का था वादा",
+   "d": "राष्ट्रपति बिल पर दस्तख़त कर चुकी हैं। शादी और लिव-इन का रजिस्ट्रेशन ज़रूरी होगा, पर क़ानून अधिसूचना के बाद ही चालू होगा।",
+   "b": [
+    "मध्य प्रदेश सरकार ने परिवार से जुड़े एक बड़े बदलाव के लिए आज का दिन चुना था। मुख्यमंत्री मोहन यादव कह चुके हैं कि राज्य में 1 जनवरी 2027 से समान नागरिक संहिता यानी UCC लागू होगी। राष्ट्रपति द्रौपदी मुर्मु दिसंबर में बिल को मंज़ूरी दे चुकी हैं।",
+    "लेकिन एक बात ध्यान रखें। क़ानून तभी चालू होता है जब सरकार गजट में अधिसूचना छापती है। ख़बर लिखे जाने तक हमें इसकी कॉपी नहीं मिली थी। इसलिए इससे जुड़ा कोई काम हो तो पहले ज़िला दफ़्तर से पूछ लें।",
+    "लागू होने पर क्या बदलेगा? शादी, तलाक़ और विरासत के नियम सबके लिए एक जैसे होंगे, धर्म चाहे जो हो। पहली शादी क़ानूनी तौर पर चल रही हो तो दूसरी शादी नहीं हो सकेगी।",
+    "नई शादी का रजिस्ट्रेशन 60 दिन के अंदर कराना होगा। लिव-इन में रहने वालों को भी रजिस्ट्रेशन कराना होगा, एक जानकारी के मुताबिक़ एक महीने के अंदर। जो पहले से शादीशुदा है, उसका लिव-इन रजिस्टर नहीं होगा। बिल पर आई रिपोर्टों के मुताबिक़ शादीशुदा होकर लिव-इन में रहने पर पांच साल तक की जेल हो सकती है।",
+    "आदिवासी समुदाय को इस क़ानून से बाहर रखा गया है। यह बड़ा तबक़ा है। मध्य प्रदेश में हर पांच में से एक से ज़्यादा व्यक्ति अनुसूचित जनजाति से है।",
+    "आज़ादी के बाद ऐसा क़ानून लाने वाला पहला राज्य उत्तराखंड था। वहां इसके नियम जनवरी 2025 में लागू हुए। भाजपा की दूसरी सरकारें भी इसी तरफ़ बढ़ रही हैं। दिल्ली की मुख्यमंत्री रेखा गुप्ता ने इसी हफ़्ते कहा कि वे 2027 में UCC लाना चाहती हैं।",
+    "समर्थक कहते हैं कि एक क़ानून से महिलाओं को शादी और जायदाद में बराबर हक़ मिलेगा। विरोध करने वालों की दो चिंताएं हैं। पहली, इससे अल्पसंख्यकों के निजी क़ानूनों में दख़ल होगा। दूसरी, लिव-इन के रजिस्ट्रेशन से लोगों की निजी ज़िंदगी की जानकारी सरकार और नाराज़ घरवालों तक पहुंच सकती है।",
+    "फ़िलहाल तीन काम करें। इस महीने शादी है तो कार्ड, फ़ोटो और दोनों पक्षों की उम्र और पते के काग़ज़ तैयार रखें। रजिस्ट्रेशन कराकर रसीद लें। और ख़ास फ़ॉर्म दिलाने का दावा करने वाले एजेंट को पैसे न दें।"
+   ]
+  },
+  "st": "madhya-pradesh",
+  "ph": [
+   "The Madhya Pradesh Legislative Assembly building in Bhopal. File photo.",
+   "Suyash Dwivedi",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Madhyapradesh_Legislative_Assembly.jpg",
+   ""
+  ]
+ },
+ {
+  "id": "ppf-still-7-1-sukanya-and-senior-citizens-scheme-8-2-no",
+  "cat": "Savings",
+  "t": "1 Jan, 3:07 AM",
+  "ts": "2027-01-01T03:07:47+05:30",
+  "imp": 4,
+  "art": [
+   "dome",
+   210
+  ],
+  "h": "PPF still 7.1%, Sukanya and senior citizens' scheme 8.2%: no change in small savings rates till March",
+  "d": "The Finance Ministry has kept every rate the same for January to March 2027. Here is what your money will earn.",
+  "b": [
+   "If you were waiting for the New Year to bring a better rate on your post office savings, there is no such luck. The Finance Ministry said on December 31 that interest rates on all small savings schemes will stay the same from January to March 2027.",
+   "So here is what you will get. The Public Provident Fund stays at 7.1%. Sukanya Samriddhi, for daughters, and the Senior Citizens Savings Scheme both stay at 8.2%, the highest in the group. The National Savings Certificate gives 7.7%. Kisan Vikas Patra and the five-year post office deposit give 7.5%. The Monthly Income Scheme gives 7.4%, and the five-year recurring deposit 6.7%.",
+   "What does this mean in rupees? A retired person with Rs 30 lakh in the senior citizens' scheme, which is the maximum, will keep getting Rs 61,500 every three months. Someone with Rs 9 lakh in the Monthly Income Scheme will get Rs 5,550 a month. A full Rs 1.5 lakh put in PPF at the start of a year earns about Rs 10,650 in that year.",
+   "The government looks at these rates every three months. They are linked to what it pays on its own bonds, under a formula suggested by the Shyamala Gopinath committee. But the formula is a guide and not a rule. The last increase was announced in December 2023, when the Sukanya rate went from 8% to 8.2%.",
+   "Bond yields and prices have risen since, and banks are fighting for deposits. That is why some savers had hoped for a small increase this time. It did not come.",
+   "What should you do now? If you already hold NSC, Kisan Vikas Patra, a post office deposit or the senior citizens' scheme, nothing changes, because the rate is fixed on the day you invest. PPF and Sukanya are different: their rate can move every quarter for everyone.",
+   "If you are planning new money, compare before you decide. A few banks offer senior citizens rates close to these. But small savings schemes carry the government's guarantee on the full amount, while bank deposits are insured only up to Rs 5 lakh in each bank.",
+   "One date to remember is March 31. That is the last day to put money in PPF or Sukanya for this financial year. The next review of rates is also due around then."
+  ],
+  "s": [
+   {
+    "n": "Business Today: small savings rates unchanged",
+    "u": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31"
+   },
+   {
+    "n": "ANI: rates unchanged for January-March",
+    "u": "https://www.aninews.in/news/business/government-keeps-interest-rates-on-small-savings-schemes-unchanged-for-january-march-quarter-of-fy2720261231200818/"
+   },
+   {
+    "n": "Zee Business: what investors should know",
+    "u": "https://www.zeebiz.com/personal-finance/news-ppf-nsc-sukanya-samriddhi-interest-rates-unchanged-for-q4-fy27-what-investors-should-know-407980"
+   }
+  ],
+  "sec": "business",
+  "hi": {
+   "h": "PPF पर 7.1%, सुकन्या पर 8.2%: मार्च तक छोटी बचत की ब्याज दरें नहीं बदलेंगी",
+   "d": "वित्त मंत्रालय ने जनवरी से मार्च 2027 के लिए सारी दरें वही रखी हैं। जानिए आपके पैसे पर कितना मिलेगा।",
+   "b": [
+    "नए साल में डाकघर की बचत पर ज़्यादा ब्याज का इंतज़ार था तो वह पूरा नहीं हुआ। वित्त मंत्रालय ने 31 दिसंबर को बताया कि जनवरी से मार्च 2027 तक छोटी बचत की सभी योजनाओं की दरें वही रहेंगी।",
+    "अब देखिए किस पर कितना मिलेगा। PPF पर 7.1% रहेगा। बेटियों की सुकन्या समृद्धि और वरिष्ठ नागरिक बचत योजना पर 8.2%, जो सबसे ज़्यादा है। NSC पर 7.7% मिलेगा। किसान विकास पत्र और पांच साल की डाकघर जमा पर 7.5%। मंथली इनकम स्कीम पर 7.4% और पांच साल की RD पर 6.7%।",
+    "रुपये में इसका मतलब समझिए। वरिष्ठ नागरिक योजना में सबसे ज़्यादा 30 लाख रुपये जमा हो सकते हैं। इस पर हर तीन महीने 61,500 रुपये मिलते रहेंगे। मंथली इनकम स्कीम में 9 लाख रुपये हैं तो हर महीने 5,550 रुपये आएंगे। PPF में साल की शुरुआत में पूरे 1.5 लाख डाले तो उस साल क़रीब 10,650 रुपये ब्याज बनेगा।",
+    "सरकार हर तीन महीने में इन दरों को देखती है। ये सरकारी बॉन्ड के ब्याज से जुड़ी हैं और इसका फ़ॉर्मूला श्यामला गोपीनाथ कमेटी ने सुझाया था। लेकिन सरकार हर बार इसे मानने के लिए बंधी नहीं है। पिछली बढ़ोतरी दिसंबर 2023 में हुई थी, जब सुकन्या की दर 8% से 8.2% की गई।",
+    "तब से बॉन्ड का ब्याज और महंगाई बढ़ी है। बैंक भी जमा जुटाने की होड़ में हैं। इसलिए कुछ लोगों को थोड़ी बढ़ोतरी की उम्मीद थी।",
+    "अब आप क्या करें? NSC, किसान विकास पत्र, डाकघर जमा या वरिष्ठ नागरिक योजना में पैसा पहले से है तो कुछ नहीं बदलेगा। इनमें दर उसी दिन तय हो जाती है जिस दिन आप पैसा लगाते हैं। PPF और सुकन्या अलग हैं। इनकी दर हर तिमाही सबके लिए बदल सकती है।",
+    "नया पैसा लगाना है तो तुलना कर लें। कुछ बैंक बुज़ुर्गों को इसके आसपास ब्याज देते हैं। पर छोटी बचत में पूरे पैसे पर सरकार की गारंटी है। बैंक में हर बैंक पर सिर्फ़ 5 लाख रुपये तक का बीमा है।",
+    "31 मार्च की तारीख़ याद रखें। इस साल के लिए PPF या सुकन्या में पैसा डालने का वह आख़िरी दिन है।"
+   ]
+  },
+  "nat": 1,
+  "ph": [
+   "The Kutubkhana post office in Bareilly. File photo.",
+   "ArmouredCyborg",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   "Kutubkhana_Post_office_Bareilly_01.jpg",
+   ""
+  ]
  }
 ]

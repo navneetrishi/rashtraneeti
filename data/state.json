@@ -1,23 +1,9 @@
 {
  "month": "2027-01",
  "spent": 0.0,
- "state_cursor": 0,
+ "state_cursor": 6,
  "seen": {},
  "runs": [
-  {
-   "at": "2026-12-23T21:35:58+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
-  {
-   "at": "2026-12-24T01:21:37+00:00",
-   "headlines": 260,
-   "written": [],
-   "errors": [],
-   "cost": 0.0
-  },
   {
    "at": "2026-12-24T02:34:29+00:00",
    "mode": "manual",
@@ -2597,6 +2583,42 @@
   },
   {
    "at": "2027-01-02T11:43:58+00:00",
+   "headlines": 260,
+   "written": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-02T14:37:55+00:00",
+   "mode": "manual",
+   "written": [
+    "the-bjp-s-yatra-was-ready-to-leave-kanpur-but-thieves-had",
+    "a-plate-of-momos-a-fake-rs-500-note-and-real-change-two-held",
+    "35-000-fewer-children-for-the-school-lunch-in-agra-in-three",
+    "same-paper-days-for-all-of-up-for-the-first-time-pre-boards",
+    "rs-9-crore-of-liquor-in-one-night-agra-s-new-year-s-eve-bill",
+    "he-was-sleeping-in-a-hut-to-guard-his-crop-two-held-for-the",
+    "ram-temple-offerings-theft-charges-not-framed-yet-again-all",
+    "take-care-of-your-own-party-first-congress-hits-back-at",
+    "safety-of-our-citizens-remains-our-highest-priority-what",
+    "someone-of-yours-is-in-the-gulf-one-toll-free-number-one",
+    "not-finished-by-a-long-shot-trump-says-strikes-on-iran-will",
+    "rs-1-808-crore-in-one-click-and-a-target-for-2029-vice",
+    "they-lit-a-fire-to-keep-warm-and-something-in-a-sack",
+    "from-the-hills-of-manipur-to-a-house-in-odisha-nia-arrests",
+    "himachal-s-answer-to-chitta-is-a-ball-and-a-bat-sukhu-opens",
+    "a-wicket-in-the-second-over-gave-chhattisgarh-hope-then",
+    "will-you-leave-whatsapp-for-an-indian-app-the-government",
+    "they-had-asked-for-a-wall-against-the-snow-gurez-toll",
+    "a-swollen-eye-tape-on-the-cheek-and-adios-amigos-salman-s",
+    "2-500-new-doctors-for-bengal-s-government-hospitals-by-april"
+   ],
+   "archive": [],
+   "errors": [],
+   "cost": 0.0
+  },
+  {
+   "at": "2027-01-02T14:38:17+00:00",
    "headlines": 260,
    "written": [],
    "errors": [],
